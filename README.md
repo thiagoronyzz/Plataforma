@@ -1,6 +1,6 @@
 # Trilha · ENEM 2027
 
-Uma plataforma de estudos gratuita, responsiva e instalável, organizada a partir do checklist ENEM 2027. São 10 matérias, 167 temas e 978 subtópicos. A marca da Trilha usa o mascote de tigre com capelo e livro fornecido para o projeto.
+Uma plataforma de estudos gratuita, responsiva e instalável, organizada a partir do checklist ENEM 2027. São 10 matérias, 167 temas e 978 subtópicos, com capas ilustradas próprias para cada matéria. A marca da Trilha usa o mascote de tigre com capelo e livro fornecido para o projeto.
 
 ## Rodar localmente
 
