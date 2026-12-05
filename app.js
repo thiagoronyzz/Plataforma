@@ -1,6 +1,7 @@
 import { subjects, areaOrder } from './data.js';
 
 const STORAGE_KEY = 'trilha-enem-progress-v1';
+const INSTALLED_KEY = 'trilha-enem-installed-v1';
 const state = { subjectId: null, area: 'Todas as áreas', query: '', expanded: new Set() };
 let completed = new Set();
 try { completed = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]')); } catch { completed = new Set(); }
@@ -111,13 +112,13 @@ function renderOverview(subject = null) {
   if (!subject) {
     const matches = subjectsInArea();
     overview.className = 'subject-overview subject-grid-overview';
-    overview.innerHTML = `<div class="overview-title"><span>${matches.length} ${matches.length === 1 ? 'matéria' : 'matérias'} para explorar</span><small>Escolha uma para abrir seu roteiro.</small></div><div class="subject-card-grid">${matches.map(subjectCard).join('')}</div>`;
+    overview.innerHTML = `<div class="overview-title"><span>${matches.length} ${matches.length === 1 ? 'matéria' : 'matérias'} no checklist</span><small>Selecione uma matéria para exibir os temas.</small></div><div class="subject-card-grid">${matches.map(subjectCard).join('')}</div>`;
     overview.querySelectorAll('[data-open-subject]').forEach((button) => button.addEventListener('click', () => selectSubject(button.dataset.openSubject)));
     return;
   }
   const done = countSubjectDone(subject), total = countSubjectTopics(subject);
   overview.className = 'subject-overview selected-overview';
-  overview.innerHTML = `<div class="selected-subject-mark tone-${subject.tone}">${subject.icon}</div><div class="selected-subject-copy"><span class="subject-area">${esc(subject.area)}</span><h3>${esc(subject.name)}</h3><p>${esc(subject.description)}</p></div><div class="selected-subject-progress"><strong>${percent(done, total)}<small>%</small></strong><span>${done} de ${total} conteúdos</span><div class="mini-progress"><i style="width:${percent(done, total)}%"></i></div></div>`;
+  overview.innerHTML = `<img class="selected-subject-cover" src="/covers/${subject.id}.jpg" alt="Capa ilustrada da matéria ${esc(subject.name)}" /><div class="selected-subject-copy"><span class="subject-area">${esc(subject.area)}</span><h3>${esc(subject.name)}</h3><p>${esc(subject.description)}</p></div><div class="selected-subject-progress"><strong>${percent(done, total)}<small>%</small></strong><span>${done} de ${total} conteúdos</span><div class="mini-progress"><i style="width:${percent(done, total)}%"></i></div></div>`;
 }
 function filterModules(subject, query) {
   const normalized = normalize(query.trim());
@@ -141,7 +142,7 @@ function moduleMarkup(subject, item, index, forceOpen) {
   const keys = item.visibleTopics.map((topic) => topicKey(subject, item.title, topic));
   const done = keys.filter((key) => completed.has(key)).length, total = keys.length;
   const id = `${subject.id}-${index}`;
-  const open = forceOpen || state.expanded.has(`${subject.id}::${item.title}`) || (index === 0 && state.expanded.size === 0);
+  const open = forceOpen || state.expanded.has(`${subject.id}::${item.title}`);
   return `<article class="module-card ${open ? 'is-open' : ''}" data-module="${esc(item.title)}"><button class="module-head" type="button" aria-expanded="${open}" aria-controls="${id}"><span class="module-chevron">⌄</span><span class="module-title-wrap"><strong>${esc(item.title)}</strong><small>${total} ${total === 1 ? 'conteúdo' : 'conteúdos'}</small></span><span class="module-completion">${done}/${total}</span><span class="module-progress"><i style="width:${percent(done, total)}%"></i></span></button><div class="module-body" id="${id}" ${open ? '' : 'hidden'}>${item.visibleTopics.map((topic) => topicMarkup(subject, item, topic)).join('')}</div></article>`;
 }
 function openVideo(subjectId, moduleName, topic) {
@@ -149,7 +150,7 @@ function openVideo(subjectId, moduleName, topic) {
   const video = selectedVideo(subject, moduleName, topic);
   if (!video) return;
   $('#videoTitle').textContent = video.title;
-  $('#videoContext').textContent = `Para aprofundar: ${topic} · ${subject.name}`;
+  $('#videoContext').textContent = `Conteúdo: ${topic} · ${subject.name}`;
   $('#videoSource').textContent = `Vídeo do YouTube · ${video.creator}`;
   $('#videoFrame').src = `https://www.youtube-nocookie.com/embed/${video.id}?rel=0&modestbranding=1`;
   $('#youtubeFallback').href = video.url;
@@ -196,8 +197,8 @@ function render() {
   renderNav(); renderAreas();
   $('#homeNav').classList.toggle('active', !subject && !state.query);
   $('#crumbCurrent').textContent = subject?.name?.toUpperCase() || (state.query ? 'BUSCA' : 'INÍCIO');
-  $('#sectionTitle').textContent = subject ? `Estude ${subject.name}` : state.query ? 'Resultados da busca' : 'Escolha por onde começar';
-  $('#sectionSubtitle').textContent = subject ? 'Cada tema se abre em partes menores. Marque o avanço e assista às aulas selecionadas.' : state.query ? 'Temas encontrados no seu roteiro.' : 'Tudo organizado em partes menores. Você decide o ritmo.';
+  $('#sectionTitle').textContent = subject ? `Conteúdos de ${subject.name}` : state.query ? 'Resultados da busca' : 'Matérias e temas';
+  $('#sectionSubtitle').textContent = subject ? 'Módulos em cartões; selecione um para ver os subtópicos e as aulas.' : state.query ? 'Temas correspondentes ao termo pesquisado.' : 'Selecione uma matéria para consultar seus módulos e conteúdos.';
   $('#welcomePanel').classList.toggle('compact-welcome', Boolean(subject || state.query));
   $('#filterRow').hidden = Boolean(subject);
   renderOverview(subject); renderLessons();
@@ -214,7 +215,7 @@ function showInstallHelp() {
   const dialog = $('#installDialog');
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
   const android = /android/i.test(navigator.userAgent);
-  $('#installInstructions').textContent = ios ? 'No iPhone ou iPad, adicione a Trilha à tela inicial pelo menu de compartilhamento do Safari.' : android ? 'A instalação coloca a Trilha na tela inicial e permite abrir o plano como um aplicativo.' : 'Instale a Trilha para abrir seu roteiro numa janela própria. O conteúdo principal também funciona offline depois da primeira visita.';
+  $('#installInstructions').textContent = ios ? 'No iPhone ou iPad, adicione a Trilha à tela inicial pelo menu de compartilhamento do Safari.' : android ? 'A instalação coloca a Trilha na tela inicial e permite abrir o plano como um aplicativo.' : 'Instale a Trilha para abrir o conteúdo em uma janela própria. As matérias e capas ficam disponíveis offline após a primeira visita.';
   $('#installSteps').innerHTML = ios
     ? '<li>Abra esta página no Safari e toque em <strong>Compartilhar</strong>.</li><li>Escolha <strong>“Adicionar à Tela de Início”</strong>.</li>'
     : '<li>Confirme <strong>Instalar</strong> se o navegador abrir uma solicitação.</li><li>Se a solicitação não aparecer, abra o menu do navegador e escolha <strong>Instalar app</strong> ou <strong>Adicionar à tela inicial</strong>.</li>';
@@ -226,23 +227,47 @@ $('#searchInput').addEventListener('input', (event) => { state.query = event.tar
 $('#clearSearch').addEventListener('click', () => { state.query = ''; $('#searchInput').value = ''; render(); $('#searchInput').focus(); });
 $('#resetSearch').addEventListener('click', () => { state.query = ''; $('#searchInput').value = ''; render(); });
 $('#continueButton').addEventListener('click', () => {
-  const first = subjects.flatMap((subject) => subject.modules.flatMap((item) => item.topics.map((topic) => ({ subject, item, topic })))).find(({ subject, item, topic }) => !completed.has(topicKey(subject, item.title, topic)));
-  if (first) selectSubject(first.subject.id); else { state.subjectId = null; render(); $('#studySection').scrollIntoView({ behavior: 'smooth' }); }
+  state.subjectId = null;
+  state.query = '';
+  state.area = 'Todas as áreas';
+  render();
+  $('#studySection').scrollIntoView({ behavior: 'smooth', block: 'start' });
 });
 $('#mobileMenu').addEventListener('click', () => { $('#sidebar').classList.add('mobile-open'); $('#mobileBackdrop').classList.add('visible'); });
 $('#mobileBackdrop').addEventListener('click', closeSidebar);
 $('#closeVideo').addEventListener('click', () => $('#videoDialog').close());
 $('#videoDialog').addEventListener('close', () => { $('#videoFrame').src = ''; });
 $('#videoDialog').addEventListener('click', (event) => { if (event.target === $('#videoDialog')) $('#videoDialog').close(); });
+const installButton = $('#installButton');
+const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+const isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+const wasInstalled = () => {
+  try { return localStorage.getItem(INSTALLED_KEY) === '1'; } catch { return false; }
+};
+const markInstalled = () => {
+  try { localStorage.setItem(INSTALLED_KEY, '1'); } catch { /* não impede o funcionamento */ }
+  installButton.hidden = true;
+};
+installButton.hidden = isStandalone() || wasInstalled() || !isIOS;
 $('#installButton').addEventListener('click', async () => {
-  if (installPrompt) { installPrompt.prompt(); await installPrompt.userChoice; installPrompt = null; $('#installButton').hidden = true; }
-  else showInstallHelp();
+  if (installPrompt) {
+    installPrompt.prompt();
+    const choice = await installPrompt.userChoice;
+    installPrompt = null;
+    if (choice.outcome === 'accepted') markInstalled();
+    else installButton.hidden = isStandalone() || wasInstalled();
+  } else if (!isStandalone() && !wasInstalled()) showInstallHelp();
 });
 $('#closeInstall').addEventListener('click', () => $('#installDialog').close());
 $('#confirmInstall').addEventListener('click', () => $('#installDialog').close());
-window.addEventListener('beforeinstallprompt', (event) => { event.preventDefault(); installPrompt = event; $('#installButton').hidden = false; });
-window.addEventListener('appinstalled', () => { $('#installButton').hidden = true; });
-if (/iphone|ipad|ipod/i.test(navigator.userAgent) && !window.navigator.standalone) $('#installButton').hidden = false;
+window.addEventListener('beforeinstallprompt', (event) => {
+  event.preventDefault();
+  if (!isStandalone() && !wasInstalled()) { installPrompt = event; installButton.hidden = false; }
+});
+window.addEventListener('appinstalled', markInstalled);
+window.matchMedia('(display-mode: standalone)').addEventListener?.('change', (event) => {
+  if (event.matches) installButton.hidden = true;
+});
 document.addEventListener('keydown', (event) => {
   if (event.key === '/' && !['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) { event.preventDefault(); $('#searchInput').focus(); }
   if (event.key === 'Escape') { $('#searchInput').blur(); closeSidebar(); }
