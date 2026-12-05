@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f7f3" />
+  <meta name="description" content="Uma plataforma gratuita e organizada para acompanhar os estudos do ENEM 2027." />
+  <title>Trilha — estudos para o ENEM</title>
+  <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#inicio" aria-label="Trilha, início">
+        <img src="/logo.svg" alt="" width="38" height="38" />
+        <span>trilha<span class="brand-dot">.</span><small>ENEM 2027</small></span>
+      </a>
+      <div class="side-label">SEU ESPAÇO</div>
+      <button class="nav-link active" id="homeNav" type="button"><span class="nav-icon">⌂</span> Visão geral</button>
+      <div class="side-label subjects-label">MATÉRIAS <span id="sideSubjectCount"></span></div>
+      <nav id="subjectNav" class="subject-nav" aria-label="Matérias"></nav>
+      <div class="sidebar-bottom">
+        <div class="free-note"><span class="free-mark">✓</span><div><strong>Feito para estudar</strong><p>Conteúdo gratuito, sem distrações.</p></div></div>
+        <span class="side-version">TRILHA · ENEM 2027</span>
+      </div>
+    </aside>
+
+    <main class="main-content" id="inicio">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu" type="button"><span></span><span></span><span></span></button>
+        <div class="breadcrumb"><span>Início</span><b>/</b><span id="crumbCurrent">Visão geral</span></div>
+        <div class="top-actions"><span class="free-pill"><i></i> 100% gratuito</span><button class="avatar" id="profileButton" title="Seu progresso salvo neste dispositivo">E</button></div>
+      </header>
+
+      <section class="welcome" id="welcomePanel">
+        <div class="welcome-copy">
+          <span class="eyebrow"><span class="eyebrow-line"></span> SEU PLANO DE ESTUDOS</span>
+          <h1>Um passo de cada vez.<br /><em>Você chega lá.</em></h1>
+          <p>Todo o conteúdo do ENEM, organizado por matéria e por tema. Marque o que já estudou e acompanhe sua evolução no seu ritmo.</p>
+          <button class="primary-button" id="continueButton" type="button">Começar a estudar <span>↗</span></button>
+        </div>
+        <div class="welcome-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-card"><span class="art-card-label">PROGRESSO GERAL</span><div class="art-number" id="heroPercent">0<span>%</span></div><div class="art-track"><i id="heroProgress"></i></div><div class="art-card-foot"><span>Seu ritmo. Seu caminho.</span><span>✳</span></div></div>
+          <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✦</span>
+        </div>
+      </section>
+
+      <section class="stats-row" aria-label="Resumo dos estudos">
+        <article class="stat-card"><span class="stat-icon icon-green">◉</span><div><span class="stat-label">CONTEÚDOS CONCLUÍDOS</span><strong id="completedStat">0 <small>/ 0</small></strong></div></article>
+        <article class="stat-card"><span class="stat-icon icon-peach">▤</span><div><span class="stat-label">MATÉRIAS</span><strong id="subjectStat">10 <small>no plano</small></strong></div></article>
+        <article class="stat-card quote-card"><span class="stat-icon icon-lilac">✳</span><div><span class="stat-label">UMA BOA META</span><strong class="quote-text">Estudar um tema por vez.</strong></div></article>
+      </section>
+
+      <section class="study-section" id="studySection">
+        <div class="section-heading">
+          <div><span class="eyebrow"><span class="eyebrow-line"></span> CONTEÚDO DO ENEM</span><h2 id="sectionTitle">Escolha por onde começar</h2><p id="sectionSubtitle">Navegue pelas matérias ou encontre um assunto específico.</p></div>
+          <label class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Buscar tema ou matéria" autocomplete="off" /><kbd>/</kbd><button class="clear-search" id="clearSearch" type="button" aria-label="Limpar busca">×</button></label>
+        </div>
+        <div class="filter-row" id="filterRow"><div class="filter-caption">EXPLORE POR ÁREA</div><div class="area-filters" id="areaFilters"></div></div>
+        <div class="content-layout">
+          <div class="mobile-subject-select"><label for="subjectSelect">Matéria</label><select id="subjectSelect"></select></div>
+          <section class="subject-overview" id="subjectOverview"></section>
+          <div class="lesson-content">
+            <div class="results-bar" id="resultsBar"></div>
+            <div class="module-list" id="moduleList"></div>
+            <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Nenhum tema encontrado</h3><p>Tente outra palavra ou selecione uma matéria diferente.</p><button type="button" id="resetSearch">Limpar busca</button></div>
+          </div>
+        </div>
+      </section>
+      <footer class="footer"><a class="footer-brand" href="#inicio"><img src="/logo.svg" alt="" width="24" height="24" /> trilha<span>.</span></a><p>Um lugar tranquilo para preparar o próximo passo.</p><span>Seu progresso fica salvo neste dispositivo.</span></footer>
+    </main>
+  </div>
+  <div class="mobile-backdrop" id="mobileBackdrop"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
