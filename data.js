@@ -127,7 +127,7 @@ export const subjects = [
     module('Biomas', `Biomas Mundiais\nDomínios Morfoclimáticos do Brasil\nAmazônia\nCerrado\nMata Atlântica\nCaatinga, Pantanal e Pampas`),
     module('Meio Ambiente e Fenômenos Climáticos', `Aquecimento Global e Efeito Estufa\nDesmatamento e Queimadas\nPoluição\nCamada de Ozônio e Chuva Ácida\nConferências Ambientais\nDesenvolvimento Sustentável e Legislação Ambiental Brasileira\nCrise Hídrica e Gestão de Recursos Naturais`)
   ]},
-  { id: 'filosofia', name: 'Filosofia', area: 'Ciências humanas e suas tecnologias', icon: '◉', tone: 'lilac', description: 'Ideias e perguntas que ajudam a pensar conhecimento, ética, política e vida em sociedade.', modules: [
+  { id: 'filosofia', name: 'Filosofia', area: 'Ciências humanas e suas tecnologias', icon: '◉', tone: 'lilac', description: 'Filosofia antiga, moderna e contemporânea; ética, política e teoria do conhecimento.', modules: [
     module('Introdução à Filosofia', `O que é Filosofia\nA Passagem do Mito ao Logos\nMito e Religião`),
     module('Pré-Socráticos', `Características Gerais\nFilósofos Jônicos\nFilósofos Itálicos e Eleatas\nPluralistas e Atomistas`),
     module('Sócrates e os Sofistas', `Os Sofistas\nSócrates`),

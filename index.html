@@ -23,7 +23,7 @@
       <div class="side-label subjects-label">MATÉRIAS <span id="sideSubjectCount"></span></div>
       <nav id="subjectNav" class="subject-nav" aria-label="Matérias"></nav>
       <div class="sidebar-bottom">
-        <div class="sidebar-note"><span class="sidebar-note-icon">↗</span><p><strong>Estudo gratuito.</strong><br />No seu ritmo, sem cadastro.</p></div>
+        <div class="sidebar-note"><span class="sidebar-note-icon">✓</span><p><strong>Conteúdo gratuito.</strong><br />Sem mensalidade.</p></div>
         <span class="side-version">TRILHA · ENEM 2027</span>
       </div>
     </aside>
@@ -32,34 +32,34 @@
       <header class="topbar">
         <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu" type="button"><span></span><span></span><span></span></button>
         <div class="breadcrumb"><span>TRILHA</span><b>/</b><span id="crumbCurrent">INÍCIO</span></div>
-        <div class="top-actions"><span class="saved-status"><i></i> PROGRESSO SALVO NESTE APARELHO</span><button class="install-button" id="installButton" type="button"><span>↓</span> Instalar app</button></div>
+        <div class="top-actions"><span class="saved-status"><i></i> PROGRESSO SALVO NESTE APARELHO</span><button class="install-button" id="installButton" type="button" hidden><span>↓</span> Instalar app</button></div>
       </header>
 
       <section class="hero" id="welcomePanel">
         <div class="hero-copy">
           <div class="hero-kicker"><span class="hero-kicker-dot"></span> PLANO DE ESTUDOS · 2027</div>
-          <h1>Seu próximo<br /><span>passo começa</span><br />aqui<span class="hero-period">.</span></h1>
-          <p>Um mapa claro para os assuntos do ENEM. Escolha uma matéria, avance no seu ritmo e acompanhe o que já estudou.</p>
-          <button class="primary-button" id="continueButton" type="button">Abrir minha trilha <span>↗</span></button>
+          <h1>ENEM 2027:<br /><span>conteúdos</span><br />por matéria<span class="hero-period">.</span></h1>
+          <p>10 matérias, 167 temas e 978 conteúdos com acompanhamento de conclusão.</p>
+          <button class="primary-button" id="continueButton" type="button">Ver matérias <span>↗</span></button>
         </div>
         <div class="hero-graphic" aria-label="Ilustração abstrata de uma rota marcada em um mapa">
           <div class="graphic-coordinate coordinate-a">19° 55' S</div><div class="graphic-coordinate coordinate-b">43° 56' W</div>
           <svg class="route-drawing" viewBox="0 0 420 300" fill="none" aria-hidden="true"><path d="M28 242C93 242 82 175 147 175S202 104 260 121s55 77 130 21" stroke="#F4EEE5" stroke-width="2" stroke-dasharray="4 9"/><path d="M33 242C94 242 88 174 145 174" stroke="#FF775F" stroke-width="3"/><circle cx="33" cy="242" r="8" fill="#FF775F"/><circle cx="145" cy="174" r="8" fill="#F4EEE5"/><circle cx="260" cy="121" r="5" fill="#7B9DFF"/><path d="m356 130 33 12-23 26-10-38Z" fill="#FF775F"/><path d="M366 154v39" stroke="#FF775F" stroke-width="2"/><circle cx="177" cy="66" r="42" stroke="#343747"/><circle cx="177" cy="66" r="25" stroke="#343747"/><circle cx="177" cy="66" r="3" fill="#7B9DFF"/><path d="M177 16v16m0 68v16m50-50h-16m-68 0h-16" stroke="#3D4052"/></svg>
-          <div class="hero-progress-card"><span class="progress-card-label">SEU PROGRESSO</span><strong id="heroPercent">0<span>%</span></strong><div class="hero-progress-line"><i id="heroProgress"></i></div><small>Cada tema conta.</small></div>
-          <span class="graphic-stamp">NO<br />SEU<br />TEMPO</span>
+          <div class="hero-progress-card"><span class="progress-card-label">PROGRESSO GERAL</span><strong id="heroPercent">0<span>%</span></strong><div class="hero-progress-line"><i id="heroProgress"></i></div><small>Itens concluídos</small></div>
+          <span class="graphic-stamp">ENEM<br />2027</span>
         </div>
         <div class="hero-index">01 <span>—</span> 10</div>
       </section>
 
       <section class="stats-strip" aria-label="Resumo dos estudos">
-        <div class="stats-intro"><span>SEU PONTO DE PARTIDA</span><small>Sem pressa. Com constância.</small></div>
+        <div class="stats-intro"><span>VISÃO DO PLANO</span><small>Matérias e conteúdos.</small></div>
         <div class="stat-item"><strong id="completedStat">0 <small>/ 978</small></strong><span>CONTEÚDOS CONCLUÍDOS</span></div>
         <div class="stat-item"><strong id="subjectStat">10 <small>matérias</small></strong><span>NO ROTEIRO</span></div>
       </section>
 
       <section class="study-section" id="studySection">
         <div class="section-heading">
-          <div class="section-heading-left"><div class="section-eyebrow"><span>02</span> O ROTEIRO</div><h2 id="sectionTitle">Escolha por onde começar</h2><p id="sectionSubtitle">Tudo organizado em partes menores. Você decide o ritmo.</p></div>
+          <div class="section-heading-left"><div class="section-eyebrow">MATÉRIAS · TEMAS · CONTEÚDOS</div><h2 id="sectionTitle">Matérias e temas</h2><p id="sectionSubtitle">Selecione uma matéria para ver seus módulos e aulas.</p></div>
           <label class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Buscar matéria, tema ou conteúdo" autocomplete="off" /><kbd>/</kbd><button class="clear-search" id="clearSearch" type="button" aria-label="Limpar busca">×</button></label>
         </div>
         <div class="filter-row" id="filterRow"><div class="filter-caption">MOSTRAR POR</div><div class="area-filters" id="areaFilters"></div></div>
@@ -68,7 +68,7 @@
           <div class="lesson-content"><div class="results-bar" id="resultsBar"></div><div class="module-list" id="moduleList"></div><div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Não achei esse assunto</h3><p>Revise o termo ou limpe a busca para continuar.</p><button type="button" id="resetSearch">Mostrar todos os temas</button></div></div>
         </div>
       </section>
-      <footer class="footer"><a class="footer-brand" href="#inicio"><img src="/tigre-logo.png" alt="" width="29" height="29" /> trilha<span>/</span></a><p>Estudo aberto, no seu ritmo.</p><span>Seu progresso é seu.</span></footer>
+      <footer class="footer"><a class="footer-brand" href="#inicio"><img src="/tigre-logo.png" alt="" width="29" height="29" /> trilha<span>/</span></a><p>Checklist de conteúdos do ENEM 2027.</p><span>Progresso salvo neste aparelho.</span></footer>
     </main>
   </div>
   <div class="mobile-backdrop" id="mobileBackdrop"></div>
@@ -78,7 +78,7 @@
     <div class="video-frame-wrap"><iframe id="videoFrame" title="Videoaula do YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
     <div class="video-dialog-foot"><span id="videoSource"></span><a id="youtubeFallback" href="#" target="_blank" rel="noopener noreferrer">Abrir no YouTube ↗</a></div>
   </dialog>
-  <dialog class="install-dialog" id="installDialog"><button class="dialog-close install-close" id="closeInstall" type="button" aria-label="Fechar">×</button><span class="install-mark"><img src="/tigre-logo.png" alt="" width="58" height="58" /></span><span class="dialog-eyebrow">LEVE A TRILHA COM VOCÊ</span><h2>Instale no seu celular.</h2><p id="installInstructions">A Trilha funciona também como aplicativo. Adicione à tela inicial para abrir direto, mesmo sem procurar no navegador.</p><ol id="installSteps"><li>Toque no menu de compartilhamento do navegador.</li><li>Escolha <strong>“Adicionar à Tela de Início”</strong>.</li></ol><button class="primary-button install-confirm" id="confirmInstall" type="button">Entendi</button></dialog>
+  <dialog class="install-dialog" id="installDialog"><button class="dialog-close install-close" id="closeInstall" type="button" aria-label="Fechar">×</button><span class="install-mark"><img src="/tigre-logo.png" alt="" width="58" height="58" /></span><span class="dialog-eyebrow">INSTALAÇÃO DO APLICATIVO</span><h2>Instalar Trilha</h2><p id="installInstructions">Adicione o aplicativo à tela inicial do dispositivo.</p><ol id="installSteps"><li>Toque no menu de compartilhamento do navegador.</li><li>Escolha <strong>“Adicionar à Tela de Início”</strong>.</li></ol><button class="primary-button install-confirm" id="confirmInstall" type="button">Fechar</button></dialog>
   <script type="module" src="/app.js"></script>
 </body>
 </html>
