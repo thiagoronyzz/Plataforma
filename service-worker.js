@@ -1,4 +1,4 @@
-const CACHE_NAME = 'trilha-enem-2027-v4';
+const CACHE_NAME = 'trilha-enem-2027-v5';
 const APP_FILES = [
   '/',
   '/index.html',
@@ -8,7 +8,17 @@ const APP_FILES = [
   '/tigre-logo.png',
   '/manifest.webmanifest',
   '/icon-192.png',
-  '/icon-512.png'
+  '/icon-512.png',
+  '/covers/matematica.jpg',
+  '/covers/fisica.jpg',
+  '/covers/quimica.jpg',
+  '/covers/biologia.jpg',
+  '/covers/historia.jpg',
+  '/covers/geografia.jpg',
+  '/covers/filosofia.jpg',
+  '/covers/sociologia.jpg',
+  '/covers/linguagens.jpg',
+  '/covers/redacao.jpg'
 ];
 
 self.addEventListener('install', (event) => {

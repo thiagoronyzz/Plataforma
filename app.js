@@ -100,7 +100,11 @@ function renderAreas() {
 }
 function subjectCard(subject) {
   const total = countSubjectTopics(subject), done = countSubjectDone(subject);
-  return `<button class="subject-card" type="button" data-open-subject="${subject.id}"><div class="subject-card-top"><span class="subject-card-icon tone-${subject.tone}">${subject.icon}</span><span class="subject-card-arrow">↗</span></div><span class="subject-area">${esc(subject.area)}</span><strong>${esc(subject.name)}</strong><p>${subject.modules.length} temas <span>·</span> ${total} conteúdos</p><div class="mini-progress"><i style="width:${percent(done, total)}%"></i></div><small class="subject-card-progress">${done} de ${total} concluídos</small></button>`;
+  return `<button class="subject-card" type="button" data-open-subject="${subject.id}">
+    <span class="subject-cover"><img src="/covers/${subject.id}.jpg" alt="" loading="lazy" /><span class="cover-index">${String(subjects.indexOf(subject) + 1).padStart(2, '0')}</span><span class="subject-card-arrow" aria-hidden="true">↗</span></span>
+    <span class="subject-card-copy"><span class="subject-area">${esc(subject.area)}</span><strong>${esc(subject.name)}</strong><span class="subject-card-meta">${subject.modules.length} temas <i>·</i> ${total} conteúdos</span>
+    <span class="mini-progress"><i style="width:${percent(done, total)}%"></i></span><small class="subject-card-progress">${done} de ${total} concluídos</small></span>
+  </button>`;
 }
 function renderOverview(subject = null) {
   const overview = $('#subjectOverview');
