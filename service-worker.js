@@ -1,11 +1,11 @@
-const CACHE_NAME = 'trilha-enem-2027-v3';
+const CACHE_NAME = 'trilha-enem-2027-v4';
 const APP_FILES = [
   '/',
   '/index.html',
   '/styles.css',
   '/app.js',
   '/data.js',
-  '/logo.svg',
+  '/tigre-logo.png',
   '/manifest.webmanifest',
   '/icon-192.png',
   '/icon-512.png'
