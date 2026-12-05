@@ -2,80 +2,78 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f6f7f3" />
-  <meta name="description" content="Uma plataforma gratuita e organizada para acompanhar os estudos do ENEM 2027." />
-  <title>Trilha — estudos para o ENEM</title>
-  <link rel="icon" type="image/svg+xml" href="/logo.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#171821" />
+  <meta name="description" content="Trilha: um espaço gratuito, organizado e instalável para estudar para o ENEM 2027." />
+  <title>Trilha — estudo com direção</title>
+  <link rel="icon" type="image/png" href="/tigre-logo.png" />
+  <link rel="apple-touch-icon" href="/icon-192.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
-      <a class="brand" href="#inicio" aria-label="Trilha, início">
-        <img src="/logo.svg" alt="" width="38" height="38" />
-        <span>trilha<span class="brand-dot">.</span><small>ENEM 2027</small></span>
-      </a>
-      <div class="side-label">SEU ESPAÇO</div>
-      <button class="nav-link active" id="homeNav" type="button"><span class="nav-icon">⌂</span> Visão geral</button>
-      <div class="side-label subjects-label">MATÉRIAS <span id="sideSubjectCount"></span></div>
+      <a class="brand" href="#inicio" aria-label="Trilha, início"><img src="/tigre-logo.png" alt="" width="48" height="48" /><span>trilha<span class="brand-dot">/</span><small>PREPARAÇÃO · ENEM 27</small></span></a>
+      <div class="side-label">PAINEL</div>
+      <button class="nav-link active" id="homeNav" type="button"><span class="nav-icon">⌂</span> Visão geral <span class="nav-current"></span></button>
+      <div class="side-label subjects-label">ROTEIRO <span id="sideSubjectCount"></span></div>
       <nav id="subjectNav" class="subject-nav" aria-label="Matérias"></nav>
-      <div class="sidebar-bottom">
-        <div class="free-note"><span class="free-mark">✓</span><div><strong>Feito para estudar</strong><p>Conteúdo gratuito, sem distrações.</p></div></div>
-        <span class="side-version">TRILHA · ENEM 2027</span>
-      </div>
+      <div class="sidebar-bottom"><div class="sidebar-note"><span class="sidebar-note-icon">↗</span><p><strong>Estude de graça.</strong><br />Sem conta, sem mensalidade.</p></div><span class="side-version">TRILHA · 2027</span></div>
     </aside>
 
     <main class="main-content" id="inicio">
       <header class="topbar">
         <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu" type="button"><span></span><span></span><span></span></button>
-        <div class="breadcrumb"><span>Início</span><b>/</b><span id="crumbCurrent">Visão geral</span></div>
-        <div class="top-actions"><span class="free-pill"><i></i> 100% gratuito</span><button class="avatar" id="profileButton" title="Seu progresso salvo neste dispositivo">E</button></div>
+        <div class="breadcrumb"><span>TRILHA</span><b>/</b><span id="crumbCurrent">INÍCIO</span></div>
+        <div class="top-actions"><span class="saved-status"><i></i> PROGRESSO SALVO NESTE APARELHO</span><button class="install-button" id="installButton" type="button"><span>↓</span> Instalar app</button></div>
       </header>
 
-      <section class="welcome" id="welcomePanel">
-        <div class="welcome-copy">
-          <span class="eyebrow"><span class="eyebrow-line"></span> SEU PLANO DE ESTUDOS</span>
-          <h1>Um passo de cada vez.<br /><em>Você chega lá.</em></h1>
-          <p>Todo o conteúdo do ENEM, organizado por matéria e por tema. Marque o que já estudou e acompanhe sua evolução no seu ritmo.</p>
-          <button class="primary-button" id="continueButton" type="button">Começar a estudar <span>↗</span></button>
+      <section class="hero" id="welcomePanel">
+        <div class="hero-copy">
+          <div class="hero-kicker"><span class="hero-kicker-dot"></span> PLANO DE ESTUDOS · 2027</div>
+          <h1>Seu próximo<br /><span>passo começa</span><br />aqui<span class="hero-period">.</span></h1>
+          <p>Um mapa claro para os assuntos do ENEM. Escolha uma matéria, avance no seu ritmo e acompanhe o que já ficou para trás.</p>
+          <button class="primary-button" id="continueButton" type="button">Abrir minha trilha <span>↗</span></button>
         </div>
-        <div class="welcome-art" aria-hidden="true">
-          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-          <div class="art-card"><span class="art-card-label">PROGRESSO GERAL</span><div class="art-number" id="heroPercent">0<span>%</span></div><div class="art-track"><i id="heroProgress"></i></div><div class="art-card-foot"><span>Seu ritmo. Seu caminho.</span><span>✳</span></div></div>
-          <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✦</span>
+        <div class="hero-graphic" aria-label="Ilustração abstrata de uma rota marcada em um mapa">
+          <div class="graphic-coordinate coordinate-a">19° 55' S</div><div class="graphic-coordinate coordinate-b">43° 56' W</div>
+          <svg class="route-drawing" viewBox="0 0 420 300" fill="none" aria-hidden="true"><path d="M28 242C93 242 82 175 147 175S202 104 260 121s55 77 130 21" stroke="#F4EEE5" stroke-width="2" stroke-dasharray="4 9"/><path d="M33 242C94 242 88 174 145 174" stroke="#FF775F" stroke-width="3"/><circle cx="33" cy="242" r="8" fill="#FF775F"/><circle cx="145" cy="174" r="8" fill="#F4EEE5"/><circle cx="260" cy="121" r="5" fill="#7B9DFF"/><path d="m356 130 33 12-23 26-10-38Z" fill="#FF775F"/><path d="M366 154v39" stroke="#FF775F" stroke-width="2"/><circle cx="177" cy="66" r="42" stroke="#343747"/><circle cx="177" cy="66" r="25" stroke="#343747"/><circle cx="177" cy="66" r="3" fill="#7B9DFF"/><path d="M177 16v16m0 68v16m50-50h-16m-68 0h-16" stroke="#3D4052"/></svg>
+          <div class="hero-progress-card"><span class="progress-card-label">A SUA CAMINHADA</span><strong id="heroPercent">0<span>%</span></strong><div class="hero-progress-line"><i id="heroProgress"></i></div><small id="heroProgressCaption">Cada tema conta.</small></div>
+          <span class="graphic-stamp">VAI<br />NO<br />SEU<br />TEMPO</span>
         </div>
+        <div class="hero-index">01 <span>—</span> 10</div>
       </section>
 
-      <section class="stats-row" aria-label="Resumo dos estudos">
-        <article class="stat-card"><span class="stat-icon icon-green">◉</span><div><span class="stat-label">CONTEÚDOS CONCLUÍDOS</span><strong id="completedStat">0 <small>/ 0</small></strong></div></article>
-        <article class="stat-card"><span class="stat-icon icon-peach">▤</span><div><span class="stat-label">MATÉRIAS</span><strong id="subjectStat">10 <small>no plano</small></strong></div></article>
-        <article class="stat-card quote-card"><span class="stat-icon icon-lilac">✳</span><div><span class="stat-label">UMA BOA META</span><strong class="quote-text">Estudar um tema por vez.</strong></div></article>
+      <section class="stats-strip" aria-label="Resumo dos estudos">
+        <div class="stats-intro"><span>SEU PONTO DE PARTIDA</span><small>Sem pressa. Com constância.</small></div>
+        <div class="stat-item"><strong id="completedStat">0 <small>/ 0</small></strong><span>CONTEÚDOS CONCLUÍDOS</span></div>
+        <div class="stat-item"><strong id="subjectStat">10 <small>matérias</small></strong><span>NO ROTEIRO</span></div>
+        <div class="stat-motto"><span>✳</span> Uma coisa de cada vez.</div>
       </section>
 
       <section class="study-section" id="studySection">
         <div class="section-heading">
-          <div><span class="eyebrow"><span class="eyebrow-line"></span> CONTEÚDO DO ENEM</span><h2 id="sectionTitle">Escolha por onde começar</h2><p id="sectionSubtitle">Navegue pelas matérias ou encontre um assunto específico.</p></div>
-          <label class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Buscar tema ou matéria" autocomplete="off" /><kbd>/</kbd><button class="clear-search" id="clearSearch" type="button" aria-label="Limpar busca">×</button></label>
+          <div class="section-heading-left"><div class="section-eyebrow"><span>02</span> O ROTEIRO</div><h2 id="sectionTitle">Escolha por onde começar</h2><p id="sectionSubtitle">Tudo organizado em partes menores. Você decide o ritmo.</p></div>
+          <label class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Buscar matéria, tema ou conteúdo" autocomplete="off" /><kbd>/</kbd><button class="clear-search" id="clearSearch" type="button" aria-label="Limpar busca">×</button></label>
         </div>
-        <div class="filter-row" id="filterRow"><div class="filter-caption">EXPLORE POR ÁREA</div><div class="area-filters" id="areaFilters"></div></div>
+        <div class="filter-row" id="filterRow"><div class="filter-caption">MOSTRAR POR</div><div class="area-filters" id="areaFilters"></div></div>
         <div class="content-layout">
-          <div class="mobile-subject-select"><label for="subjectSelect">Matéria</label><select id="subjectSelect"></select></div>
-          <section class="subject-overview" id="subjectOverview"></section>
-          <div class="lesson-content">
-            <div class="results-bar" id="resultsBar"></div>
-            <div class="module-list" id="moduleList"></div>
-            <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Nenhum tema encontrado</h3><p>Tente outra palavra ou selecione uma matéria diferente.</p><button type="button" id="resetSearch">Limpar busca</button></div>
-          </div>
+          <div class="subject-overview" id="subjectOverview"></div>
+          <div class="lesson-content"><div class="results-bar" id="resultsBar"></div><div class="module-list" id="moduleList"></div><div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Não achei esse assunto</h3><p>Revise o termo ou limpe a busca para continuar.</p><button type="button" id="resetSearch">Mostrar todos os temas</button></div></div>
         </div>
       </section>
-      <footer class="footer"><a class="footer-brand" href="#inicio"><img src="/logo.svg" alt="" width="24" height="24" /> trilha<span>.</span></a><p>Um lugar tranquilo para preparar o próximo passo.</p><span>Seu progresso fica salvo neste dispositivo.</span></footer>
+      <footer class="footer"><a class="footer-brand" href="#inicio"><img src="/tigre-logo.png" alt="" width="30" height="30" /> trilha<span>/</span></a><p>Um lugar para estudar com direção, sem pagar por isso.</p><span>Seu progresso é seu.</span></footer>
     </main>
   </div>
   <div class="mobile-backdrop" id="mobileBackdrop"></div>
+
+  <dialog class="video-dialog" id="videoDialog" aria-labelledby="videoTitle">
+    <div class="video-dialog-head"><div><span class="dialog-eyebrow">AULA GRATUITA · YOUTUBE</span><h2 id="videoTitle">Videoaula</h2><p id="videoContext"></p></div><button id="closeVideo" class="dialog-close" type="button" aria-label="Fechar aula">×</button></div>
+    <div class="video-frame-wrap"><iframe id="videoFrame" title="Videoaula do YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <div class="video-dialog-foot"><span id="videoSource"></span><a id="youtubeFallback" href="#" target="_blank" rel="noopener noreferrer">Abrir no YouTube ↗</a></div>
+  </dialog>
+  <dialog class="install-dialog" id="installDialog"><button class="dialog-close install-close" id="closeInstall" type="button" aria-label="Fechar">×</button><span class="install-mark"><img src="/tigre-logo.png" alt="" width="58" height="58" /></span><span class="dialog-eyebrow">LEVE A TRILHA COM VOCÊ</span><h2>Instale no seu celular.</h2><p id="installInstructions">A Trilha funciona também como aplicativo. Adicione à tela inicial para abrir direto, mesmo sem procurar no navegador.</p><ol id="installSteps"><li>Toque no menu de compartilhamento do navegador.</li><li>Escolha <strong>“Adicionar à Tela de Início”</strong>.</li></ol><button class="primary-button install-confirm" id="confirmInstall" type="button">Entendi</button></dialog>
   <script type="module" src="/app.js"></script>
 </body>
 </html>
