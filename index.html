@@ -3,25 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#171821" />
+  <meta name="theme-color" content="#F2EFE9" />
   <meta name="description" content="Um espaço gratuito, organizado e instalável para estudar para o ENEM 2027." />
   <title>Trilha · ENEM 2027</title>
-  <link rel="icon" type="image/png" href="/tigre-logo.png" />
+  <link rel="icon" type="image/png" href="/tiger-line.svg" />
   <link rel="apple-touch-icon" href="/icon-192.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/editorial.css" />
 </head>
 <body>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
       <a class="brand" href="#inicio" aria-label="Trilha, início">
-        <img src="/tigre-logo.png" alt="" width="46" height="46" />
+        <img src="/tiger-line.svg" alt="" width="46" height="46" />
         <span>trilha<span class="brand-dot">/</span><small>ENEM · 2027</small></span>
       </a>
-      <div class="side-label">PAINEL</div>
-      <button class="nav-link active" id="homeNav" type="button"><span class="nav-icon">⌂</span> Visão geral <span class="nav-current"></span></button>
-      <button class="nav-link" id="studiesNav" type="button"><span class="nav-icon">▧</span> Estudos</button>
-      <button class="nav-link" id="checklistNav" type="button"><span class="nav-icon">☷</span> Checklist</button>
       <div class="side-label subjects-label">MATÉRIAS <span id="sideSubjectCount"></span></div>
       <nav id="subjectNav" class="subject-nav" aria-label="Matérias"></nav>
       <div class="sidebar-bottom">
@@ -34,6 +31,7 @@
       <header class="topbar">
         <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu" type="button"><span></span><span></span><span></span></button>
         <div class="breadcrumb"><span>TRILHA</span><b>/</b><span id="crumbCurrent">INÍCIO</span></div>
+        <nav class="top-nav" aria-label="Navegação principal"><button class="nav-link active" id="homeNav" type="button">INÍCIO</button><button class="nav-link" id="studiesNav" type="button">ESTUDOS</button><button class="nav-link" id="checklistNav" type="button">CHECKLIST</button></nav>
         <div class="top-actions"><span class="saved-status"><i></i> PROGRESSO SALVO NESTE APARELHO</span><button class="install-button" id="installButton" type="button" hidden><span>↓</span> Instalar app</button></div>
       </header>
 
@@ -53,11 +51,7 @@
         <div class="hero-index">01 <span>—</span> 10</div>
       </section>
 
-      <section class="stats-strip" id="statsStrip" aria-label="Resumo dos estudos">
-        <div class="stats-intro"><span>VISÃO DO PLANO</span><small>Matérias e conteúdos.</small></div>
-        <div class="stat-item"><strong id="completedStat">0 <small>/ 978</small></strong><span>CONTEÚDOS CONCLUÍDOS</span></div>
-        <div class="stat-item"><strong id="subjectStat">10 <small>matérias</small></strong><span>NO ROTEIRO</span></div>
-      </section>
+      <section class="stats-strip" id="statsStrip" aria-label="Progresso geral"><div class="raw-progress" id="rawProgress">PROGRESSO GERAL | 000/978 | 0.0%</div></section>
 
       <section class="study-guide" id="studyGuide" hidden aria-live="polite">
         <div class="guide-toolbar"><button type="button" id="backToStudies">← Todas as matérias</button><button type="button" id="checklistFromGuide">Abrir checklist da matéria ↗</button></div>
@@ -110,7 +104,7 @@
       <section class="study-section" id="studySection">
         <div class="section-heading">
           <div class="section-heading-left"><div class="section-eyebrow">MATÉRIAS · TEMAS · CONTEÚDOS</div><h2 id="sectionTitle">Matérias e temas</h2><p id="sectionSubtitle">Selecione uma matéria para ver seus módulos e aulas.</p></div>
-          <label class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Buscar matéria, tema ou conteúdo" autocomplete="off" /><kbd>/</kbd><button class="clear-search" id="clearSearch" type="button" aria-label="Limpar busca">×</button></label>
+          <label class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="BUSCAR CONTEÚDO_" autocomplete="off" /><kbd>/</kbd><button class="clear-search" id="clearSearch" type="button" aria-label="Limpar busca">×</button></label>
         </div>
         <div class="filter-row" id="filterRow"><div class="filter-caption">MOSTRAR POR</div><div class="area-filters" id="areaFilters"></div></div>
         <div class="content-layout">
@@ -118,7 +112,7 @@
           <div class="lesson-content"><div class="results-bar" id="resultsBar"></div><div class="module-list" id="moduleList"></div><div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Não achei esse assunto</h3><p>Revise o termo ou limpe a busca para continuar.</p><button type="button" id="resetSearch">Mostrar todos os temas</button></div></div>
         </div>
       </section>
-      <footer class="footer"><a class="footer-brand" href="#inicio"><img src="/tigre-logo.png" alt="" width="29" height="29" /> trilha<span>/</span></a><p>Checklist de conteúdos do ENEM 2027.</p><span>Progresso salvo neste aparelho.</span></footer>
+      <footer class="footer"><a class="footer-brand" href="#inicio"><img src="/tiger-line.svg" alt="" width="29" height="29" /> trilha<span>/</span></a><p>Checklist de conteúdos do ENEM 2027.</p><span>Progresso salvo neste aparelho.</span></footer>
     </main>
   </div>
   <div class="mobile-backdrop" id="mobileBackdrop"></div>
@@ -128,7 +122,7 @@
     <div class="video-frame-wrap"><iframe id="videoFrame" title="Videoaula do YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
     <div class="video-dialog-foot"><span id="videoSource"></span><a id="youtubeFallback" href="#" target="_blank" rel="noopener noreferrer">Abrir no YouTube ↗</a></div>
   </dialog>
-  <dialog class="install-dialog" id="installDialog"><button class="dialog-close install-close" id="closeInstall" type="button" aria-label="Fechar">×</button><span class="install-mark"><img src="/tigre-logo.png" alt="" width="58" height="58" /></span><span class="dialog-eyebrow">INSTALAÇÃO DO APLICATIVO</span><h2>Instalar Trilha</h2><p id="installInstructions">Adicione o aplicativo à tela inicial do dispositivo.</p><ol id="installSteps"><li>Toque no menu de compartilhamento do navegador.</li><li>Escolha <strong>“Adicionar à Tela de Início”</strong>.</li></ol><button class="primary-button install-confirm" id="confirmInstall" type="button">Fechar</button></dialog>
+  <dialog class="install-dialog" id="installDialog"><button class="dialog-close install-close" id="closeInstall" type="button" aria-label="Fechar">×</button><span class="install-mark"><img src="/tiger-line.svg" alt="" width="58" height="58" /></span><span class="dialog-eyebrow">INSTALAÇÃO DO APLICATIVO</span><h2>Instalar Trilha</h2><p id="installInstructions">Adicione o aplicativo à tela inicial do dispositivo.</p><ol id="installSteps"><li>Toque no menu de compartilhamento do navegador.</li><li>Escolha <strong>“Adicionar à Tela de Início”</strong>.</li></ol><button class="primary-button install-confirm" id="confirmInstall" type="button">Fechar</button></dialog>
   <script type="module" src="/app.js"></script>
 </body>
 </html>

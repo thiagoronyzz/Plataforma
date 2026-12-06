@@ -76,6 +76,8 @@ function save() {
 function renderProgress() {
   const done = completed.size, overall = percent(done, topicTotal);
   $('#heroPercent').innerHTML = `${overall}<span>%</span>`;
+  const rawProgress = document.querySelector('#rawProgress');
+  if (rawProgress) rawProgress.textContent = `PROGRESSO GERAL | ${String(done).padStart(3, '0')}/${String(topicTotal).padStart(3, '0')} | ${(done / topicTotal * 100).toFixed(1)}%`;
   $('#heroProgress').style.width = `${overall}%`;
   $('#completedStat').innerHTML = `${done} <small>/ ${topicTotal}</small>`;
   $('#subjectStat').innerHTML = `${subjects.length} <small>matérias</small>`;
@@ -111,10 +113,12 @@ function renderAreas() {
 }
 function subjectCard(subject) {
   const total = countSubjectTopics(subject), done = countSubjectDone(subject);
-  return `<button class="subject-card" type="button" data-open-subject="${subject.id}">
-    <span class="subject-cover"><img src="/covers/${subject.id}.jpg" alt="" loading="lazy" /><span class="cover-index">${String(subjects.indexOf(subject) + 1).padStart(2, '0')}</span><span class="subject-card-arrow" aria-hidden="true">↗</span></span>
-    <span class="subject-card-copy"><span class="subject-area">${esc(subject.area)}</span><strong>${esc(subject.name)}</strong><span class="subject-card-meta">${subject.modules.length} temas <i>·</i> ${total} conteúdos</span>
-    <span class="mini-progress"><i style="width:${percent(done, total)}%"></i></span><small class="subject-card-progress">${done} de ${total} concluídos</small></span>
+  return `<button class="subject-card" type="button" data-open-subject="${subject.id}" aria-label="Acessar ${esc(subject.name)}">
+    <span class="subject-index">${String(subjects.indexOf(subject) + 1).padStart(2, '0')}</span>
+    <span class="subject-card-copy"><strong>${esc(subject.name)}</strong></span>
+    <span class="subject-card-meta">${subject.modules.length} temas / ${total} conteúdos</span>
+    <span class="subject-card-progress">${done}/${total}</span>
+    <span class="subject-card-arrow">ACESSAR &gt;</span>
   </button>`;
 }
 function renderOverview(subject = null) {
@@ -122,11 +126,7 @@ function renderOverview(subject = null) {
   if (!subject) {
     const matches = subjectsInArea();
     overview.className = 'subject-overview subject-grid-overview';
-    if (state.view === 'studies') {
-      overview.innerHTML = `<div class="overview-title"><span>${matches.length === subjects.length ? `${moduleTotal} temas` : `${matches.length} matérias filtradas`}</span><small>Abra um tema para estudar em uma página dedicada; escolha uma matéria na navegação para filtrar.</small></div>`;
-      return;
-    }
-    overview.innerHTML = `<div class="overview-title"><span>${matches.length} ${matches.length === 1 ? 'matéria' : 'matérias'} disponíveis</span><small>${state.view === 'checklist' ? 'Selecione para ver os temas do checklist.' : 'Selecione uma matéria para filtrar temas e conteúdos.'}</small></div><div class="subject-card-grid">${matches.map(subjectCard).join('')}</div>`;
+    overview.innerHTML = `<div class="overview-title"><span>${matches.length} ${matches.length === 1 ? 'matéria' : 'matérias'} disponíveis</span><small>${state.view === 'checklist' ? 'Selecione para ver o checklist.' : 'ÍNDICE DE MATÉRIAS · SELECIONE UMA LINHA PARA ACESSAR'}</small></div><div class="subject-card-grid">${matches.map(subjectCard).join('')}</div>`;
     overview.querySelectorAll('[data-open-subject]').forEach((button) => button.addEventListener('click', () => {
       const view = state.view === 'checklist' ? 'checklist' : 'studies';
       selectSubject(button.dataset.openSubject, view);
