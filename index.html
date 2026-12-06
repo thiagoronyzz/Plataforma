@@ -20,6 +20,8 @@
       </a>
       <div class="side-label">PAINEL</div>
       <button class="nav-link active" id="homeNav" type="button"><span class="nav-icon">⌂</span> Visão geral <span class="nav-current"></span></button>
+      <button class="nav-link" id="studiesNav" type="button"><span class="nav-icon">▧</span> Estudos</button>
+      <button class="nav-link" id="checklistNav" type="button"><span class="nav-icon">☷</span> Checklist</button>
       <div class="side-label subjects-label">MATÉRIAS <span id="sideSubjectCount"></span></div>
       <nav id="subjectNav" class="subject-nav" aria-label="Matérias"></nav>
       <div class="sidebar-bottom">
@@ -51,10 +53,58 @@
         <div class="hero-index">01 <span>—</span> 10</div>
       </section>
 
-      <section class="stats-strip" aria-label="Resumo dos estudos">
+      <section class="stats-strip" id="statsStrip" aria-label="Resumo dos estudos">
         <div class="stats-intro"><span>VISÃO DO PLANO</span><small>Matérias e conteúdos.</small></div>
         <div class="stat-item"><strong id="completedStat">0 <small>/ 978</small></strong><span>CONTEÚDOS CONCLUÍDOS</span></div>
         <div class="stat-item"><strong id="subjectStat">10 <small>matérias</small></strong><span>NO ROTEIRO</span></div>
+      </section>
+
+      <section class="study-guide" id="studyGuide" hidden aria-live="polite">
+        <div class="guide-toolbar"><button type="button" id="backToStudies">← Todas as matérias</button><button type="button" id="checklistFromGuide">Abrir checklist da matéria ↗</button></div>
+        <header class="guide-hero" id="guideHero"></header>
+        <nav class="guide-tabs" role="tablist" aria-label="Seções do guia de estudos">
+          <button class="guide-tab active" id="tabReview" type="button" role="tab" aria-selected="true" data-guide-tab="review">Revisão geral</button>
+          <button class="guide-tab" id="tabDeepDive" type="button" role="tab" aria-selected="false" data-guide-tab="deep">Aprofundamento</button>
+          <button class="guide-tab" id="tabQuestions" type="button" role="tab" aria-selected="false" data-guide-tab="questions">Banco de questões</button>
+          <button class="guide-tab" id="tabSimulate" type="button" role="tab" aria-selected="false" data-guide-tab="simulate">Simulado</button>
+        </nav>
+        <section class="guide-tab-panel" id="guidePanelReview" role="tabpanel" aria-labelledby="tabReview">
+          <div class="guide-learning-grid">
+            <section class="guide-reading"><div class="guide-section-label">SÍNTESE DA MATÉRIA</div><h2>Conceitos centrais</h2><p class="guide-overview-text" id="guideOverviewText"></p><div class="guide-concepts" id="guideConcepts"></div><div class="guide-example" id="guideExample"></div></section>
+            <section class="guide-model-panel"><div class="guide-section-label">MODELO INTERATIVO · 3D</div><h2 id="modelTitle"></h2><div class="model-stage" id="modelStage"></div><label class="model-rotation" for="modelRotation"><span>Rotação do modelo</span><input id="modelRotation" type="range" min="-55" max="55" value="-20" /></label><p class="model-caption" id="modelCaption"></p></section>
+          </div>
+        </section>
+        <section class="guide-tab-panel" id="guidePanelDeep" role="tabpanel" aria-labelledby="tabDeepDive" hidden>
+          <div class="deep-dive-header"><div class="guide-section-label">EXPLICAÇÕES DETALHADAS</div><h2>Raciocínio por matéria</h2><p>Estratégias para interpretar situações, relacionar conceitos e verificar respostas.</p></div><div class="deep-dive-grid" id="deepDiveContent"></div>
+        </section>
+        <section class="guide-tab-panel" id="guidePanelQuestions" role="tabpanel" aria-labelledby="tabQuestions" hidden>
+          <div class="question-bank-head"><div><div class="guide-section-label">PRÁTICA COM FEEDBACK</div><h2>Banco de questões</h2><p id="questionBankSummary"></p></div><div class="question-filters" id="questionFilters"></div></div><div class="question-list" id="questionList"></div><div class="guide-empty" id="questionBankEmpty" hidden>Banco de questões desta matéria em preparação.</div>
+        </section>
+        <section class="guide-tab-panel" id="guidePanelSimulate" role="tabpanel" aria-labelledby="tabSimulate" hidden>
+          <div class="assessment-start" id="assessmentStart"><div class="guide-section-label">AVALIAÇÃO</div><h2>Simulados da matéria</h2><p>Questões autorais em formato contextualizado e de nível vestibular avançado; não são transcrições de provas oficiais.</p><div class="assessment-controls"><label for="quizMode">Formato</label><select id="quizMode"><option value="mixed">Simulado completo</option><option value="enem">Questões contextualizadas</option><option value="advanced">Nível vestibular avançado</option></select><button class="primary-button" id="startQuiz" type="button">Iniciar simulado</button></div><p class="assessment-note" id="assessmentAvailability"></p><div class="quiz-history" id="quizHistory"></div></div>
+          <div class="quiz-run" id="quizRun" hidden><div class="quiz-progress-head"><span id="quizPosition"></span><span id="quizAnswered"></span></div><div class="quiz-progress-track"><i id="quizProgress"></i></div><article class="quiz-question" id="quizQuestion"></article><div class="quiz-controls"><button type="button" id="quizPrevious">Anterior</button><button class="primary-button" type="button" id="quizNext">Próxima</button><button class="primary-button" type="button" id="quizFinish" hidden>Ver resultado</button></div></div>
+          <div class="quiz-result" id="quizResult" hidden></div>
+        </section>
+        <section class="guide-outline"><header class="guide-outline-head"><div><div class="guide-section-label">CONTEÚDO PROGRAMÁTICO</div><h2>Mapa de conteúdos</h2><p id="guideOutlineSubtitle">Módulos e subtópicos do checklist.</p></div><span class="guide-count" id="guideModuleCount"></span></header><div class="module-list guide-module-list" id="guideModuleList"></div></section>
+      </section>
+
+      <section class="theme-page" id="themePage" hidden aria-live="polite">
+        <div class="theme-page-toolbar"><button type="button" id="themeBack">← Voltar aos temas</button><span id="themeBreadcrumb"></span></div>
+        <header class="theme-page-hero" id="themePageHero"></header>
+        <div class="theme-page-grid">
+          <div class="theme-main-column">
+            <section class="theme-panel theme-core-panel"><div class="theme-section-kicker">IDEIA CENTRAL</div><h2>O que organiza este tema</h2><p id="themeCore"></p><div class="theme-learning-goals" id="themeLearningGoals"></div></section>
+            <section class="theme-panel"><div class="theme-section-kicker">ROTEIRO DE ESTUDO</div><h2>Construa o entendimento em etapas</h2><div class="theme-lesson-steps" id="themeLessonSteps"></div></section>
+            <section class="theme-panel theme-application-panel"><div class="theme-section-kicker">APLICAÇÃO E LEITURA DE QUESTÃO</div><h2>Como trabalhar este conteúdo</h2><p id="themeApplication"></p><ol id="themeMethod"></ol></section>
+            <section class="theme-panel"><div class="theme-section-kicker">CONTEÚDOS DO TEMA</div><h2>Trilha de subtópicos</h2><p class="theme-section-intro">Marque cada conteúdo à medida que estudar. Seu progresso fica salvo neste aparelho.</p><div class="theme-topic-checklist" id="themeTopicChecklist"></div></section>
+          </div>
+          <aside class="theme-side-column">
+            <section class="theme-visual-panel"><div class="theme-section-kicker" id="themeVisualKicker">MODELO CONCEITUAL</div><h2 id="themeModelTitle"></h2><div class="theme-model-stage" id="themeModelStage"></div><label class="theme-model-rotation" for="themeModelRotation"><span>Girar visualização</span><input id="themeModelRotation" type="range" min="-55" max="55" value="-20" /></label><p id="themeModelCaption"></p></section>
+            <section class="theme-side-card"><div class="theme-section-kicker">PONTES COM OUTROS TEMAS</div><h2>Continue a trilha</h2><div id="themeRelated"></div></section>
+            <section class="theme-side-card"><div class="theme-section-kicker">BANCO DE QUESTÕES</div><h2>Pratique o que estudou</h2><p id="themePracticeCopy"></p><div id="themePracticeLinks"></div></section>
+            <section class="theme-side-card"><div class="theme-section-kicker">SIMULADO E RESULTADOS</div><h2>Avalie seu desempenho</h2><p id="themeAssessmentNote"></p><div id="themeAssessmentStart"><button class="theme-assessment-start" id="themeQuizStart" type="button">Iniciar avaliação</button><div id="themeQuizHistory" class="theme-quiz-history"></div></div><div id="themeAssessmentRun" hidden><div class="theme-quiz-head"><span id="themeQuizPosition"></span><span id="themeQuizAnswered"></span></div><div class="theme-quiz-progress"><i id="themeQuizProgress"></i></div><div id="themeQuizQuestion"></div><div class="theme-quiz-controls"><button type="button" id="themeQuizPrevious">Anterior</button><button type="button" class="theme-assessment-start" id="themeQuizNext">Próxima</button><button type="button" class="theme-assessment-start" id="themeQuizFinish" hidden>Concluir e ver nota</button></div></div><div id="themeAssessmentResult" hidden></div></section>
+          </aside>
+        </div>
       </section>
 
       <section class="study-section" id="studySection">

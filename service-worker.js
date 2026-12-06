@@ -1,10 +1,14 @@
-const CACHE_NAME = 'trilha-enem-2027-v5';
+const CACHE_NAME = 'trilha-enem-2027-v8';
 const APP_FILES = [
   '/',
   '/index.html',
   '/styles.css',
   '/app.js',
   '/data.js',
+  '/study-guides.js',
+  '/deep-dive.js',
+  '/assessment-bank.js',
+  '/theme-learning.js',
   '/tigre-logo.png',
   '/manifest.webmanifest',
   '/icon-192.png',
