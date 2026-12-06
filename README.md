@@ -1,6 +1,15 @@
 # Trilha · ENEM 2027
 
-Uma plataforma de estudos gratuita, responsiva e instalável, organizada a partir do checklist ENEM 2027. São 10 matérias, 167 temas e 978 subtópicos, com capas ilustradas próprias para cada matéria. A marca da Trilha usa o mascote de tigre com capelo e livro fornecido para o projeto.
+Plataforma gratuita, responsiva e instalável, baseada no checklist ENEM 2027: 10 matérias, 167 temas e 978 subtópicos. As matérias organizam o catálogo; o estudo acontece em páginas dedicadas aos temas.
+
+## Navegação
+
+- **Estudos** abre o catálogo dos 167 temas; as matérias funcionam como filtros, não como páginas de aula.
+- Cada tema tem uma página própria e compartilhável, com objetivos, roteiro de aprendizagem, subtópicos marcáveis, aplicação, conexões curriculares, visualização conceitual interativa e questões específicas quando disponíveis.
+- **Checklist** permite acompanhar o programa completo e abrir a página de estudo de cada tema.
+- Os visuais 3D são usados apenas quando ajudam a representar estruturas espaciais; os demais temas usam diagramas e linhas do tempo, com limites explicitados.
+- O banco contém questões autorais com alternativas, feedback e resolução comentada em Matemática, Física, Química, Biologia, História e Geografia. Os simulados permitem escolher formato contextualizado ou avançado, registram resultados e exibem desempenho por tema; o histórico fica salvo neste aparelho.
+- Cada subtópico tem acesso à aula relacionada selecionada para a matéria.
 
 ## Rodar localmente
 
@@ -16,8 +25,4 @@ Abra `http://localhost:4173`. O service worker e a instalação PWA funcionam em
 
 - Android/Chrome: use **Instalar app** no cabeçalho ou o menu do navegador.
 - iPhone/iPad: abra no Safari, toque em **Compartilhar** e escolha **Adicionar à Tela de Início**.
-- A aplicação shell, os temas e os dados são armazenados em cache para acesso offline após a primeira visita. Aulas externas do YouTube precisam de internet.
-
-## Aulas
-
-Cada subtópico tem um botão **Assistir aula** que abre um player de vídeo incorporado, com opção de abrir o vídeo original no YouTube. O catálogo é composto por vídeos reais pesquisados em resultados do YouTube e seleciona aulas específicas quando há correspondência de tema; em outros casos, indica uma revisão geral da matéria. A disponibilidade de incorporação depende das configurações do canal.
+- A aplicação, os dados, as páginas de estudo e as capas são armazenados em cache para acesso offline após a primeira visita. Aulas do YouTube precisam de internet.

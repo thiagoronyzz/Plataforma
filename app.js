@@ -1,11 +1,18 @@
 import { subjects, areaOrder } from './data.js';
+import { studyGuides } from './study-guides.js';
+import { deepDives } from './deep-dive.js';
+import { assessmentBank } from './assessment-bank.js';
+import { buildThemeGuide, themeVisual } from './theme-learning.js';
 
 const STORAGE_KEY = 'trilha-enem-progress-v1';
 const INSTALLED_KEY = 'trilha-enem-installed-v1';
-const state = { subjectId: null, area: 'Todas as áreas', query: '', expanded: new Set() };
+const state = { view: 'home', subjectId: null, moduleTitle: null, area: 'Todas as áreas', query: '', expanded: new Set() };
 let completed = new Set();
 try { completed = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]')); } catch { completed = new Set(); }
 let installPrompt = null;
+let quizSession = null;
+let themeQuizSession = null;
+let questionFilter = 'all';
 
 // Links conferidos a páginas de vídeos reais no YouTube. As regras por tema priorizam uma aula específica; cada matéria também tem uma revisão geral como alternativa.
 const VIDEO_LIBRARY = {
@@ -51,6 +58,7 @@ const VIDEO_LIBRARY = {
 };
 
 const $ = (selector) => document.querySelector(selector);
+const moduleTotal = subjects.reduce((sum, subject) => sum + subject.modules.length, 0);
 const topicTotal = subjects.reduce((sum, subject) => sum + subject.modules.reduce((n, item) => n + item.topics.length, 0), 0);
 const topicKey = (subject, moduleName, topic) => `${subject.id}::${moduleName}::${topic}`;
 const currentSubject = () => subjects.find((subject) => subject.id === state.subjectId) || null;
@@ -87,8 +95,10 @@ function renderNav() {
     const label = area === 'Matemática e suas tecnologias' ? 'MATEMÁTICA' : area === 'Ciências da natureza e suas tecnologias' ? 'CIÊNCIAS DA NATUREZA' : area === 'Ciências humanas e suas tecnologias' ? 'CIÊNCIAS HUMANAS' : area === 'Linguagens, códigos e suas tecnologias' ? 'LINGUAGENS' : area.toUpperCase();
     return `<div class="nav-area-label">${label}</div>${items.map((subject) => `<button class="subject-nav-item ${state.subjectId === subject.id ? 'selected' : ''}" type="button" data-select-subject="${subject.id}"><span class="nav-subject-icon tone-${subject.tone}">${subject.icon}</span><span>${esc(subject.name)}</span><span class="nav-progress" data-subject-progress="${subject.id}">0%</span></button>`).join('')}`;
   }).join('');
-  nav.querySelectorAll('[data-select-subject]').forEach((button) => button.addEventListener('click', () => selectSubject(button.dataset.selectSubject)));
-  $('#homeNav').classList.toggle('active', !state.subjectId && !state.query);
+  nav.querySelectorAll('[data-select-subject]').forEach((button) => button.addEventListener('click', () => selectSubject(button.dataset.selectSubject, 'studies')));
+  $('#homeNav').classList.toggle('active', state.view === 'home');
+  $('#studiesNav').classList.toggle('active', ['studies','study','theme'].includes(state.view));
+  $('#checklistNav').classList.toggle('active', state.view === 'checklist');
 }
 function renderAreas() {
   const labels = ['Todas as áreas', ...areaOrder];
@@ -112,13 +122,21 @@ function renderOverview(subject = null) {
   if (!subject) {
     const matches = subjectsInArea();
     overview.className = 'subject-overview subject-grid-overview';
-    overview.innerHTML = `<div class="overview-title"><span>${matches.length} ${matches.length === 1 ? 'matéria' : 'matérias'} no checklist</span><small>Selecione uma matéria para exibir os temas.</small></div><div class="subject-card-grid">${matches.map(subjectCard).join('')}</div>`;
-    overview.querySelectorAll('[data-open-subject]').forEach((button) => button.addEventListener('click', () => selectSubject(button.dataset.openSubject)));
+    if (state.view === 'studies') {
+      overview.innerHTML = `<div class="overview-title"><span>${matches.length === subjects.length ? `${moduleTotal} temas` : `${matches.length} matérias filtradas`}</span><small>Abra um tema para estudar em uma página dedicada; escolha uma matéria na navegação para filtrar.</small></div>`;
+      return;
+    }
+    overview.innerHTML = `<div class="overview-title"><span>${matches.length} ${matches.length === 1 ? 'matéria' : 'matérias'} disponíveis</span><small>${state.view === 'checklist' ? 'Selecione para ver os temas do checklist.' : 'Selecione uma matéria para filtrar temas e conteúdos.'}</small></div><div class="subject-card-grid">${matches.map(subjectCard).join('')}</div>`;
+    overview.querySelectorAll('[data-open-subject]').forEach((button) => button.addEventListener('click', () => {
+      const view = state.view === 'checklist' ? 'checklist' : 'studies';
+      selectSubject(button.dataset.openSubject, view);
+    }));
     return;
   }
   const done = countSubjectDone(subject), total = countSubjectTopics(subject);
   overview.className = 'subject-overview selected-overview';
-  overview.innerHTML = `<img class="selected-subject-cover" src="/covers/${subject.id}.jpg" alt="Capa ilustrada da matéria ${esc(subject.name)}" /><div class="selected-subject-copy"><span class="subject-area">${esc(subject.area)}</span><h3>${esc(subject.name)}</h3><p>${esc(subject.description)}</p></div><div class="selected-subject-progress"><strong>${percent(done, total)}<small>%</small></strong><span>${done} de ${total} conteúdos</span><div class="mini-progress"><i style="width:${percent(done, total)}%"></i></div></div>`;
+  overview.innerHTML = `<img class="selected-subject-cover" src="/covers/${subject.id}.jpg" alt="Capa ilustrada da matéria ${esc(subject.name)}" /><div class="selected-subject-copy"><span class="subject-area">${esc(subject.area)}</span><h3>${esc(subject.name)}</h3><p>${esc(subject.description)}</p></div><div class="selected-subject-progress"><strong>${percent(done, total)}<small>%</small></strong><span>${done} de ${total} conteúdos</span><div class="mini-progress"><i style="width:${percent(done, total)}%"></i></div></div><button class="guide-mode-button" type="button" data-open-guide="${subject.id}">Ver temas ↗</button>`;
+  overview.querySelector('[data-open-guide]')?.addEventListener('click', () => selectSubject(subject.id, 'studies'));
 }
 function filterModules(subject, query) {
   const normalized = normalize(query.trim());
@@ -143,7 +161,165 @@ function moduleMarkup(subject, item, index, forceOpen) {
   const done = keys.filter((key) => completed.has(key)).length, total = keys.length;
   const id = `${subject.id}-${index}`;
   const open = forceOpen || state.expanded.has(`${subject.id}::${item.title}`);
-  return `<article class="module-card ${open ? 'is-open' : ''}" data-module="${esc(item.title)}"><button class="module-head" type="button" aria-expanded="${open}" aria-controls="${id}"><span class="module-chevron">⌄</span><span class="module-title-wrap"><strong>${esc(item.title)}</strong><small>${total} ${total === 1 ? 'conteúdo' : 'conteúdos'}</small></span><span class="module-completion">${done}/${total}</span><span class="module-progress"><i style="width:${percent(done, total)}%"></i></span></button><div class="module-body" id="${id}" ${open ? '' : 'hidden'}>${item.visibleTopics.map((topic) => topicMarkup(subject, item, topic)).join('')}</div></article>`;
+  return `<article class="module-card ${open ? 'is-open' : ''}" data-module="${esc(item.title)}"><button class="module-head" type="button" aria-expanded="${open}" aria-controls="${id}"><span class="module-chevron">⌄</span><span class="module-title-wrap"><strong>${esc(item.title)}</strong><small>${total} ${total === 1 ? 'conteúdo' : 'conteúdos'}</small></span><span class="module-completion">${done}/${total}</span><span class="module-progress"><i style="width:${percent(done, total)}%"></i></span></button><div class="module-body" id="${id}" ${open ? '' : 'hidden'}><button class="module-study-link" type="button" data-open-theme="${subject.id}" data-theme-module="${esc(item.title)}">Abrir página completa deste tema ↗</button>${item.visibleTopics.map((topic) => topicMarkup(subject, item, topic)).join('')}</div></article>`;
+}
+function modelMarkup(kind) {
+  const model = {
+    cube: '<div class="cube-faces"><span class="cube-face face-front"></span><span class="cube-face face-back"></span><span class="cube-face face-right"></span><span class="cube-face face-left"></span><span class="cube-face face-top"></span><span class="cube-face face-bottom"></span></div>',
+    wave: '<div class="wave-model"><span class="wave-axis axis-x">distância</span><span class="wave-axis axis-y">amplitude</span><svg viewBox="0 0 320 150" aria-hidden="true"><path class="wave-back" d="M10 80 C35 20 60 20 85 80 S135 140 160 80 210 20 235 80 285 140 310 80"/><path class="wave-front" d="M10 76 C35 16 60 16 85 76 S135 136 160 76 210 16 235 76 285 136 310 76"/></svg></div>',
+    molecule: '<div class="molecule-model"><i class="bond bond-a"></i><i class="bond bond-b"></i><i class="bond bond-c"></i><i class="atom atom-center"></i><i class="atom atom-top"></i><i class="atom atom-left"></i><i class="atom atom-right"></i><i class="atom atom-lower"></i></div>',
+    cell: '<div class="cell-model"><i class="cell-membrane"></i><i class="cell-nucleus"></i><i class="cell-organelle organelle-one"></i><i class="cell-organelle organelle-two"></i><i class="cell-organelle organelle-three"></i><i class="cell-organelle organelle-four"></i></div>',
+    timeline: '<div class="timeline-model"><i class="timeline-axis"></i><i class="timeline-node node-one"></i><i class="timeline-node node-two"></i><i class="timeline-node node-three"></i><i class="timeline-node node-four"></i><span class="timeline-tag tag-one">processo</span><span class="timeline-tag tag-two">contexto</span></div>',
+    globe: '<div class="globe-model"><i class="globe-line longitude-one"></i><i class="globe-line longitude-two"></i><i class="globe-line latitude-one"></i><i class="globe-line latitude-two"></i><i class="globe-marker"></i></div>',
+    cave: '<div class="cave-model"><i class="cave-wall"></i><i class="cave-opening"></i><i class="cave-light"></i><i class="cave-person"></i><i class="cave-shadow"></i></div>',
+    network: '<div class="network-model"><i class="network-edge edge-one"></i><i class="network-edge edge-two"></i><i class="network-edge edge-three"></i><i class="network-edge edge-four"></i><i class="network-edge edge-five"></i><i class="network-node net-one"></i><i class="network-node net-two"></i><i class="network-node net-three"></i><i class="network-node net-four"></i><i class="network-node net-five"></i></div>',
+    book: '<div class="book-model"><i class="book-page page-back"></i><i class="book-page page-mid"></i><i class="book-page page-front"></i><span class="book-spine"></span></div>',
+    essay: '<div class="essay-model"><i class="essay-block block-one"></i><i class="essay-block block-two"></i><i class="essay-block block-three"></i><i class="essay-block block-four"></i><span class="essay-label label-one">TESE</span><span class="essay-label label-two">ARGUMENTO</span><span class="essay-label label-three">SÍNTESE</span></div>'
+  };
+  return `<div class="model-object model-${kind}" aria-hidden="true">${model[kind] || model.cube}</div>`;
+}
+function setGuideTab(tab) {
+  const tabs = [...document.querySelectorAll('[data-guide-tab]')];
+  const panels = { review: '#guidePanelReview', deep: '#guidePanelDeep', questions: '#guidePanelQuestions', simulate: '#guidePanelSimulate' };
+  if (!panels[tab]) return;
+  tabs.forEach((button) => {
+    const selected = button.dataset.guideTab === tab;
+    button.classList.toggle('active', selected);
+    button.setAttribute('aria-selected', String(selected));
+    button.tabIndex = selected ? 0 : -1;
+  });
+  Object.entries(panels).forEach(([key, selector]) => { $(selector).hidden = key !== tab; });
+}
+function renderStudyGuide(subject) {
+  const guide = studyGuides[subject.id];
+  if (!guide) return;
+  const topicCount = countSubjectTopics(subject);
+  $('#guideHero').innerHTML = `<img class="guide-cover" src="/covers/${subject.id}.jpg" alt="" /><div class="guide-hero-copy"><span class="subject-area">${esc(subject.area)}</span><h1>${esc(subject.name)}</h1><p>${esc(subject.description)}</p><div class="guide-facts"><span>${subject.modules.length} módulos</span><span>${topicCount} conteúdos</span><span>Material de estudo</span></div></div>`;
+  $('#guideOverviewText').textContent = guide.overview;
+  $('#guideConcepts').innerHTML = guide.concepts.map((concept, index) => `<article class="concept-card"><span class="concept-index">0${index + 1}</span><h3>${esc(concept.title)}</h3><p>${esc(concept.text)}</p></article>`).join('');
+  $('#guideExample').innerHTML = `<strong>Aplicação</strong><p>${esc(guide.example)}</p>`;
+  $('#modelTitle').textContent = guide.model.title;
+  $('#modelStage').innerHTML = modelMarkup(guide.model.kind);
+  $('#modelCaption').textContent = `${guide.model.text} Arraste o controle para girar a representação.`;
+  $('#modelRotation').value = '-20';
+  $('#modelRotation').oninput = (event) => $('#modelStage').style.setProperty('--spin', `${event.target.value}deg`);
+  $('#guideModuleCount').textContent = String(topicCount).padStart(3, '0');
+  $('#guideOutlineSubtitle').textContent = `${subject.modules.length} módulos · ${topicCount} conteúdos do checklist. Abra um módulo para consultar os subtópicos e as aulas.`;
+  const moduleList = $('#guideModuleList');
+  moduleList.innerHTML = subject.modules.map((item, index) => moduleMarkup(subject, { ...item, visibleTopics: item.topics }, index, false)).join('');
+  bindModuleInteractions(moduleList, subject);
+  renderDeepDive(subject);
+  renderQuestionBank(subject);
+  renderAssessmentOptions(subject);
+  setGuideTab('review');
+}
+function renderDeepDive(subject) {
+  const lessons = deepDives[subject.id] || [];
+  $('#deepDiveContent').innerHTML = lessons.map((lesson, index) => `<article class="deep-dive-card"><span class="concept-index">AULA 0${index + 1}</span><h3>${esc(lesson.title)}</h3><p>${esc(lesson.body)}</p><ol>${lesson.steps.map((step) => `<li>${esc(step)}</li>`).join('')}</ol></article>`).join('');
+}
+function renderQuestionBank(subject) {
+  const questions = assessmentBank[subject.id] || [];
+  const filterNames = [['all','Todas'],['enem','Contextualizadas'],['advanced','Avançadas']];
+  $('#questionBankSummary').textContent = questions.length ? `${questions.length} questões autorais com feedback e resolução.` : 'Ainda não há questões cadastradas para esta matéria.';
+  $('#questionFilters').innerHTML = questions.length ? filterNames.map(([id,label]) => `<button type="button" class="question-filter ${questionFilter===id?'active':''}" data-question-filter="${id}">${label}</button>`).join('') : '';
+  $('#questionBankEmpty').hidden = Boolean(questions.length);
+  $('#questionList').innerHTML = questions.map((question,index) => `<article class="bank-question" data-bank-question="${question.kind}" ${questionFilter!=='all'&&questionFilter!==question.kind?'hidden':''}><div class="bank-question-meta"><span>${question.label}</span><span>${esc(question.topic)}</span></div><h3>${index+1}. ${esc(question.question)}</h3><fieldset><legend>Selecione uma alternativa</legend>${question.options.map((option,opt) => `<label class="bank-option"><input type="radio" name="bank-${question.id}" value="${opt}" /><span class="option-letter">${String.fromCharCode(65+opt)}</span><span>${esc(option)}</span></label>`).join('')}</fieldset><button class="bank-check-button" type="button" data-bank-check="${question.id}">Conferir resposta</button><div class="bank-feedback" id="feedback-${question.id}" hidden></div></article>`).join('');
+  $('#questionFilters').querySelectorAll('[data-question-filter]').forEach((button) => button.addEventListener('click', () => {
+    questionFilter = button.dataset.questionFilter;
+    $('#questionFilters').querySelectorAll('[data-question-filter]').forEach((item) => item.classList.toggle('active', item === button));
+    $('#questionList').querySelectorAll('[data-bank-question]').forEach((card) => { card.hidden = questionFilter !== 'all' && card.dataset.bankQuestion !== questionFilter; });
+  }));
+  $('#questionList').querySelectorAll('[data-bank-check]').forEach((button) => button.addEventListener('click', () => {
+    const question = questions.find((item) => item.id === button.dataset.bankCheck);
+    const selected = $('#questionList').querySelector(`input[name="bank-${question.id}"]:checked`);
+    const feedback = $(`#feedback-${question.id}`);
+    if (!selected) { feedback.hidden = false; feedback.className = 'bank-feedback unanswered'; feedback.textContent = 'Selecione uma alternativa antes de conferir.'; return; }
+    const correct = Number(selected.value) === question.answer;
+    feedback.hidden = false; feedback.className = `bank-feedback ${correct ? 'correct' : 'incorrect'}`;
+    feedback.innerHTML = `<strong>${correct ? 'Resposta correta.' : `Resposta incorreta. Alternativa correta: ${String.fromCharCode(65+question.answer)}.`}</strong><p>${esc(question.explanation)}</p><ol>${question.solution.map((step) => `<li>${esc(step)}</li>`).join('')}</ol>`;
+    button.disabled = true; button.textContent = 'Resposta conferida';
+    $('#questionList').querySelectorAll(`input[name="bank-${question.id}"]`).forEach((input) => { input.disabled = true; });
+  }));
+}
+function readQuizHistory() {
+  try { return JSON.parse(localStorage.getItem('trilha-assessment-history-v1') || '[]'); } catch { return []; }
+}
+function renderAssessmentOptions(subject) {
+  const questions = assessmentBank[subject.id] || [];
+  const start = $('#assessmentStart');
+  start.hidden = false; $('#quizRun').hidden = true; $('#quizResult').hidden = true;
+  $('#quizMode').disabled = questions.length === 0; $('#startQuiz').disabled = questions.length === 0;
+  $('#assessmentAvailability').textContent = questions.length ? `${questions.length} questões disponíveis: ${questions.filter(q=>q.kind==='enem').length} contextualizadas e ${questions.filter(q=>q.kind==='advanced').length} avançadas.` : 'Simulado desta matéria em preparação. O banco atual cobre Matemática, Física, Química, Biologia, História e Geografia.';
+  const history = readQuizHistory().filter((item) => item.subjectId === subject.id).slice(0,5);
+  $('#quizHistory').innerHTML = history.length ? `<h3>Últimas avaliações</h3>${history.map((item) => `<div class="history-row"><span>${esc(item.modeLabel)} · ${new Date(item.date).toLocaleDateString('pt-BR')}</span><strong>${item.correct}/${item.total} · ${item.score}%</strong></div>`).join('')}` : '';
+}
+function beginAssessment(subjectId, mode) {
+  const source = assessmentBank[subjectId] || [];
+  const questions = source.filter((question) => mode === 'mixed' || question.kind === mode);
+  if (!questions.length) return;
+  const labels = { mixed:'Simulado completo', enem:'Questões contextualizadas', advanced:'Vestibular avançado' };
+  quizSession = { subjectId, mode, modeLabel:labels[mode], questions, answers:Array(questions.length).fill(null), index:0, startedAt:Date.now() };
+  $('#assessmentStart').hidden = true; $('#quizResult').hidden = true; $('#quizRun').hidden = false;
+  renderQuizQuestion();
+}
+function renderQuizQuestion() {
+  if (!quizSession) return;
+  const { questions, answers, index } = quizSession, question = questions[index];
+  $('#quizPosition').textContent = `Questão ${index+1} de ${questions.length} · ${question.label}`;
+  const answered = answers.filter((answer) => answer !== null).length;
+  $('#quizAnswered').textContent = `${answered} respondidas`;
+  $('#quizProgress').style.width = `${Math.round((index+1)/questions.length*100)}%`;
+  $('#quizQuestion').innerHTML = `<div class="bank-question-meta"><span>${question.label}</span><span>${esc(question.topic)}</span></div><h2>${esc(question.question)}</h2><fieldset><legend>Selecione uma alternativa</legend>${question.options.map((option,opt)=>`<label class="bank-option"><input type="radio" name="quiz-answer" value="${opt}" ${answers[index]===opt?'checked':''}/><span class="option-letter">${String.fromCharCode(65+opt)}</span><span>${esc(option)}</span></label>`).join('')}</fieldset>`;
+  $('#quizQuestion').querySelectorAll('input[name="quiz-answer"]').forEach((input) => input.addEventListener('change', () => {
+    quizSession.answers[index] = Number(input.value);
+    const count = quizSession.answers.filter((answer) => answer !== null).length;
+    $('#quizAnswered').textContent = `${count} respondidas`;
+  }));
+  $('#quizPrevious').hidden = index === 0;
+  $('#quizNext').hidden = index === questions.length-1;
+  $('#quizFinish').hidden = index !== questions.length-1;
+}
+function finishAssessment() {
+  if (!quizSession) return;
+  const session = quizSession;
+  const correct = session.questions.reduce((n,question,index) => n + (session.answers[index]===question.answer?1:0),0);
+  const score = Math.round(correct/session.questions.length*100);
+  const seconds = Math.max(0,Math.round((Date.now()-session.startedAt)/1000));
+  const result = {subjectId:session.subjectId,modeLabel:session.modeLabel,correct,total:session.questions.length,score,date:new Date().toISOString(),seconds};
+  const history = readQuizHistory(); history.unshift(result);
+  try { localStorage.setItem('trilha-assessment-history-v1',JSON.stringify(history.slice(0,50))); } catch { /* a avaliação atual segue visível */ }
+  const breakdown = new Map();
+  session.questions.forEach((question,index)=>{const entry=breakdown.get(question.topic)||{correct:0,total:0};entry.total++;if(session.answers[index]===question.answer)entry.correct++;breakdown.set(question.topic,entry);});
+  const review = session.questions.map((question,index)=>{
+    const selected=session.answers[index],isCorrect=selected===question.answer;
+    const response=selected===null?'Sem resposta':`${String.fromCharCode(65+selected)} · ${question.options[selected]}`;
+    return `<article class="result-question ${isCorrect?'answer-correct':'answer-incorrect'}"><div class="bank-question-meta"><span>Questão ${index+1} · ${question.label}</span><span>${esc(question.topic)}</span></div><h3>${esc(question.question)}</h3><p><strong>Sua resposta:</strong> ${esc(response)}</p><p><strong>Gabarito:</strong> ${String.fromCharCode(65+question.answer)} · ${esc(question.options[question.answer])}</p><p>${esc(question.explanation)}</p><ol>${question.solution.map(step=>`<li>${esc(step)}</li>`).join('')}</ol></article>`;
+  }).join('');
+  $('#quizRun').hidden=true;$('#assessmentStart').hidden=true;$('#quizResult').hidden=false;
+  $('#quizResult').innerHTML=`<header class="result-summary"><div><span class="guide-section-label">RESULTADO · ${esc(session.modeLabel.toUpperCase())}</span><h2>${correct} de ${session.questions.length} corretas</h2><p>${score}% · ${Math.floor(seconds/60)} min ${seconds%60} s</p></div><div class="result-score">${score}<small>%</small></div></header><section class="result-breakdown"><h3>Desempenho por tema</h3>${[...breakdown].map(([topic,item])=>`<div class="breakdown-row"><span>${esc(topic)}</span><strong>${item.correct}/${item.total}</strong><i><b style="width:${percent(item.correct,item.total)}%"></b></i></div>`).join('')}</section><div class="result-review"><h3>Correção comentada</h3>${review}</div><div class="result-actions"><button type="button" class="primary-button" id="repeatQuiz">Refazer avaliação</button><button type="button" class="guide-toolbar-button" id="resultToBank">Abrir banco de questões</button></div>`;
+  $('#repeatQuiz').addEventListener('click',()=>beginAssessment(session.subjectId,session.mode));
+  $('#resultToBank').addEventListener('click',()=>setGuideTab('questions'));
+}
+function bindModuleInteractions(moduleList, active = currentSubject()) {
+  moduleList.querySelectorAll('.module-head').forEach((button) => button.addEventListener('click', () => {
+    const article = button.closest('.module-card'), body = article.querySelector('.module-body'), nowOpen = body.hidden;
+    body.hidden = !nowOpen; article.classList.toggle('is-open', nowOpen); button.setAttribute('aria-expanded', String(nowOpen));
+    const subject = active || subjects.find((item) => article.querySelector(`[data-topic-key^="${item.id}::"]`));
+    if (subject) { const key = `${subject.id}::${article.dataset.module}`; nowOpen ? state.expanded.add(key) : state.expanded.delete(key); }
+  }));
+  moduleList.querySelectorAll('[data-topic-key]').forEach((input) => input.addEventListener('change', () => {
+    if (input.checked) completed.add(input.dataset.topicKey); else completed.delete(input.dataset.topicKey);
+    save();
+    const subject = subjects.find((item) => input.dataset.topicKey.startsWith(`${item.id}::`));
+    const article = input.closest('.module-card'), boxes = [...article.querySelectorAll('[data-topic-key]')], done = boxes.filter((box) => box.checked).length;
+    article.querySelector('.module-completion').textContent = `${done}/${boxes.length}`;
+    article.querySelector('.module-progress i').style.width = `${percent(done, boxes.length)}%`;
+    renderOverview(currentSubject());
+    if (!state.query && $('#resultsBar')) $('#resultsBar').innerHTML = `<span>${subject.modules.length} temas nesta matéria</span><span class="results-hint">${countSubjectDone(subject)} conteúdos concluídos</span>`;
+    input.closest('.topic-row').classList.toggle('completed', input.checked);
+  }));
+  moduleList.querySelectorAll('[data-watch-subject]').forEach((button) => button.addEventListener('click', () => openVideo(button.dataset.watchSubject, button.dataset.watchModule, button.dataset.watchTopic)));
+  moduleList.querySelectorAll('[data-open-subject]').forEach((button) => button.addEventListener('click', () => selectSubject(button.dataset.openSubject, 'studies')));
 }
 function openVideo(subjectId, moduleName, topic) {
   const subject = subjects.find((item) => item.id === subjectId);
@@ -156,20 +332,137 @@ function openVideo(subjectId, moduleName, topic) {
   $('#youtubeFallback').href = video.url;
   $('#videoDialog').showModal();
 }
+function themeCardMarkup(subject, item, matchingTopics = item.topics.length) {
+  const guide = buildThemeGuide(subject, item);
+  const index = subject.modules.indexOf(item) + 1;
+  const done = item.topics.filter((topic) => completed.has(topicKey(subject, item.title, topic))).length;
+  return `<article class="theme-index-card"><div class="theme-index-card-top"><span>${esc(subject.name)}</span><span>${String(index).padStart(2,'0')} / ${String(subject.modules.length).padStart(2,'0')}</span></div><h3>${esc(item.title)}</h3><p>${esc(guide.focus)}</p><div class="theme-index-meta"><span>${item.topics.length} subtópicos</span><span>${done} concluídos</span>${matchingTopics<item.topics.length?`<span>${matchingTopics} correspondências</span>`:''}</div><div class="theme-index-progress"><i style="width:${percent(done,item.topics.length)}%"></i></div><button type="button" data-open-theme="${subject.id}" data-theme-module="${esc(item.title)}">Abrir página do tema <span aria-hidden="true">↗</span></button></article>`;
+}
+function openTheme(subjectId, moduleTitle, push = true) {
+  const subject = subjects.find((item) => item.id === subjectId);
+  if (!subject || !subject.modules.some((item) => item.title === moduleTitle)) return;
+  state.subjectId = subject.id; state.moduleTitle = moduleTitle; state.view = 'theme'; state.area = 'Todas as áreas'; state.query = '';
+  $('#searchInput').value = '';
+  if (push) history.pushState({ theme: true }, '', `#tema/${subject.id}/${encodeURIComponent(moduleTitle)}`);
+  render();
+  $('#themePage').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+function renderThemeQuizQuestion() {
+  if (!themeQuizSession) return;
+  const session=themeQuizSession,question=session.questions[session.index];
+  $('#themeQuizPosition').textContent=`Questão ${session.index+1} de ${session.questions.length} · ${question.label}`;
+  $('#themeQuizAnswered').textContent=`${session.answers.filter((answer)=>answer!==null).length} respondidas`;
+  $('#themeQuizProgress').style.width=`${Math.round((session.index+1)/session.questions.length*100)}%`;
+  $('#themeQuizQuestion').innerHTML=`<h3>${esc(question.question)}</h3><fieldset><legend>Escolha uma alternativa</legend>${question.options.map((option,i)=>`<label class="bank-option"><input type="radio" name="theme-assessment-answer" value="${i}" ${session.answers[session.index]===i?'checked':''}/><span class="option-letter">${String.fromCharCode(65+i)}</span><span>${esc(option)}</span></label>`).join('')}</fieldset>`;
+  $('#themeQuizQuestion').querySelectorAll('input[name="theme-assessment-answer"]').forEach((input)=>input.addEventListener('change',()=>{
+    session.answers[session.index]=Number(input.value);
+    $('#themeQuizAnswered').textContent=`${session.answers.filter((answer)=>answer!==null).length} respondidas`;
+  }));
+  $('#themeQuizPrevious').hidden=session.index===0;
+  $('#themeQuizNext').hidden=session.index===session.questions.length-1;
+  $('#themeQuizFinish').hidden=session.index!==session.questions.length-1;
+}
+function finishThemeQuiz() {
+  if(!themeQuizSession)return;
+  const session=themeQuizSession,correct=session.questions.reduce((sum,question,i)=>sum+(session.answers[i]===question.answer?1:0),0),score=Math.round(correct/session.questions.length*100),seconds=Math.max(0,Math.round((Date.now()-session.startedAt)/1000));
+  const result={subjectId:session.subjectId,themeTitle:session.themeTitle,modeLabel:session.modeLabel,correct,total:session.questions.length,score,date:new Date().toISOString(),seconds};
+  const history=readQuizHistory();history.unshift(result);try{localStorage.setItem('trilha-assessment-history-v1',JSON.stringify(history.slice(0,50)));}catch{}
+  $('#themeAssessmentRun').hidden=true;$('#themeAssessmentResult').hidden=false;
+  $('#themeAssessmentResult').innerHTML=`<div class="theme-assessment-score"><span>${score}%</span><div><strong>${correct} de ${session.questions.length} corretas</strong><small>${Math.floor(seconds/60)} min ${seconds%60} s · ${esc(session.modeLabel)}</small></div></div><h3>Correção comentada</h3>${session.questions.map((question,i)=>{const selected=session.answers[i],ok=selected===question.answer;return `<article class="theme-result-question ${ok?'correct':'incorrect'}"><strong>Questão ${i+1} · ${ok?'correta':selected===null?'sem resposta':'incorreta'}</strong><p>${esc(question.question)}</p><small>Sua resposta: ${selected===null?'sem resposta':`${String.fromCharCode(65+selected)} · ${esc(question.options[selected])}`}</small><small>Gabarito: ${String.fromCharCode(65+question.answer)} · ${esc(question.options[question.answer])}</small><p>${esc(question.explanation)}</p></article>`;}).join('')}<button class="theme-assessment-start" id="themeQuizAgain" type="button">Refazer avaliação</button>`;
+  $('#themeQuizAgain').onclick=()=>startThemeQuiz(session);
+}
+function startThemeQuiz(session) {
+  themeQuizSession={...session,answers:Array(session.questions.length).fill(null),index:0,startedAt:Date.now()};
+  $('#themeAssessmentStart').hidden=true;$('#themeAssessmentResult').hidden=true;$('#themeAssessmentRun').hidden=false;
+  renderThemeQuizQuestion();
+}
+function renderThemePage(subject, module) {
+  if (!subject || !module) return;
+  themeQuizSession=null; $('#themeAssessmentStart').hidden=false; $('#themeAssessmentRun').hidden=true; $('#themeAssessmentResult').hidden=true;
+  const guide = buildThemeGuide(subject, module);
+  const index = subject.modules.indexOf(module) + 1;
+  const totalDone = module.topics.filter((topic) => completed.has(topicKey(subject,module.title,topic))).length;
+  const questionList = (assessmentBank[subject.id] || []).filter((question) => {
+    const qTopic = normalize(question.topic);
+    return module.topics.some((topic) => normalize(topic) === qTopic) || normalize(module.title).includes(qTopic);
+  }).slice(0,3);
+  const visual = themeVisual(subject,module);
+  $('#themeBreadcrumb').textContent = `${subject.area}  /  ${subject.name}  /  TEMA ${String(index).padStart(2,'0')}`;
+  $('#themePageHero').innerHTML = `<img src="/covers/${subject.id}.jpg" alt=""/><div class="theme-hero-copy"><div class="theme-hero-overline"><span>${esc(subject.name)}</span><span>${String(index).padStart(2,'0')} / ${String(subject.modules.length).padStart(2,'0')} TEMAS</span></div><h1>${esc(module.title)}</h1><p>${esc(guide.focus)}</p><div class="theme-hero-stats"><span>${module.topics.length} subtópicos</span><span>${totalDone} de ${module.topics.length} estudados</span><span>${questionList.length ? `${questionList.length} questão${questionList.length===1?'':'ões'} alinhada${questionList.length===1?'':'s'}` : 'Roteiro orientado'}</span></div></div>`;
+  $('#themeCore').textContent = guide.focus;
+  $('#themeLearningGoals').innerHTML = guide.goals.map((goal,i)=>`<article><span>OBJETIVO 0${i+1}</span><p>${esc(goal)}</p></article>`).join('');
+  $('#themeLessonSteps').innerHTML = guide.stages.map((step)=>`<article class="theme-learning-step"><span class="theme-step-number">${step.number}</span><div><h3>${esc(step.title)}</h3><p>${esc(step.text)}</p></div></article>`).join('');
+  $('#themeApplication').textContent = guide.application;
+  $('#themeMethod').innerHTML = guide.method.map((step)=>`<li>${esc(step)}</li>`).join('');
+  $('#themeVisualKicker').textContent = visual.label;
+  $('#themeModelTitle').textContent = visual.title;
+  $('#themeModelStage').innerHTML = modelMarkup(visual.kind);
+  $('#themeModelStage').style.setProperty('--spin','-20deg');
+  $('#themeModelCaption').textContent = visual.caption;
+  $('#themeModelRotation').value = '-20';
+  $('#themeModelRotation').oninput = (event) => $('#themeModelStage').style.setProperty('--spin',`${event.target.value}deg`);
+  $('#themeTopicChecklist').innerHTML = guide.stages.map((step)=>{
+    const key = topicKey(subject,module.title,step.title), checked = completed.has(key);
+    return `<article class="theme-check-row ${checked?'completed':''}"><label><input type="checkbox" data-theme-topic-key="${esc(key)}" ${checked?'checked':''}/><span class="theme-check-mark">✓</span><span><strong>${esc(step.title)}</strong><small>${esc(step.text)}</small></span></label><button type="button" data-theme-video="${esc(step.title)}" aria-label="Abrir videoaula relacionada a ${esc(step.title)}">▶ <span>Aula</span></button></article>`;
+  }).join('');
+  const related = subject.modules.map((item,i)=>({item,i})).filter(({item,i})=>item!==module&&Math.abs(i-(index-1))<=2).sort((a,b)=>Math.abs(a.i-index+1)-Math.abs(b.i-index+1)).slice(0,3);
+  $('#themeRelated').innerHTML = related.map(({item,i})=>`<button class="theme-related-link" type="button" data-open-theme="${subject.id}" data-theme-module="${esc(item.title)}"><span>${String(i+1).padStart(2,'0')}</span><strong>${esc(item.title)}</strong><small>${item.topics.length} conteúdos →</small></button>`).join('');
+  $('#themePracticeCopy').textContent = questionList.length ? `Questões autorais encontradas para subtópicos deste tema. Responda e confira o comentário sem sair da página.` : `O banco autoral desta matéria ainda não contém um item diretamente etiquetado como “${module.title}”. Use o roteiro acima e os subtópicos marcados como plano de estudo; não exibimos questões de outros temas como se fossem correspondentes.`;
+  $('#themePracticeLinks').innerHTML = questionList.length ? questionList.map((question,i)=>`<article class="theme-practice-question"><span class="theme-question-label">${esc(question.label)} · ${esc(question.topic)}</span><h3>${esc(question.question)}</h3><fieldset><legend>Escolha uma alternativa</legend>${question.options.map((option,opt)=>`<label class="bank-option"><input type="radio" name="theme-q-${esc(question.id)}" value="${opt}"/><span class="option-letter">${String.fromCharCode(65+opt)}</span><span>${esc(option)}</span></label>`).join('')}</fieldset><button type="button" class="bank-check-button" data-theme-check="${esc(question.id)}">Conferir resposta</button><div class="bank-feedback" id="theme-feedback-${esc(question.id)}" hidden></div></article>`).join('') : '<div class="theme-no-question">Questões específicas serão adicionadas ao banco; por enquanto, a página mantém o foco no conteúdo exato deste tema.</div>';
+  const assessmentPool = questionList.length ? questionList : (assessmentBank[subject.id] || []);
+  const assessmentLabel = questionList.length ? `Avaliação específica · ${module.title}` : `Simulado da matéria · ${subject.name}`;
+  $('#themeAssessmentNote').textContent = questionList.length ? `${questionList.length} questão${questionList.length===1?'':'ões'} diretamente associada${questionList.length===1?'':'s'} a este tema. O resultado será salvo no histórico.` : assessmentPool.length ? `Não há questão identificada especificamente para este tema. A avaliação abaixo usa o banco geral de ${subject.name} e não deve ser interpretada como nota exclusiva deste tema.` : `Ainda não há banco de questões ou simulado publicado para ${subject.name}.`;
+  $('#themeQuizStart').disabled = assessmentPool.length === 0;
+  const history = readQuizHistory().filter((item)=>item.subjectId===subject.id&&(!item.themeTitle||item.themeTitle===module.title)).slice(0,3);
+  $('#themeQuizHistory').innerHTML = history.length ? `<h3>Resultados anteriores</h3>${history.map((item)=>`<div class="theme-history-row"><span>${item.themeTitle?esc(item.modeLabel):'Simulado geral'} · ${new Date(item.date).toLocaleDateString('pt-BR')}</span><strong>${item.correct}/${item.total} · ${item.score}%</strong></div>`).join('')}` : '';
+  const quizTemplate = {subjectId:subject.id,themeTitle:module.title,modeLabel:assessmentLabel,questions:assessmentPool};
+  $('#themeQuizStart').onclick=()=>startThemeQuiz(quizTemplate);
+  $('#themeQuizPrevious').onclick=()=>{if(themeQuizSession&&themeQuizSession.index>0){themeQuizSession.index--;renderThemeQuizQuestion();}};
+  $('#themeQuizNext').onclick=()=>{if(themeQuizSession&&themeQuizSession.index<themeQuizSession.questions.length-1){themeQuizSession.index++;renderThemeQuizQuestion();}};
+  $('#themeQuizFinish').onclick=finishThemeQuiz;
+  $('#themeTopicChecklist').querySelectorAll('[data-theme-topic-key]').forEach((input)=>input.addEventListener('change',()=>{
+    if(input.checked)completed.add(input.dataset.themeTopicKey);else completed.delete(input.dataset.themeTopicKey);
+    save(); input.closest('.theme-check-row').classList.toggle('completed',input.checked);
+    const count=module.topics.filter(topic=>completed.has(topicKey(subject,module.title,topic))).length;
+    $('#themePageHero .theme-hero-stats span:nth-child(2)').textContent=`${count} de ${module.topics.length} estudados`;
+  }));
+  $('#themeTopicChecklist').querySelectorAll('[data-theme-video]').forEach((button)=>button.addEventListener('click',()=>openVideo(subject.id,module.title,button.dataset.themeVideo)));
+  $('#themePracticeLinks').querySelectorAll('[data-theme-check]').forEach((button)=>button.addEventListener('click',()=>{
+    const question=questionList.find((item)=>item.id===button.dataset.themeCheck),selected=$(`#themePracticeLinks input[name="theme-q-${question.id}"]:checked`),feedback=$(`#theme-feedback-${question.id}`);
+    if(!selected){feedback.hidden=false;feedback.className='bank-feedback unanswered';feedback.textContent='Selecione uma alternativa antes de conferir.';return;}
+    const correct=Number(selected.value)===question.answer;
+    feedback.hidden=false;feedback.className=`bank-feedback ${correct?'correct':'incorrect'}`;
+    feedback.innerHTML=`<strong>${correct?'Resposta correta.':`Resposta incorreta. Alternativa correta: ${String.fromCharCode(65+question.answer)}.`}</strong><p>${esc(question.explanation)}</p><ol>${question.solution.map(step=>`<li>${esc(step)}</li>`).join('')}</ol>`;
+    button.disabled=true;button.textContent='Resposta conferida';
+    $('#themePracticeLinks').querySelectorAll(`input[name="theme-q-${question.id}"]`).forEach((input)=>input.disabled=true);
+  }));
+}
 function renderLessons() {
-  const active = currentSubject(), moduleList = $('#moduleList'), resultsBar = $('#resultsBar'), empty = $('#emptyState');
-  const subjectsToRender = active ? [active] : state.query.trim() ? subjectsInArea() : [];
+  const indexMode = state.view === 'studies';
+  const active = ['checklist','studies'].includes(state.view) ? currentSubject() : null;
+  const moduleList = $('#moduleList'), resultsBar = $('#resultsBar'), empty = $('#emptyState');
+  const subjectsToRender = active ? [active] : (state.query.trim() || indexMode) ? subjectsInArea() : [];
   if (!subjectsToRender.length) { moduleList.innerHTML = ''; resultsBar.innerHTML = ''; empty.hidden = true; return; }
   const searchMode = Boolean(state.query.trim());
   const sections = subjectsToRender.map((subject) => ({ subject, modules: filterModules(subject, state.query) })).filter((item) => item.modules.length);
-  const resultCount = sections.reduce((n, section) => n + section.modules.reduce((total, item) => total + item.visibleTopics.length, 0), 0);
-  resultsBar.innerHTML = searchMode
-    ? `<span>${resultCount} ${resultCount === 1 ? 'resultado' : 'resultados'} para <strong>“${esc(state.query)}”</strong></span><span class="results-hint">em ${active ? 'uma matéria' : 'todas as matérias'}</span>`
-    : `<span>${active.modules.length} temas nesta matéria</span><span class="results-hint">${countSubjectDone(active)} conteúdos concluídos</span>`;
-  if (!resultCount) { moduleList.innerHTML = ''; empty.hidden = false; return; }
+  const themeCount = sections.reduce((n, section) => n + section.modules.length, 0);
+  const contentCount = sections.reduce((n, section) => n + section.modules.reduce((total, item) => total + item.visibleTopics.length, 0), 0);
+  resultsBar.innerHTML = indexMode
+    ? `<span>${themeCount} ${themeCount === 1 ? 'tema' : 'temas'}${searchMode?` para <strong>“${esc(state.query)}”</strong>`:active?` em ${esc(active.name)}`:' disponíveis para estudar'}</span><span class="results-hint">Abra um tema para acessar seu roteiro completo</span>`
+    : searchMode
+      ? `<span>${contentCount} ${contentCount === 1 ? 'resultado' : 'resultados'} para <strong>“${esc(state.query)}”</strong></span><span class="results-hint">em ${active ? esc(active.name) : 'todas as matérias'}</span>`
+      : `<span>${active.modules.length} temas nesta matéria</span><span class="results-hint">${countSubjectDone(active)} conteúdos concluídos</span>`;
+  if (!themeCount) { moduleList.innerHTML = ''; empty.hidden = false; return; }
   empty.hidden = true;
+  if (indexMode) {
+    moduleList.className = 'theme-index-grid';
+    moduleList.innerHTML = sections.map(({subject,modules})=>modules.map((item)=>themeCardMarkup(subject,item,item.visibleTopics.length)).join('')).join('');
+    moduleList.querySelectorAll('[data-open-theme]').forEach((button)=>button.addEventListener('click',()=>openTheme(button.dataset.openTheme,button.dataset.themeModule)));
+    return;
+  }
+  moduleList.className = 'module-list';
   moduleList.innerHTML = sections.map(({ subject, modules }) => {
-    const label = !active && sections.length > 1 ? `<div class="search-subject-heading"><span class="subject-card-icon tone-${subject.tone}">${subject.icon}</span><h3>${esc(subject.name)}</h3><button type="button" data-open-subject="${subject.id}">Abrir matéria ↗</button></div>` : '';
+    const label = !active && sections.length > 1 ? `<div class="search-subject-heading"><span class="subject-card-icon tone-${subject.tone}">${subject.icon}</span><h3>${esc(subject.name)}</h3><button type="button" data-open-subject="${subject.id}">Filtrar temas ↗</button></div>` : '';
     return label + modules.map((item, index) => moduleMarkup(subject, item, index, searchMode)).join('');
   }).join('');
   moduleList.querySelectorAll('.module-head').forEach((button) => button.addEventListener('click', () => {
@@ -186,29 +479,45 @@ function renderLessons() {
     article.querySelector('.module-completion').textContent = `${done}/${boxes.length}`;
     article.querySelector('.module-progress i').style.width = `${percent(done, boxes.length)}%`;
     renderOverview(currentSubject());
-    if (!state.query) $('#resultsBar').innerHTML = `<span>${subject.modules.length} temas nesta matéria</span><span class="results-hint">${countSubjectDone(subject)} conteúdos concluídos</span>`;
+    if (!state.query && $('#resultsBar')) $('#resultsBar').innerHTML = `<span>${subject.modules.length} temas nesta matéria</span><span class="results-hint">${countSubjectDone(subject)} conteúdos concluídos</span>`;
     input.closest('.topic-row').classList.toggle('completed', input.checked);
   }));
   moduleList.querySelectorAll('[data-watch-subject]').forEach((button) => button.addEventListener('click', () => openVideo(button.dataset.watchSubject, button.dataset.watchModule, button.dataset.watchTopic)));
-  moduleList.querySelectorAll('[data-open-subject]').forEach((button) => button.addEventListener('click', () => selectSubject(button.dataset.openSubject)));
+  moduleList.querySelectorAll('[data-open-theme]').forEach((button) => button.addEventListener('click', () => openTheme(button.dataset.openTheme, button.dataset.themeModule)));
+  moduleList.querySelectorAll('[data-open-subject]').forEach((button) => button.addEventListener('click', () => selectSubject(button.dataset.openSubject, 'studies')));
 }
 function render() {
   const subject = currentSubject();
+  const themePage = state.view === 'theme' && Boolean(subject);
+  const selectedTheme = themePage ? subject.modules.find((item) => item.title === state.moduleTitle) : null;
+  const checklistSubject = state.view === 'checklist' ? subject : null;
   renderNav(); renderAreas();
-  $('#homeNav').classList.toggle('active', !subject && !state.query);
-  $('#crumbCurrent').textContent = subject?.name?.toUpperCase() || (state.query ? 'BUSCA' : 'INÍCIO');
-  $('#sectionTitle').textContent = subject ? `Conteúdos de ${subject.name}` : state.query ? 'Resultados da busca' : 'Matérias e temas';
-  $('#sectionSubtitle').textContent = subject ? 'Módulos em cartões; selecione um para ver os subtópicos e as aulas.' : state.query ? 'Temas correspondentes ao termo pesquisado.' : 'Selecione uma matéria para consultar seus módulos e conteúdos.';
+  $('#homeNav').classList.toggle('active', state.view === 'home');
+  $('#studiesNav').classList.toggle('active', ['studies','study','theme'].includes(state.view));
+  $('#checklistNav').classList.toggle('active', state.view === 'checklist');
+  $('#crumbCurrent').textContent = themePage ? `${subject.name.toUpperCase()} / ${selectedTheme?.title.toUpperCase()||'TEMA'}` : subject ? subject.name.toUpperCase() : state.query ? 'BUSCA' : state.view === 'checklist' ? 'CHECKLIST' : state.view === 'studies' ? 'TEMAS' : 'INÍCIO';
+  $('#sectionTitle').textContent = checklistSubject ? `Checklist · ${subject.name}` : state.query ? 'Resultados da busca' : state.view === 'checklist' ? 'Checklist de conteúdos' : state.view === 'studies' ? 'Temas de estudo' : 'Visão geral';
+  $('#sectionSubtitle').textContent = checklistSubject ? 'Acompanhe subtópicos, videoaulas e páginas completas de cada tema.' : state.query ? 'Temas correspondentes ao termo pesquisado.' : state.view === 'checklist' ? 'Selecione uma matéria para consultar o checklist completo.' : state.view === 'studies' ? 'Explore os 167 temas do programa; cada um abre sua própria página de estudo.' : 'Selecione uma matéria para filtrar os temas ou comece pela trilha completa.';
+  $('#welcomePanel').hidden = themePage;
+  $('#statsStrip').hidden = themePage;
+  $('#studyGuide').hidden = true;
+  $('#themePage').hidden = !themePage;
+  $('#studySection').hidden = themePage;
   $('#welcomePanel').classList.toggle('compact-welcome', Boolean(subject || state.query));
-  $('#filterRow').hidden = Boolean(subject);
-  renderOverview(subject); renderLessons();
+  $('#filterRow').hidden = themePage || Boolean(checklistSubject);
+  if (themePage && selectedTheme) renderThemePage(subject, selectedTheme);
+  renderOverview(checklistSubject || (state.view === 'studies' && state.subjectId ? subject : null));
+  renderLessons();
   $('#clearSearch').classList.toggle('visible', Boolean(state.query));
   $('#searchInput').value = state.query;
   renderProgress();
 }
-function selectSubject(id) {
-  state.subjectId = id; state.area = 'Todas as áreas'; state.query = ''; $('#searchInput').value = '';
-  closeSidebar(); render(); $('#studySection').scrollIntoView({ behavior: 'smooth', block: 'start' });
+function selectSubject(id, view = 'studies') {
+  clearThemeLocation?.();
+  state.subjectId = id; state.moduleTitle = null; state.view = view; state.area = 'Todas as áreas'; state.query = ''; $('#searchInput').value = '';
+  closeSidebar(); render();
+  const target = view === 'theme' ? $('#themePage') : $('#studySection');
+  target.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 function closeSidebar() { $('#sidebar').classList.remove('mobile-open'); $('#mobileBackdrop').classList.remove('visible'); }
 function showInstallHelp() {
@@ -222,11 +531,44 @@ function showInstallHelp() {
   if (!dialog.open) dialog.showModal();
 }
 
-$('#homeNav').addEventListener('click', () => { state.subjectId = null; state.query = ''; state.area = 'Todas as áreas'; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); closeSidebar(); });
-$('#searchInput').addEventListener('input', (event) => { state.query = event.target.value; if (state.query) state.subjectId = null; render(); $('#searchInput').focus(); });
+document.querySelectorAll('[data-guide-tab]').forEach((button, index, buttons) => {
+  button.addEventListener('click', () => setGuideTab(button.dataset.guideTab));
+  button.addEventListener('keydown', (event) => {
+    if (!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+    event.preventDefault();
+    const next = event.key === 'Home' ? 0 : event.key === 'End' ? buttons.length - 1 : (index + (event.key === 'ArrowRight' ? 1 : buttons.length - 1)) % buttons.length;
+    buttons[next].focus(); buttons[next].click();
+  });
+});
+$('#startQuiz').addEventListener('click', () => { const subject = currentSubject(); if (subject) beginAssessment(subject.id, $('#quizMode').value); });
+$('#quizPrevious').addEventListener('click', () => { if (quizSession && quizSession.index > 0) { quizSession.index--; renderQuizQuestion(); } });
+$('#quizNext').addEventListener('click', () => { if (quizSession && quizSession.index < quizSession.questions.length - 1) { quizSession.index++; renderQuizQuestion(); } });
+$('#quizFinish').addEventListener('click', finishAssessment);
+const clearThemeLocation = () => { if (location.hash.startsWith('#tema/')) history.replaceState(null, '', `${location.pathname}${location.search}`); };
+const parseThemeLocation = () => {
+  const match = location.hash.match(/^#tema\/([^/]+)\/(.+)$/);
+  if (!match) return null;
+  try { return { subjectId:match[1], moduleTitle:decodeURIComponent(match[2]) }; } catch { return null; }
+};
+$('#themeBack').addEventListener('click', () => {
+  clearThemeLocation(); state.view='studies'; state.moduleTitle=null; state.query=''; $('#searchInput').value=''; render();
+  $('#studySection').scrollIntoView({behavior:'smooth',block:'start'});
+});
+window.addEventListener('popstate', () => {
+  const route=parseThemeLocation();
+  if(route) openTheme(route.subjectId,route.moduleTitle,false);
+  else if(state.view==='theme') { state.view='studies'; state.moduleTitle=null; render(); }
+});
+$('#homeNav').addEventListener('click', () => { clearThemeLocation(); state.view = 'home'; state.subjectId = null; state.moduleTitle=null; state.query = ''; state.area = 'Todas as áreas'; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); closeSidebar(); });
+$('#studiesNav').addEventListener('click', () => { clearThemeLocation(); state.view = 'studies'; state.subjectId = null; state.moduleTitle=null; state.query = ''; state.area = 'Todas as áreas'; render(); closeSidebar(); });
+$('#checklistNav').addEventListener('click', () => { clearThemeLocation(); state.view = 'checklist'; state.subjectId = null; state.moduleTitle=null; state.query = ''; state.area = 'Todas as áreas'; render(); closeSidebar(); });
+$('#backToStudies').addEventListener('click', () => { state.view = 'studies'; state.subjectId = null; state.query = ''; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+$('#checklistFromGuide').addEventListener('click', () => { state.view = 'checklist'; render(); $('#studySection').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+$('#searchInput').addEventListener('input', (event) => { clearThemeLocation(); state.query = event.target.value; state.view = 'studies'; state.subjectId = null; state.moduleTitle=null; render(); $('#searchInput').focus(); });
 $('#clearSearch').addEventListener('click', () => { state.query = ''; $('#searchInput').value = ''; render(); $('#searchInput').focus(); });
 $('#resetSearch').addEventListener('click', () => { state.query = ''; $('#searchInput').value = ''; render(); });
 $('#continueButton').addEventListener('click', () => {
+  state.view = 'studies';
   state.subjectId = null;
   state.query = '';
   state.area = 'Todas as áreas';
@@ -274,4 +616,6 @@ document.addEventListener('keydown', (event) => {
 });
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('/service-worker.js').catch(() => {}));
 
-render();
+const initialThemeRoute = parseThemeLocation();
+if (initialThemeRoute) openTheme(initialThemeRoute.subjectId, initialThemeRoute.moduleTitle, false);
+else render();
