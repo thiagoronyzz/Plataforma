@@ -1,9 +1,11 @@
-const CACHE_NAME = 'trilha-enem-2027-v9';
+const CACHE_NAME = 'trilha-enem-2027-v10';
 const APP_FILES = [
   '/',
   '/index.html',
   '/styles.css',
   '/editorial.css',
+  '/experience.css',
+  '/lessons.js',
   '/app.js',
   '/data.js',
   '/study-guides.js',

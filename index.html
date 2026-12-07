@@ -11,6 +11,7 @@
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="stylesheet" href="/styles.css" />
   <link rel="stylesheet" href="/editorial.css" />
+  <link rel="stylesheet" href="/experience.css" />
 </head>
 <body>
   <div class="app-shell">
@@ -39,8 +40,8 @@
         <div class="hero-copy">
           <div class="hero-kicker"><span class="hero-kicker-dot"></span> PLANO DE ESTUDOS · 2027</div>
           <h1>ENEM 2027:<br /><span>conteúdos</span><br />por matéria<span class="hero-period">.</span></h1>
-          <p>10 matérias, 167 temas e 978 conteúdos com acompanhamento de conclusão.</p>
-          <button class="primary-button" id="continueButton" type="button">Ver matérias <span>↗</span></button>
+          <p>Encontre um assunto, estude no seu ritmo e acompanhe seu progresso.</p>
+          <button class="primary-button" id="continueButton" type="button">Explorar matérias <span>↗</span></button>
         </div>
         <div class="hero-graphic" aria-label="Ilustração abstrata de uma rota marcada em um mapa">
           <div class="graphic-coordinate coordinate-a">19° 55' S</div><div class="graphic-coordinate coordinate-b">43° 56' W</div>
@@ -82,24 +83,11 @@
         <section class="guide-outline"><header class="guide-outline-head"><div><div class="guide-section-label">CONTEÚDO PROGRAMÁTICO</div><h2>Mapa de conteúdos</h2><p id="guideOutlineSubtitle">Módulos e subtópicos do checklist.</p></div><span class="guide-count" id="guideModuleCount"></span></header><div class="module-list guide-module-list" id="guideModuleList"></div></section>
       </section>
 
-      <section class="theme-page" id="themePage" hidden aria-live="polite">
-        <div class="theme-page-toolbar"><button type="button" id="themeBack">← Voltar aos temas</button><span id="themeBreadcrumb"></span></div>
-        <header class="theme-page-hero" id="themePageHero"></header>
-        <div class="theme-page-grid">
-          <div class="theme-main-column">
-            <section class="theme-panel theme-core-panel"><div class="theme-section-kicker">IDEIA CENTRAL</div><h2>O que organiza este tema</h2><p id="themeCore"></p><div class="theme-learning-goals" id="themeLearningGoals"></div></section>
-            <section class="theme-panel"><div class="theme-section-kicker">ROTEIRO DE ESTUDO</div><h2>Construa o entendimento em etapas</h2><div class="theme-lesson-steps" id="themeLessonSteps"></div></section>
-            <section class="theme-panel theme-application-panel"><div class="theme-section-kicker">APLICAÇÃO E LEITURA DE QUESTÃO</div><h2>Como trabalhar este conteúdo</h2><p id="themeApplication"></p><ol id="themeMethod"></ol></section>
-            <section class="theme-panel"><div class="theme-section-kicker">CONTEÚDOS DO TEMA</div><h2>Trilha de subtópicos</h2><p class="theme-section-intro">Marque cada conteúdo à medida que estudar. Seu progresso fica salvo neste aparelho.</p><div class="theme-topic-checklist" id="themeTopicChecklist"></div></section>
-          </div>
-          <aside class="theme-side-column">
-            <section class="theme-visual-panel"><div class="theme-section-kicker" id="themeVisualKicker">MODELO CONCEITUAL</div><h2 id="themeModelTitle"></h2><div class="theme-model-stage" id="themeModelStage"></div><label class="theme-model-rotation" for="themeModelRotation"><span>Girar visualização</span><input id="themeModelRotation" type="range" min="-55" max="55" value="-20" /></label><p id="themeModelCaption"></p></section>
-            <section class="theme-side-card"><div class="theme-section-kicker">PONTES COM OUTROS TEMAS</div><h2>Continue a trilha</h2><div id="themeRelated"></div></section>
-            <section class="theme-side-card"><div class="theme-section-kicker">BANCO DE QUESTÕES</div><h2>Pratique o que estudou</h2><p id="themePracticeCopy"></p><div id="themePracticeLinks"></div></section>
-            <section class="theme-side-card"><div class="theme-section-kicker">SIMULADO E RESULTADOS</div><h2>Avalie seu desempenho</h2><p id="themeAssessmentNote"></p><div id="themeAssessmentStart"><button class="theme-assessment-start" id="themeQuizStart" type="button">Iniciar avaliação</button><div id="themeQuizHistory" class="theme-quiz-history"></div></div><div id="themeAssessmentRun" hidden><div class="theme-quiz-head"><span id="themeQuizPosition"></span><span id="themeQuizAnswered"></span></div><div class="theme-quiz-progress"><i id="themeQuizProgress"></i></div><div id="themeQuizQuestion"></div><div class="theme-quiz-controls"><button type="button" id="themeQuizPrevious">Anterior</button><button type="button" class="theme-assessment-start" id="themeQuizNext">Próxima</button><button type="button" class="theme-assessment-start" id="themeQuizFinish" hidden>Concluir e ver nota</button></div></div><div id="themeAssessmentResult" hidden></div></section>
-          </aside>
-        </div>
+      <section class="new-theme-page" id="themePage" hidden>
+        <button type="button" id="themeBack" class="back-link">← Voltar aos temas</button>
+        <div id="themeContent"></div>
       </section>
+      <section class="lesson-page" id="lessonPage" hidden></section>
 
       <section class="study-section" id="studySection">
         <div class="section-heading">
