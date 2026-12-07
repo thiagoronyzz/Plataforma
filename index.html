@@ -3,19 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#F2EFE9" />
+  <meta name="theme-color" content="#1e2441" />
   <meta name="description" content="Um espaço gratuito, organizado e instalável para estudar para o ENEM 2027." />
   <title>Trilha · ENEM 2027</title>
   <link rel="icon" type="image/png" href="/tiger-line.svg" />
   <link rel="apple-touch-icon" href="/icon-192.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="stylesheet" href="/styles.css" />
-  <link rel="stylesheet" href="/editorial.css" />
   <link rel="stylesheet" href="/experience.css" />
 </head>
 <body>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
+      <button class="sidebar-close" id="sidebarClose" type="button" aria-label="Fechar menu">×</button>
       <a class="brand" href="#inicio" aria-label="Trilha, início">
         <img src="/tiger-line.svg" alt="" width="46" height="46" />
         <span>trilha<span class="brand-dot">/</span><small>ENEM · 2027</small></span>
@@ -30,7 +29,7 @@
 
     <main class="main-content" id="inicio">
       <header class="topbar">
-        <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu" type="button"><span></span><span></span><span></span></button>
+        <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu" aria-controls="sidebar" aria-expanded="false" type="button"><span></span><span></span><span></span></button>
         <div class="breadcrumb"><span>TRILHA</span><b>/</b><span id="crumbCurrent">INÍCIO</span></div>
         <nav class="top-nav" aria-label="Navegação principal"><button class="nav-link active" id="homeNav" type="button">INÍCIO</button><button class="nav-link" id="studiesNav" type="button">ESTUDOS</button><button class="nav-link" id="checklistNav" type="button">CHECKLIST</button></nav>
         <div class="top-actions"><span class="saved-status"><i></i> PROGRESSO SALVO NESTE APARELHO</span><button class="install-button" id="installButton" type="button" hidden><span>↓</span> Instalar app</button></div>
@@ -39,7 +38,7 @@
       <section class="hero" id="welcomePanel">
         <div class="hero-copy">
           <div class="hero-kicker"><span class="hero-kicker-dot"></span> PLANO DE ESTUDOS · 2027</div>
-          <h1>ENEM 2027:<br /><span>conteúdos</span><br />por matéria<span class="hero-period">.</span></h1>
+          <h1>Conteúdos para<br />ENEM e vestibulares<span class="hero-period">.</span></h1>
           <p>Encontre um assunto, estude no seu ritmo e acompanhe seu progresso.</p>
           <button class="primary-button" id="continueButton" type="button">Explorar matérias <span>↗</span></button>
         </div>
@@ -51,6 +50,8 @@
         </div>
         <div class="hero-index">01 <span>—</span> 10</div>
       </section>
+
+      <section class="published-section" id="publishedSection" hidden><div class="published-heading"><div><span class="eyebrow">COMECE POR AQUI</span><h2>Aulas disponíveis</h2></div><p>Conteúdo, exercícios e revisão no mesmo lugar.</p></div><div id="publishedLessons" class="published-lessons"></div></section>
 
       <section class="stats-strip" id="statsStrip" aria-label="Progresso geral"><div class="raw-progress" id="rawProgress">PROGRESSO GERAL | 000/978 | 0.0%</div></section>
 
@@ -92,7 +93,7 @@
       <section class="study-section" id="studySection">
         <div class="section-heading">
           <div class="section-heading-left"><div class="section-eyebrow">MATÉRIAS · TEMAS · CONTEÚDOS</div><h2 id="sectionTitle">Matérias e temas</h2><p id="sectionSubtitle">Selecione uma matéria para ver seus módulos e aulas.</p></div>
-          <label class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="BUSCAR CONTEÚDO_" autocomplete="off" /><kbd>/</kbd><button class="clear-search" id="clearSearch" type="button" aria-label="Limpar busca">×</button></label>
+          <label class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Buscar matéria, tema ou subtópico" autocomplete="off" /><kbd>/</kbd><button class="clear-search" id="clearSearch" type="button" aria-label="Limpar busca">×</button></label>
         </div>
         <div class="filter-row" id="filterRow"><div class="filter-caption">MOSTRAR POR</div><div class="area-filters" id="areaFilters"></div></div>
         <div class="content-layout">

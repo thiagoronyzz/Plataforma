@@ -82,8 +82,6 @@ function renderProgress() {
   $('#heroProgress').style.width = `${overall}%`;
   if ($('#completedStat')) $('#completedStat').innerHTML = `${done} <small>/ ${topicTotal}</small>`;
   if ($('#subjectStat')) $('#subjectStat').innerHTML = `${subjects.length} <small>matérias</small>`;
-  const subject = currentSubject();
-  if (subject) renderOverview(subject);
   document.querySelectorAll('[data-subject-progress]').forEach((el) => {
     const item = subjects.find((candidate) => candidate.id === el.dataset.subjectProgress);
     if (item) el.textContent = `${percent(countSubjectDone(item), countSubjectTopics(item))}%`;
@@ -377,6 +375,12 @@ function startThemeQuiz(session) {
   $('#themeAssessmentStart').hidden=true;$('#themeAssessmentResult').hidden=true;$('#themeAssessmentRun').hidden=false;
   renderThemeQuizQuestion();
 }
+function renderPublishedLessons() {
+  const available = subjects.flatMap(subject => subject.modules.flatMap(module => module.topics.filter(topic => lessons[topicKey(subject, module.title, topic)]).map(topic => ({subject, module, topic}))));
+  $('#publishedLessons').innerHTML = available.map(({subject, module, topic}) => `<button type="button" class="published-lesson" data-published-subject="${esc(subject.id)}" data-published-module="${esc(module.title)}" data-published-topic="${esc(topic)}"><span><small>${esc(subject.name)} · ${esc(module.title)}</small><strong>${esc(topic)}</strong></span><span aria-hidden="true">↗</span></button>`).join('');
+  $('#publishedLessons').querySelectorAll('[data-published-topic]').forEach(button => button.addEventListener('click', () => openLesson(button.dataset.publishedSubject, button.dataset.publishedModule, button.dataset.publishedTopic)));
+}
+
 function renderThemePage(subject, module) {
   const done = module.topics.filter(topic => completed.has(topicKey(subject, module.title, topic))).length;
   const available = module.topics.filter(topic => lessons[topicKey(subject, module.title, topic)]).length;
@@ -408,7 +412,11 @@ function renderLesson(subject, module, topic) {
   const showTab = tab => {
     page.querySelectorAll('[data-lesson-tab]').forEach(button => { if (button.dataset.lessonTab === tab) button.setAttribute('aria-current', 'page'); else button.removeAttribute('aria-current'); });
     const body = $('#lessonBody');
-    if(tab==='article') body.innerHTML=`<div class="lesson-reading-layout"><article class="lesson-reading">${lesson.article}</article><aside class="lesson-index"><strong>Nesta aula</strong><button data-scroll="agrupamentos">Contar e agrupar</button><button data-scroll="posicao">Valor posicional</button><button data-scroll="virgula">Depois da vírgula</button><button data-scroll="comparacao">Comparação</button><button data-scroll="aplicacao">Aplicação</button><button data-scroll="sintese">Síntese</button></aside></div>`;
+    if(tab==='article') {
+      body.innerHTML=`<div class="lesson-reading-layout"><article class="lesson-reading">${lesson.article}</article><details class="lesson-index" ${window.matchMedia('(min-width: 901px)').matches ? 'open' : ''}><summary>Nesta aula</summary><div class="lesson-index-links"></div></details></div>`;
+      const indexLinks = body.querySelector('.lesson-index-links');
+      body.querySelectorAll('.lesson-reading section[id]').forEach(section => { const title = section.querySelector('h2'); if (!title) return; const button = document.createElement('button'); button.type = 'button'; button.dataset.scroll = section.id; button.textContent = title.textContent; indexLinks.append(button); });
+    }
     else if(tab==='review') body.innerHTML=`<article class="lesson-reading lesson-review">${lesson.review}</article>`;
     else {
       body.innerHTML=`<div class="practice-intro"><span class="eyebrow">PRÁTICA · QUESTÕES AUTORAIS</span><h2>Exercícios</h2><p>Escolha uma alternativa e confira a resolução de cada questão.</p></div>${lesson.questions.map((q,i)=>`<article class="practice-item"><span class="question-index">QUESTÃO ${String(i+1).padStart(2,'0')}</span><h3>${esc(q.question)}</h3><fieldset><legend class="sr-only">Alternativas da questão ${i+1}</legend>${q.options.map((option,j)=>`<label><input type="radio" name="lesson-q-${i}" value="${j}"><span class="answer-letter">${String.fromCharCode(65+j)}</span><span>${esc(option)}</span></label>`).join('')}</fieldset><button type="button" data-check-question="${i}">Conferir resposta</button><div class="practice-feedback" role="status" hidden></div></article>`).join('')}`;
@@ -438,7 +446,8 @@ function renderLessons() {
   empty.hidden = true;
   if (indexMode) {
     moduleList.className = 'theme-index-grid';
-    moduleList.innerHTML = sections.map(({subject,modules})=>modules.map((item)=>themeCardMarkup(subject,item,item.visibleTopics.length)).join('')).join('');
+    moduleList.innerHTML = sections.map(({subject,modules})=>modules.map((item)=>themeCardMarkup(subject,item,item.visibleTopics.length) + (searchMode ? `<div class="search-topic-matches">${item.visibleTopics.map(topic => `<button type="button" data-open-lesson="${esc(topic)}" data-lesson-subject="${esc(subject.id)}" data-lesson-module="${esc(item.title)}">${esc(topic)} <span>${lessons[topicKey(subject,item.title,topic)]?'Abrir aula':'Em preparação'} →</span></button>`).join('')}</div>` : '')).join('')).join('');
+    moduleList.querySelectorAll('[data-open-lesson]').forEach(button => button.addEventListener('click', () => openLesson(button.dataset.lessonSubject, button.dataset.lessonModule, button.dataset.openLesson)));
     moduleList.querySelectorAll('[data-open-theme]').forEach((button)=>button.addEventListener('click',()=>openTheme(button.dataset.openTheme,button.dataset.themeModule)));
     return;
   }
@@ -484,6 +493,8 @@ function render() {
   $('#sectionSubtitle').textContent = checklistSubject ? 'Acompanhe os subtópicos e abra suas páginas de estudo.' : state.query ? 'Temas correspondentes ao termo pesquisado.' : state.view === 'checklist' ? 'Selecione uma matéria para consultar o checklist completo.' : state.view === 'studies' ? 'Escolha uma matéria e encontre o tema que deseja estudar.' : 'Selecione uma matéria para filtrar os temas ou comece pela trilha completa.';
   $('#welcomePanel').hidden = themePage || lessonPage || state.view !== 'home';
   $('#statsStrip').hidden = themePage || lessonPage || state.view !== 'home';
+  $('#publishedSection').hidden = state.view !== 'home';
+  if (state.view === 'home') renderPublishedLessons();
   $('#studyGuide').hidden = true;
   $('#themePage').hidden = !themePage;
   $('#lessonPage').hidden = !lessonPage;
@@ -505,7 +516,7 @@ function selectSubject(id, view = 'studies') {
   const target = view === 'theme' ? $('#themePage') : $('#studySection');
   target.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
-function closeSidebar() { $('#sidebar').classList.remove('mobile-open'); $('#mobileBackdrop').classList.remove('visible'); }
+function closeSidebar() { $('#sidebar').classList.remove('mobile-open'); $('#mobileBackdrop').classList.remove('visible'); $('#mobileMenu').setAttribute('aria-expanded','false'); }
 function showInstallHelp() {
   const dialog = $('#installDialog');
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
@@ -569,7 +580,8 @@ $('#continueButton').addEventListener('click', () => {
   render();
   $('#studySection').scrollIntoView({ behavior: 'smooth', block: 'start' });
 });
-$('#mobileMenu').addEventListener('click', () => { $('#sidebar').classList.add('mobile-open'); $('#mobileBackdrop').classList.add('visible'); });
+$('#mobileMenu').addEventListener('click', () => { $('#sidebar').classList.add('mobile-open'); $('#mobileBackdrop').classList.add('visible'); $('#mobileMenu').setAttribute('aria-expanded','true'); });
+$('#sidebarClose').addEventListener('click', closeSidebar);
 $('#mobileBackdrop').addEventListener('click', closeSidebar);
 $('#closeVideo').addEventListener('click', () => $('#videoDialog').close());
 $('#videoDialog').addEventListener('close', () => { $('#videoFrame').src = ''; });
@@ -608,7 +620,13 @@ document.addEventListener('keydown', (event) => {
   if (event.key === '/' && !['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) { event.preventDefault(); $('#searchInput').focus(); }
   if (event.key === 'Escape') { $('#searchInput').blur(); closeSidebar(); }
 });
-if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('/service-worker.js').catch(() => {}));
+if ('serviceWorker' in navigator) {
+  // A previously installed version may serve old assets on the first visit after an update.
+  const hadController = Boolean(navigator.serviceWorker.controller);
+  let refreshing = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController && !refreshing) { refreshing = true; location.reload(); } });
+  window.addEventListener('load', () => navigator.serviceWorker.register('/service-worker.js').catch(() => {}));
+}
 
 const initialLessonRoute = parseLessonLocation();
 const initialThemeRoute = parseThemeLocation();
