@@ -15,6 +15,22 @@ try {
   await page.goto(url,{waitUntil:'networkidle0'});
   assert.match(await text('h1'),/ENEM/);
   assert.equal(await page.$$eval('.available-list a',items=>items.length),8);
+  assert.equal(await page.$eval('.brand img', image=>new URL(image.src).pathname), '/tigre-logo.png');
+  const covers = await page.$$eval('.subject-thumbnail', images=>images.map(image=>({src:new URL(image.src).pathname, alt:image.alt})));
+  assert.equal(covers.length,10);
+  assert.equal(new Set(covers.map(image=>image.src)).size,10);
+  assert.ok(covers.every(image=>image.alt === ''), 'As miniaturas decorativas não devem repetir o nome da matéria');
+  // Cover images are intentionally lazy; force-load to validate all ten.
+  await page.$$eval('.subject-thumbnail', images=>images.forEach(image=>{image.loading='eager';}));
+  await page.waitForFunction(()=>[...document.querySelectorAll('.subject-thumbnail')].every(image=>image.complete && image.naturalWidth>0));
+  for (const cover of covers) {
+    const id=cover.src.split('/').pop().replace('.jpg','');
+    await page.goto(url+'#materia/'+id,{waitUntil:'networkidle0'});
+    await waitView('.subject-cover-image');
+    assert.equal(await page.$eval('.subject-cover-image',image=>new URL(image.src).pathname),cover.src);
+    await page.waitForFunction(()=>{const image=document.querySelector('.subject-cover-image');return image.complete && image.naturalWidth>0;});
+  }
+
   // A previously saved progress entry must survive, and old direct links must still work.
   const oldKey='matematica::Fundamentos da Matemática::Sistema de Numeração Decimal';
   await page.evaluate(key=>localStorage.setItem('trilha-enem-progress-v1',JSON.stringify([key,'unknown-legacy-key'])),oldKey);
@@ -61,7 +77,7 @@ try {
   await page.goto(url+'#tema/id-inexistente/tema',{waitUntil:'networkidle0'});assert.match(await text('h1'),/não encontrada/);
   for(const width of [320,390,768,1024,1440]){
     await page.setViewport({width,height:850});
-    for(const hash of ['#inicio','#materias','#tema/matematica/Fundamentos%20da%20Matem%C3%A1tica','#subtopico/matematica/Fundamentos%20da%20Matem%C3%A1tica/Sistema%20de%20Numera%C3%A7%C3%A3o%20Decimal']){
+    for(const hash of ['#inicio','#materias','#materia/matematica','#tema/matematica/Fundamentos%20da%20Matem%C3%A1tica','#subtopico/matematica/Fundamentos%20da%20Matem%C3%A1tica/Sistema%20de%20Numera%C3%A7%C3%A3o%20Decimal']){
       await page.goto(url+hash,{waitUntil:'networkidle0'});
       const sizes=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth}));
       assert.ok(sizes.scroll<=sizes.width,`${hash} em ${width}px transborda: ${JSON.stringify(sizes)}`);
@@ -70,6 +86,9 @@ try {
   await page.evaluate(()=>navigator.serviceWorker.ready);
   await page.setOfflineMode(true);await page.reload({waitUntil:'networkidle0'});
   assert.match(await text('h1'),/Sistema de Numeração Decimal/);
+  await page.goto(url+'#materia/matematica',{waitUntil:'networkidle0'});
+  await page.waitForFunction(()=>{const image=document.querySelector('.subject-cover-image');return image && image.complete && image.naturalWidth>0;});
+  assert.ok(await page.$eval('.brand img',image=>image.complete && image.naturalWidth>0));
   await page.setOfflineMode(false);
   assert.deepEqual(errors,[]);
   console.log('Navegação, progresso legado, exercícios, simulado, busca, responsividade e offline: OK.');
