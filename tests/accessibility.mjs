@@ -5,7 +5,7 @@ const browser=await puppeteer.launch({executablePath:process.env.CHROME_PATH,hea
 try {
   const page=await browser.newPage();
   const base=process.env.TEST_URL || 'http://localhost:4173/';
-  const routes=['#inicio','#materias','#tema/matematica/Fundamentos%20da%20Matem%C3%A1tica','#subtopico/matematica/Fundamentos%20da%20Matem%C3%A1tica/Sistema%20de%20Numera%C3%A7%C3%A3o%20Decimal'];
+  const routes=['#inicio','#materias','#materia/matematica','#tema/matematica/Fundamentos%20da%20Matem%C3%A1tica','#subtopico/matematica/Fundamentos%20da%20Matem%C3%A1tica/Sistema%20de%20Numera%C3%A7%C3%A3o%20Decimal'];
   for (const route of routes) {
     await page.goto(base+route,{waitUntil:'networkidle0'});
     await page.waitForSelector('h1');
