@@ -1,16 +1,16 @@
-# Trilha · ENEM 2027
+# Trilha · Estudos
 
-Plataforma de estudos para ENEM e vestibulares. O catálogo existente contém 10 matérias, 167 temas e 978 subtópicos organizados do básico ao avançado. O progresso do checklist é salvo no navegador, sem conta.
+Aplicativo de estudos para ENEM e vestibulares, com catálogo de 10 matérias, 167 temas e 978 subtópicos. Não requer conta: as marcações e o histórico de simulados ficam no navegador do aparelho.
 
-## Estado desta etapa
+## Como está organizado
 
-- Nova navegação por matéria → tema → subtópico e nova identidade visual, pensada para leitura e uso no celular.
-- Oito aulas publicadas em **Matemática → Fundamentos da Matemática**: Sistema de Numeração Decimal; Operações Fundamentais; Números Decimais e Operações; Conjuntos Numéricos; Números Negativos e Operações com Inteiros; Critérios de Divisibilidade; Múltiplos e Divisores; MMC e MDC. Cada uma conta com explicação própria, exemplos, revisão e cinco questões autorais com correção comentada. Elas também podem ser acessadas diretamente na página inicial e pelos resultados de busca.
-- Os demais subtópicos estão sinalizados como **em preparação**. Não há aula, revisão ou exercícios completos para todos eles ainda.
-- O simulado por tema está previsto, mas indisponível enquanto não houver questões suficientes e específicas do tema. A nota planejada é a proporção de acertos multiplicada por 10; não é TRI. O histórico anterior continua guardado no navegador, mas ainda não está exposto na nova interface.
-- A estrutura e as marcações do checklist existentes foram preservadas. Marcar um subtópico como estudado é uma ação manual e não significa que sua nova aula já esteja publicada.
+- **Matérias → tema → subtópico**: a página do tema reúne os subtópicos, a disponibilidade das aulas e as marcações de estudo. As aulas podem ser acessadas pela busca e pela página inicial.
+- **Oito aulas publicadas**, todas no tema Fundamentos da Matemática, com explicações, exemplos, revisão e cinco exercícios comentados por aula. Os demais subtópicos são identificados como em preparação; não há conteúdo completo para todo o catálogo.
+- **Simulado parcial por tema** quando há questões disponíveis: usa uma questão dos exercícios de cada subtópico publicado, informa quantos subtópicos estão cobertos e mostra nota proporcional de 0 a 10 e correção. Atualmente há um simulado parcial para Fundamentos da Matemática; não é uma nota TRI nem representa os subtópicos sem questões. As respostas de um simulado em andamento não são salvas.
+- Marcações anteriores continuam usando a chave `trilha-enem-progress-v1`. O histórico anterior (`trilha-assessment-history-v1`) é preservado, mas não é exibido na nova interface; novos resultados usam `trilha-theme-results-v1`. As escolhas nos exercícios são mantidas enquanto a página estiver aberta, mas não após recarregar.
+- O armazenamento local não sincroniza aparelhos e pode ser apagado pelos dados do navegador. Se o navegador recusar o salvamento, a interface apresenta um aviso.
 
-## Rodar localmente
+## Executar localmente
 
 Requer Python 3. Na raiz do projeto:
 
@@ -18,12 +18,23 @@ Requer Python 3. Na raiz do projeto:
 python -m http.server 4173 --bind 0.0.0.0
 ```
 
-Abra `http://localhost:4173`. A instalação PWA e o service worker funcionam em contexto seguro (HTTPS ou `localhost`). Após a primeira visita e instalação do cache, os arquivos da aplicação e das aulas publicadas podem ser acessados offline. Os dados locais podem ser perdidos se o armazenamento do navegador for apagado; eles não são sincronizados entre dispositivos.
+Abra `http://localhost:4173`. Após a primeira visita, o service worker armazena os arquivos necessários para uso offline. PWA e service worker requerem HTTPS ou localhost. Em uma atualização, o aplicativo pode recarregar uma vez para substituir uma versão antiga armazenada em cache.
 
-## Verificar o conteúdo
+## Testes
 
-Com Node.js, execute `node --experimental-default-type=module tests/validate-lessons.mjs`. O teste verifica a correspondência das aulas com o catálogo, a presença de seções e a estrutura das questões; ele **não substitui** uma revisão pedagógica ou de gabarito.
+Validação estrutural do catálogo e das aulas (Node.js):
 
-## Próximas etapas
+```bash
+node --experimental-default-type=module tests/validate-lessons.mjs
+```
 
-Produzir e revisar aulas específicas por subtópico, com representações adequadas a cada assunto; ampliar o banco de questões e publicar simulados por tema com notas e histórico; e ampliar os testes da interface em diferentes aparelhos. A produção deve priorizar precisão e profundidade, sem preencher o catálogo com textos genéricos.
+Para os testes de navegador, instale `puppeteer-core` e `@axe-core/puppeteer` como dependências locais e utilize um Chromium compatível. Em outro terminal, com o servidor acima em execução:
+
+```bash
+npm install --no-save --no-package-lock puppeteer-core @axe-core/puppeteer
+CHROME_PATH=/caminho/para/chromium node tests/browser.mjs
+CHROME_PATH=/caminho/para/chromium node tests/accessibility.mjs
+CHROME_PATH=/caminho/para/chromium node tests/upgrade.mjs
+```
+
+`TEST_URL` pode apontar os dois primeiros testes para outra URL. Os testes abrangem navegação, progresso legado, exercícios, resultado, busca, larguras de tela, offline e atualização de cache; o teste de acessibilidade executa verificações automáticas, que não substituem avaliação manual. A validação estrutural não substitui revisão pedagógica ou de gabaritos.

@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import puppeteer from 'puppeteer-core';
+import AxeBuilder from '@axe-core/puppeteer';
+const browser=await puppeteer.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox']});
+try {
+  const page=await browser.newPage();
+  const base=process.env.TEST_URL || 'http://localhost:4173/';
+  const routes=['#inicio','#materias','#tema/matematica/Fundamentos%20da%20Matem%C3%A1tica','#subtopico/matematica/Fundamentos%20da%20Matem%C3%A1tica/Sistema%20de%20Numera%C3%A7%C3%A3o%20Decimal'];
+  for (const route of routes) {
+    await page.goto(base+route,{waitUntil:'networkidle0'});
+    await page.waitForSelector('h1');
+    const result=await new AxeBuilder(page).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
+    assert.deepEqual(result.violations.map(v=>({id:v.id,impact:v.impact,html:v.nodes.map(n=>n.html)})),[],route);
+  }
+  await page.click('[data-tab=questions]');
+  for (const view of ['exercícios','simulado']) {
+    if (view === 'simulado') { await page.goto(base+'#tema/matematica/Fundamentos%20da%20Matem%C3%A1tica',{waitUntil:'networkidle0'}); await page.click('#startQuiz'); await page.waitForSelector('.quiz-question'); }
+    const result=await new AxeBuilder(page).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
+    assert.deepEqual(result.violations.map(v=>({id:v.id,impact:v.impact,html:v.nodes.map(n=>n.html)})),[],view);
+  }
+  console.log('Verificações automáticas WCAG nas telas e fluxos de estudo: OK.');
+} finally {await browser.close();}
