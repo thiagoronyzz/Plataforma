@@ -1,0 +1,77 @@
+// Validação estrutural dos 40 simulados oficiais.
+// Uso: node tests/validate-simulados.mjs
+import assert from 'node:assert/strict';
+import {simulados, simuladoQuestions, simuladoAreas, simuladoMeta} from '../simulados-data.js';
+
+const areas = new Map(simuladoAreas.map(area => [area.id, area]));
+const allIds = new Set();
+const fullTexts = new Map();
+let enem = 0;
+let uea = 0;
+
+assert.equal(simulados.length, 40, 'Devem existir 40 simulados');
+assert.equal(simuladoMeta.totalSimulados, 40);
+assert.equal(simuladoMeta.questionsPerSimulado, 25);
+assert.equal(simuladoMeta.totalQuestions, 1000);
+assert.equal(Object.keys(simuladoQuestions).length, 1000, 'Devem existir 1.000 questões únicas');
+
+for (const area of simuladoAreas) {
+  assert.ok(areas.has(area.id), `Área inválida: ${area.id}`);
+  assert.ok(Array.isArray(area.subjects) && area.subjects.length, `Área sem matérias: ${area.id}`);
+  assert.equal(simulados.filter(simulado => simulado.area === area.id).length, 10, `A área ${area.id} deve ter 10 simulados`);
+}
+
+for (const simulado of simulados) {
+  const area = areas.get(simulado.area);
+  assert.ok(area, `Simulado sem área válida: ${simulado.id}`);
+  assert.match(simulado.id, new RegExp(`^${simulado.area}-\\d{2}$`));
+  assert.equal(simulado.title, `${area.label} · Simulado ${String(simulado.number).padStart(2, '0')}`);
+  assert.equal(simulado.questionIds.length, 25, `${simulado.id} deve ter 25 questões`);
+  assert.equal(new Set(simulado.questionIds).size, 25, `${simulado.id} tem questões repetidas`);
+  assert.equal(Object.values(simulado.sources).reduce((total, count) => total + count, 0), 25, `${simulado.id}: fontes não somam 25`);
+  assert.ok(simulado.sources.ENEM > 0 && simulado.sources.UEA > 0, `${simulado.id} deve misturar ENEM e UEA`);
+  assert.equal(Object.values(simulado.mix).reduce((total, count) => total + count, 0), 25, `${simulado.id}: mix não soma 25`);
+  const expectedMix = {
+    linguagens: {Linguagens:25},
+    humanas: {Filosofia:5, Geografia:8, 'História':8, Sociologia:4},
+    natureza: {Biologia:8, 'Física':9, 'Química':8},
+    matematica: {'Matemática':25},
+  }[simulado.area];
+  assert.deepEqual(Object.fromEntries(Object.entries(simulado.mix).sort((a, b) => a[0].localeCompare(b[0], 'pt-BR'))), expectedMix, `${simulado.id}: mix de matérias inesperado`);
+
+  for (const id of simulado.questionIds) {
+    const question = simuladoQuestions[id];
+    assert.ok(question, `${simulado.id}: questão ausente ${id}`);
+    assert.ok(!allIds.has(id), `Questão repetida entre simulados: ${id}`);
+    allIds.add(id);
+    assert.equal(question.id, id);
+    assert.equal(question.area, simulado.area, `${id}: área divergente`);
+    assert.ok(['ENEM', 'UEA'].includes(question.source.exam), `${id}: exame inválido`);
+    assert.ok(Number.isInteger(question.source.year) && question.source.year >= 2009, `${id}: ano inválido`);
+    assert.ok(Number.isInteger(question.source.number) && question.source.number > 0, `${id}: número inválido`);
+    assert.equal(typeof question.source.label, 'string');
+    assert.match(question.source.label, new RegExp(`${question.source.exam} ${question.source.year}`), `${id}: rótulo sem exame/ano`);
+    assert.match(question.source.display, new RegExp(`Q${question.source.number}`), `${id}: display sem número`);
+    assert.match(question.source.url, /^https:\/\//, `${id}: URL de fonte inválida`);
+    assert.ok((question.context || question.statement || '').trim().length >= 20, `${id}: enunciado muito curto`);
+    assert.ok(Array.isArray(question.alternatives) && question.alternatives.length === 5, `${id}: deve ter 5 alternativas`);
+    assert.deepEqual(question.alternatives.map(item => item.letter), ['A', 'B', 'C', 'D', 'E'], `${id}: letras fora de ordem`);
+    assert.ok(question.alternatives.some(item => item.letter === question.answer), `${id}: gabarito não está entre as alternativas`);
+    assert.ok(question.alternatives.every(item => item.text.trim().length > 0), `${id}: alternativa vazia`);
+    assert.equal(new Set(question.alternatives.map(item => item.text.trim().toLocaleLowerCase('pt-BR'))).size, 5, `${id}: alternativas repetidas`);
+    assert.ok(!/\[TODO\]|\{\{|\}\}/i.test(`${question.context} ${question.statement} ${question.alternatives.map(item => item.text).join(' ')}`), `${id}: marcador de rascunho`);
+    assert.ok(!/!\[[^\]]*\]\(/.test(question.context + question.statement), `${id}: imagem markdown no enunciado`);
+    assert.ok(!/<img\b|<figure\b/i.test(question.context + question.statement), `${id}: imagem HTML no enunciado`);
+    const textKey = `${question.context} ${question.statement}`.replace(/\s+/g, ' ').trim();
+    assert.ok(!fullTexts.has(textKey), `${id}: texto repetido com ${fullTexts.get(textKey)}`);
+    fullTexts.set(textKey, id);
+    if (question.source.exam === 'ENEM') enem += 1; else uea += 1;
+  }
+}
+
+assert.equal(allIds.size, 1000, 'Devem existir 1.000 IDs únicos');
+assert.equal(enem + uea, 1000, 'Todas as questões devem ter fonte');
+assert.equal(enem, simulados.reduce((total, simulado) => total + simulado.sources.ENEM, 0), 'Total ENEM divergente');
+assert.equal(uea, simulados.reduce((total, simulado) => total + simulado.sources.UEA, 0), 'Total UEA divergente');
+assert.ok(enem >= 800 && uea >= 150, 'Distribuição inesperada de fontes');
+console.log(`OK: ${simulados.length} simulados, ${allIds.size} questões únicas, ${enem} ENEM, ${uea} UEA`);

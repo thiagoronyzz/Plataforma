@@ -1,0 +1,679 @@
+#!/usr/bin/env python3
+"""Gera simulados-data.js a partir de provas oficiais já transcritas.
+
+Fontes usadas (nenhuma questão é criada por este script):
+
+1. ENEM 2009-2023 — base "desafio_enem", que transcreve as provas e os
+   gabaritos oficiais do INEP e separa contexto, comando e alternativas:
+   https://github.com/Alexsantossp71/desafio_enem
+2. ENEM 2009-2023 — base normalizada do projeto plataforma-enem-uerj,
+   usada como complemento para itens que não estão na base acima:
+   https://github.com/leandroab07/plataforma-enem-uerj
+3. UEA 2013-2026 (Prova Geral) — banco de questões do projeto
+   vestibulares-banco-de-questoes, com gabaritos dos cadernos oficiais:
+   https://github.com/codespearhead/vestibulares-banco-de-questoes
+
+Como preparar os dados (uma vez):
+
+    git clone --depth 1 https://github.com/Alexsantossp71/desafio_enem.git /tmp/desafio_enem
+    git clone --depth 1 https://github.com/leandroab07/plataforma-enem-uerj.git /tmp/plataforma-enem-uerj
+    git clone --depth 1 https://github.com/codespearhead/vestibulares-banco-de-questoes.git /tmp/codespear
+
+Depois:
+
+    ENEM_JSON=/tmp/plataforma-enem-uerj/content/questoes_normalizadas/enem.json \
+    ENEM_MAP_GLOB='/tmp/plataforma-enem-uerj/docs/mapeamentos/enem_*.csv' \
+    ENEM_DETAILS_DIR=/tmp/desafio_enem/public \
+    UEA_DIR=/tmp/codespear/banco-de-questoes/UEA \
+    UEA_INDEX=/tmp/codespear/banco-de-questoes/indice_tematico_questoes.json \
+    python3 scripts/build-simulados.py
+
+O resultado é determinístico para a mesma semente e as mesmas bases.
+"""
+
+from __future__ import annotations
+
+import csv
+import glob
+import html
+import json
+import os
+import random
+import re
+import unicodedata
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+ENEM_JSON = os.environ.get('ENEM_JSON', '/tmp/plataforma-enem-uerj/content/questoes_normalizadas/enem.json')
+ENEM_MAP_GLOB = os.environ.get('ENEM_MAP_GLOB', '/tmp/plataforma-enem-uerj/docs/mapeamentos/enem_*.csv')
+ENEM_DETAILS_DIR = os.environ.get('ENEM_DETAILS_DIR', '/tmp/desafio_enem/public')
+UEA_DIR = os.environ.get('UEA_DIR', '/tmp/codespear/banco-de-questoes/UEA')
+UEA_INDEX = os.environ.get('UEA_INDEX', '/tmp/codespear/banco-de-questoes/indice_tematico_questoes.json')
+OUT = os.environ.get('OUT', str(ROOT / 'simulados-data.js'))
+SEED = 20261209
+
+INEP_URL = 'https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos'
+UEA_URL = 'https://www.uea.edu.br/'
+
+# Erros pontuais de transcrição nas bases, conferidos nas provas oficiais.
+ALTERNATIVE_FIXES = {
+    'enem-2018-073': {'C': 'Emprego de armamentos sofisticados.'},
+    'uea-2014-069': {'E': 'F/3'},
+}
+
+AREAS = {
+    'linguagens': {
+        'id': 'linguagens', 'label': 'Linguagens', 'full': 'Linguagens, Códigos e suas Tecnologias',
+        'subjects': ['Português', 'Literatura', 'Inglês', 'Artes'], 'tone': 'lilac', 'icon': '¶',
+        'description': 'Leitura, interpretação e produção de sentido em textos, obras e línguas estrangeiras.',
+    },
+    'humanas': {
+        'id': 'humanas', 'label': 'Humanas', 'full': 'Ciências Humanas e suas Tecnologias',
+        'subjects': ['História', 'Geografia', 'Filosofia', 'Sociologia'], 'tone': 'peach', 'icon': '◷',
+        'description': 'Sociedade, tempo, espaço e ideias em contextos históricos e contemporâneos.',
+    },
+    'natureza': {
+        'id': 'natureza', 'label': 'Natureza', 'full': 'Ciências da Natureza e suas Tecnologias',
+        'subjects': ['Biologia', 'Química', 'Física'], 'tone': 'mint', 'icon': '❋',
+        'description': 'Vida, matéria e fenômenos naturais explicados por modelos e evidências.',
+    },
+    'matematica': {
+        'id': 'matematica', 'label': 'Matemática', 'full': 'Matemática e suas Tecnologias',
+        'subjects': ['Matemática'], 'tone': 'navy', 'icon': '∑',
+        'description': 'Raciocínio quantitativo, álgebra, geometria, estatística e resolução de problemas.',
+    },
+}
+
+AREA_FOR_ENEM = {
+    'linguagens': 'linguagens',
+    'ciencias-humanas': 'humanas',
+    'ciencias-natureza': 'natureza',
+    'matematica': 'matematica',
+}
+
+SUBJECT_PREFIX = {
+    'mat': 'Matemática', 'fis': 'Física', 'qui': 'Química', 'bio': 'Biologia',
+    'his': 'História', 'geo': 'Geografia', 'fil': 'Filosofia', 'soc': 'Sociologia',
+    'por': 'Português', 'lit': 'Literatura', 'ing': 'Inglês', 'esp': 'Espanhol', 'art': 'Artes',
+}
+
+SUBJECT_FOR_UEA = {
+    'matematica': 'Matemática', 'fisica': 'Física', 'quimica': 'Química', 'biologia': 'Biologia',
+    'historia': 'História', 'geografia': 'Geografia', 'filosofia': 'Filosofia', 'sociologia': 'Sociologia',
+    'lingua_portuguesa': 'Português', 'literatura': 'Literatura', 'lingua_inglesa': 'Inglês', 'artes': 'Artes',
+}
+
+COMMAND_RE = re.compile(
+    r'^(qual|quais|que\b|assinale|considerando|de acordo|com base|o texto|a alternativa|'
+    r'analise|avalie|explique|identifique|infira|conclui|verifica|é correto|são corretas|'
+    r'pode-se|um exemplo|uma explicação|o\(a\)|no texto|na tirinha|na charge|no gráfico|'
+    r'na tabela|a partir|segundo o|segundo a|para o autor|para a autora|o autor|a autora|'
+    r'os dados|a figura|a imagem|com o texto|sobre o|sobre a|em relação|'
+    r'nesse contexto|nesse texto|nessa tirinha|uma consequência|uma causa|'
+    r'o objetivo|a finalidade|o efeito|a função)',
+    re.I,
+)
+CITATION_RE = re.compile(
+    r'^(dispon[íi]vel em|acesso em|fonte\s*:|adaptado|\(adaptado\)|'
+    r'[A-ZÁÉÍÓÚÂÊÔÃÕÇ][A-ZÁÉÍÓÚÂÊÔÃÕÇ .,;:&/()-]{8,})',
+)
+
+
+def nfd(value: str) -> str:
+    return unicodedata.normalize('NFKD', value).encode('ascii', 'ignore').decode('utf-8')
+
+
+def norm(value: str) -> str:
+    return re.sub(r'\s+', ' ', nfd(value).lower()).strip()
+
+
+def clean_text(value) -> str:
+    if value is None:
+        return ''
+    value = str(value).replace('\r\n', '\n').replace('\r', '\n')
+    value = re.sub(r'<br\s*/?>', '\n', value, flags=re.I)
+    value = re.sub(r'</p\s*>', '\n\n', value, flags=re.I)
+    value = re.sub(r'<p\b[^>]*>', '', value, flags=re.I)
+    value = re.sub(
+        r'</?(?:div|span|strong|b|em|i|sup|sub|a|ul|ol|li|table|thead|tbody|tr|td|th|h[1-6])\b[^>]*>',
+        '', value, flags=re.I,
+    )
+    value = re.sub(r'<img\b[^>]*>', '', value, flags=re.I)
+    value = re.sub(r'!\[[^\]]*\]\([^)]*\)', '', value)
+    value = re.sub(r'\[TODO[^\]]*\]', '', value, flags=re.I)
+    value = html.unescape(value)
+    value = unicodedata.normalize('NFC', value)
+    value = value.replace('\u00a0', ' ').replace('\u200b', '').replace('\ufeff', '')
+    value = value.replace('\\[', '[').replace('\\]', ']')
+    value = re.sub(r'\^(?=[.,;:!?\'"”’])', '', value)
+    value = re.sub(r'[ \t]+\n', '\n', value)
+    value = re.sub(r'\n{3,}', '\n\n', value)
+    value = re.sub(r'[ \t]{2,}', ' ', value)
+    return value.strip()
+
+
+def has_image_marker(value) -> bool:
+    return bool(re.search(r'!\[|<img|data:image|\[TODO', value or '', re.I))
+
+
+def context_key(context: str, statement: str) -> str:
+    return norm((context or '') + ' ' + (statement or ''))[:280]
+
+
+def split_enem_text(text: str):
+    """Separa contexto e comando quando a base normalizada junta os dois."""
+    paragraphs = [p.strip() for p in re.split(r'\n\s*\n', text) if p.strip()]
+    if len(paragraphs) >= 2:
+        last = paragraphs[-1]
+        if len(last) <= 900 and not CITATION_RE.match(last):
+            if COMMAND_RE.match(last):
+                return '\n\n'.join(paragraphs[:-1]), last
+            # Estrutura comum: contexto -> referência -> comando.
+            if len(paragraphs) >= 3:
+                previous = paragraphs[-2]
+                if CITATION_RE.match(previous) or re.search(
+                    r'(adaptado|fragmento|dispon[íi]vel em|acesso em)', previous, re.I
+                ):
+                    return '\n\n'.join(paragraphs[:-1]), last
+            # Muitos comandos do ENEM são frases incompletas que continuam nas
+            # alternativas ("... é", "... porque", "... de"). Nesses casos, o
+            # último parágrafo é o comando mesmo sem palavra interrogativa.
+            if last.endswith('?') or not re.search(r'[.!?]$', last):
+                return '\n\n'.join(paragraphs[:-1]), last
+    # Muitos itens vêm com contexto e comando separados por quebra simples.
+    lines = [line.strip() for line in text.split('\n')]
+    nonempty = [i for i, line in enumerate(lines) if line]
+    if len(nonempty) >= 2:
+        for position in nonempty[-3:]:
+            line = lines[position]
+            if position == 0 or len(line) < 30 or len(line) > 900:
+                continue
+            if CITATION_RE.match(line):
+                continue
+            if COMMAND_RE.match(line):
+                before = '\n'.join(lines[:position]).strip()
+                after = '\n'.join(lines[position:]).strip()
+                if len(before) >= 40:
+                    return before, after
+    return text, ''
+
+
+def apply_alternative_fixes(items):
+    for item in items:
+        fixes = ALTERNATIVE_FIXES.get(item['id'], {})
+        for option in item['alternatives']:
+            if option['letter'] in fixes:
+                option['text'] = fixes[option['letter']]
+    return items
+
+
+def enem_alternatives(raw):
+    if not isinstance(raw, dict):
+        return []
+    options = []
+    for letter in 'ABCDE':
+        value = raw.get(letter)
+        if value is None:
+            continue
+        text = clean_text(value)
+        if text:
+            options.append({'letter': letter, 'text': text})
+    return options
+
+
+def load_enem_mapping():
+    mapping = {}
+    for path in glob.glob(ENEM_MAP_GLOB):
+        with open(path, newline='', encoding='utf-8') as handle:
+            for row in csv.DictReader(handle):
+                topic = row.get('topico_corrigido') or row.get('topico_sugerido') or ''
+                mapping[row['id_origem']] = {
+                    'topic': topic,
+                    'prefix': topic.split('.')[0] if topic else '',
+                    'confidence': (row.get('confianca') or '').lower(),
+                }
+    return mapping
+
+
+def load_enem(mapping):
+    """Carrega ENEM das duas bases, preferindo a que separa contexto e comando."""
+    out = {}
+
+    if os.path.isdir(ENEM_DETAILS_DIR):
+        for year_dir in sorted(glob.glob(os.path.join(ENEM_DETAILS_DIR, '[0-9][0-9][0-9][0-9]'))):
+            year = int(os.path.basename(year_dir))
+            qdir = os.path.join(year_dir, 'questions')
+            if not os.path.isdir(qdir):
+                continue
+            for qname in sorted(os.listdir(qdir)):
+                path = os.path.join(qdir, qname, 'details.json')
+                if not os.path.isfile(path):
+                    continue
+                with open(path, encoding='utf-8') as handle:
+                    row = json.load(handle)
+                if row.get('files'):
+                    continue
+                raw_options = row.get('alternatives') or []
+                if len(raw_options) != 5 or any(option.get('file') for option in raw_options):
+                    continue
+                context = clean_text(row.get('context'))
+                statement = clean_text(row.get('alternativesIntroduction'))
+                if has_image_marker(context) or has_image_marker(statement):
+                    continue
+                if len(context) + len(statement) < 80:
+                    continue
+                options = []
+                for option in raw_options:
+                    text = clean_text(option.get('text'))
+                    if not text:
+                        break
+                    options.append({'letter': option.get('letter'), 'text': text})
+                if len(options) != 5 or any(option['letter'] not in 'ABCDE' for option in options):
+                    continue
+                answer = (row.get('correctAlternative') or '').strip().upper()
+                if answer not in [option['letter'] for option in options]:
+                    continue
+                area = AREA_FOR_ENEM.get(row.get('discipline'))
+                if not area:
+                    continue
+                number = int(row['index'])
+                qid = f'enem-{year}-{number:03d}'
+                meta = mapping.get(f'ENEM-{year}-{number:03d}', {})
+                subject = SUBJECT_PREFIX.get(meta.get('prefix')) if meta.get('confidence') in ('alta', 'media') else None
+                if area == 'matematica':
+                    subject = 'Matemática'
+                elif area == 'linguagens':
+                    subject = 'Linguagens'
+                out[qid] = {
+                    'id': qid, 'exam': 'ENEM', 'area': area, 'subject': subject,
+                    'year': year, 'number': number,
+                    'areaLabel': AREAS[area]['full'],
+                    'sourceLabel': f'ENEM {year} · {AREAS[area]["full"]}',
+                    'sourceDisplay': f'ENEM {year} · {AREAS[area]["label"]} · Q{number}',
+                    'url': INEP_URL,
+                    'context': context, 'statement': statement,
+                    'alternatives': options, 'answer': answer,
+                    'contextKey': context_key(context, statement), 'base': 'details',
+                }
+
+    if os.path.isfile(ENEM_JSON):
+        with open(ENEM_JSON, encoding='utf-8') as handle:
+            rows = json.load(handle)
+        seen_normalized = set()
+        for row in rows:
+            if row.get('qualidade') != 'ok':
+                continue
+            raw_text = row.get('enunciado') or ''
+            if has_image_marker(raw_text) or row.get('imagens_locais'):
+                continue
+            if len(raw_text) < 80:
+                continue
+            options = enem_alternatives(row.get('alternativas'))
+            if len(options) != 5:
+                continue
+            answer = (row.get('gabarito') or '').strip().upper()
+            if answer not in [option['letter'] for option in options]:
+                continue
+            area = AREA_FOR_ENEM.get(row.get('area_origem'))
+            if not area:
+                continue
+            year = int(row['ano'])
+            number = int(row['numero_original'])
+            qid = f'enem-{year}-{number:03d}'
+            if qid in out:
+                continue
+            text = clean_text(raw_text)
+            if len(text) < 80 or has_image_marker(text):
+                continue
+            context, statement = split_enem_text(text)
+            key = context_key(context, statement)
+            if key in seen_normalized:
+                continue
+            seen_normalized.add(key)
+            meta = mapping.get(row['id_origem'], {})
+            subject = SUBJECT_PREFIX.get(meta.get('prefix')) if meta.get('confidence') in ('alta', 'media') else None
+            if area == 'matematica':
+                subject = 'Matemática'
+            elif area == 'linguagens':
+                subject = 'Linguagens'
+            out[qid] = {
+                'id': qid, 'exam': 'ENEM', 'area': area, 'subject': subject,
+                'year': year, 'number': number,
+                'areaLabel': AREAS[area]['full'],
+                'sourceLabel': f'ENEM {year} · {AREAS[area]["full"]}',
+                'sourceDisplay': f'ENEM {year} · {AREAS[area]["label"]} · Q{number}',
+                'url': INEP_URL,
+                'context': context, 'statement': statement,
+                'alternatives': options, 'answer': answer,
+                'contextKey': key, 'base': 'normalized',
+            }
+
+    unique = {}
+    for item in sorted(out.values(), key=lambda item: (item['base'] != 'details', item['id'])):
+        if item['contextKey'] not in unique:
+            unique[item['contextKey']] = item
+    return list(unique.values())
+
+
+def uea_question_text(question):
+    contexts = []
+    for block in question.get('contexto') or []:
+        if block.get('mimeType') != 'text/plain':
+            continue
+        value = clean_text(block.get('conteudo'))
+        if value:
+            contexts.append(value)
+    return '\n\n'.join(contexts), clean_text(question.get('comando'))
+
+
+def uea_alternatives(raw):
+    if not isinstance(raw, dict):
+        return []
+    options = []
+    for letter in 'ABCDE':
+        value = raw.get(letter)
+        if isinstance(value, dict):
+            if value.get('mimeType') != 'text/plain':
+                continue
+            value = value.get('conteudo')
+        value = clean_text(value)
+        if value:
+            options.append({'letter': letter, 'text': value})
+    return options
+
+
+def uea_has_image(question):
+    for block in question.get('contexto') or []:
+        if str(block.get('mimeType', '')).startswith('image'):
+            return True
+    for value in (question.get('alternativas') or {}).values():
+        if isinstance(value, dict) and str(value.get('mimeType', '')).startswith('image'):
+            return True
+    return False
+
+
+def load_uea(index):
+    out = []
+    seen = set()
+    for path in sorted(glob.glob(os.path.join(UEA_DIR, '*Geral*.json'))):
+        name = os.path.basename(path)[:-5]
+        match = re.search(r'UEA-Macro-(\d{4})-Geral', name)
+        if not match:
+            continue
+        year = int(match.group(1))
+        with open(path, encoding='utf-8') as handle:
+            exam = json.load(handle)
+        source_url = exam.get('fonte') or UEA_URL
+        for number_raw, question in (exam.get('questoes') or {}).items():
+            if uea_has_image(question):
+                continue
+            context, statement = uea_question_text(question)
+            if has_image_marker(context) or has_image_marker(statement):
+                continue
+            if len(context) + len(statement) < 80:
+                continue
+            if not context and re.search(r'texto|tirinha|charge|quadrinho|figura|gráfico|tabela|imagem', statement, re.I):
+                continue
+            options = uea_alternatives(question.get('alternativas'))
+            if len(options) != 5:
+                continue
+            answer = str((exam.get('gabarito') or {}).get(number_raw, '')).strip().upper()
+            if answer not in [option['letter'] for option in options]:
+                continue
+            subject_info = index.get(f'{name}:{number_raw}', {})
+            classifications = subject_info.get('classificacoes') or []
+            if not classifications:
+                continue
+            subject_key = classifications[0]['caminho'][0]
+            subject = SUBJECT_FOR_UEA.get(subject_key)
+            if not subject:
+                continue
+            area = next((a for a in AREAS.values() if subject in a['subjects']), None)
+            if not area:
+                continue
+            if area['id'] == 'linguagens':
+                subject = 'Linguagens'
+            key = context_key(context, statement)
+            if key in seen:
+                continue
+            seen.add(key)
+            number = int(number_raw)
+            out.append({
+                'id': f'uea-{year}-{number:03d}', 'exam': 'UEA', 'area': area['id'],
+                'subject': subject, 'year': year, 'number': number,
+                'areaLabel': area['full'],
+                'sourceLabel': f'UEA {year} · Prova Geral',
+                'sourceDisplay': f'UEA {year} · Geral · Q{number}',
+                'url': source_url,
+                'context': context, 'statement': statement,
+                'alternatives': options, 'answer': answer,
+                'contextKey': key, 'base': 'uea',
+            })
+    return out
+
+
+class Picker:
+    """Retira questões sem repetir e evita dois itens com o mesmo contexto."""
+
+    def __init__(self, items, rng):
+        details = [item for item in items if item.get('base') == 'details']
+        others = [item for item in items if item.get('base') != 'details']
+        rng.shuffle(details)
+        rng.shuffle(others)
+        self.items = details + others
+        self.used = set()
+
+    def take(self, n, contexts):
+        if n <= 0:
+            return []
+        picked = []
+        leftovers = []
+        for item in self.items:
+            if item['id'] in self.used:
+                continue
+            if len(picked) < n and item['contextKey'] not in contexts:
+                picked.append(item)
+                self.used.add(item['id'])
+                contexts.add(item['contextKey'])
+            else:
+                leftovers.append(item)
+            if len(picked) == n:
+                break
+        if len(picked) < n:
+            for item in leftovers:
+                if item['id'] in self.used:
+                    continue
+                if len(picked) < n:
+                    picked.append(item)
+                    self.used.add(item['id'])
+                    contexts.add(item['contextKey'])
+                if len(picked) == n:
+                    break
+        if len(picked) < n:
+            raise RuntimeError(f'Banco insuficiente: pedi {n}, consegui {len(picked)}')
+        return picked
+
+
+def main():
+    rng = random.Random(SEED)
+    mapping = load_enem_mapping()
+    enem = apply_alternative_fixes(load_enem(mapping))
+    with open(UEA_INDEX, encoding='utf-8') as handle:
+        index = json.load(handle)['questoes']
+    uea = apply_alternative_fixes(load_uea(index))
+
+    print('ENEM utilizáveis:', len(enem), Counter(item['area'] for item in enem))
+    print('UEA utilizáveis:', len(uea), Counter(item['area'] for item in uea))
+    print('ENEM por matéria:', Counter(item['subject'] for item in enem if item['subject']))
+    print('UEA por matéria:', Counter(item['subject'] for item in uea))
+
+    enem_pool = defaultdict(list)
+    uea_pool = defaultdict(list)
+    for item in enem:
+        enem_pool[item['area']].append(item)
+        if item['subject']:
+            enem_pool[f"{item['area']}:{item['subject']}"].append(item)
+    for item in uea:
+        uea_pool[item['area']].append(item)
+        if item['subject']:
+            uea_pool[f"{item['area']}:{item['subject']}"].append(item)
+
+    global_contexts = set()
+    selections = {
+        f'{area}-{number:02d}': []
+        for area in ('linguagens', 'humanas', 'natureza', 'matematica')
+        for number in range(1, 11)
+    }
+    enem_pickers = {}
+    uea_pickers = {}
+
+    def e_picker(key):
+        if key not in enem_pickers:
+            enem_pickers[key] = Picker(enem_pool[key], rng)
+        return enem_pickers[key]
+
+    def u_picker(key):
+        if key not in uea_pickers:
+            uea_pickers[key] = Picker(uea_pool[key], rng)
+        return uea_pickers[key]
+
+    # Linguagens: 23 ENEM + 2 UEA por simulado.
+    for i in range(1, 11):
+        key = f'linguagens-{i:02d}'
+        contexts = global_contexts
+        selections[key] += e_picker('linguagens').take(23, contexts)
+        selections[key] += u_picker('linguagens').take(2, contexts)
+
+    # Humanas: 8 História, 8 Geografia, 5 Filosofia e 4 Sociologia.
+    # UEA: 1 His (1-8), 1 Geo (1-10), 1 Fil (1-10) e 1 Soc (9-10).
+    humanas_counts = {'História': 8, 'Geografia': 8, 'Filosofia': 5, 'Sociologia': 4}
+    for i in range(1, 11):
+        key = f'humanas-{i:02d}'
+        contexts = global_contexts
+        for subject, total in humanas_counts.items():
+            uea_quota = 0
+            if subject == 'História' and i <= 8:
+                uea_quota = 1
+            elif subject in ('Geografia', 'Filosofia'):
+                uea_quota = 1
+            elif subject == 'Sociologia' and i >= 9:
+                uea_quota = 1
+            if uea_quota:
+                selections[key] += u_picker(f'humanas:{subject}').take(uea_quota, contexts)
+            selections[key] += e_picker(f'humanas:{subject}').take(total - uea_quota, contexts)
+
+    # Natureza: 8 Biologia, 8 Química e 9 Física; 6 UEA por simulado.
+    natureza_counts = {'Biologia': 8, 'Química': 8, 'Física': 9}
+    for i in range(1, 11):
+        key = f'natureza-{i:02d}'
+        contexts = global_contexts
+        uea_quota = {'Biologia': 1, 'Química': 3 if i % 2 else 2, 'Física': 2 if i % 2 else 3}
+        for subject in ('Biologia', 'Química', 'Física'):
+            selections[key] += u_picker(f'natureza:{subject}').take(uea_quota[subject], contexts)
+            selections[key] += e_picker(f'natureza:{subject}').take(natureza_counts[subject] - uea_quota[subject], contexts)
+
+    # Matemática: 19 ENEM + 6 UEA por simulado.
+    for i in range(1, 11):
+        key = f'matematica-{i:02d}'
+        contexts = global_contexts
+        selections[key] += e_picker('matematica').take(19, contexts)
+        selections[key] += u_picker('matematica').take(6, contexts)
+
+    bank = {}
+    simulados = []
+    for area in ('linguagens', 'humanas', 'natureza', 'matematica'):
+        for number in range(1, 11):
+            key = f'{area}-{number:02d}'
+            questions = selections[key]
+            if len(questions) != 25:
+                raise RuntimeError(f'{key}: {len(questions)} questões')
+            rng.shuffle(questions)
+            sources = Counter(item['exam'] for item in questions)
+            mix = Counter(item['subject'] for item in questions if item['subject'])
+            for item in questions:
+                bank[item['id']] = {
+                    'id': item['id'],
+                    'area': item['area'],
+                    'source': {
+                        'exam': item['exam'],
+                        'year': item['year'],
+                        'number': item['number'],
+                        'label': item['sourceLabel'],
+                        'display': item['sourceDisplay'],
+                        'url': item['url'],
+                    },
+                    'context': item['context'],
+                    'statement': item['statement'],
+                    'alternatives': item['alternatives'],
+                    'answer': item['answer'],
+                }
+            simulados.append({
+                'id': key,
+                'number': number,
+                'area': area,
+                'title': f"{AREAS[area]['label']} · Simulado {number:02d}",
+                'questionIds': [item['id'] for item in questions],
+                'sources': dict(sources),
+                'mix': dict(mix),
+            })
+
+    all_questions = [bank[qid] for simulado in simulados for qid in simulado['questionIds']]
+    if len(all_questions) != 1000 or len({q['id'] for q in all_questions}) != 1000:
+        raise RuntimeError('Esperava 1.000 questões únicas.')
+    if len(simulados) != 40:
+        raise RuntimeError('Esperava 40 simulados.')
+
+    enem_years = sorted({q['source']['year'] for q in all_questions if q['source']['exam'] == 'ENEM'})
+    uea_years = sorted({q['source']['year'] for q in all_questions if q['source']['exam'] == 'UEA'})
+    meta = {
+        'generatedAt': '2026-12-09',
+        'totalSimulados': len(simulados),
+        'questionsPerSimulado': 25,
+        'totalQuestions': len(all_questions),
+        'sources': [
+            {
+                'exam': 'ENEM', 'label': 'ENEM',
+                'years': f'{enem_years[0]}–{enem_years[-1]}',
+                'count': sum(1 for q in all_questions if q['source']['exam'] == 'ENEM'),
+                'url': INEP_URL,
+            },
+            {
+                'exam': 'UEA', 'label': 'UEA',
+                'years': f'{uea_years[0]}–{uea_years[-1]}',
+                'count': sum(1 for q in all_questions if q['source']['exam'] == 'UEA'),
+                'url': UEA_URL,
+            },
+        ],
+        'areas': [AREAS[a] for a in ('linguagens', 'humanas', 'natureza', 'matematica')],
+    }
+
+    payload = {
+        'simuladoMeta': meta,
+        'simuladoAreas': meta['areas'],
+        'simulados': simulados,
+        'simuladoQuestions': bank,
+    }
+    lines = [
+        '// Banco de simulados gerado a partir de provas oficiais (ENEM e UEA).',
+        '// Nenhuma questão foi criada para esta plataforma; cada item mantém a fonte.',
+        '// Gerado por scripts/build-simulados.py — não editar manualmente.',
+    ]
+    for name in ('simuladoMeta', 'simuladoAreas', 'simulados', 'simuladoQuestions'):
+        lines.append(f'export const {name} = ' + json.dumps(payload[name], ensure_ascii=False, separators=(',', ':')) + ';')
+    Path(OUT).write_text('\n'.join(lines) + '\n', encoding='utf-8')
+
+    print('Simulados:', len(simulados))
+    print('Questões únicas:', len(bank))
+    print('Fontes:', Counter(q['source']['exam'] for q in all_questions))
+    print('Anos ENEM:', enem_years)
+    print('Anos UEA:', uea_years)
+    print('Tamanho:', os.path.getsize(OUT), 'bytes')
+    for area in ('linguagens', 'humanas', 'natureza', 'matematica'):
+        area_sims = [s for s in simulados if s['area'] == area]
+        print(area, len(area_sims), Counter(tuple(sorted(s['sources'].items())) for s in area_sims))
+
+
+if __name__ == '__main__':
+    main()

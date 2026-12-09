@@ -7,8 +7,35 @@ Aplicativo de estudos para ENEM e vestibulares, com catálogo de 10 matérias, 1
 - **Matérias → tema → subtópico**: a página do tema reúne os subtópicos, a disponibilidade das aulas e as marcações de estudo. As aulas podem ser acessadas pela busca e pela página inicial.
 - **Oito aulas publicadas**, todas no tema Fundamentos da Matemática, com explicações, exemplos, revisão e cinco exercícios comentados por aula. Os demais subtópicos são identificados como em preparação; não há conteúdo completo para todo o catálogo.
 - **Simulado parcial por tema** quando há questões disponíveis: usa uma questão dos exercícios de cada subtópico publicado, informa quantos subtópicos estão cobertos e mostra nota proporcional de 0 a 10 e correção. Atualmente há um simulado parcial para Fundamentos da Matemática; não é uma nota TRI nem representa os subtópicos sem questões. As respostas de um simulado em andamento não são salvas.
+- **40 simulados oficiais**: dez simulados para cada área do ENEM (Linguagens, Humanas, Natureza e Matemática), com 25 questões cada, totalizando 1.000 itens. Cada simulado mistura questões do ENEM e da UEA; a página mostra acertos, erros, questões em branco, desempenho por fonte e a correção com gabarito questão a questão. Todos os itens exibem prova, ano, área e número original, com link para a fonte.
+- **Redação fora dos simulados objetivos**: como não há gabarito de acertos e erros para uma proposta de redação, as 40 provas cobrem as outras nove matérias do programa dentro das quatro áreas do ENEM. O histórico dos simulados fica em `trilha-simulados-results-v1`.
 - Marcações anteriores continuam usando a chave `trilha-enem-progress-v1`. O histórico anterior (`trilha-assessment-history-v1`) é preservado, mas não é exibido na nova interface; novos resultados usam `trilha-theme-results-v1`. As escolhas nos exercícios são mantidas enquanto a página estiver aberta, mas não após recarregar.
 - O armazenamento local não sincroniza aparelhos e pode ser apagado pelos dados do navegador. Se o navegador recusar o salvamento, a interface apresenta um aviso.
+
+## Dados dos simulados
+
+O arquivo `simulados-data.js` é gerado por `scripts/build-simulados.py` e não deve ser editado à mão. O gerador é determinístico (`SEED=20261209`) e recusa bases incompletas: ele verifica 40 simulados, 25 questões por simulado e 1.000 IDs únicos.
+
+As questões vêm de provas oficiais já transcritas, sem criação de itens pela plataforma:
+
+- **ENEM 2009–2023**: base [desafio_enem](https://github.com/Alexsantossp71/desafio_enem), que transcreve as provas e os gabaritos do INEP, complementada pela base normalizada do projeto [plataforma-enem-uerj](https://github.com/leandroab07/plataforma-enem-uerj), usada também para os rótulos de matéria.
+- **UEA 2013–2026 (Prova Geral)**: banco [vestibulares-banco-de-questoes](https://github.com/codespearhead/vestibulares-banco-de-questoes), com os gabaritos dos cadernos oficiais.
+- Os links de fonte de cada questão apontam para a página oficial do INEP ou para a página indicada no caderno da UEA.
+- Dois erros de transcrição das bases foram conferidos nas provas oficiais e corrigidos no gerador: a alternativa C da questão 73 do ENEM 2018 e a alternativa E da questão 69 da UEA 2014.
+
+Para regenerar, clone as bases e rode:
+
+```bash
+git clone --depth 1 https://github.com/Alexsantossp71/desafio_enem.git /tmp/desafio_enem
+git clone --depth 1 https://github.com/leandroab07/plataforma-enem-uerj.git /tmp/plataforma-enem-uerj
+git clone --depth 1 https://github.com/codespearhead/vestibulares-banco-de-questoes.git /tmp/codespear
+ENEM_JSON=/tmp/plataforma-enem-uerj/content/questoes_normalizadas/enem.json \
+ENEM_MAP_GLOB='/tmp/plataforma-enem-uerj/docs/mapeamentos/enem_*.csv' \
+ENEM_DETAILS_DIR=/tmp/desafio_enem/public \
+UEA_DIR=/tmp/codespear/banco-de-questoes/UEA \
+UEA_INDEX=/tmp/codespear/banco-de-questoes/indice_tematico_questoes.json \
+python3 scripts/build-simulados.py
+```
 
 ## Executar localmente
 
@@ -26,6 +53,7 @@ Validação estrutural do catálogo e das aulas (Node.js):
 
 ```bash
 node --experimental-default-type=module tests/validate-lessons.mjs
+node tests/validate-simulados.mjs
 ```
 
 Para os testes de navegador, instale `puppeteer-core` e `@axe-core/puppeteer` como dependências locais e utilize um Chromium compatível. Em outro terminal, com o servidor acima em execução:
@@ -33,8 +61,9 @@ Para os testes de navegador, instale `puppeteer-core` e `@axe-core/puppeteer` co
 ```bash
 npm install --no-save --no-package-lock puppeteer-core @axe-core/puppeteer
 CHROME_PATH=/caminho/para/chromium node tests/browser.mjs
+CHROME_PATH=/caminho/para/chromium node tests/simulados.mjs
 CHROME_PATH=/caminho/para/chromium node tests/accessibility.mjs
 CHROME_PATH=/caminho/para/chromium node tests/upgrade.mjs
 ```
 
-`TEST_URL` pode apontar os dois primeiros testes para outra URL. Os testes abrangem navegação, progresso legado, exercícios, resultado, busca, larguras de tela, offline e atualização de cache; o teste de acessibilidade executa verificações automáticas, que não substituem avaliação manual. A validação estrutural não substitui revisão pedagógica ou de gabaritos.
+`TEST_URL` pode apontar os testes de navegador para outra URL. Os testes abrangem navegação, progresso legado, exercícios, resultado, busca, larguras de tela, offline e atualização de cache; `tests/simulados.mjs` percorre a lista, os filtros, uma prova completa, o resultado e o histórico dos simulados; o teste de acessibilidade executa verificações automáticas, que não substituem avaliação manual. `tests/validate-simulados.mjs` confere os 40 simulados, as 25 questões por prova, os 1.000 IDs únicos, as cinco alternativas, o gabarito e a fonte de cada item. A validação estrutural não substitui revisão pedagógica ou de gabaritos.
