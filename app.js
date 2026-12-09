@@ -1,10 +1,12 @@
 import { subjects } from './data.js';
 import { lessons } from './lessons.js';
+import { simulados, simuladoQuestions, simuladoAreas, simuladoMeta } from './simulados-data.js';
 
 const main = document.querySelector('#main');
 const progressKey = 'trilha-enem-progress-v1';
 const historyKey = 'trilha-theme-results-v1';
 const lastKey = 'trilha-last-lesson-v1';
+const simuladoResultsKey = 'trilha-simulados-results-v1';
 const keyFor = (subject, theme, topic) => `${subject.id}::${theme.title}::${topic}`;
 const esc = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const norm = value => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('pt-BR');
@@ -32,6 +34,10 @@ let lessonTab = 'article';
 const exerciseState = new Map();
 let quiz = null;
 let installPrompt = null;
+const simuladoAreaMap = Object.fromEntries(simuladoAreas.map(area => [area.id, area]));
+const simuladosById = new Map(simulados.map(simulado => [simulado.id, simulado]));
+let simuladoFilter = 'todas';
+let activeSimulado = null;
 
 function parseRoute() {
   const parts = location.hash.slice(1).split('/');
@@ -40,6 +46,8 @@ function parseRoute() {
   const [type, subjectId, themeTitle, topic] = decoded;
   if (!type || type === 'inicio') return {view:'inicio'};
   if (type === 'materias' || type === 'checklist') return {view:type};
+  if (type === 'simulados') return {view:'simulados'};
+  if (type === 'simulado' && decoded.length === 2 && simuladosById.has(subjectId)) return {view:'simulado-run', simuladoId:subjectId};
   const subject = subjects.find(item => item.id === subjectId);
   if (!subject) return {view:'notfound'};
   if (type === 'materia' && decoded.length === 2) return {view:'materia', subject};
@@ -63,6 +71,7 @@ function renderHome() {
   main.innerHTML = `<div class="page home-page"><section class="home-intro"><div><span class="eyebrow light">TRILHA · ESTUDOS</span><h1>Estudo para ENEM<br>e vestibulares<span>.</span></h1><p>Encontre matérias, aulas e exercícios em um só lugar.</p><a href="#materias" class="button button-light">Explorar matérias <span aria-hidden="true">→</span></a></div><div class="intro-number" aria-hidden="true"><span>SEU PROGRESSO</span><strong>${currentCount()}<small> / ${allTopics.length}</small></strong><p>subtópicos marcados</p></div></section>
   ${recent ? `<section class="resume-strip"><div><span class="eyebrow">CONTINUAR ESTUDANDO</span><h2>${esc(recent.topic)}</h2><p>${esc(recent.subject.name)} / ${esc(recent.theme.title)}</p></div><a class="text-link" href="${lessonLink(recent.subject,recent.theme,recent.topic)}">Retomar aula →</a></section>` : ''}
   <form id="homeSearch" class="home-search" role="search"><label for="homeSearchInput">Buscar no programa</label><div class="search-input"><span aria-hidden="true">⌕</span><input id="homeSearchInput" type="search" placeholder="Busque uma matéria, tema ou subtópico" autocomplete="off"><button type="submit">Buscar →</button></div></form>
+  <section class="simulado-cta"><div><span class="eyebrow">SIMULADOS</span><h2>40 simulados com questões oficiais</h2><p>1.000 questões de ENEM e UEA, com gabarito, fonte e correção ao final.</p></div><a class="button" href="#simulados">Ver simulados <span aria-hidden="true">→</span></a></section>
   <section class="home-grid"><div><div class="section-title"><div><span class="eyebrow">PROGRAMA DE ESTUDOS</span><h2>Matérias</h2></div><a class="text-link" href="#materias">Ver todas →</a></div><div class="subject-list">${subjects.map(subjectRow).join('')}</div></div>
   <aside class="home-aside"><span class="eyebrow">DISPONÍVEL AGORA</span><h2>Aulas publicadas</h2><p>Estas aulas já têm explicação, exercícios e revisão. Os demais subtópicos estão em preparação.</p><div class="available-list">${published.map(item => `<a href="${lessonLink(item.subject,item.theme,item.topic)}"><small>${esc(item.subject.name)}</small><strong>${esc(item.topic)}</strong><span aria-hidden="true">↗</span></a>`).join('')}</div></aside></section></div>`;
   main.querySelector('#homeSearch').addEventListener('submit', event => {event.preventDefault();searchText=main.querySelector('#homeSearchInput').value;location.hash='#materias';});
@@ -150,29 +159,313 @@ function finishQuiz() {
   quiz.finished=true;
   main.innerHTML=`<div class="page quiz-page">${crumb([{label:subject.name,href:subjectLink(subject)},{label:theme.title,href:themeLink(subject,theme)},{label:'Resultado'}])}<div class="result-header"><span class="eyebrow">RESULTADO · ${items.length===theme.topics.length?'SIMULADO':'SIMULADO PARCIAL'}</span><h1>${score.toFixed(1).replace('.',',')} <small>/ 10</small></h1><p>${correct} de ${questions.length} questões corretas · ${items.length} de ${theme.topics.length} subtópicos avaliados</p>${items.length<theme.topics.length?'<p>Este resultado não representa os subtópicos ainda sem questões.</p>':''}<a class="button button-outline" href="${themeLink(subject,theme)}">Voltar ao tema</a></div><h2>Correção comentada</h2>${questions.map((q,i)=>`<article class="result-item"><span class="eyebrow">${esc(items[i].topic)} · ${answers[i]===q.answer?'ACERTOU':'ERROU'}</span><h3>${esc(q.question)}</h3><p>Sua resposta: ${String.fromCharCode(65+answers[i])} · ${esc(q.options[answers[i]])}</p><p>Gabarito: ${String.fromCharCode(65+q.answer)} · ${esc(q.options[q.answer])}</p><div class="practice-feedback">${esc(q.explanation)}</div></article>`).join('')}</div>`;
 }
+const simuladoSourceOrder = ['ENEM', 'UEA'];
+const simuladoArea = simulado => simuladoAreaMap[simulado.area];
+const simuladoPath = simulado => `#simulado/${encodeURIComponent(simulado.id)}`;
+const simuladoSourceSummary = simulado => simuladoSourceOrder.filter(exam => simulado.sources[exam]).map(exam => `${simulado.sources[exam]} ${exam}`).join(' + ');
+const simuladoDate = iso => {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return '';
+  const day = date.toLocaleDateString('pt-BR', {day:'2-digit', month:'2-digit'});
+  const time = date.toLocaleTimeString('pt-BR', {hour:'2-digit', minute:'2-digit'});
+  return `${day} · ${time}`;
+};
+function simuladoHistory() {
+  const value = readJSON(simuladoResultsKey, []);
+  return Array.isArray(value) ? value.filter(item => item && typeof item.simuladoId === 'string' && Number.isFinite(item.correct) && Number.isFinite(item.total)).slice(0,100) : [];
+}
+function formatMath(value) {
+  return value
+    .replace(/10\^\{([^}]+)\}\s*10[−-]?\d+/g, '10<sup>$1</sup>')
+    .replace(/10\^\(([^)]+)\)/g, '10<sup>$1</sup>')
+    .replace(/10\^([−-]?\d+)/g, '10<sup>$1</sup>')
+    .replace(/10\s?-\s?²/g, '10<sup>−2</sup>');
+}
+function inlineFormat(value) {
+  return formatMath(value)
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[\s(])_([^_\n]+)_(?=[\s.,;:!?)]|$)/g, '$1<em>$2</em>');
+}
+function richText(value) {
+  if (!value) return '';
+  const safe = esc(String(value)).replace(/\r\n/g, '\n');
+  return safe.split(/\n{2,}/).map(part => {
+    const lines = part.split('\n');
+    const proseLike = lines.length > 2 && lines.filter(line => line.trim().length > 45).length >= Math.ceil(lines.length * 0.6);
+    let joined = lines[0] || '';
+    for (let index = 1; index < lines.length; index++) {
+      const previous = lines[index-1].trim();
+      const line = lines[index].trim();
+      // Quebras de linha de PDF no meio de frases longas não devem virar <br>.
+      if (/^[a-záéíóúâêôãõç]/.test(line) && (proseLike || previous.length > 60)) joined += ' ' + line;
+      else joined += '\n' + line;
+    }
+    return `<p>${inlineFormat(joined).replace(/\n/g, '<br>')}</p>`;
+  }).join('');
+}
+function inlineText(value) {
+  if (!value) return '';
+  return inlineFormat(esc(String(value)).replace(/\s*\n+\s*/g, ' '));
+}
+function splitLongStatement(text) {
+  const lines = text.split('\n');
+  const commandStart = /^(?:(?:n[ae]ss[ea]|n[ae]st[ea]|n[ao])\s+(?:texto|crônica|conto|tirinha|charge|cartum|poema|canção|propaganda|anúncio|imagem|obra)\b|de acordo com o texto\b|segundo o texto\b|a partir do texto\b|com base no texto\b|o texto\b|a crônica\b|a tirinha\b|a charge\b|o cartum\b|o autor\b|o eu lírico\b|considerando\b|analise\b|assinale\b|qual\b|que\b|como\b|por que\b)/i;
+  for (let index = lines.length - 1; index >= Math.max(0, lines.length - 5); index--) {
+    const line = lines[index].trim();
+    if (line.length < 20 || !commandStart.test(line)) continue;
+    const before = lines.slice(0, index).join('\n').trim();
+    const after = lines.slice(index).join('\n').trim();
+    if (before.length >= 120 && after.length >= 20 && after.length <= 700) return [before, after];
+  }
+  return [text.trim(), ''];
+}
+function questionBodyHtml(question) {
+  const context = question.context?.trim();
+  const statement = question.statement?.trim();
+  const contextHtml = context ? `<div class="question-context">${richText(question.context)}</div>` : '';
+  if (!statement) return contextHtml;
+  if (!context && question.statement.length > 200) {
+    const [lead, command] = splitLongStatement(question.statement);
+    if (!command) return `<div class="question-context">${richText(question.statement)}</div>`;
+    return `<div class="question-context">${richText(lead)}</div><div class="question-command">${richText(command)}</div>`;
+  }
+  // Comandos longos sem contexto (textos de apoio da UEA/ENEM) ficam em prosa;
+  // o estilo de comando é reservado a perguntas curtas ou a comandos separados.
+  const command = context || question.statement.length <= 200;
+  return contextHtml + `<div class="${command ? 'question-command' : 'question-context'}">${richText(question.statement)}</div>`;
+}
+function simuladoSourceLink(question) {
+  return `Fonte: <a href="${esc(question.source.url)}" target="_blank" rel="noopener noreferrer">${esc(question.source.label)} · questão ${esc(question.source.number)}</a> <span aria-hidden="true">↗</span>`;
+}
+function renderSimulados() {
+  const history = simuladoHistory();
+  const lastBySim = new Map();
+  for (const item of history) if (!lastBySim.has(item.simuladoId)) lastBySim.set(item.simuladoId, item);
+  const totalQuestions = simuladoMeta.totalQuestions.toLocaleString('pt-BR');
+  main.innerHTML = `<div class="page simulados-page">
+    ${crumb([{label:'Início',href:'#inicio'},{label:'Simulados'}])}
+    ${pageHead('BANCO DE PROVAS OFICIAIS','Simulados','40 simulados de 25 questões para treinar no ritmo da prova. Todo o conteúdo vem de provas oficiais, com a fonte em cada questão.')}
+    <section class="simulado-overview">
+      <div class="simulado-stats">
+        <div class="simulado-stat"><strong>${simuladoMeta.totalSimulados}</strong><span>simulados</span></div>
+        <div class="simulado-stat"><strong>${totalQuestions}</strong><span>questões oficiais</span></div>
+        <div class="simulado-stat"><strong>${simuladoAreas.length}</strong><span>áreas do ENEM</span></div>
+        <div class="simulado-stat"><strong>${simuladoMeta.questionsPerSimulado}</strong><span>questões por prova</span></div>
+      </div>
+      <p class="simulado-overview-note"><strong>Sem questões inventadas.</strong> Os itens são transcritos de provas oficiais de ENEM (${esc(simuladoMeta.sources[0].years)}) e UEA (${esc(simuladoMeta.sources[1].years)}). Cada questão mostra a prova, o ano, a área e o número original.</p>
+    </section>
+    <div class="simulado-filter" role="group" aria-label="Filtrar simulados por área">
+      <button type="button" data-area="todas" aria-pressed="${simuladoFilter==='todas'}">Todas <span>${simulados.length}</span></button>
+      ${simuladoAreas.map(area => `<button type="button" data-area="${esc(area.id)}" aria-pressed="${simuladoFilter===area.id}">${esc(area.label)} <span>${simulados.filter(item => item.area===area.id).length}</span></button>`).join('')}
+    </div>
+    <div id="simuladoGrid"></div>
+    <section class="simulado-history">
+      <div class="section-title"><div><span class="eyebrow">SEU HISTÓRICO</span><h2>Últimos resultados</h2></div><span>${history.length ? `${history.length} ${history.length===1?'concluído':'concluídos'}` : 'Salvo neste aparelho'}</span></div>
+      ${history.length ? `<ul class="simulado-history-list">${history.slice(0,8).map(item => {
+        const itemSimulado = simuladosById.get(item.simuladoId);
+        if (!itemSimulado) return '';
+        return `<li><div><strong>${esc(itemSimulado.title)}</strong><small>${esc(simuladoDate(item.date))} · ${item.correct} acertos · ${item.wrong} erros${item.blank ? ` · ${item.blank} em branco` : ''}</small></div><span class="history-score">${item.correct}/${item.total}</span><a class="text-link" href="${simuladoPath(itemSimulado)}" aria-label="Refazer ${esc(itemSimulado.title)}">Refazer →</a></li>`;
+      }).join('')}</ul>` : '<p class="empty-inline">Nenhum simulado concluído ainda. Escolha um acima para começar.</p>'}
+    </section>
+    <p class="simulado-footnote">As quatro áreas reúnem as 9 matérias objetivas do programa: Linguagens (Português, Literatura, Inglês e Artes), Humanas (História, Geografia, Filosofia e Sociologia), Natureza (Biologia, Química e Física) e Matemática. Redação não entra nos simulados objetivos porque não há gabarito de acertos e erros para uma proposta de redação.</p>
+  </div>`;
+  main.querySelectorAll('[data-area]').forEach(button => button.addEventListener('click', () => {
+    simuladoFilter = button.dataset.area;
+    main.querySelectorAll('[data-area]').forEach(item => item.setAttribute('aria-pressed', String(item.dataset.area===simuladoFilter)));
+    renderSimuladoGrid(lastBySim);
+  }));
+  renderSimuladoGrid(lastBySim);
+}
+function renderSimuladoGrid(lastBySim) {
+  const target = main.querySelector('#simuladoGrid');
+  if (!target) return;
+  const groups = simuladoFilter==='todas' ? simuladoAreas : [simuladoAreaMap[simuladoFilter]].filter(Boolean);
+  target.innerHTML = groups.map(area => {
+    const items = simulados.filter(item => item.area===area.id);
+    return `<section class="simulado-group"><div class="section-title"><div><span class="eyebrow">${esc(area.label)}</span><h2>${esc(area.full)}</h2></div><span>${items.length} simulados</span></div><p class="simulado-group-desc">Inclui ${area.subjects.map(subject => esc(subject)).join(' · ')}. ${esc(area.description)}</p><div class="simulado-cards">${items.map(item => {
+      const last = lastBySim.get(item.id);
+      return `<article class="simulado-card"><div class="simulado-card-head"><span class="area-chip is-${esc(area.tone)}">${esc(area.label)}</span><span class="simulado-card-number">SIMULADO ${String(item.number).padStart(2,'0')}</span></div><h3>Simulado ${String(item.number).padStart(2,'0')}</h3><p class="simulado-card-meta">25 questões · ${esc(simuladoSourceSummary(item))}</p><p class="simulado-card-subjects">${esc(area.subjects.join(' · '))}</p><div class="simulado-card-foot"><span class="simulado-last">${last ? `Último: ${last.correct}/${last.total}` : 'Ainda não feito'}</span><a class="button button-dark" href="${simuladoPath(item)}" aria-label="${last ? 'Refazer' : 'Iniciar'} ${esc(item.title)}">${last ? 'Refazer' : 'Iniciar'} <span aria-hidden="true">→</span></a></div></article>`;
+    }).join('')}</div></section>`;
+  }).join('');
+}
+function initSimulado(simulado) {
+  activeSimulado = {simulado, answers:Array(simulado.questionIds.length).fill(null), index:0, finished:false, result:null, saved:false};
+}
+function updateSimuladoProgress() {
+  if (!activeSimulado) return;
+  const state = activeSimulado;
+  const answered = state.answers.filter(answer => answer !== null).length;
+  const meta = main.querySelector('.simulado-progress-meta span:last-child');
+  if (meta) meta.textContent = `${answered} respondida${answered===1?'':'s'}`;
+  const sheetCount = main.querySelector('.answer-sheet-head span');
+  if (sheetCount) sheetCount.textContent = `${answered}/${state.simulado.questionIds.length}`;
+  main.querySelectorAll('[data-question]').forEach(button => {
+    const index = Number(button.dataset.question);
+    const answer = state.answers[index];
+    const current = index === state.index;
+    button.classList.toggle('is-answered', answer !== null);
+    button.classList.toggle('is-current', current);
+    if (current) button.setAttribute('aria-current','true'); else button.removeAttribute('aria-current');
+    button.setAttribute('aria-label', `Questão ${index+1}: ${answer===null ? 'em branco' : `alternativa ${answer}`}${current ? ', atual' : ''}`);
+  });
+}
+function renderSimuladoRunner() {
+  if (!activeSimulado) return;
+  const state = activeSimulado;
+  const simulado = state.simulado;
+  const area = simuladoArea(simulado);
+  const question = simuladoQuestions[simulado.questionIds[state.index]];
+  const answered = state.answers.filter(answer => answer !== null).length;
+  const options = question.alternatives.map(option => `<label class="simulado-option ${state.answers[state.index]===option.letter?'is-selected':''}"><input type="radio" name="simulado-answer" value="${esc(option.letter)}" ${state.answers[state.index]===option.letter?'checked':''}><span class="option-letter">${esc(option.letter)}</span><span class="option-text">${inlineText(option.text)}</span></label>`).join('');
+  const sheet = simulado.questionIds.map((id, index) => {
+    const answer = state.answers[index];
+    const current = index === state.index;
+    const label = `Questão ${index+1}: ${answer===null ? 'em branco' : `alternativa ${answer}`}${current ? ', atual' : ''}`;
+    return `<button type="button" data-question="${index}" class="${answer!==null?'is-answered ':''}${current?'is-current':''}" aria-label="${esc(label)}" ${current?'aria-current="true"':''}>${index+1}</button>`;
+  }).join('');
+  main.innerHTML = `<div class="page simulado-run-page">
+    ${crumb([{label:'Início',href:'#inicio'},{label:'Simulados',href:'#simulados'},{label:simulado.title}])}
+    <header class="simulado-run-head"><div><span class="eyebrow">${esc(area.full)}</span><h1>${esc(simulado.title)}</h1><p>25 questões · ${esc(simuladoSourceSummary(simulado))} · fonte em cada questão</p></div><button type="button" class="button button-outline" id="simuladoFinishTop">Concluir</button></header>
+    <div class="simulado-progress" role="progressbar" aria-label="Progresso do simulado" aria-valuemin="1" aria-valuemax="${simulado.questionIds.length}" aria-valuenow="${state.index+1}"><span style="width:${(state.index+1)/simulado.questionIds.length*100}%"></span></div>
+    <div class="simulado-progress-meta"><span>Questão ${state.index+1} de ${simulado.questionIds.length}</span><span>${answered} respondida${answered===1?'':'s'}</span></div>
+    <div class="simulado-layout">
+      <section class="simulado-main">
+        <article class="simulado-question" id="simuladoQuestion" tabindex="-1">
+          <div class="question-top"><span class="question-index">QUESTÃO ${String(state.index+1).padStart(2,'0')} <small>de ${simulado.questionIds.length}</small></span><span class="source-pill">${esc(question.source.display)}</span><span class="area-pill is-${esc(area.tone)}">${esc(area.label)}</span></div>
+          ${questionBodyHtml(question)}
+          <fieldset class="question-options"><legend class="sr-only">Alternativas da questão ${state.index+1}</legend>${options}</fieldset>
+          <p class="question-source">${simuladoSourceLink(question)}</p>
+        </article>
+        <div class="simulado-controls"><button type="button" class="button button-outline" id="simuladoPrev" ${state.index===0?'disabled':''}>← Anterior</button>${state.index < simulado.questionIds.length-1 ? '<button type="button" class="button button-dark" id="simuladoNext">Próxima →</button>' : '<button type="button" class="button button-dark" id="simuladoFinish">Concluir simulado</button>'}</div>
+        <p class="simulado-message" id="simuladoMessage" role="status"></p>
+      </section>
+      <aside class="simulado-side">
+        <div class="answer-sheet"><div class="answer-sheet-head"><h2>Mapa do simulado</h2><span>${answered}/${simulado.questionIds.length}</span></div><div class="answer-grid" role="group" aria-label="Ir para uma questão">${sheet}</div><div class="answer-legend"><span><i class="dot answered" aria-hidden="true"></i>Respondida</span><span><i class="dot" aria-hidden="true"></i>Em branco</span><span><i class="dot current" aria-hidden="true"></i>Atual</span></div></div>
+        <div class="simulado-side-card"><span class="eyebrow">COMO FUNCIONA</span><p>Você pode deixar questões em branco e concluir quando quiser. O resultado mostra acertos, erros, questões em branco e o gabarito de cada item.</p><button type="button" class="button button-dark" id="simuladoFinishSide">Concluir simulado</button><a class="text-link" href="#simulados">Sair do simulado</a></div>
+      </aside>
+    </div>
+  </div>`;
+  main.querySelectorAll('input[name=simulado-answer]').forEach(input => input.addEventListener('change', () => {
+    state.answers[state.index] = input.value;
+    main.querySelectorAll('.simulado-option').forEach(label => label.classList.toggle('is-selected', label.querySelector('input').checked));
+    updateSimuladoProgress();
+  }));
+  const goToQuestion = index => {
+    state.index = index;
+    renderSimuladoRunner();
+    requestAnimationFrame(() => {
+      main.querySelector('#simuladoQuestion')?.focus({preventScroll:true});
+      window.scrollTo({top:0,behavior:'instant'});
+    });
+  };
+  main.querySelector('#simuladoPrev')?.addEventListener('click', () => goToQuestion(state.index-1));
+  main.querySelector('#simuladoNext')?.addEventListener('click', () => goToQuestion(state.index+1));
+  main.querySelectorAll('[data-question]').forEach(button => button.addEventListener('click', () => goToQuestion(Number(button.dataset.question))));
+  main.querySelector('#simuladoFinish')?.addEventListener('click', requestSimuladoFinish);
+  main.querySelector('#simuladoFinishTop')?.addEventListener('click', requestSimuladoFinish);
+  main.querySelector('#simuladoFinishSide')?.addEventListener('click', requestSimuladoFinish);
+}
+function requestSimuladoFinish() {
+  if (!activeSimulado) return;
+  const blanks = activeSimulado.answers.filter(answer => answer === null).length;
+  if (blanks && !window.confirm(`Você deixou ${blanks} ${blanks===1?'questão em branco':'questões em branco'}. Concluir o simulado mesmo assim?`)) {
+    const message = main.querySelector('#simuladoMessage');
+    if (message) message.textContent = `Há ${blanks} ${blanks===1?'questão em branco':'questões em branco'}. Responda ou conclua mesmo assim.`;
+    return;
+  }
+  finishSimulado();
+}
+function finishSimulado() {
+  if (!activeSimulado) return;
+  const state = activeSimulado;
+  const simulado = state.simulado;
+  const questions = simulado.questionIds.map(id => simuladoQuestions[id]);
+  let correct = 0, wrong = 0, blank = 0;
+  const bySource = {};
+  questions.forEach((question, index) => {
+    const selected = state.answers[index];
+    const exam = question.source.exam;
+    if (!bySource[exam]) bySource[exam] = {correct:0, total:0};
+    bySource[exam].total += 1;
+    if (selected === null) blank += 1;
+    else if (selected === question.answer) { correct += 1; bySource[exam].correct += 1; }
+    else wrong += 1;
+  });
+  const result = {simuladoId:simulado.id, area:simulado.area, title:simulado.title, correct, wrong, blank, total:questions.length, bySource, date:new Date().toISOString()};
+  if (!state.saved) {
+    store(simuladoResultsKey, [result, ...simuladoHistory()].slice(0,100));
+    state.saved = true;
+  }
+  state.result = result;
+  state.finished = true;
+  renderSimuladoResult();
+  window.scrollTo({top:0,behavior:'instant'});
+}
+function renderSimuladoResult() {
+  if (!activeSimulado?.result) return;
+  const state = activeSimulado;
+  const simulado = state.simulado;
+  const area = simuladoArea(simulado);
+  const result = state.result;
+  const questions = simulado.questionIds.map(id => simuladoQuestions[id]);
+  const percentage = Math.round(result.correct / result.total * 100);
+  const sourceRows = simuladoSourceOrder.filter(exam => result.bySource[exam]).map(exam => {
+    const data = result.bySource[exam];
+    return `<div class="source-row"><span>${esc(exam)}</span><strong>${data.correct}/${data.total}</strong></div>`;
+  }).join('');
+  const correction = questions.map((question, index) => {
+    const selected = state.answers[index];
+    const status = selected===null ? 'blank' : selected===question.answer ? 'correct' : 'wrong';
+    const statusLabel = status==='correct' ? 'Acertou' : status==='wrong' ? 'Errou' : 'Em branco';
+    const alternatives = question.alternatives.map(option => {
+      const isCorrect = option.letter===question.answer;
+      const isSelected = option.letter===selected;
+      return `<li class="${isCorrect?'is-correct ':''}${isSelected?'is-selected':''}"><span class="option-letter">${esc(option.letter)}</span><span class="option-text">${inlineText(option.text)}</span>${isCorrect?'<span class="gabarito-tag">Gabarito</span>':''}${isSelected&&!isCorrect?'<span class="gabarito-tag is-selected">Sua resposta</span>':''}</li>`;
+    }).join('');
+    return `<details class="result-question is-${status}"><summary><span class="result-question-number">${String(index+1).padStart(2,'0')}</span><span class="result-question-title">${esc(question.source.display)}</span><span class="status-chip is-${status}">${statusLabel}</span><span class="result-question-caret" aria-hidden="true">⌄</span></summary><div class="result-question-body">${questionBodyHtml(question)}<p class="result-answer-line">Sua resposta: <strong>${selected===null?'em branco':esc(selected)}</strong> · Gabarito: <strong>${esc(question.answer)}</strong></p><ul class="gabarito-list">${alternatives}</ul><p class="question-source">${simuladoSourceLink(question)}</p></div></details>`;
+  }).join('');
+  main.innerHTML = `<div class="page simulado-result-page">
+    ${crumb([{label:'Início',href:'#inicio'},{label:'Simulados',href:'#simulados'},{label:simulado.title},{label:'Resultado'}])}
+    <header class="simulado-result-head"><div><span class="eyebrow">RESULTADO · ${esc(area.full)}</span><h1>${result.correct} <small>/ ${result.total}</small></h1><p>${percentage}% de acertos · ${esc(simulado.title)}</p></div><div class="result-stats"><div class="result-stat is-correct"><strong>${result.correct}</strong><span>acertos</span></div><div class="result-stat is-wrong"><strong>${result.wrong}</strong><span>erros</span></div><div class="result-stat"><strong>${result.blank}</strong><span>em branco</span></div></div></header>
+    <div class="result-bar" aria-hidden="true"><span class="is-correct" style="width:${result.correct/result.total*100}%"></span><span class="is-wrong" style="width:${result.wrong/result.total*100}%"></span><span class="is-blank" style="width:${result.blank/result.total*100}%"></span></div>
+    <div class="result-summary"><section><h2>Desempenho por fonte</h2><div class="source-breakdown">${sourceRows}</div><h2 style="margin-top:26px">O que este simulado cobriu</h2><p class="result-hint">${simulado.area === 'linguagens' ? `Português, Literatura, Inglês e Artes — ${simulado.mix.Linguagens || simulado.questionIds.length} questões` : Object.entries(simulado.mix).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'pt-BR')).map(([subject, count]) => `${esc(subject)} ${count}`).join(' · ')}. Cada questão traz a prova, o ano e o número original; confira o gabarito oficial no link da fonte.</p></section><aside class="result-actions"><span class="eyebrow">CONTINUAR</span><p>Refaça este simulado ou escolha outro da área. Seu histórico fica salvo neste aparelho.</p><button type="button" class="button button-dark" id="simuladoRedo">Refazer simulado</button><a class="button button-outline" href="#simulados">Voltar aos simulados</a><a class="text-link" href="#simulados">Ver histórico completo →</a></aside></div>
+    <h2>Correção questão a questão</h2>
+    <p class="result-hint">Abra cada questão para ver sua resposta, o gabarito e a fonte. Questões em branco aparecem separadas.</p>
+    <div class="result-list">${correction}</div>
+  </div>`;
+  main.querySelector('#simuladoRedo')?.addEventListener('click', () => {
+    initSimulado(simulado);
+    renderSimuladoRunner();
+    window.scrollTo({top:0,behavior:'instant'});
+  });
+}
+
 function navigate() {
   lessonTab='article';
   const route=parseRoute();
   if (route.view !== 'simulado') quiz=null;
-  document.querySelectorAll('[data-nav]').forEach(link=>{const active=route.view==='inicio'?'inicio':route.view==='checklist'?'checklist':'materias';if(link.dataset.nav===active)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');});
+  if (route.view !== 'simulado-run') activeSimulado=null;
+  document.querySelectorAll('[data-nav]').forEach(link=>{const active=route.view==='inicio'?'inicio':route.view==='checklist'?'checklist':route.view==='simulados'||route.view==='simulado-run'?'simulados':'materias';if(link.dataset.nav===active)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');});
   if(route.view==='inicio')renderHome();
   else if(route.view==='materias'||route.view==='checklist')renderCatalog(route.view==='checklist');
   else if(route.view==='materia')renderSubject(route.subject);
   else if(route.view==='tema')renderTheme(route.subject,route.theme);
   else if(route.view==='subtopico')renderLesson(route.subject,route.theme,route.topic);
+  else if(route.view==='simulados')renderSimulados();
+  else if(route.view==='simulado-run') { const simulado=simuladosById.get(route.simuladoId); if(!simulado) { main.innerHTML=`<div class="page">${pageHead('NAVEGAÇÃO','Simulado não encontrado','O endereço pode estar incorreto ou o simulado pode ter mudado.')}<a href="#simulados" class="button button-dark">Ver simulados →</a></div>`; } else { if (!activeSimulado || activeSimulado.simulado.id!==simulado.id) initSimulado(simulado); if (activeSimulado.finished) renderSimuladoResult(); else renderSimuladoRunner(); } }
   else if(route.view==='simulado') { if (!quiz || quiz.subject!==route.subject || quiz.theme!==route.theme) { startQuiz(route.subject,route.theme); if(!quiz) { location.replace(themeLink(route.subject,route.theme)); return; } } else renderQuiz(); }
   else main.innerHTML=`<div class="page">${pageHead('NAVEGAÇÃO','Página não encontrada','O endereço pode estar incorreto ou o conteúdo pode ter mudado.')}<a href="#materias" class="button button-dark">Ver matérias →</a></div>`;
-  document.title=route.view==='subtopico'?`${route.topic} · Trilha`:route.view==='tema'?`${route.theme.title} · Trilha`:'Trilha · Estudos';
+  document.title=route.view==='subtopico'?`${route.topic} · Trilha`:route.view==='tema'?`${route.theme.title} · Trilha`:route.view==='simulados'?'Simulados · Trilha':route.view==='simulado-run'?`${simuladosById.get(route.simuladoId)?.title || 'Simulado'} · Trilha`:'Trilha · Estudos';
   main.focus({preventScroll:true});
-  window.scrollTo({top:0,behavior:'auto'});
+  window.scrollTo({top:0,behavior:'instant'});
 }
 // Preserve answers when clicking between sections; require confirmation before leaving an unfinished quiz.
-document.addEventListener('click', event => {if(event.defaultPrevented)return;const link=event.target.closest('a[href^="#"]');if(!link || !quiz || quiz.finished || link.hash===location.hash)return;if(!confirm('Sair do simulado? As respostas desta tentativa serão perdidas.'))event.preventDefault();});
-window.addEventListener('beforeunload',event=>{if(quiz&&!quiz.finished){event.preventDefault();event.returnValue='';}});
+document.addEventListener('click', event => {if(event.defaultPrevented)return;const link=event.target.closest('a[href^="#"]');if(!link || link.hash===location.hash || link.classList.contains('skip-link'))return;const leavingQuiz=quiz&&!quiz.finished;const leavingSimulado=activeSimulado&&!activeSimulado.finished;if(!leavingQuiz&&!leavingSimulado)return;if(!confirm('Sair do simulado? As respostas desta tentativa serão perdidas.'))event.preventDefault();});
+window.addEventListener('beforeunload',event=>{if((quiz&&!quiz.finished)||(activeSimulado&&!activeSimulado.finished)){event.preventDefault();event.returnValue='';}});
 document.querySelector('.skip-link').addEventListener('click', event=>{event.preventDefault();main.focus();});
-document.querySelectorAll('.main-nav a').forEach(link=>link.addEventListener('click', event=>{if(link.hash===location.hash && !quiz){event.preventDefault();searchText='';navigate();}}));
+document.querySelectorAll('.main-nav a').forEach(link=>link.addEventListener('click', event=>{if(link.hash===location.hash && !quiz && !activeSimulado){event.preventDefault();searchText='';navigate();}}));
 window.addEventListener('hashchange',navigate);
-window.addEventListener('storage',event=>{if(event.key===progressKey){const value=readJSON(progressKey,[]);completed.clear();if(Array.isArray(value))value.filter(item=>typeof item==='string').forEach(item=>completed.add(item));if(!quiz)navigate();}});
+window.addEventListener('storage',event=>{if(event.key===progressKey){const value=readJSON(progressKey,[]);completed.clear();if(Array.isArray(value))value.filter(item=>typeof item==='string').forEach(item=>completed.add(item));if(!quiz && !activeSimulado)navigate();}});
 const installButton=document.querySelector('#installButton');
 window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;installButton.hidden=false;});
 installButton.addEventListener('click',async()=>{if(!installPrompt)return;const prompt=installPrompt;installPrompt=null;installButton.hidden=true;await prompt.prompt();await prompt.userChoice;});

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'trilha-enem-2027-v13';
+const CACHE_NAME = 'trilha-enem-2027-v14';
 const APP_FILES = [
   '/',
   '/index.html',
@@ -8,6 +8,7 @@ const APP_FILES = [
   '/lessons-divisibilidade.js',
   '/app.js',
   '/data.js',
+  '/simulados-data.js',
   '/study-guides.js',
   '/deep-dive.js',
   '/assessment-bank.js',
