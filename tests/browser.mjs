@@ -14,7 +14,7 @@ try {
   await page.setViewport({width:1440,height:900});
   await page.goto(url,{waitUntil:'networkidle0'});
   assert.match(await text('h1'),/ENEM/);
-  assert.equal(await page.$$eval('.available-list a',items=>items.length),11);
+  assert.equal(await page.$$eval('.available-list a',items=>items.length),14);
   assert.equal(await page.$eval('.brand img', image=>new URL(image.src).pathname), '/tigre-logo.png');
   const covers = await page.$$eval('.subject-thumbnail', images=>images.map(image=>({src:new URL(image.src).pathname, alt:image.alt})));
   assert.equal(covers.length,10);
@@ -80,6 +80,17 @@ try {
   await page.click('input[name=q-0][value="1"]');
   await page.click('[data-check="0"]');
   assert.match(await text('.practice-feedback'),/Resposta correta/);
+  const razaoTheme='#tema/matematica/Raz%C3%A3o%2C%20Propor%C3%A7%C3%A3o%20e%20Regra%20de%20Tr%C3%AAs';
+  await page.goto(url+razaoTheme,{waitUntil:'networkidle0'});
+  await waitView('.topic-row');
+  assert.equal(await page.$$('.topic-row').then(x=>x.length),6);
+  assert.match(await text('.assessment-info'),/3 de 6 subtópicos/);
+  await page.click('#startQuiz');await waitView('.quiz-question');
+  assert.match(await text('.quiz-header'),/SIMULADO PARCIAL/);
+  assert.match(await text('.quiz-header'),/3 de 6 subtópicos incluídos/);
+  await page.goto(url+'#subtopico/matematica/Raz%C3%A3o%2C%20Propor%C3%A7%C3%A3o%20e%20Regra%20de%20Tr%C3%AAs/Raz%C3%A3o',{waitUntil:'networkidle0'});
+  await waitView('.lesson-tabs');
+  assert.match(await text('h1'),/^Razão$/);
   await page.goto(url+'#tema/id-inexistente/tema',{waitUntil:'networkidle0'});assert.match(await text('h1'),/não encontrada/);
   for(const width of [320,390,768,1024,1440]){
     await page.setViewport({width,height:850});
