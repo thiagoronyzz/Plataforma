@@ -5,6 +5,10 @@ import { razaoProporcao } from './lessons-razao-proporcao.js';
 import { regraTresDivisao } from './lessons-regra-tres-divisao.js';
 import { porcentagem } from './lessons-porcentagem.js';
 import { grandezasMedidas } from './lessons-grandezas-medidas.js';
+import { fisicaEnergia } from './lessons-fisica-energia.js';
+import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
+import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
+import { fisicaOndulatoria1 } from './lessons-fisica-ondulatoria-1.js';
 
 // Aulas publicadas são identificadas pela disciplina, pelo tema e pelo subtópico.
 // A ausência de uma chave significa que o conteúdo ainda está em produção.
@@ -16,6 +20,10 @@ export const lessons = {
   ...regraTresDivisao,
   ...porcentagem,
   ...grandezasMedidas,
+  ...fisicaEnergia,
+  ...fisicaTermologia1,
+  ...fisicaCinematica1,
+  ...fisicaOndulatoria1,
   'matematica::Fundamentos da Matemática::Sistema de Numeração Decimal': {
     intro: 'Entenda por que a posição de um algarismo muda seu valor e como as trocas em grupos de dez permitem representar quantidades grandes e pequenas.',
     article: `
