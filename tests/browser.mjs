@@ -14,7 +14,7 @@ try {
   await page.setViewport({width:1440,height:900});
   await page.goto(url,{waitUntil:'networkidle0'});
   assert.match(await text('h1'),/ENEM/);
-  assert.equal(await page.$$eval('.available-list a',items=>items.length),8);
+  assert.equal(await page.$$eval('.available-list a',items=>items.length),11);
   assert.equal(await page.$eval('.brand img', image=>new URL(image.src).pathname), '/tigre-logo.png');
   const covers = await page.$$eval('.subject-thumbnail', images=>images.map(image=>({src:new URL(image.src).pathname, alt:image.alt})));
   assert.equal(covers.length,10);
@@ -51,21 +51,21 @@ try {
   assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('trilha-enem-progress-v1'))),['unknown-legacy-key']);
   await clickLink('.breadcrumbs a:nth-of-type(3)');await waitView('.topic-row');
   assert.equal(await page.$$('.topic-row').then(x=>x.length),11);
-  assert.match(await text('.assessment-info'),/parcial/i);
+  assert.match(await text('.assessment-info'),/Uma questão dos exercícios de cada subtópico deste tema/);
   await page.click('#startQuiz');await waitView('.quiz-question');
-  const correctAnswers=[2,1,2,2,3,1,1,3];
-  for(let i=0;i<8;i++){
+  const correctAnswers=[2,1,2,2,3,1,1,3,1,3,0];
+  for(let i=0;i<11;i++){
     await page.click(`input[name=quiz-answer][value="${correctAnswers[i]}"]`);
-    if(i<7)await page.click('#quizNext');
+    if(i<10)await page.click('#quizNext');
   }
   await page.click('#quizFinish');await waitView('.result-header');
-  assert.match(await text('.result-header'),/8 de 11 subtópicos avaliados/);
+  assert.match(await text('.result-header'),/11 de 11 subtópicos avaliados/);
   assert.match(await text('.result-header h1'),/10,0/);
-  assert.equal(await page.$$('.result-item').then(x=>x.length),8);
+  assert.equal(await page.$$('.result-item').then(x=>x.length),11);
   await clickLink('.result-header a');await waitView('.history-list');
-  assert.match(await text('.history-list'),/8\/11/);
-  await page.click('#startQuiz');await waitView('#quizNext');for(let i=0;i<7;i++)await page.click('#quizNext');await page.click('#quizFinish');
-  assert.match(await text('#quizMessage'),/Faltam 8 respostas/);
+  assert.match(await text('.history-list'),/11\/11/);
+  await page.click('#startQuiz');await waitView('#quizNext');for(let i=0;i<10;i++)await page.click('#quizNext');await page.click('#quizFinish');
+  assert.match(await text('#quizMessage'),/Faltam 11 respostas/);
   page.once('dialog',dialog=>dialog.accept());await clickLink('.breadcrumbs a:nth-of-type(2)');await waitView('.topic-row');
   await clickLink('a[href="#inicio"]');await page.type('#homeSearchInput','Números Decimais e Operações');await page.click('#homeSearch button');await waitView('.search-results');
   assert.match(await text('.search-results'),/Números Decimais e Operações/);
@@ -73,7 +73,13 @@ try {
   assert.match(await text('h1'),/Números Decimais e Operações/);
   await page.goBack();await waitView('.search-results');assert.equal(await page.$eval('#catalog-search',el=>el.value),'Números Decimais e Operações');
   await page.goto(url+'#subtopico/matematica/Fundamentos%20da%20Matem%C3%A1tica/Fra%C3%A7%C3%B5es',{waitUntil:'networkidle0'});
-  assert.match(await text('.empty'),/preparação/);
+  assert.match(await text('h1'),/Frações/);
+  await waitView('.lesson-tabs');
+  assert.equal(await page.$$('.lesson-tabs [data-tab]').then(x=>x.length),3);
+  await page.click('[data-tab=questions]');
+  await page.click('input[name=q-0][value="1"]');
+  await page.click('[data-check="0"]');
+  assert.match(await text('.practice-feedback'),/Resposta correta/);
   await page.goto(url+'#tema/id-inexistente/tema',{waitUntil:'networkidle0'});assert.match(await text('h1'),/não encontrada/);
   for(const width of [320,390,768,1024,1440]){
     await page.setViewport({width,height:850});
