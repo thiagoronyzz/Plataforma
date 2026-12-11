@@ -9,6 +9,8 @@ import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
 import { fisicaOndulatoria1 } from './lessons-fisica-ondulatoria-1.js';
+import { fisicaVetores } from './lessons-fisica-vetores.js';
+import { fisicaDinamica1 } from './lessons-fisica-dinamica-1.js';
 
 // Aulas publicadas são identificadas pela disciplina, pelo tema e pelo subtópico.
 // A ausência de uma chave significa que o conteúdo ainda está em produção.
@@ -24,6 +26,8 @@ export const lessons = {
   ...fisicaTermologia1,
   ...fisicaCinematica1,
   ...fisicaOndulatoria1,
+  ...fisicaVetores,
+  ...fisicaDinamica1,
   'matematica::Fundamentos da Matemática::Sistema de Numeração Decimal': {
     intro: 'Entenda por que a posição de um algarismo muda seu valor e como as trocas em grupos de dez permitem representar quantidades grandes e pequenas.',
     article: `
