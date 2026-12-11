@@ -7,6 +7,8 @@ import { porcentagem } from './lessons-porcentagem.js';
 import { grandezasMedidas } from './lessons-grandezas-medidas.js';
 import { matematicaFuncaoPrimeiroGrau } from './lessons-matematica-funcao-1-grau.js';
 import { matematicaFuncaoSegundoGrau } from './lessons-matematica-funcao-2-grau.js';
+import { matematicaGeometriaPlana } from './lessons-matematica-geometria-plana.js';
+import { matematicaTrigonometria } from './lessons-matematica-trigonometria.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -94,5 +96,7 @@ export const lessons = {
     ]
   },
   ...matematicaFuncaoPrimeiroGrau,
-  ...matematicaFuncaoSegundoGrau
+  ...matematicaFuncaoSegundoGrau,
+  ...matematicaGeometriaPlana,
+  ...matematicaTrigonometria
 };
