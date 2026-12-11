@@ -84,7 +84,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .breadcrumbs a { color: var(--accent); text-decoration: none; }
 .breadcrumbs span[aria-current] { color: var(--ink); }
 .page-head { max-width: 820px; margin-bottom: 32px; }
-.page-head h1 { font-size: clamp(32px,4vw,48px); line-height: 1.12; letter-spacing: -.04em; margin: 10px 0 12px; }
+.page-head h1 { font-size: clamp(32px,4vw,48px); line-height: 1.12; letter-spacing: -.04em; margin: 10px 0 12px; overflow-wrap: break-word; hyphens: auto; }
 .page-head p { color: var(--muted); font-size: 16px; max-width: 690px; margin: 0; }
 .home-search { margin: 28px 0 0; max-width: 700px; }
 .home-search label { display: block; font-size: 12px; font-weight: 750; margin-bottom: 7px; }
