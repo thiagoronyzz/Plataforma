@@ -14,7 +14,7 @@ try {
   await page.setViewport({width:1440,height:900});
   await page.goto(url,{waitUntil:'networkidle0'});
   assert.match(await text('h1'),/ENEM/);
-  assert.equal(await page.$$eval('.available-list a',items=>items.length),104);
+  assert.equal(await page.$$eval('.available-list a',items=>items.length),112);
   assert.equal(await page.$eval('.brand img', image=>new URL(image.src).pathname), '/tigre-logo.png');
   const covers = await page.$$eval('.subject-thumbnail', images=>images.map(image=>({src:new URL(image.src).pathname, alt:image.alt})));
   assert.equal(covers.length,10);
@@ -184,6 +184,14 @@ try {
   await page.click('#startQuiz');await waitView('.quiz-question');
   assert.match(await text('.quiz-header'),/SIMULADO DO TEMA/);
   assert.match(await text('.quiz-header'),/5 de 5 subtópicos incluídos/);
+
+  await page.goto(url+'#tema/fisica/Hidrost%C3%A1tica',{waitUntil:'networkidle0'});
+  await waitView('.topic-row');
+  assert.equal(await page.$$('.topic-row').then(x=>x.length),8);
+  assert.match(await text('.assessment-info'),/Uma questão dos exercícios de cada subtópico deste tema/);
+  await page.click('#startQuiz');await waitView('.quiz-question');
+  assert.match(await text('.quiz-header'),/SIMULADO DO TEMA/);
+  assert.match(await text('.quiz-header'),/8 de 8 subtópicos incluídos/);
   await page.goto(url+'#tema/id-inexistente/tema',{waitUntil:'networkidle0'});assert.match(await text('h1'),/não encontrada/);
   for(const width of [320,390,768,1024,1440]){
     await page.setViewport({width,height:850});
