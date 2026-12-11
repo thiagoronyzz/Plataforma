@@ -5,6 +5,8 @@ import { razaoProporcao } from './lessons-razao-proporcao.js';
 import { regraTresDivisao } from './lessons-regra-tres-divisao.js';
 import { porcentagem } from './lessons-porcentagem.js';
 import { grandezasMedidas } from './lessons-grandezas-medidas.js';
+import { matematicaFuncaoPrimeiroGrau } from './lessons-matematica-funcao-1-grau.js';
+import { matematicaFuncaoSegundoGrau } from './lessons-matematica-funcao-2-grau.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -90,5 +92,7 @@ export const lessons = {
       {question:'Em uma medição, o valor 0,408 litro pode ser decomposto como:', options:['4 décimos e 8 milésimos','4 centésimos e 8 milésimos','4 décimos e 8 centésimos','4 unidades e 8 milésimos','40 décimos e 8 centésimos'], answer:0, explanation:'0,408 = 0,4 + 0,008. O 4 está na casa dos décimos, o 0 na dos centésimos e o 8 na dos milésimos.'},
       {question:'Uma etiqueta ficou com um algarismo ilegível: 3 □ 52. Sabe-se que o número é maior que 3 452 e menor que 3 652. Qual deve ser o algarismo apagado?', options:['3','4','5','6','7'], answer:2, explanation:'As unidades de milhar são iguais. Como os dois últimos algarismos são 52, a centena deve ser estritamente maior que 4 e menor que 6. Portanto, o único algarismo possível é 5, formando 3 552.'}
     ]
-  }
+  },
+  ...matematicaFuncaoPrimeiroGrau,
+  ...matematicaFuncaoSegundoGrau
 };
