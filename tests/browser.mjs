@@ -14,7 +14,7 @@ try {
   await page.setViewport({width:1440,height:900});
   await page.goto(url,{waitUntil:'networkidle0'});
   assert.match(await text('h1'),/ENEM/);
-  assert.equal(await page.$$eval('.available-list a',items=>items.length),140);
+  assert.equal(await page.$$eval('.available-list a',items=>items.length),153);
   assert.equal(await page.$eval('.brand img', image=>new URL(image.src).pathname), '/tigre-logo.png');
   const covers = await page.$$eval('.subject-thumbnail', images=>images.map(image=>({src:new URL(image.src).pathname, alt:image.alt})));
   assert.equal(covers.length,10);
@@ -216,6 +216,21 @@ try {
   assert.match(await text('.quiz-header'),/SIMULADO DO TEMA/);
   assert.match(await text('.quiz-header'),/9 de 9 subtópicos incluídos/);
   await page.goto(url+'#tema/fisica/Ondulat%C3%B3ria%20II',{waitUntil:'networkidle0'});
+  await waitView('.topic-row');
+  assert.equal(await page.$$('.topic-row').then(x=>x.length),7);
+  assert.match(await text('.assessment-info'),/Uma questão dos exercícios de cada subtópico deste tema/);
+  await page.click('#startQuiz');await waitView('.quiz-question');
+  assert.match(await text('.quiz-header'),/SIMULADO DO TEMA/);
+  assert.match(await text('.quiz-header'),/7 de 7 subtópicos incluídos/);
+
+  await page.goto(url+'#tema/fisica/Gravita%C3%A7%C3%A3o',{waitUntil:'networkidle0'});
+  await waitView('.topic-row');
+  assert.equal(await page.$$('.topic-row').then(x=>x.length),6);
+  assert.match(await text('.assessment-info'),/Uma questão dos exercícios de cada subtópico deste tema/);
+  await page.click('#startQuiz');await waitView('.quiz-question');
+  assert.match(await text('.quiz-header'),/SIMULADO DO TEMA/);
+  assert.match(await text('.quiz-header'),/6 de 6 subtópicos incluídos/);
+  await page.goto(url+'#tema/fisica/F%C3%ADsica%20Moderna',{waitUntil:'networkidle0'});
   await waitView('.topic-row');
   assert.equal(await page.$$('.topic-row').then(x=>x.length),7);
   assert.match(await text('.assessment-info'),/Uma questão dos exercícios de cada subtópico deste tema/);
