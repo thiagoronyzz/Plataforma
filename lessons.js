@@ -22,6 +22,8 @@ import { fisicaEstatica } from './lessons-fisica-estatica.js';
 import { fisicaHidrostatica } from './lessons-fisica-hidrostatica.js';
 import { fisicaEletrodinamica2 } from './lessons-fisica-eletrodinamica-2.js';
 import { fisicaMagnetismo } from './lessons-fisica-magnetismo.js';
+import { fisicaOptica } from './lessons-fisica-optica.js';
+import { fisicaOndulatoria2 } from './lessons-fisica-ondulatoria-2.js';
 
 // Aulas publicadas são identificadas pela disciplina, pelo tema e pelo subtópico.
 // A ausência de uma chave significa que o conteúdo ainda está em produção.
@@ -50,6 +52,8 @@ export const lessons = {
   ...fisicaHidrostatica,
   ...fisicaEletrodinamica2,
   ...fisicaMagnetismo,
+  ...fisicaOptica,
+  ...fisicaOndulatoria2,
   'matematica::Fundamentos da Matemática::Sistema de Numeração Decimal': {
     intro: 'Entenda por que a posição de um algarismo muda seu valor e como as trocas em grupos de dez permitem representar quantidades grandes e pequenas.',
     article: `
