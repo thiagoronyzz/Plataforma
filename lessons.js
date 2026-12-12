@@ -39,6 +39,8 @@ import { quimicaGases } from './lessons-quimica-gases.js';
 import { quimicaColigativas } from './lessons-quimica-coligativas.js';
 import { quimicaCinetica } from './lessons-quimica-cinetica.js';
 import { quimicaEquilibrio } from './lessons-quimica-equilibrio.js';
+import { quimicaEletroquimica } from './lessons-quimica-eletroquimica.js';
+import { quimicaOrganica1 } from './lessons-quimica-organica-1.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -158,5 +160,7 @@ export const lessons = {
   ...quimicaGases,
   ...quimicaColigativas,
   ...quimicaCinetica,
-  ...quimicaEquilibrio
+  ...quimicaEquilibrio,
+  ...quimicaEletroquimica,
+  ...quimicaOrganica1
 };
