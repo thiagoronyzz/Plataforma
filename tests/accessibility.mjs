@@ -38,7 +38,25 @@ try {
     '#subtopico/biologia/Metabolismo%20Energ%C3%A9tico/Respira%C3%A7%C3%A3o%20Celular',
     '#subtopico/biologia/Metabolismo%20Energ%C3%A9tico/Fermenta%C3%A7%C3%A3o',
     '#subtopico/biologia/Metabolismo%20Energ%C3%A9tico/Fotoss%C3%ADntese',
-    '#subtopico/biologia/Metabolismo%20Energ%C3%A9tico/Quimioss%C3%ADntese'];
+    '#subtopico/biologia/Metabolismo%20Energ%C3%A9tico/Quimioss%C3%ADntese',
+    '#subtopico/biologia/Biologia%20Molecular/%C3%81cidos%20Nucleicos%20%28DNA%20e%20RNA%29',
+    '#subtopico/biologia/Biologia%20Molecular/Replica%C3%A7%C3%A3o%20do%20DNA',
+    '#subtopico/biologia/Biologia%20Molecular/Transcri%C3%A7%C3%A3o',
+    '#subtopico/biologia/Biologia%20Molecular/Tradu%C3%A7%C3%A3o%20e%20C%C3%B3digo%20Gen%C3%A9tico',
+    '#subtopico/biologia/Biologia%20Molecular/Muta%C3%A7%C3%B5es',
+    '#subtopico/biologia/Biologia%20Molecular/Divis%C3%A3o%20Celular%20%28Mitose%20e%20Meiose%29',
+    '#subtopico/biologia/Biotecnologia/T%C3%A9cnicas%20de%20Biotecnologia',
+    '#subtopico/biologia/Biotecnologia/Transg%C3%AAnicos%20e%20Organismos%20Geneticamente%20Modificados',
+    '#subtopico/biologia/Biotecnologia/Clonagem%20e%20C%C3%A9lulas-Tronco',
+    '#subtopico/biologia/Biotecnologia/Terapia%20G%C3%AAnica%20e%20Edi%C3%A7%C3%A3o%20Gen%C3%A9tica',
+    '#subtopico/biologia/Biotecnologia/Bio%C3%A9tica%20e%20Implica%C3%A7%C3%B5es%20Sociais',
+    '#subtopico/biologia/Evolu%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o%20dos%20Seres%20Vivos/Origem%20da%20Vida',
+    '#subtopico/biologia/Evolu%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o%20dos%20Seres%20Vivos/Teorias%20Evolutivas',
+    '#subtopico/biologia/Evolu%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o%20dos%20Seres%20Vivos/Evid%C3%AAncias%20da%20Evolu%C3%A7%C3%A3o',
+    '#subtopico/biologia/Evolu%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o%20dos%20Seres%20Vivos/Mecanismos%20Evolutivos',
+    '#subtopico/biologia/Evolu%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o%20dos%20Seres%20Vivos/Especia%C3%A7%C3%A3o%20e%20Isolamento%20Reprodutivo',
+    '#subtopico/biologia/Evolu%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o%20dos%20Seres%20Vivos/Adapta%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o',
+    '#subtopico/biologia/Evolu%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o%20dos%20Seres%20Vivos/Evolu%C3%A7%C3%A3o%20Humana'];
   for (const route of routes) {
     await page.goto(base+route,{waitUntil:'networkidle0'});
     await page.waitForSelector('h1');

@@ -47,6 +47,9 @@ import { quimicaPolimeros } from './lessons-quimica-polimeros.js';
 import { biologiaFundamentos } from './lessons-biologia-fundamentos.js';
 import { biologiaCitologia } from './lessons-biologia-citologia.js';
 import { biologiaMetabolismo } from './lessons-biologia-metabolismo.js';
+import { biologiaMolecular } from './lessons-biologia-molecular.js';
+import { biologiaBiotecnologia } from './lessons-biologia-biotecnologia.js';
+import { biologiaEvolucao } from './lessons-biologia-evolucao.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -174,5 +177,8 @@ export const lessons = {
   ...quimicaPolimeros,
   ...biologiaFundamentos,
   ...biologiaCitologia,
-  ...biologiaMetabolismo
+  ...biologiaMetabolismo,
+  ...biologiaMolecular,
+  ...biologiaBiotecnologia,
+  ...biologiaEvolucao
 };
