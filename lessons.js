@@ -19,6 +19,11 @@ import { matematicaEstatistica } from './lessons-matematica-estatistica.js';
 import { matematicaConjuntos } from './lessons-matematica-conjuntos.js';
 import { matematicaSistemas } from './lessons-matematica-sistemas.js';
 import { matematicaSequencias } from './lessons-matematica-sequencias.js';
+import { matematicaExponencial } from './lessons-matematica-exponencial.js';
+import { matematicaLogaritmica } from './lessons-matematica-logaritmica.js';
+import { matematicaFinanceiraAvancada } from './lessons-matematica-financeira-avancada.js';
+import { matematicaTrigonometrica } from './lessons-matematica-trigonometrica.js';
+import { matematicaMatrizes } from './lessons-matematica-matrizes.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -118,5 +123,10 @@ export const lessons = {
   ...matematicaEstatistica,
   ...matematicaConjuntos,
   ...matematicaSistemas,
-  ...matematicaSequencias
+  ...matematicaSequencias,
+  ...matematicaExponencial ,
+  ...matematicaLogaritmica ,
+  ...matematicaFinanceiraAvancada ,
+  ...matematicaTrigonometrica ,
+  ...matematicaMatrizes
 };
