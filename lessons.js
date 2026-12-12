@@ -24,6 +24,9 @@ import { matematicaLogaritmica } from './lessons-matematica-logaritmica.js';
 import { matematicaFinanceiraAvancada } from './lessons-matematica-financeira-avancada.js';
 import { matematicaTrigonometrica } from './lessons-matematica-trigonometrica.js';
 import { matematicaMatrizes } from './lessons-matematica-matrizes.js';
+import { quimicaPropriedades } from './lessons-quimica-propriedades.js';
+import { quimicaSeparacao } from './lessons-quimica-separacao.js';
+import { quimicaAtomistica } from './lessons-quimica-atomistica.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -124,9 +127,12 @@ export const lessons = {
   ...matematicaConjuntos,
   ...matematicaSistemas,
   ...matematicaSequencias,
-  ...matematicaExponencial ,
-  ...matematicaLogaritmica ,
-  ...matematicaFinanceiraAvancada ,
-  ...matematicaTrigonometrica ,
-  ...matematicaMatrizes
+  ...matematicaExponencial,
+  ...matematicaLogaritmica,
+  ...matematicaFinanceiraAvancada,
+  ...matematicaTrigonometrica,
+  ...matematicaMatrizes,
+  ...quimicaPropriedades,
+  ...quimicaSeparacao,
+  ...quimicaAtomistica
 };
