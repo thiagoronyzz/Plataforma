@@ -33,6 +33,9 @@ import { quimicaReacoes } from './lessons-quimica-reacoes.js';
 import { quimicaInorganica } from './lessons-quimica-inorganica.js';
 import { quimicaEstequiometria } from './lessons-quimica-estequiometria.js';
 import { quimicaRadioatividade } from './lessons-quimica-radioatividade.js';
+import { quimicaSolucoes } from './lessons-quimica-solucoes.js';
+import { quimicaTermoquimica } from './lessons-quimica-termoquimica.js';
+import { quimicaGases } from './lessons-quimica-gases.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -146,5 +149,8 @@ export const lessons = {
   ...quimicaReacoes,
   ...quimicaInorganica,
   ...quimicaEstequiometria,
-  ...quimicaRadioatividade
+  ...quimicaRadioatividade,
+  ...quimicaSolucoes,
+  ...quimicaTermoquimica,
+  ...quimicaGases
 };
