@@ -27,6 +27,12 @@ import { matematicaMatrizes } from './lessons-matematica-matrizes.js';
 import { quimicaPropriedades } from './lessons-quimica-propriedades.js';
 import { quimicaSeparacao } from './lessons-quimica-separacao.js';
 import { quimicaAtomistica } from './lessons-quimica-atomistica.js';
+import { quimicaTabela } from './lessons-quimica-tabela.js';
+import { quimicaLigacoes } from './lessons-quimica-ligacoes.js';
+import { quimicaReacoes } from './lessons-quimica-reacoes.js';
+import { quimicaInorganica } from './lessons-quimica-inorganica.js';
+import { quimicaEstequiometria } from './lessons-quimica-estequiometria.js';
+import { quimicaRadioatividade } from './lessons-quimica-radioatividade.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -134,5 +140,11 @@ export const lessons = {
   ...matematicaMatrizes,
   ...quimicaPropriedades,
   ...quimicaSeparacao,
-  ...quimicaAtomistica
+  ...quimicaAtomistica,
+  ...quimicaTabela,
+  ...quimicaLigacoes,
+  ...quimicaReacoes,
+  ...quimicaInorganica,
+  ...quimicaEstequiometria,
+  ...quimicaRadioatividade
 };
