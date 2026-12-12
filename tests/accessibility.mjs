@@ -21,7 +21,24 @@ try {
     '#subtopico/quimica/Pol%C3%ADmeros/Pol%C3%ADmeros%20de%20Adi%C3%A7%C3%A3o',
     '#subtopico/quimica/Pol%C3%ADmeros/Pol%C3%ADmeros%20de%20Condensa%C3%A7%C3%A3o',
     '#subtopico/quimica/Pol%C3%ADmeros/Borrachas',
-    '#subtopico/quimica/Pol%C3%ADmeros/Pl%C3%A1sticos%2C%20Fibras%20e%20Contexto%20Ambiental'];
+    '#subtopico/quimica/Pol%C3%ADmeros/Pl%C3%A1sticos%2C%20Fibras%20e%20Contexto%20Ambiental',
+    '#subtopico/biologia/Fundamentos%20da%20Biologia/O%20que%20%C3%A9%20Vida',
+    '#subtopico/biologia/Fundamentos%20da%20Biologia/N%C3%ADveis%20de%20Organiza%C3%A7%C3%A3o%20Biol%C3%B3gica',
+    '#subtopico/biologia/Fundamentos%20da%20Biologia/Introdu%C3%A7%C3%A3o%20%C3%A0%20C%C3%A9lula',
+    '#subtopico/biologia/Fundamentos%20da%20Biologia/No%C3%A7%C3%B5es%20de%20Mol%C3%A9culas%20e%20Nutrientes',
+    '#subtopico/biologia/Fundamentos%20da%20Biologia/No%C3%A7%C3%B5es%20de%20Metabolismo%20e%20Energia',
+    '#subtopico/biologia/Fundamentos%20da%20Biologia/M%C3%A9todo%20Cient%C3%ADfico',
+    '#subtopico/biologia/Citologia%20e%20Mol%C3%A9culas%20da%20Vida/%C3%81gua%20e%20Sais%20Minerais',
+    '#subtopico/biologia/Citologia%20e%20Mol%C3%A9culas%20da%20Vida/Biomol%C3%A9culas%20Org%C3%A2nicas',
+    '#subtopico/biologia/Citologia%20e%20Mol%C3%A9culas%20da%20Vida/Organiza%C3%A7%C3%A3o%20Celular',
+    '#subtopico/biologia/Citologia%20e%20Mol%C3%A9culas%20da%20Vida/Membrana%20Plasm%C3%A1tica%20e%20Transportes%20Celulares',
+    '#subtopico/biologia/Citologia%20e%20Mol%C3%A9culas%20da%20Vida/Citoplasma%20e%20Organelas',
+    '#subtopico/biologia/Citologia%20e%20Mol%C3%A9culas%20da%20Vida/N%C3%BAcleo%20Celular',
+    '#subtopico/biologia/Metabolismo%20Energ%C3%A9tico/Metabolismo%20e%20ATP',
+    '#subtopico/biologia/Metabolismo%20Energ%C3%A9tico/Respira%C3%A7%C3%A3o%20Celular',
+    '#subtopico/biologia/Metabolismo%20Energ%C3%A9tico/Fermenta%C3%A7%C3%A3o',
+    '#subtopico/biologia/Metabolismo%20Energ%C3%A9tico/Fotoss%C3%ADntese',
+    '#subtopico/biologia/Metabolismo%20Energ%C3%A9tico/Quimioss%C3%ADntese'];
   for (const route of routes) {
     await page.goto(base+route,{waitUntil:'networkidle0'});
     await page.waitForSelector('h1');

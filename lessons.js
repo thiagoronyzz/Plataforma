@@ -44,6 +44,9 @@ import { quimicaOrganica1 } from './lessons-quimica-organica-1.js';
 import { quimicaOrganica2 } from './lessons-quimica-organica-2.js';
 import { quimicaAmbiental } from './lessons-quimica-ambiental.js';
 import { quimicaPolimeros } from './lessons-quimica-polimeros.js';
+import { biologiaFundamentos } from './lessons-biologia-fundamentos.js';
+import { biologiaCitologia } from './lessons-biologia-citologia.js';
+import { biologiaMetabolismo } from './lessons-biologia-metabolismo.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -168,5 +171,8 @@ export const lessons = {
   ...quimicaOrganica1,
   ...quimicaOrganica2,
   ...quimicaAmbiental,
-  ...quimicaPolimeros
+  ...quimicaPolimeros,
+  ...biologiaFundamentos,
+  ...biologiaCitologia,
+  ...biologiaMetabolismo
 };
