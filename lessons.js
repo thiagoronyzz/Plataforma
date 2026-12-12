@@ -11,6 +11,14 @@ import { matematicaGeometriaPlana } from './lessons-matematica-geometria-plana.j
 import { matematicaTrigonometria } from './lessons-matematica-trigonometria.js';
 import { matematicaGeometriaEspacial } from './lessons-matematica-geometria-espacial.js';
 import { matematicaGeometriaAnalitica } from './lessons-matematica-geometria-analitica.js';
+import { matematicaAlgebra } from './lessons-matematica-algebra.js';
+import { matematicaCombinatoria } from './lessons-matematica-combinatoria.js';
+import { matematicaProbabilidade } from './lessons-matematica-probabilidade.js';
+import { matematicaFinanceiraBasica } from './lessons-matematica-financeira-basica.js';
+import { matematicaEstatistica } from './lessons-matematica-estatistica.js';
+import { matematicaConjuntos } from './lessons-matematica-conjuntos.js';
+import { matematicaSistemas } from './lessons-matematica-sistemas.js';
+import { matematicaSequencias } from './lessons-matematica-sequencias.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -102,5 +110,13 @@ export const lessons = {
   ...matematicaGeometriaPlana,
   ...matematicaTrigonometria,
   ...matematicaGeometriaEspacial,
-  ...matematicaGeometriaAnalitica
+  ...matematicaGeometriaAnalitica,
+  ...matematicaAlgebra,
+  ...matematicaCombinatoria,
+  ...matematicaProbabilidade,
+  ...matematicaFinanceiraBasica,
+  ...matematicaEstatistica,
+  ...matematicaConjuntos,
+  ...matematicaSistemas,
+  ...matematicaSequencias
 };

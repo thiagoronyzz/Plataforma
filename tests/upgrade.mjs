@@ -29,7 +29,7 @@ try {
   old=false;
   await page.reload({waitUntil:'networkidle0'});
   await page.waitForSelector('.subject-list',{visible:true,timeout:30000});
-  assert.equal(await page.$$eval('.available-list a',items=>items.length),204);
+  assert.equal(await page.$$eval('.available-list a',items=>items.length),245);
   assert.ok(await page.evaluate(async()=> (await navigator.serviceWorker.ready).active.scriptURL.endsWith('/service-worker.js')));
   console.log('Atualização de cache legado incompatível: OK.');
 } finally {await browser.close();await new Promise(resolve=>server.close(resolve));}
