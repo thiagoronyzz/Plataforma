@@ -1,4 +1,4 @@
-const CACHE_NAME = 'trilha-enem-2027-v36';
+const CACHE_NAME = 'trilha-enem-2027-v37';
 const APP_FILES = [
   '/',
   '/index.html',
@@ -32,6 +32,9 @@ const APP_FILES = [
   '/lessons-quimica-propriedades.js',
   '/lessons-quimica-separacao.js',
   '/lessons-quimica-atomistica.js',
+  '/lessons-quimica-tabela.js',
+  '/lessons-quimica-ligacoes.js',
+  '/lessons-quimica-reacoes.js',
   '/lessons-fisica-energia.js',
   '/lessons-fisica-termologia-1.js',
   '/lessons-fisica-cinematica-1.js',

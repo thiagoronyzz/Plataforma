@@ -27,6 +27,9 @@ import { matematicaMatrizes } from './lessons-matematica-matrizes.js';
 import { quimicaPropriedades } from './lessons-quimica-propriedades.js';
 import { quimicaSeparacao } from './lessons-quimica-separacao.js';
 import { quimicaAtomistica } from './lessons-quimica-atomistica.js';
+import { quimicaTabela } from './lessons-quimica-tabela.js';
+import { quimicaLigacoes } from './lessons-quimica-ligacoes.js';
+import { quimicaReacoes } from './lessons-quimica-reacoes.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -134,5 +137,8 @@ export const lessons = {
   ...matematicaMatrizes,
   ...quimicaPropriedades,
   ...quimicaSeparacao,
-  ...quimicaAtomistica
+  ...quimicaAtomistica,
+  ...quimicaTabela,
+  ...quimicaLigacoes,
+  ...quimicaReacoes
 };
