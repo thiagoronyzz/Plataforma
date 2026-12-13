@@ -116,7 +116,26 @@ try {
     '#subtopico/biologia/Reprodu%C3%A7%C3%A3o%20e%20Embriologia/Sistema%20Reprodutor%20Humano',
     '#subtopico/biologia/Reprodu%C3%A7%C3%A3o%20e%20Embriologia/Fecunda%C3%A7%C3%A3o%20e%20Desenvolvimento%20Embrion%C3%A1rio',
     '#subtopico/biologia/Reprodu%C3%A7%C3%A3o%20e%20Embriologia/Anexos%20Embrion%C3%A1rios',
-    '#subtopico/biologia/Reprodu%C3%A7%C3%A3o%20e%20Embriologia/M%C3%A9todos%20Contraceptivos%20e%20ISTs'];
+    '#subtopico/biologia/Reprodu%C3%A7%C3%A3o%20e%20Embriologia/M%C3%A9todos%20Contraceptivos%20e%20ISTs',
+    '#subtopico/historia/Antiguidade/Mesopot%C3%A2mia%20e%20Egito',
+    '#subtopico/historia/Antiguidade/Gr%C3%A9cia%20Antiga',
+    '#subtopico/historia/Antiguidade/Roma%20Antiga',
+    '#subtopico/historia/Idade%20M%C3%A9dia/Feudalismo',
+    '#subtopico/historia/Idade%20M%C3%A9dia/Igreja%20Medieval%20e%20Poder%20Religioso',
+    '#subtopico/historia/Idade%20M%C3%A9dia/Imp%C3%A9rio%20Bizantino',
+    '#subtopico/historia/Idade%20M%C3%A9dia/Civiliza%C3%A7%C3%A3o%20Isl%C3%A2mica',
+    '#subtopico/historia/Idade%20M%C3%A9dia/Cruzadas',
+    '#subtopico/historia/Idade%20M%C3%A9dia/Crise%20do%20Feudalismo%20e%20Transi%C3%A7%C3%A3o%20para%20a%20Modernidade',
+    '#subtopico/historia/Idade%20Moderna/Renascimento%20Cultural%20e%20Cient%C3%ADfico',
+    '#subtopico/historia/Idade%20Moderna/Reforma%20Protestante%20e%20Contrarreforma',
+    '#subtopico/historia/Idade%20Moderna/Absolutismo',
+    '#subtopico/historia/Idade%20Moderna/Mercantilismo',
+    '#subtopico/historia/Idade%20Moderna/Revolu%C3%A7%C3%A3o%20Inglesa',
+    '#subtopico/historia/Idade%20Moderna/Iluminismo',
+    '#subtopico/historia/Idade%20Moderna/Independ%C3%AAncia%20dos%20EUA',
+    '#subtopico/historia/Idade%20Moderna/Revolu%C3%A7%C3%A3o%20Francesa',
+    '#subtopico/historia/Idade%20Moderna/Revolu%C3%A7%C3%B5es%20Liberais%20e%20Nacionalismo%20no%20S%C3%A9culo%20XIX',
+    '#subtopico/historia/Idade%20Moderna/Revolu%C3%A7%C3%A3o%20Industrial'];
   for (const route of routes) {
     await page.goto(base+route,{waitUntil:'networkidle0'});
     await page.waitForSelector('h1');
