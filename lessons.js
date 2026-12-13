@@ -50,6 +50,9 @@ import { biologiaMetabolismo } from './lessons-biologia-metabolismo.js';
 import { biologiaMolecular } from './lessons-biologia-molecular.js';
 import { biologiaBiotecnologia } from './lessons-biologia-biotecnologia.js';
 import { biologiaEvolucao } from './lessons-biologia-evolucao.js';
+import { biologiaEcologia } from './lessons-biologia-ecologia.js';
+import { biologiaImpactos } from './lessons-biologia-impactos.js';
+import { biologiaGenetica } from './lessons-biologia-genetica.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -180,5 +183,8 @@ export const lessons = {
   ...biologiaMetabolismo,
   ...biologiaMolecular,
   ...biologiaBiotecnologia,
-  ...biologiaEvolucao
+  ...biologiaEvolucao,
+  ...biologiaEcologia,
+  ...biologiaImpactos,
+  ...biologiaGenetica
 };

@@ -56,7 +56,29 @@ try {
     '#subtopico/biologia/Evolu%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o%20dos%20Seres%20Vivos/Mecanismos%20Evolutivos',
     '#subtopico/biologia/Evolu%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o%20dos%20Seres%20Vivos/Especia%C3%A7%C3%A3o%20e%20Isolamento%20Reprodutivo',
     '#subtopico/biologia/Evolu%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o%20dos%20Seres%20Vivos/Adapta%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o',
-    '#subtopico/biologia/Evolu%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o%20dos%20Seres%20Vivos/Evolu%C3%A7%C3%A3o%20Humana'];
+    '#subtopico/biologia/Evolu%C3%A7%C3%A3o%2C%20Forma%20e%20Fun%C3%A7%C3%A3o%20dos%20Seres%20Vivos/Evolu%C3%A7%C3%A3o%20Humana',
+    '#subtopico/biologia/Ecologia/Conceitos%20Fundamentais',
+    '#subtopico/biologia/Ecologia/Cadeia%20e%20Teia%20Alimentar',
+    '#subtopico/biologia/Ecologia/Fluxo%20de%20Energia%20e%20Pir%C3%A2mides%20Ecol%C3%B3gicas',
+    '#subtopico/biologia/Ecologia/Ciclos%20Biogeoqu%C3%ADmicos',
+    '#subtopico/biologia/Ecologia/Rela%C3%A7%C3%B5es%20Ecol%C3%B3gicas',
+    '#subtopico/biologia/Ecologia/Din%C3%A2mica%20de%20Popula%C3%A7%C3%B5es%20e%20Comunidades',
+    '#subtopico/biologia/Ecologia/Biomas%20Brasileiros%20e%20Mundiais',
+    '#subtopico/biologia/Impactos%20e%20Problemas%20Ambientais/Polui%C3%A7%C3%A3o',
+    '#subtopico/biologia/Impactos%20e%20Problemas%20Ambientais/Desmatamento%20e%20Perda%20de%20Biodiversidade',
+    '#subtopico/biologia/Impactos%20e%20Problemas%20Ambientais/Aquecimento%20Global%20e%20Mudan%C3%A7as%20Clim%C3%A1ticas',
+    '#subtopico/biologia/Impactos%20e%20Problemas%20Ambientais/Camada%20de%20Oz%C3%B4nio%20e%20Chuva%20%C3%81cida',
+    '#subtopico/biologia/Impactos%20e%20Problemas%20Ambientais/Lixo%2C%20Res%C3%ADduos%20e%20Saneamento',
+    '#subtopico/biologia/Impactos%20e%20Problemas%20Ambientais/Sustentabilidade%20e%20Desenvolvimento%20Sustent%C3%A1vel',
+    '#subtopico/biologia/Impactos%20e%20Problemas%20Ambientais/Legisla%C3%A7%C3%A3o%20Ambiental%20e%20Unidades%20de%20Conserva%C3%A7%C3%A3o',
+    '#subtopico/biologia/Gen%C3%A9tica/Conceitos%20Fundamentais',
+    '#subtopico/biologia/Gen%C3%A9tica/Primeira%20Lei%20de%20Mendel',
+    '#subtopico/biologia/Gen%C3%A9tica/Segunda%20Lei%20de%20Mendel',
+    '#subtopico/biologia/Gen%C3%A9tica/Alelos%20M%C3%BAltiplos%20e%20Codomin%C3%A2ncia',
+    '#subtopico/biologia/Gen%C3%A9tica/Heran%C3%A7a%20Ligada%20ao%20Sexo',
+    '#subtopico/biologia/Gen%C3%A9tica/Intera%C3%A7%C3%A3o%20G%C3%AAnica%20e%20Pleiotropia',
+    '#subtopico/biologia/Gen%C3%A9tica/Heredogramas',
+    '#subtopico/biologia/Gen%C3%A9tica/Gen%C3%A9tica%20de%20Popula%C3%A7%C3%B5es'];
   for (const route of routes) {
     await page.goto(base+route,{waitUntil:'networkidle0'});
     await page.waitForSelector('h1');
