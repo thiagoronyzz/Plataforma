@@ -59,6 +59,9 @@ import { biologiaTaxonomia } from './lessons-biologia-taxonomia.js';
 import { biologiaBotanica } from './lessons-biologia-botanica.js';
 import { biologiaZoologia } from './lessons-biologia-zoologia.js';
 import { biologiaReproducao } from './lessons-biologia-reproducao.js';
+import { historiaAntiguidade } from './lessons-historia-antiguidade.js';
+import { historiaMedieval } from './lessons-historia-medieval.js';
+import { historiaModerna } from './lessons-historia-moderna.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -198,5 +201,8 @@ export const lessons = {
   ...biologiaTaxonomia,
   ...biologiaBotanica,
   ...biologiaZoologia,
-  ...biologiaReproducao
+  ...biologiaReproducao,
+  ...historiaAntiguidade,
+  ...historiaMedieval,
+  ...historiaModerna
 };
