@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const geografiaIndustria = {
-  'geografia::Indústria e Industrialização::Revolução Industrial e suas Fases': {
+  'geografia::Economia, Indústria e Globalização::Revolução Industrial e suas Fases': {
     intro: 'A Revolução Industrial começou na Inglaterra e se expandiu em três grandes fases, transformando técnicas, energia, trabalho e espaço geográfico.',
     article: `
       <section id="primeira"><h2>Primeira fase (1760–1860)</h2>
@@ -29,7 +29,7 @@ export const geografiaIndustria = {
       {question:'Tecnopolos são:',options:['centros de pesquisa e alta tecnologia','zonas de mineração','portos comerciais','áreas agrícolas','distritos industriais tradicionais'],answer:0,explanation:'Reúnem universidades e empresas de tecnologia.'}
     ]
   },
-  'geografia::Indústria e Industrialização::Fatores Locacionais da Indústria': {
+  'geografia::Economia, Indústria e Globalização::Fatores Locacionais da Indústria': {
     intro: 'A escolha do lugar da fábrica depende de custos de transporte, energia, mão de obra, mercado, impostos e infraestrutura, com pesos que variam por setor.',
     article: `
       <section id="classicos"><h2>Fatores clássicos</h2>
@@ -58,7 +58,7 @@ export const geografiaIndustria = {
       {question:'A Zona Franca de Manaus baseia-se em:',options:['incentivos fiscais para industrialização','proibição de importações','monopólio estatal','agricultura de exportação','mineração'],answer:0,explanation:'Busca desenvolver a Amazônia Ocidental.'}
     ]
   },
-  'geografia::Indústria e Industrialização::Tipos de Indústria': {
+  'geografia::Economia, Indústria e Globalização::Tipos de Indústria': {
     intro: 'As indústrias se classificam por destino da produção, nível tecnológico e origem dos insumos. Cada tipo tem padrões de localização e impacto ambiental próprios.',
     article: `
       <section id="destino"><h2>Por destino e posição na cadeia</h2>
@@ -87,7 +87,7 @@ export const geografiaIndustria = {
       {question:'Indústrias de base consomem sobretudo:',options:['energia e água em grande quantidade','mão de obra escrava','produtos agrícolas','combustíveis leves','serviços digitais'],answer:0,explanation:'Siderurgia e química são exemplos.'}
     ]
   },
-  'geografia::Indústria e Industrialização::Industrialização nos Países Desenvolvidos': {
+  'geografia::Economia, Indústria e Globalização::Industrialização nos Países Desenvolvidos': {
     intro: 'A industrialização dos países desenvolvidos ocorreu cedo, com forte base científica, e hoje combina alta tecnologia, desindustrialização seletiva e serviços avançados.',
     article: `
       <section id="pioneiros"><h2>Pioneirismo e difusão</h2>
@@ -116,7 +116,7 @@ export const geografiaIndustria = {
       {question:'A política industrial recente concentra-se em:',options:['semicondutores e energia limpa','carvão e vapor','têxtil artesanal','agricultura de subsistência','mineração manual'],answer:0,explanation:'Cadeias estratégicas em disputa com a China.'}
     ]
   },
-  'geografia::Indústria e Industrialização::Industrialização nos Países Subdesenvolvidos': {
+  'geografia::Economia, Indústria e Globalização::Industrialização nos Países Subdesenvolvidos': {
     intro: 'A industrialização periférica começou tarde, com substituição de importações e capital externo, gerando indústria dependente e desigualdades regionais.',
     article: `
       <section id="modelo"><h2>Substituição de importações</h2>
@@ -145,7 +145,7 @@ export const geografiaIndustria = {
       {question:'A abertura comercial dos anos 1990 no Brasil provocou:',options:['desindustrialização de parte da produção','aumento da indústria de ponta','fim das importações','fim das commodities','estatização'],answer:0,explanation:'Muitas empresas não resistiram à concorrência.'}
     ]
   },
-  'geografia::Indústria e Industrialização::Industrialização Brasileira': {
+  'geografia::Economia, Indústria e Globalização::Industrialização Brasileira': {
     intro: 'A indústria brasileira nasceu com o café, cresceu com a substituição de importações e a ação estatal, e enfrenta hoje a desindustrialização precoce.',
     article: `
       <section id="origens"><h2>Origens</h2>
@@ -174,7 +174,7 @@ export const geografiaIndustria = {
       {question:'A desindustrialização precoce é marcada por:',options:['perda de peso da indústria antes de alta renda','fim da agricultura','fim do comércio','aumento da indústria de ponta','estatização'],answer:0,explanation:'Com aumento da dependência de commodities.'}
     ]
   },
-  'geografia::Indústria e Industrialização::Desconcentração Industrial e Tecnopolos': {
+  'geografia::Economia, Indústria e Globalização::Desconcentração Industrial e Tecnopolos': {
     intro: 'A partir dos anos 1970, indústrias deixaram as grandes metrópoles em busca de custos menores, e tecnopolos se firmaram como centros de inovação.',
     article: `
       <section id="desconcentracao"><h2>Desconcentração industrial</h2>

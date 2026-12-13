@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaInorganica = {
-  'quimica::Química Inorgânica::Teoria Ácido-Base de Arrhenius': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Teoria Ácido-Base de Arrhenius': {
     intro: 'A primeira teoria ácido-base da química moderna define ácidos e bases pela liberação de íons em água. Entenda o modelo e seus limites.',
     article: `
       <section id="acidos"><h2>Ácidos segundo Arrhenius</h2>
@@ -30,7 +30,7 @@ export const quimicaInorganica = {
       {question:'Entre os ácidos abaixo, é considerado forte:',options:['CH₃COOH','H₂CO₃','HCN','HCl','H₃PO₄'],answer:3,explanation:'O HCl é um hidrácido forte, com ionização praticamente completa em água.'}
     ]
   },
-  'quimica::Química Inorgânica::Óxidos': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Óxidos': {
     intro: 'Óxidos são compostos binários com oxigênio. Classificá-los em básicos, ácidos, anfóteros e neutros é o primeiro passo para prever seu comportamento.',
     article: `
       <section id="conceito"><h2>O que são óxidos</h2>
@@ -60,7 +60,7 @@ export const quimicaInorganica = {
       {question:'O CO é considerado óxido neutro porque:',options:['não tem oxigênio','não reage com água, ácidos ou bases comuns','é um ácido forte','é um metal','reage apenas com água'],answer:1,explanation:'Óxidos neutros como CO, NO e N₂O não apresentam caráter ácido nem básico nas condições usuais.'}
     ]
   },
-  'quimica::Química Inorgânica::Ácidos': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Ácidos': {
     intro: 'Ácidos são substâncias que doam prótons e têm papel central em processos industriais e biológicos. Veja classificação, nomenclatura e força.',
     article: `
       <section id="definicao"><h2>Definição e propriedades</h2>
@@ -90,7 +90,7 @@ export const quimicaInorganica = {
       {question:'Um ácido que ioniza cerca de 1% em água é classificado como:',options:['forte','moderado','fraco','neutro','anfótero'],answer:2,explanation:'Grau de ionização abaixo de 5% caracteriza ácido fraco, como o acético e o carbônico.'}
     ]
   },
-  'quimica::Química Inorgânica::Bases': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Bases': {
     intro: 'Bases neutralizam ácidos e estão em produtos do cotidiano, do sabão ao antiácido. Aprenda a nomeá-las, classificá-las e prever suas reações.',
     article: `
       <section id="definicao"><h2>Definição e propriedades</h2>
@@ -120,7 +120,7 @@ export const quimicaInorganica = {
       {question:'Um antiácido comum que neutraliza o HCl do estômago é:',options:['HCl','NaCl','Mg(OH)₂','H₂SO₄','CH₄'],answer:2,explanation:'O hidróxido de magnésio é uma base fraca que neutraliza o excesso de ácido gástrico.'}
     ]
   },
-  'quimica::Química Inorgânica::Sais': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Sais': {
     intro: 'Sais resultam da reação entre ácido e base e estão em tudo: do sal de cozinha ao fertilizante. Aprenda a nomeá-los e a prever sua solubilidade.',
     article: `
       <section id="conceito"><h2>O que é um sal</h2>
@@ -150,7 +150,7 @@ export const quimicaInorganica = {
       {question:'O sal formado na reação entre NaOH e H₂CO₃ em proporção 2:1 é:',options:['NaHCO₃','Na₂CO₃','Na₂O','NaOH','CO₂'],answer:1,explanation:'2NaOH + H₂CO₃ → Na₂CO₃ + 2H₂O: o carbonato de sódio é o sal de neutralização total.'}
     ]
   },
-  'quimica::Química Inorgânica::Teorias de Brønsted-Lowry e Lewis': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Teorias de Brønsted-Lowry e Lewis': {
     intro: 'Modelos mais amplos de ácido-base: Brønsted-Lowry trata da doação de prótons; Lewis, do compartilhamento de elétrons. Eles explicam o que Arrhenius não alcança.',
     article: `
       <section id="bronsted"><h2>Brønsted-Lowry: prótons</h2>

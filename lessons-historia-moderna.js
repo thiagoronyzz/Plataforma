@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaModerna = {
-  'historia::Idade Moderna::Renascimento Cultural e Científico': {
+  'historia::Transição para a Modernidade::Renascimento Cultural e Científico': {
     intro: 'Entre os séculos XIV e XVII, artistas e estudiosos retomaram a Antiguidade e colocaram o ser humano no centro da investigação, mudando arte, ciência e política.',
     article: `
       <section id="humanismo"><h2>Humanismo</h2>
@@ -29,7 +29,7 @@ export const historiaModerna = {
       {question:'A imprensa de tipos móveis teve impacto porque:',options:['reduziu custo e multiplicou cópias','acabou com o latim','proibiu a leitura','criou as universidades','substituiu a pintura'],answer:0,explanation:'A difusão rápida de textos acelerou mudanças culturais.'}
     ]
   },
-  'historia::Idade Moderna::Reforma Protestante e Contrarreforma': {
+  'historia::Transição para a Modernidade::Reforma Protestante e Contrarreforma': {
     intro: 'Em 1517, uma crítica às indulgências abriu uma fratura no cristianismo ocidental. A Reforma mudou Igreja, política e alfabetização; a Contrarreforma reorganizou o catolicismo.',
     article: `
       <section id="causas"><h2>Causas e Lutero</h2>
@@ -58,7 +58,7 @@ export const historiaModerna = {
       {question:'A Companhia de Jesus atuou sobretudo em:',options:['educação e missões','comércio de especiarias','guerra naval','mineração','construção de estradas'],answer:0,explanation:'Os jesuítas fundaram colégios e missões em vários continentes.'}
     ]
   },
-  'historia::Idade Moderna::Absolutismo': {
+  'historia::Transição para a Modernidade::Absolutismo': {
     intro: 'O rei absoluto concentrou exércitos, impostos e leis. A justificativa foi religiosa e filosófica, mas o poder dependia de negociação com elites e de uma burocracia em construção.',
     article: `
       <section id="teorias"><h2>Justificativas do poder</h2>
@@ -87,7 +87,7 @@ export const historiaModerna = {
       {question:'Hobbes justificava o poder soberano como:',options:['vontade divina','resultado de um contrato para evitar a guerra de todos','tradição feudal','direito de conquista','escolha da nobreza'],answer:1,explanation:'O medo do estado de natureza levava os indivíduos a ceder poder.'}
     ]
   },
-  'historia::Idade Moderna::Mercantilismo': {
+  'historia::Transição para a Modernidade::Mercantilismo': {
     intro: 'Mercantilismo foi o conjunto de práticas econômicas dos Estados modernos: acumular metal, vender mais que comprar e controlar as colônias como fonte de riqueza.',
     article: `
       <section id="principios"><h2>Princípios</h2>
@@ -116,7 +116,7 @@ export const historiaModerna = {
       {question:'Uma crítica ao mercantilismo é que ele:',options:['ignora o comércio','parte da ideia de riqueza fixa e encarece produtos','reduz impostos','estimula a concorrência','elimina monopólios'],answer:1,explanation:'Smith mostrou que a produção e a troca podem ampliar a riqueza.'}
     ]
   },
-  'historia::Idade Moderna::Revolução Inglesa': {
+  'historia::Transição para a Modernidade::Revolução Inglesa': {
     intro: 'Duas revoluções em menos de cinquenta anos transformaram a Inglaterra: a monarquia perdeu a disputa com o Parlamento e nasceu a monarquia constitucional.',
     article: `
       <section id="stuart"><h2>Os Stuart e o conflito</h2>
@@ -145,7 +145,7 @@ export const historiaModerna = {
       {question:'O Bill of Rights de 1689 estabeleceu:',options:['censura de imprensa','leis e impostos dependentes do Parlamento','o catolicismo oficial','o absolutismo','a abolição do Parlamento'],answer:1,explanation:'Foi a base jurídica da monarquia constitucional.'}
     ]
   },
-  'historia::Idade Moderna::Iluminismo': {
+  'historia::Transição para a Modernidade::Iluminismo': {
     intro: 'O Iluminismo confiou na razão como instrumento de crítica. Suas ideias sobre direitos, separação de poderes e contrato social alimentaram revoluções e constituições.',
     article: `
       <section id="ideias"><h2>O projeto iluminista</h2>
@@ -174,7 +174,7 @@ export const historiaModerna = {
       {question:'O despotismo esclarecido se caracterizou por:',options:['reformas administrativas sem participação política','eleições gerais','fim das monarquias','abolição dos impostos','governo do povo'],answer:0,explanation:'Monarcas adotaram ideias iluministas sem dividir o poder.'}
     ]
   },
-  'historia::Idade Moderna::Independência dos EUA': {
+  'historia::Transição para a Modernidade::Independência dos EUA': {
     intro: 'Treze colônias com perfis econômicos diferentes uniram-se contra impostos metropolitanos e criaram a primeira república constitucional moderna.',
     article: `
       <section id="colonias"><h2>As treze colônias</h2>
@@ -203,7 +203,7 @@ export const historiaModerna = {
       {question:'O Colégio Eleitoral foi criado como:',options:['solução de compromisso para eleger o presidente','forma de eleger senadores','tribunal constitucional','sistema de votação direta','órgão judiciário'],answer:0,explanation:'Evitava eleição direta e dava peso aos estados.'}
     ]
   },
-  'historia::Idade Moderna::Revolução Francesa': {
+  'historia::Transição para a Modernidade::Revolução Francesa': {
     intro: 'A Revolução Francesa derrubou a ordem feudal, proclamou direitos universais e criou novas formas de política, mas também produziu violência e autoritarismo.',
     article: `
       <section id="crise"><h2>A crise do Antigo Regime</h2>
@@ -232,7 +232,7 @@ export const historiaModerna = {
       {question:'O Bloqueio Continental afetou o Brasil porque:',options:['levou a corte portuguesa a se transferir para o Rio','proibiu o açúcar','fechou os portos franceses','criou a República','acabou com a escravidão'],answer:0,explanation:'A fuga da corte abriu os portos e antecipou a independência.'}
     ]
   },
-  'historia::Idade Moderna::Revoluções Liberais e Nacionalismo no Século XIX': {
+  'historia::Transição para a Modernidade::Revoluções Liberais e Nacionalismo no Século XIX': {
     intro: 'Depois de Napoleão, as potências tentaram restaurar a ordem antiga. Ondas revolucionárias e movimentos nacionais desfizeram esse arranjo ao longo do século XIX.',
     article: `
       <section id="viena"><h2>O Congresso de Viena</h2>
@@ -261,7 +261,7 @@ export const historiaModerna = {
       {question:'A unificação alemã foi proclamada em:',options:['1848','1861','1871','1889','1815'],answer:2,explanation:'O Império Alemão foi proclamado em Versalhes, em 1871.'}
     ]
   },
-  'historia::Idade Moderna::Revolução Industrial': {
+  'historia::Transição para a Modernidade::Revolução Industrial': {
     intro: 'A partir da Inglaterra do século XVIII, máquinas e fábricas mudaram a produção, a cidade, o trabalho e as relações sociais em escala global.',
     article: `
       <section id="condicoes"><h2>Por que a Inglaterra</h2>

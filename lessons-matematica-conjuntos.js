@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaConjuntos = {
-  'matematica::Conjuntos::Conceito de Conjunto e Pertinência': {
+  'matematica::Contagem e Conjuntos::Conceito de Conjunto e Pertinência': {
     intro: 'Conjunto é uma coleção de elementos. Entenda a notação, a relação de pertinência, os subconjuntos e os conjuntos numéricos que aparecem em todo o curso.',
     article: `
       <section id="notacao"><h2>Notação e leitura</h2>
@@ -30,7 +30,7 @@ export const matematicaConjuntos = {
       {question:'O intervalo (0, 5] representa:',options:['os inteiros de 0 a 5','os reais maiores que 0 e menores ou iguais a 5','os reais de 0 a 5, incluindo o 0','apenas 0 e 5','os reais maiores que 5'],answer:1,explanation:'O parêntese em 0 exclui o zero; o colchete em 5 inclui o cinco. Assim, o intervalo começa depois do zero e termina no cinco, incluindo-o.'}
     ]
   },
-  'matematica::Conjuntos::Operações com Conjuntos': {
+  'matematica::Contagem e Conjuntos::Operações com Conjuntos': {
     intro: 'União, interseção, diferença e complementar combinam conjuntos. Domine as operações e a fórmula que conta elementos sem dupla contagem.',
     article: `
       <section id="uniao"><h2>União e interseção</h2>
@@ -60,7 +60,7 @@ export const matematicaConjuntos = {
       {question:'Com U = {1, 2, …, 10} e A = {1, 2, 3, 4}, o complementar de A em U tem:',options:['4 elementos','5 elementos','6 elementos','7 elementos','10 elementos'],answer:2,explanation:'O complementar é {5, 6, 7, 8, 9, 10}, com 10 − 4 = 6 elementos.'}
     ]
   },
-  'matematica::Conjuntos::Diagrama de Venn': {
+  'matematica::Contagem e Conjuntos::Diagrama de Venn': {
     intro: 'O diagrama de Venn transforma problemas de conjuntos em regiões visíveis. Aprenda a montar, preencher de dentro para fora e conferir os totais.',
     article: `
       <section id="estrutura"><h2>As regiões do diagrama</h2>
@@ -88,7 +88,7 @@ export const matematicaConjuntos = {
       {question:'“Pelo menos um dos dois” e “apenas um dos dois” em um diagrama de dois conjuntos:',options:['são sempre iguais','diferem pela interseção','diferem pela região externa','diferem pela união','não podem ser calculados'],answer:1,explanation:'“Pelo menos um” = apenas A + apenas B + interseção; “apenas um” = apenas A + apenas B. A diferença é a interseção.'}
     ]
   },
-  'matematica::Conjuntos::Problemas com Conjuntos': {
+  'matematica::Contagem e Conjuntos::Problemas com Conjuntos': {
     intro: 'Problemas de conjuntos aparecem em pesquisas, matrículas e mercados. Organize os dados, escolha entre diagrama e fórmula e traduza cada pergunta em uma região.',
     article: `
       <section id="traduzir"><h2>Traduzindo o enunciado</h2>

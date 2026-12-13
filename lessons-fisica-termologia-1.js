@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaTermologia1 = {
-  'fisica::Termologia I::Termometria': {
+  'fisica::Termologia e Termodinâmica::Termometria': {
     intro: 'Temperatura e calor não são a mesma coisa. Aprenda a interpretar escalas termométricas, converter Celsius, Kelvin e Fahrenheit e reconhecer o equilíbrio térmico.',
     article: `
       <section id="temperatura"><h2>Temperatura mede agitação térmica</h2>
@@ -25,7 +25,7 @@ export const fisicaTermologia1 = {
       {question:'Uma temperatura corporal de 36,5 °C corresponde, em kelvin, a aproximadamente:',options:['236,5 K','273,0 K','309,5 K','329,5 K','365,0 K'],answer:2,explanation:'K = 36,5 + 273 = 309,5 K. A conversão soma 273 ao valor em Celsius.'}
     ]
   },
-  'fisica::Termologia I::Calorimetria': {
+  'fisica::Termologia e Termodinâmica::Calorimetria': {
     intro: 'Calorimetria mede a energia térmica transferida. Aprenda a calcular calor sensível com massa, calor específico e variação de temperatura, e a interpretar trocas em um calorímetro.',
     article: `
       <section id="calor-sensivel"><h2>Calor sensível</h2>
@@ -51,7 +51,7 @@ export const fisicaTermologia1 = {
       {question:'Em um calorímetro ideal, 100 g de água a 20 °C são misturados com 100 g de água a 60 °C. A temperatura final de equilíbrio é:',options:['20 °C','30 °C','40 °C','50 °C','60 °C'],answer:2,explanation:'Como as massas e os calores específicos são iguais, a temperatura de equilíbrio é a média aritmética: (20 + 60) ÷ 2 = 40 °C. O calor cedido por uma massa é igual ao recebido pela outra.'}
     ]
   },
-  'fisica::Termologia I::Estados da Matéria e Gráficos Calor × Temperatura': {
+  'fisica::Termologia e Termodinâmica::Estados da Matéria e Gráficos Calor × Temperatura': {
     intro: 'Ao aquecer uma substância, a temperatura nem sempre sobe de forma contínua. Aprenda a interpretar os patamares do gráfico calor × temperatura e a identificar as mudanças de estado.',
     article: `
       <section id="estados"><h2>Estados de agregação</h2>
@@ -77,7 +77,7 @@ export const fisicaTermologia1 = {
       {question:'No patamar de vaporização da água a 100 °C, a substância:',options:['Ainda está totalmente líquida durante todo o patamar.','Passa gradualmente de líquido para vapor, sem variar a temperatura.','Já é vapor desde o início do patamar.','Tem temperatura crescente.','Sofre sublimação.'],answer:1,explanation:'Durante a vaporização, a água muda de líquido para vapor enquanto a temperatura permanece em 100 °C, à pressão atmosférica normal. A energia recebida é latente.'}
     ]
   },
-  'fisica::Termologia I::Mudanças de Fase': {
+  'fisica::Termologia e Termodinâmica::Mudanças de Fase': {
     intro: 'Fusão, vaporização, condensação e sublimação transferem energia sem mudar a temperatura. Aprenda o papel do calor latente e a calcular a energia dessas transições.',
     article: `
       <section id="tipos"><h2>As mudanças de fase</h2>
@@ -103,7 +103,7 @@ export const fisicaTermologia1 = {
       {question:'Durante a ebulição da água a 100 °C, ao nível do mar, a temperatura:',options:['Aumenta continuamente.','Diminui continuamente.','Permanece constante até toda a água vaporizar.','Oscila entre 0 °C e 100 °C.','Aumenta apenas na superfície.'],answer:2,explanation:'Enquanto houver água líquida em ebulição à pressão constante, a temperatura permanece em 100 °C. A energia recebida é usada para vaporizar a água.'}
     ]
   },
-  'fisica::Termologia I::Dilatação Térmica': {
+  'fisica::Termologia e Termodinâmica::Dilatação Térmica': {
     intro: 'Ao aquecer, os corpos geralmente se dilatam. Aprenda as fórmulas de dilatação linear, superficial e volumétrica, os coeficientes e as consequências práticas.',
     article: `
       <section id="linear"><h2>Dilatação linear</h2>

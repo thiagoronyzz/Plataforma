@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaEletroquimica = {
-  'quimica::Eletroquímica::Reações de Oxirredução': {
+  'quimica::Eletroquímica e Radioatividade::Reações de Oxirredução': {
     intro: 'Eletroquímica nasce da transferência de elétrons. Relembrar oxidação, redução e agentes é o ponto de partida para entender pilhas e eletrólise.',
     article: `
       <section id="conceito"><h2>Oxidação e redução</h2>
@@ -30,7 +30,7 @@ export const quimicaEletroquimica = {
       {question:'A corrosão do ferro é um processo de:',options:['redução do ferro','oxidação do ferro','neutralização','hidrólise','precipitação'],answer:1,explanation:'O ferro metálico perde elétrons formando íons e óxidos hidratados.'}
     ]
   },
-  'quimica::Eletroquímica::Pilhas Eletroquímicas': {
+  'quimica::Eletroquímica e Radioatividade::Pilhas Eletroquímicas': {
     intro: 'Pilhas transformam energia química em elétrica separando as semi-reações. Conhecer ânodo, cátodo e ponte salina é indispensável.',
     article: `
       <section id="estrutura"><h2>Estrutura de uma pilha</h2>
@@ -60,7 +60,7 @@ export const quimicaEletroquimica = {
       {question:'Na pilha, o polo positivo corresponde ao:',options:['ânodo','cátodo','eletrólito','ponte salina','fio'],answer:1,explanation:'O cátodo recebe elétrons e é o polo positivo da pilha.'}
     ]
   },
-  'quimica::Eletroquímica::Potencial de Redução e FEM da Pilha': {
+  'quimica::Eletroquímica e Radioatividade::Potencial de Redução e FEM da Pilha': {
     intro: 'Potenciais padrão de redução permitem prever quem oxida, quem reduz e qual a voltagem de uma pilha antes de montá-la.',
     article: `
       <section id="potencial"><h2>Potencial padrão de redução</h2>
@@ -90,7 +90,7 @@ export const quimicaEletroquimica = {
       {question:'Ao balancear uma semi-reação com coeficiente 2, o potencial E°:',options:['dobra','cai à metade','não se altera','troca de sinal','zera'],answer:2,explanation:'O potencial é propriedade intensiva e não depende da quantidade de matéria.'}
     ]
   },
-  'quimica::Eletroquímica::Eletrólise': {
+  'quimica::Eletroquímica e Radioatividade::Eletrólise': {
     intro: 'Na eletrólise, a corrente elétrica força uma reação não espontânea. É o processo por trás da obtenção de metais, do cromado e da água sanitária.',
     article: `
       <section id="conceito"><h2>Eletrólise e eletrólise ígnea</h2>
@@ -120,7 +120,7 @@ export const quimicaEletroquimica = {
       {question:'A galvanoplastia usa a peça a ser revestida como:',options:['ânodo','cátodo','eletrólito','fonte','membrana'],answer:1,explanation:'No cátodo ocorre a redução dos íons metálicos, que se depositam sobre a peça.'}
     ]
   },
-  'quimica::Eletroquímica::Leis de Faraday': {
+  'quimica::Eletroquímica e Radioatividade::Leis de Faraday': {
     intro: 'As leis de Faraday relacionam a quantidade de carga elétrica com a massa de substância transformada na eletrólise.',
     article: `
       <section id="primeira"><h2>Primeira lei de Faraday</h2>
@@ -150,7 +150,7 @@ export const quimicaEletroquimica = {
       {question:'Com a mesma carga, a massa depositada de diferentes metais é proporcional a:',options:['M × n','M/n','n/M','1/M','n'],answer:1,explanation:'A razão massa molar por número de elétrons é o equivalente-grama.'}
     ]
   },
-  'quimica::Eletroquímica::Aplicações': {
+  'quimica::Eletroquímica e Radioatividade::Aplicações (eletroquímica)': {
     intro: 'Da bateria do celular à proteção de tubulações, a eletroquímica sustenta tecnologias do dia a dia e decisões ambientais importantes.',
     article: `
       <section id="baterias"><h2>Baterias e acumuladores</h2>

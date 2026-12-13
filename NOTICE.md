@@ -42,3 +42,12 @@ repositório ou entre em contato pelo próprio GitHub. Pedidos de remoção são
 
 Este documento é uma declaração de práticas editoriais do projeto e não constitui parecer jurídico. Para uso comercial em
 larga escala, recomenda-se revisão por advogado especializado em propriedade intelectual.
+
+## Reorganização do catálogo
+
+Em dezembro de 2026 o catálogo foi reorganizado em 61 unidades temáticas derivadas da matriz de referência do ENEM e da BNCC,
+substituindo a divisão anterior. A lista factual de subtópicos foi preservada (978 objetos de conhecimento), mas o agrupamento,
+a ordem e os nomes dos temas são definidos por este projeto, conforme descrito em [CATALOGO.md](CATALOGO.md).
+
+Links antigos continuam funcionando: `compat-alias.js` mapeia nomes de temas anteriores para os atuais, e o progresso salvo
+é migrado automaticamente no primeiro acesso após a atualização.

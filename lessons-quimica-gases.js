@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaGases = {
-  'quimica::Gases::Variáveis de Estado': {
+  'quimica::Estequiometria, Gases e Soluções::Variáveis de Estado': {
     intro: 'Pressão, volume, temperatura e quantidade de matéria descrevem o estado de um gás. Entender cada variável é o alicerce de toda a química de gases.',
     article: `
       <section id="variaveis"><h2>As variáveis de estado</h2>
@@ -30,7 +30,7 @@ export const quimicaGases = {
       {question:'A quantidade de matéria de um gás é medida em:',options:['gramas','litros','mol','atm','kelvin'],answer:2,explanation:'n representa o número de mols da amostra gasosa.'}
     ]
   },
-  'quimica::Gases::Transformações Gasosas': {
+  'quimica::Estequiometria, Gases e Soluções::Transformações Gasosas': {
     intro: 'Isotérmica, isobárica e isocórica: cada transformação mantém uma variável constante e revela uma relação entre as outras.',
     article: `
       <section id="isotermica"><h2>Transformação isotérmica</h2>
@@ -60,7 +60,7 @@ export const quimicaGases = {
       {question:'Aquecer uma lata de aerossol é perigoso porque:',options:['o volume aumenta muito','a pressão cresce com o volume fixo','o gás se liquefaz','a temperatura cai','a massa aumenta'],answer:1,explanation:'Com volume constante, o aumento de temperatura eleva a pressão e pode romper o recipiente.'}
     ]
   },
-  'quimica::Gases::Equação Geral dos Gases': {
+  'quimica::Estequiometria, Gases e Soluções::Equação Geral dos Gases': {
     intro: 'A equação geral reúne as três leis parciais em uma só relação. É o atalho para resolver problemas em que nada permanece constante.',
     article: `
       <section id="equacao"><h2>A equação geral</h2>
@@ -90,7 +90,7 @@ export const quimicaGases = {
       {question:'Um gás a 2 atm e 300 K ocupa 3 L. Se a temperatura cair para 150 K com o mesmo volume, a pressão será:',options:['0,5 atm','1 atm','2 atm','4 atm','6 atm'],answer:1,explanation:'P₂ = P₁T₂/T₁ = 2 × 150/300 = 1 atm.'}
     ]
   },
-  'quimica::Gases::Equação de Clapeyron': {
+  'quimica::Estequiometria, Gases e Soluções::Equação de Clapeyron': {
     intro: 'PV = nRT é a equação de estado dos gases ideais. Ela conecta pressão, volume, temperatura e quantidade de matéria em uma única expressão.',
     article: `
       <section id="equacao"><h2>A equação de estado</h2>
@@ -120,7 +120,7 @@ export const quimicaGases = {
       {question:'Um gás real se aproxima do comportamento ideal quando:',options:['a pressão é alta','a temperatura é baixa','a pressão é baixa e a temperatura alta','o volume é pequeno','há muitas colisões'],answer:2,explanation:'Nessas condições, as interações intermoleculares e o volume das moléculas são menos significativos.'}
     ]
   },
-  'quimica::Gases::Misturas Gasosas': {
+  'quimica::Estequiometria, Gases e Soluções::Misturas Gasosas': {
     intro: 'Em uma mistura gasosa, cada gás contribui com sua pressão parcial. A lei de Dalton e a fração molar explicam desde o ar que respiramos até a anestesia.',
     article: `
       <section id="dalton"><h2>Lei de Dalton</h2>

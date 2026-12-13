@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaFinanceiraAvancada = {
-  'matematica::Matemática Financeira Avançada::Juros Compostos': {
+  'matematica::Matemática Financeira::Juros Compostos': {
     intro: 'Nos juros compostos, a taxa incide sobre o montante acumulado. Entenda a fórmula, compare com os juros simples e calcule prazos e taxas.',
     article: `
       <section id="formula"><h2>A fórmula e a diferença essencial</h2>
@@ -30,7 +30,7 @@ export const matematicaFinanceiraAvancada = {
       {question:'Uma taxa de 12% ao ano, em juros compostos, equivale a uma taxa mensal de aproximadamente:',options:['1%','0,95%','1,2%','2%','0,12%'],answer:1,explanation:'(1,12)^(1/12) − 1 ≈ 0,00949 = 0,949% ao mês. Dividir 12 por 12 daria 1%, o que superestima a taxa.'}
     ]
   },
-  'matematica::Matemática Financeira Avançada::Taxas Equivalentes': {
+  'matematica::Matemática Financeira::Taxas Equivalentes': {
     intro: 'Uma taxa de 1% ao mês não equivale a 12% ao ano. Aprenda a converter taxas entre períodos, a distinguir nominal de efetiva e a comparar aplicações corretamente.',
     article: `
       <section id="equivalencia"><h2>O que significa equivalência</h2>
@@ -60,7 +60,7 @@ export const matematicaFinanceiraAvancada = {
       {question:'Duas taxas de 1% ao mês, em dois meses, equivalem a:',options:['2%','2,01%','1,5%','2,1%','1%'],answer:1,explanation:'Os fatores se multiplicam: 1,01 × 1,01 = 1,0201, isto é, 2,01%.'}
     ]
   },
-  'matematica::Matemática Financeira Avançada::Logaritmos Aplicados a Juros Compostos': {
+  'matematica::Matemática Financeira::Logaritmos Aplicados a Juros Compostos': {
     intro: 'Quando o prazo é a incógnita dos juros compostos, o logaritmo resolve. Aprenda a isolar n, estimar com a regra dos 72 e interpretar resultados fracionários.',
     article: `
       <section id="isolando"><h2>Isolando o prazo</h2>
@@ -90,7 +90,7 @@ export const matematicaFinanceiraAvancada = {
       {question:'Um prazo calculado de 20,5 meses significa que o valor-alvo é atingido:',options:['em 20 meses exatos','entre o 20º e o 21º mês','em 21 meses e meio','apenas em 30 meses','nunca'],answer:1,explanation:'O valor fracionário indica que o alvo é alcançado no meio do período seguinte, entre o 20º e o 21º mês.'}
     ]
   },
-  'matematica::Matemática Financeira Avançada::Financiamento, Capitalização e Amortização': {
+  'matematica::Matemática Financeira::Financiamento, Capitalização e Amortização': {
     intro: 'Em financiamentos, cada parcela tem juros e amortização. Entenda os sistemas de amortização, calcule parcelas e veja para onde vai o dinheiro pago.',
     article: `
       <section id="conceitos"><h2>Parcela, juros e amortização</h2>

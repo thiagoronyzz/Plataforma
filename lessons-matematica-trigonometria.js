@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaTrigonometria = {
-  'matematica::Trigonometria::Razões Trigonométricas no Triângulo Retângulo': {
+  'matematica::Geometria Plana e Trigonometria::Razões Trigonométricas no Triângulo Retângulo': {
     intro: 'Seno, cosseno e tangente relacionam lados e ângulos do triângulo retângulo. São a ponte entre medidas que você consegue fazer e distâncias que não consegue alcançar.',
     article: `
       <section id="razoes"><h2>As três razões</h2>
@@ -31,7 +31,7 @@ export const matematicaTrigonometria = {
       {question:'O deslocamento horizontal de uma rampa de 10 m com 30° de inclinação é aproximadamente:',options:['5 m','8,66 m','10 m','17,3 m','20 m'],answer:1,explanation:'cos 30° = d/10 e cos 30° ≈ 0,866, então d ≈ 8,66 m.'}
     ]
   },
-  'matematica::Trigonometria::Ângulos Notáveis': {
+  'matematica::Geometria Plana e Trigonometria::Ângulos Notáveis': {
     intro: 'Trinta, quarenta e cinco e sessenta graus aparecem em quase toda questão de trigonometria. Conhecer os valores e saber de onde eles vêm resolve o problema sem tabela.',
     article: `
       <section id="tabela"><h2>A tabela essencial</h2>
@@ -62,7 +62,7 @@ export const matematicaTrigonometria = {
       {question:'Uma escada de 8 m apoia-se em uma parede formando 45° com o solo. A altura atingida é aproximadamente:',options:['4 m','5,66 m','6,93 m','8 m','11,3 m'],answer:1,explanation:'h = 8 · sen 45° = 8 · 0,707 ≈ 5,66 m, o mesmo valor do afastamento horizontal.'}
     ]
   },
-  'matematica::Trigonometria::Lei dos Senos': {
+  'matematica::Geometria Plana e Trigonometria::Lei dos Senos': {
     intro: 'Quando o triângulo não é retângulo, a lei dos senos permite calcular lados e ângulos a partir de pares opostos. É a ferramenta para triângulos quaisquer com ângulos conhecidos.',
     article: `
       <section id="enunciado"><h2>O enunciado da lei</h2>
@@ -93,7 +93,7 @@ export const matematicaTrigonometria = {
       {question:'Se A = 30°, B = 80° e C = 70°, a razão a/sen A é:',options:['maior que b/sen B','menor que b/sen B','igual a b/sen B','igual a zero','impossível de determinar'],answer:2,explanation:'Pela lei dos senos, todas as razões lado/seno do ângulo oposto são iguais à mesma constante 2R.'}
     ]
   },
-  'matematica::Trigonometria::Lei dos Cossenos': {
+  'matematica::Geometria Plana e Trigonometria::Lei dos Cossenos': {
     intro: 'A lei dos cossenos generaliza Pitágoras para qualquer triângulo. É a ferramenta certa quando se conhecem dois lados e o ângulo entre eles, ou os três lados.',
     article: `
       <section id="formula"><h2>A fórmula</h2>
@@ -124,7 +124,7 @@ export const matematicaTrigonometria = {
       {question:'Dois deslocamentos de 10 km e 10 km formam 120° entre si. A distância entre os pontos final e inicial é:',options:['10 km','10√3 km','17,3 km','20 km','20√3 km'],answer:1,explanation:'d² = 100 + 100 − 2 · 10 · 10 · (−0,5) = 200 + 100 = 300, então d = √300 = 10√3 ≈ 17,3 km.'}
     ]
   },
-  'matematica::Trigonometria::Ciclo Trigonométrico': {
+  'matematica::Geometria Plana e Trigonometria::Ciclo Trigonométrico': {
     intro: 'O ciclo trigonométrico amplia seno e cosseno para qualquer ângulo. Com ele você lê sinais, converte graus em radianos e encontra arcos equivalentes.',
     article: `
       <section id="construcao"><h2>O ciclo de raio 1</h2>
@@ -155,7 +155,7 @@ export const matematicaTrigonometria = {
       {question:'A tangente não está definida em:',options:['0°','45°','60°','90°','180°'],answer:3,explanation:'tg θ = sen θ/cos θ. Em 90°, o cosseno é zero, então a tangente não existe.'}
     ]
   },
-  'matematica::Trigonometria::Relações Trigonométricas Fundamentais': {
+  'matematica::Geometria Plana e Trigonometria::Relações Trigonométricas Fundamentais': {
     intro: 'As identidades trigonométricas conectam seno, cosseno e tangente. Com a relação fundamental, você obtém uma razão a partir da outra sem calcular ângulos.',
     article: `
       <section id="fundamental"><h2>A relação fundamental</h2>

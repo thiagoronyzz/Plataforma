@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const biologiaTaxonomia = {
-  'biologia::Classificação dos Seres Vivos e Taxonomia::Fundamentos da Taxonomia': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Fundamentos da Taxonomia': {
     intro: 'Nomear e agrupar é o primeiro passo para estudar a diversidade. A taxonomia cria regras para que um nome signifique a mesma coisa em qualquer lugar do mundo.',
     article: `
       <section id="nome"><h2>Nomear para conhecer</h2>
@@ -28,7 +28,7 @@ export const biologiaTaxonomia = {
       {question:'Nomes científicos são em latim porque:',options:['é a língua dos cientistas atuais','é uma língua morta, estável e internacional','facilita a tradução automática','é exigência legal','evita nomes longos'],answer:1,explanation:'Uma língua morta não muda com o uso cotidiano, o que garante estabilidade.'}
     ]
   },
-  'biologia::Classificação dos Seres Vivos e Taxonomia::Critérios de Classificação': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Critérios de Classificação': {
     intro: 'Nenhum critério isolado resolve a classificação. Morfologia, desenvolvimento, comportamento e moléculas precisam ser confrontados entre si.',
     article: `
       <section id="morfologia"><h2>Critérios morfológicos</h2>
@@ -56,7 +56,7 @@ export const biologiaTaxonomia = {
       {question:'Cantos e rituais de corte são critérios:',options:['morfológicos','comportamentais','bioquímicos','fósseis','geográficos'],answer:1,explanation:'São padrões de comportamento usados como barreira reprodutiva.'}
     ]
   },
-  'biologia::Classificação dos Seres Vivos e Taxonomia::Cladogramas e Filogenias': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Cladogramas e Filogenias': {
     intro: 'Um cladograma é um diagrama de parentesco. Ler corretamente significa olhar para os nós e para os caracteres compartilhados, não para a ordem horizontal dos ramos.',
     article: `
       <section id="leitura"><h2>Como ler um cladograma</h2>
@@ -85,7 +85,7 @@ export const biologiaTaxonomia = {
       {question:'O princípio da parcimônia prefere a árvore que exige:',options:['mais convergências','menos mudanças evolutivas','mais caracteres','menos táxons','mais nós'],answer:1,explanation:'A explicação mais simples é a de menor custo evolutivo.'}
     ]
   },
-  'biologia::Classificação dos Seres Vivos e Taxonomia::Domínios e Reinos': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Domínios e Reinos': {
     intro: 'A divisão em reinos foi construída com morfologia e largamente reformada pelo DNA. Hoje os seres vivos se organizam em três domínios e cinco reinos.',
     article: `
       <section id="dominios"><h2>Três domínios</h2>

@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaEletrostatica = {
-  'fisica::Eletrostática::Carga Elétrica': {
+  'fisica::Eletricidade e Magnetismo::Carga Elétrica': {
     intro: 'Carga elétrica é uma propriedade da matéria que origina forças elétricas. Aprenda a quantização, a conservação e a diferença entre condutores e isolantes.',
     article: `
       <section id="carga"><h2>Carga positiva e negativa</h2>
@@ -25,7 +25,7 @@ export const fisicaEletrostatica = {
       {question:'Um material que permite o movimento relativamente livre de cargas é chamado de:',options:['Isolante','Condutor','Dielétrico','Neutro','Semicondutor isolante'],answer:1,explanation:'Condutores, como os metais, permitem mobilidade de cargas. Isolantes dificultam esse movimento.'}
     ]
   },
-  'fisica::Eletrostática::Processos de Eletrização': {
+  'fisica::Eletricidade e Magnetismo::Processos de Eletrização': {
     intro: 'Um corpo pode ser eletrizado por atrito, contato ou indução. Cada processo transfere ou redistribui cargas de maneira diferente.',
     article: `
       <section id="atrito"><h2>Eletrização por atrito</h2>
@@ -50,7 +50,7 @@ export const fisicaEletrostatica = {
       {question:'O aterramento de um condutor durante a indução serve para:',options:['Criar cargas elétricas.','Permitir que cargas escoem para a terra.','Aumentar a massa do condutor.','Impedir qualquer movimento de cargas.','Tornar o condutor um isolante.'],answer:1,explanation:'A ligação à terra permite que cargas escoem ou sejam neutralizadas. Ao desfazer a ligação, o condutor pode ficar com carga oposta à do indutor.'}
     ]
   },
-  'fisica::Eletrostática::Lei de Coulomb': {
+  'fisica::Eletricidade e Magnetismo::Lei de Coulomb': {
     intro: 'A lei de Coulomb descreve a força entre cargas elétricas puntiformes. A intensidade depende das cargas e do inverso do quadrado da distância.',
     article: `
       <section id="formula"><h2>A força entre duas cargas</h2>
@@ -76,7 +76,7 @@ export const fisicaEletrostatica = {
       {question:'A unidade da força na lei de Coulomb é:',options:['coulomb','newton','volt','joule','ampère'],answer:1,explanation:'A força é medida em newtons (N). O coulomb mede carga, o volt mede potencial e o joule mede energia.'}
     ]
   },
-  'fisica::Eletrostática::Campo Elétrico': {
+  'fisica::Eletricidade e Magnetismo::Campo Elétrico': {
     intro: 'O campo elétrico descreve a influência de uma carga no espaço ao seu redor. Aprenda a calcular sua intensidade, direção e sentido.',
     article: `
       <section id="definicao"><h2>Campo elétrico</h2>
@@ -102,7 +102,7 @@ export const fisicaEletrostatica = {
       {question:'A força elétrica sobre uma carga de prova negativa tem sentido:',options:['Igual ao campo.','Oposto ao campo.','Perpendicular ao campo.','Nulo.','Sempre vertical.'],answer:1,explanation:'A força sobre uma carga negativa aponta no sentido oposto ao campo elétrico. Sobre uma carga positiva, a força tem o mesmo sentido do campo.'}
     ]
   },
-  'fisica::Eletrostática::Potencial Elétrico e Diferença de Potencial': {
+  'fisica::Eletricidade e Magnetismo::Potencial Elétrico e Diferença de Potencial': {
     intro: 'Potencial elétrico é energia por unidade de carga. A diferença de potencial, medida em volts, está ligada ao trabalho e ao movimento de cargas.',
     article: `
       <section id="potencial"><h2>Potencial elétrico</h2>
@@ -128,7 +128,7 @@ export const fisicaEletrostatica = {
       {question:'Uma carga de 3 µC é submetida a uma ddp de 200 V. A variação de energia potencial é:',options:['6 × 10⁻⁴ J','6 × 10⁻³ J','6 × 10⁻² J','0,6 J','600 J'],answer:0,explanation:'E_p = qV = 3 × 10⁻⁶ × 200 = 6 × 10⁻⁴ J. A energia depende da carga e da diferença de potencial.'}
     ]
   },
-  'fisica::Eletrostática::Trabalho da Força Elétrica': {
+  'fisica::Eletricidade e Magnetismo::Trabalho da Força Elétrica': {
     intro: 'A força elétrica realiza trabalho quando uma carga se desloca entre potenciais diferentes. Esse trabalho é independente do caminho em campos conservativos.',
     article: `
       <section id="trabalho"><h2>Trabalho e diferença de potencial</h2>

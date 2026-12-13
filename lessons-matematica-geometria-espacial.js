@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaGeometriaEspacial = {
-  'matematica::Geometria Espacial::Conceitos Fundamentais': {
+  'matematica::Geometria Espacial e Analítica::Conceitos Fundamentais': {
     intro: 'Sólidos geométricos ocupam espaço e têm faces, arestas e vértices. Reconhecer poliedros, corpos redondos e a relação de Euler é o ponto de partida para calcular áreas e volumes.',
     article: `
       <section id="solidos"><h2>Poliedros e corpos redondos</h2>
@@ -33,7 +33,7 @@ export const matematicaGeometriaEspacial = {
       {question:'A planificação de um cilindro é formada por:',options:['seis quadrados','dois círculos e um retângulo','quatro triângulos','um círculo e um triângulo','dois retângulos e um quadrado'],answer:1,explanation:'O cilindro tem duas bases circulares e uma superfície lateral que, aberta, forma um retângulo de base igual ao comprimento da circunferência.'}
     ]
   },
-  'matematica::Geometria Espacial::Prismas': {
+  'matematica::Geometria Espacial e Analítica::Prismas': {
     intro: 'Prismas são sólidos com duas bases paralelas e faces laterais retangulares. Com três fórmulas — área da base, área lateral e volume — você resolve caixas, blocos e reservatórios.',
     article: `
       <section id="elementos"><h2>Estrutura do prisma</h2>
@@ -66,7 +66,7 @@ export const matematicaGeometriaEspacial = {
       {question:'Em um prisma oblíquo, a altura é:',options:['igual à aresta lateral','maior que a aresta lateral','a distância perpendicular entre as bases','o perímetro da base','a diagonal da base'],answer:2,explanation:'A altura é sempre medida perpendicularmente às bases, e no prisma oblíquo ela é menor que a aresta lateral.'}
     ]
   },
-  'matematica::Geometria Espacial::Cubo e Paralelepípedo': {
+  'matematica::Geometria Espacial e Analítica::Cubo e Paralelepípedo': {
     intro: 'Cubo e paralelepípedo são os sólidos mais presentes em provas: caixas, blocos, reservatórios e embalagens. As fórmulas são poucas e derivam do prisma.',
     article: `
       <section id="formulas"><h2>Fórmulas essenciais</h2>
@@ -98,7 +98,7 @@ export const matematicaGeometriaEspacial = {
       {question:'Se as arestas de um cubo forem dobradas, seu volume fica:',options:['o dobro','o triplo','quatro vezes maior','seis vezes maior','oito vezes maior'],answer:4,explanation:'O volume depende do cubo da aresta: 2³ = 8. A área ficaria 4 vezes maior.'}
     ]
   },
-  'matematica::Geometria Espacial::Cilindro': {
+  'matematica::Geometria Espacial e Analítica::Cilindro': {
     intro: 'O cilindro aparece em latas, canos, tanques e copos. Suas fórmulas vêm da planificação: um retângulo enrolado e dois círculos.',
     article: `
       <section id="formulas"><h2>Fórmulas do cilindro reto</h2>
@@ -131,7 +131,7 @@ export const matematicaGeometriaEspacial = {
       {question:'Um cilindro tem diâmetro 10 cm. Seu raio é:',options:['2,5 cm','5 cm','10 cm','20 cm','31,4 cm'],answer:1,explanation:'O raio é metade do diâmetro: 10/2 = 5 cm.'}
     ]
   },
-  'matematica::Geometria Espacial::Pirâmide': {
+  'matematica::Geometria Espacial e Analítica::Pirâmide': {
     intro: 'A pirâmide tem uma base poligonal e faces triangulares que se encontram em um vértice. O volume é um terço do prisma de mesma base e altura — relação que resolve muitos problemas.',
     article: `
       <section id="elementos"><h2>Elementos da pirâmide</h2>
@@ -165,7 +165,7 @@ export const matematicaGeometriaEspacial = {
       {question:'O sólido formado por quatro triângulos equiláteros é chamado de:',options:['octaedro','tetraedro regular','prisma triangular','tronco de pirâmide','cubo'],answer:1,explanation:'O tetraedro regular tem quatro faces triangulares equiláteras e é a pirâmide triangular regular.'}
     ]
   },
-  'matematica::Geometria Espacial::Cone': {
+  'matematica::Geometria Espacial e Analítica::Cone': {
     intro: 'O cone aparece em funis, casquinhas, silos e chapéus. Suas fórmulas combinam o círculo da base, a geratriz e o volume de um terço do cilindro.',
     article: `
       <section id="formulas"><h2>Fórmulas do cone reto</h2>
@@ -199,7 +199,7 @@ export const matematicaGeometriaEspacial = {
       {question:'A planificação da superfície lateral de um cone é:',options:['um retângulo','um triângulo','um setor circular','um círculo','um trapézio'],answer:2,explanation:'Ao abrir a lateral do cone, obtém-se um setor circular cujo raio é a geratriz e cujo arco é o comprimento da circunferência da base.'}
     ]
   },
-  'matematica::Geometria Espacial::Esfera': {
+  'matematica::Geometria Espacial e Analítica::Esfera': {
     intro: 'A esfera é perfeitamente simétrica: seu volume e sua área dependem apenas do raio. Bolas, planetas, gotas e bolhas são modelados por ela.',
     article: `
       <section id="formulas"><h2>Volume e área</h2>
@@ -231,7 +231,7 @@ export const matematicaGeometriaEspacial = {
       {question:'Um plano corta uma esfera de raio 5 a 3 unidades do centro. O raio da seção é:',options:['2','3','4','5','8'],answer:2,explanation:'Relação pitagórica: √(25 − 9) = √16 = 4.'}
     ]
   },
-  'matematica::Geometria Espacial::Troncos': {
+  'matematica::Geometria Espacial e Analítica::Troncos': {
     intro: 'Troncos surgem quando um sólido é cortado por um plano paralelo à base. São a forma de baldes, copos, torres e silos — e têm fórmulas próprias.',
     article: `
       <section id="tronco-piramide"><h2>Tronco de pirâmide</h2>
@@ -263,7 +263,7 @@ export const matematicaGeometriaEspacial = {
       {question:'Cortando um cone de altura 6 a 3 unidades do vértice, o volume do cone menor em relação ao original é:',options:['1/2','1/3','1/6','1/8','1/27'],answer:3,explanation:'A razão entre alturas é 1/2 e o volume varia com o cubo: (1/2)³ = 1/8.'}
     ]
   },
-  'matematica::Geometria Espacial::Sólidos de Revolução': {
+  'matematica::Geometria Espacial e Analítica::Sólidos de Revolução': {
     intro: 'Girar uma figura plana em torno de um eixo gera cilindros, cones e esferas. Entender essa origem ajuda a deduzir fórmulas e resolver problemas de torneamento e vasos.',
     article: `
       <section id="geracao"><h2>Como os sólidos nascem do giro</h2>
@@ -294,7 +294,7 @@ export const matematicaGeometriaEspacial = {
       {question:'O corte longitudinal de uma esfera produz:',options:['um retângulo','um triângulo','um trapézio','um círculo','um losango'],answer:3,explanation:'Qualquer seção plana de uma esfera é um círculo; no corte pelo centro, o círculo tem raio igual ao da esfera.'}
     ]
   },
-  'matematica::Geometria Espacial::Transferência de Volumes entre Sólidos': {
+  'matematica::Geometria Espacial e Analítica::Transferência de Volumes entre Sólidos': {
     intro: 'Muitos problemas pedem para despejar um líquido de um recipiente para outro. Igualar volumes e converter unidades resolve a maior parte deles.',
     article: `
       <section id="principio"><h2>Conservação do volume</h2>
@@ -326,7 +326,7 @@ export const matematicaGeometriaEspacial = {
       {question:'Transferindo 2 m³ de água para um reservatório de base 4 m², a altura atingida é:',options:['0,25 m','0,5 m','0,8 m','1,2 m','2 m'],answer:1,explanation:'V = A_b · h implica 2 = 4 · h, logo h = 0,5 m.'}
     ]
   },
-  'matematica::Geometria Espacial::Projeção Ortogonal e Perspectivas 3D': {
+  'matematica::Geometria Espacial e Analítica::Projeção Ortogonal e Perspectivas 3D': {
     intro: 'Desenhos técnicos representam sólidos por vistas. Saber ler planta, vista frontal e lateral é essencial para interpretar figuras de prova e plantas de imóveis.',
     article: `
       <section id="vistas"><h2>As três vistas principais</h2>
@@ -358,7 +358,7 @@ export const matematicaGeometriaEspacial = {
       {question:'A planificação de um cubo é formada por:',options:['quatro quadrados','seis quadrados','oito quadrados','seis retângulos iguais','dois quadrados e quatro retângulos'],answer:1,explanation:'O cubo tem seis faces quadradas, então sua planificação é composta por seis quadrados.'}
     ]
   },
-  'matematica::Geometria Espacial::Sólidos Inscritos e Circunscritos': {
+  'matematica::Geometria Espacial e Analítica::Sólidos Inscritos e Circunscritos': {
     intro: 'Quando uma esfera está dentro de um cubo, ou um cilindro dentro de uma esfera, as medidas se relacionam por diagonais, raios e alturas. Esses vínculos resolvem questões de aparência difícil.',
     article: `
       <section id="inscrito"><h2>Inscrito e circunscrito</h2>

@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const biologiaBiotecnologia = {
-  'biologia::Biotecnologia::Técnicas de Biotecnologia': {
+  'biologia::Genética e Biotecnologia::Técnicas de Biotecnologia': {
     intro: 'Cortar, colar e amplificar DNA são as operações básicas da engenharia genética. Com elas, genes podem ser isolados e transferidos.',
     article: `
       <section id="ferramentas"><h2>Enzimas e vetores</h2>
@@ -29,7 +29,7 @@ export const biologiaBiotecnologia = {
       {question:'O plasmídeo é usado como:',options:['enzima','vetor de clonagem','corante','substrato da PCR','inibidor'],answer:1,explanation:'Ele carrega o gene de interesse para dentro da bactéria.'}
     ]
   },
-  'biologia::Biotecnologia::Transgênicos e Organismos Geneticamente Modificados': {
+  'biologia::Genética e Biotecnologia::Transgênicos e Organismos Geneticamente Modificados': {
     intro: 'Transgênico é o organismo que recebeu gene de outra espécie. A técnica é polêmica, mas o debate fica melhor com informação concreta.',
     article: `
       <section id="definicao"><h2>Transgênico e OGM não são sinônimos</h2>
@@ -58,7 +58,7 @@ export const biologiaBiotecnologia = {
       {question:'Comer alimento transgênico não altera o DNA humano porque:',options:['o DNA é destruído no estômago','o DNA ingerido é degradado em nucleotídeos','não há DNA no alimento','o corpo não absorve nada','os genes são inativos'],answer:1,explanation:'A digestão quebra a macromolécula em unidades que não transferem genes.'}
     ]
   },
-  'biologia::Biotecnologia::Clonagem e Células-Tronco': {
+  'biologia::Genética e Biotecnologia::Clonagem e Células-Tronco': {
     intro: 'Clonar é gerar cópia geneticamente idêntica. As células-tronco, por sua vez, prometem reconstruir tecidos, mas levantam questões éticas.',
     article: `
       <section id="dolly"><h2>O caso Dolly</h2>
@@ -87,7 +87,7 @@ export const biologiaBiotecnologia = {
       {question:'Um risco da terapia com células-tronco é:',options:['formação de tumores','perda de sangue','aumento do DNA','redução da imunidade apenas','não há riscos'],answer:0,explanation:'A diferenciação descontrolada pode gerar teratomas.'}
     ]
   },
-  'biologia::Biotecnologia::Terapia Gênica e Edição Genética': {
+  'biologia::Genética e Biotecnologia::Terapia Gênica e Edição Genética': {
     intro: 'Se a doença vem de um gene defeituoso, é possível corrigi-lo? A terapia gênica tenta isso, e o CRISPR tornou a edição mais precisa.',
     article: `
       <section id="terapia"><h2>Terapia gênica</h2>
@@ -116,7 +116,7 @@ export const biologiaBiotecnologia = {
       {question:'Doenças mais favoráveis à terapia gênica são:',options:['poligênicas e complexas','monogênicas com tecido-alvo acessível','infecciosas','causadas por príons','sem base genética'],answer:1,explanation:'Um único gene e um tecido alcançável simplificam a entrega.'}
     ]
   },
-  'biologia::Biotecnologia::Bioética e Implicações Sociais': {
+  'biologia::Genética e Biotecnologia::Bioética e Implicações Sociais': {
     intro: 'As tecnologias genéticas avançam mais rápido que as normas. A bioética organiza o debate sobre o que é aceitável fazer com elas.',
     article: `
       <section id="principios"><h2>Princípios da bioética</h2>

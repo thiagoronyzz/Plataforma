@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const geografiaCapitalismo = {
-  'geografia::Capitalismo e Sistemas Econômicos::Modos de Produção ao Longo da História': {
+  'geografia::Economia, Indústria e Globalização::Modos de Produção ao Longo da História': {
     intro: 'Cada modo de produção organiza de forma distinta a propriedade, o trabalho e a distribuição do excedente. Entender essa sucessão ajuda a interpretar a economia atual.',
     article: `
       <section id="comunidade"><h2>Comunidade primitiva e escravismo</h2>
@@ -29,7 +29,7 @@ export const geografiaCapitalismo = {
       {question:'Economias mistas combinam:',options:['mercado e setores estatais','apenas Estado','apenas mercado','escravidão e indústria','feudalismo e comércio'],answer:0,explanation:'Não há modelos puros na realidade.'}
     ]
   },
-  'geografia::Capitalismo e Sistemas Econômicos::Capitalismo Comercial (Mercantilismo)': {
+  'geografia::Economia, Indústria e Globalização::Capitalismo Comercial (Mercantilismo)': {
     intro: 'Entre os séculos XV e XVIII, o capitalismo comercial acumulou riqueza por meio do comércio colonial, do metalismo e da intervenção estatal.',
     article: `
       <section id="mercantil"><h2>Mercantilismo</h2>
@@ -58,7 +58,7 @@ export const geografiaCapitalismo = {
       {question:'Adam Smith defendia:',options:['o livre mercado e a divisão do trabalho','o monopólio colonial','o metalismo','o controle estatal total','a servidão'],answer:0,explanation:'Criticava o mercantilismo em A Riqueza das Nações.'}
     ]
   },
-  'geografia::Capitalismo e Sistemas Econômicos::Capitalismo Industrial': {
+  'geografia::Economia, Indústria e Globalização::Capitalismo Industrial': {
     intro: 'A partir do século XVIII, a fábrica mecanizada transferiu a produção para as cidades e criou a sociedade industrial, com novas classes e conflitos.',
     article: `
       <section id="fases"><h2>As fases da industrialização</h2>
@@ -87,7 +87,7 @@ export const geografiaCapitalismo = {
       {question:'A industrialização tardia no Brasil apoiou-se em:',options:['substituição de importações e ação estatal','livre comércio total','fim das indústrias','economia agrária apenas','monopólio colonial'],answer:0,explanation:'Ocorreu sobretudo a partir de 1930.'}
     ]
   },
-  'geografia::Capitalismo e Sistemas Econômicos::Capitalismo Financeiro e Informacional': {
+  'geografia::Economia, Indústria e Globalização::Capitalismo Financeiro e Informacional': {
     intro: 'No século XX, bancos e bolsas passaram a comandar a economia, e a informação se tornou insumo central, com fluxos financeiros globais e plataformas digitais.',
     article: `
       <section id="financeiro"><h2>Capitalismo financeiro</h2>
@@ -116,7 +116,7 @@ export const geografiaCapitalismo = {
       {question:'Paraísos fiscais contribuem para:',options:['redução da arrecadação pública','aumento dos impostos','fim do comércio','estabilidade cambial','aumento do emprego formal'],answer:0,explanation:'Facilitam evasão e planejamento tributário.'}
     ]
   },
-  'geografia::Capitalismo e Sistemas Econômicos::Socialismo e Experiências Socialistas': {
+  'geografia::Economia, Indústria e Globalização::Socialismo e Experiências Socialistas': {
     intro: 'O socialismo propôs abolir a propriedade privada dos meios de produção. As experiências do século XX combinaram avanços sociais e autoritarismo, com resultados diversos.',
     article: `
       <section id="teoria"><h2>Origem do pensamento socialista</h2>
@@ -145,7 +145,7 @@ export const geografiaCapitalismo = {
       {question:'A URSS se dissolveu em:',options:['1991','1989','1985','1979','1993'],answer:0,explanation:'Após crise econômica e reformas de Gorbachev.'}
     ]
   },
-  'geografia::Capitalismo e Sistemas Econômicos::Subdesenvolvimento e Divisão Internacional do Trabalho': {
+  'geografia::Economia, Indústria e Globalização::Subdesenvolvimento e Divisão Internacional do Trabalho': {
     intro: 'A divisão internacional do trabalho distribuiu funções desiguais entre países: uns concentram tecnologia e capital, outros fornecem matérias-primas e mão de obra barata.',
     article: `
       <section id="conceito"><h2>Subdesenvolvimento</h2>

@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const biologiaGenetica = {
-  'biologia::Genética::Conceitos Fundamentais': {
+  'biologia::Genética e Biotecnologia::Conceitos Fundamentais': {
     intro: 'Genética começa com um vocabulário preciso. Sem distinguir gene, alelo e genótipo, qualquer cálculo de probabilidade vira chute.',
     article: `
       <section id="vocabulario"><h2>Gene, alelo, genótipo</h2>
@@ -29,7 +29,7 @@ export const biologiaGenetica = {
       {question:'A segregação dos alelos ocorre:',options:['na mitose','na meiose, com a separação dos homólogos','na tradução','na transcrição','na fecundação'],answer:1,explanation:'Cada gameta recebe um alelo de cada par.'}
     ]
   },
-  'biologia::Genética::Primeira Lei de Mendel': {
+  'biologia::Genética e Biotecnologia::Primeira Lei de Mendel': {
     intro: 'Mendel cruzou ervilhas e descobriu que os caracteres são herdados por unidades que se separam na formação dos gametas.',
     article: `
       <section id="experimento"><h2>O experimento</h2>
@@ -58,7 +58,7 @@ export const biologiaGenetica = {
       {question:'Se um casal Aa × Aa já teve um filho aa, a chance de outro filho aa é:',options:['0%','25%','50%','75%','100%'],answer:1,explanation:'Cada fecundação é um evento independente.'}
     ]
   },
-  'biologia::Genética::Segunda Lei de Mendel': {
+  'biologia::Genética e Biotecnologia::Segunda Lei de Mendel': {
     intro: 'Mendel acompanhou dois caracteres ao mesmo tempo e descobriu que eles se combinam de forma independente.',
     article: `
       <section id="experimento"><h2>Dois caracteres juntos</h2>
@@ -87,7 +87,7 @@ export const biologiaGenetica = {
       {question:'A distância entre genes em um mapa genético é estimada por:',options:['tamanho do cromossomo','frequência de recombinação','número de alelos','cor do fenótipo','número de células'],answer:1,explanation:'Crossing-over mais frequente indica maior distância.'}
     ]
   },
-  'biologia::Genética::Alelos Múltiplos e Codominância': {
+  'biologia::Genética e Biotecnologia::Alelos Múltiplos e Codominância': {
     intro: 'Um gene pode ter mais de duas versões na população. O sistema ABO é o exemplo clássico, com três alelos e quatro fenótipos.',
     article: `
       <section id="multiplos"><h2>Alelos múltiplos</h2>
@@ -116,7 +116,7 @@ export const biologiaGenetica = {
       {question:'A doença hemolítica do recém-nascido é prevenida com:',options:['antibióticos','imunoglobulina anti-Rh','transfusão de plaquetas','vacina','dieta'],answer:1,explanation:'A imunoglobulina impede a sensibilização materna.'}
     ]
   },
-  'biologia::Genética::Herança Ligada ao Sexo': {
+  'biologia::Genética e Biotecnologia::Herança Ligada ao Sexo': {
     intro: 'O cromossomo X carrega centenas de genes que não têm par no Y. Isso muda as proporções de doenças entre homens e mulheres.',
     article: `
       <section id="cromossomos"><h2>Cromossomos sexuais</h2>
@@ -145,7 +145,7 @@ export const biologiaGenetica = {
       {question:'Genes mitocondriais são herdados:',options:['do pai','da mãe','de ambos igualmente','aleatoriamente','não são herdados'],answer:1,explanation:'As mitocôndrias do zigoto vêm do óvulo.'}
     ]
   },
-  'biologia::Genética::Interação Gênica e Pleiotropia': {
+  'biologia::Genética e Biotecnologia::Interação Gênica e Pleiotropia': {
     intro: 'Nem todo caráter depende de um único gene. Muitos resultam de vários genes agindo juntos, ou de um gene com vários efeitos.',
     article: `
       <section id="interacao"><h2>Interação gênica</h2>
@@ -174,7 +174,7 @@ export const biologiaGenetica = {
       {question:'A síndrome de Marfan ilustra:',options:['codominância','pleiotropia','linkage','epistasia','herança mitocondrial'],answer:1,explanation:'Um gene alterado afeta esqueleto, olhos e vasos.'}
     ]
   },
-  'biologia::Genética::Heredogramas': {
+  'biologia::Genética e Biotecnologia::Heredogramas': {
     intro: 'Heredogramas mostram a transmissão de uma característica em uma família. A leitura correta revela o padrão de herança.',
     article: `
       <section id="simbolos"><h2>Símbolos</h2>
@@ -203,7 +203,7 @@ export const biologiaGenetica = {
       {question:'Se um casal Aa × Aa já tem um filho afetado, a chance de o próximo também ser é:',options:['0%','25%','50%','75%','100%'],answer:1,explanation:'Cada gestação é um evento independente.'}
     ]
   },
-  'biologia::Genética::Genética de Populações': {
+  'biologia::Genética e Biotecnologia::Genética de Populações': {
     intro: 'Genética de populações mede como as frequências de alelos mudam. É a ponte entre a herança individual e a evolução.',
     article: `
       <section id="frequencias"><h2>Frequências alélicas</h2>

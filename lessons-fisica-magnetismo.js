@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaMagnetismo = {
-  'fisica::Magnetismo e Eletromagnetismo::Ímãs e Campo Magnético': {
+  'fisica::Eletricidade e Magnetismo::Ímãs e Campo Magnético': {
     intro: 'Ímãs atraem e repelem sem contato, por meio de um campo. Aprenda a descrever polos, linhas de campo magnético e o comportamento de bússolas e materiais ferromagnéticos.',
     article: `
       <section id="polos"><h2>Polos magnéticos</h2>
@@ -30,7 +30,7 @@ export const fisicaMagnetismo = {
       {question:'Materiais ferromagnéticos, como o ferro, caracterizam-se por:',options:['Não interagir com ímãs.','Ser fortemente atraídos e poderem ser magnetizados.','Repelir todos os ímãs.','Ter apenas polos sul.','Anular o campo magnético.'],answer:1,explanation:'No ferro, níquel e cobalto, os domínios magnéticos se alinham com o campo externo, gerando atração forte e possibilidade de magnetização.'}
     ]
   },
-  'fisica::Magnetismo e Eletromagnetismo::Campo Magnético de Correntes Elétricas': {
+  'fisica::Eletricidade e Magnetismo::Campo Magnético de Correntes Elétricas': {
     intro: 'Toda corrente elétrica cria campo magnético. Aprenda a regra da mão direita e as expressões para fio reto, espira e solenoide.',
     article: `
       <section id="oersted"><h2>A descoberta de Oersted</h2>
@@ -57,7 +57,7 @@ export const fisicaMagnetismo = {
       {question:'A regra da mão direita, com o polegar no sentido da corrente em um fio reto, indica:',options:['O sentido da força elétrica.','O sentido das linhas de campo magnético.','A direção da corrente.','O valor da resistência.','O sentido da gravidade.'],answer:1,explanation:'Com o polegar na corrente, os dedos curvados indicam o sentido das linhas de campo, que formam circunferências ao redor do fio.'}
     ]
   },
-  'fisica::Magnetismo e Eletromagnetismo::Força Magnética sobre Cargas em Movimento': {
+  'fisica::Eletricidade e Magnetismo::Força Magnética sobre Cargas em Movimento': {
     intro: 'Cargas em movimento sofrem força em campos magnéticos. Aprenda a calcular F = qvB sen θ, a usar a regra da mão direita e a entender o movimento circular resultante.',
     article: `
       <section id="forca"><h2>Força sobre carga em movimento</h2>
@@ -84,7 +84,7 @@ export const fisicaMagnetismo = {
       {question:'A força magnética não altera a energia cinética da carga porque:',options:['É sempre nula.','É perpendicular à velocidade e não realiza trabalho.','Tem o mesmo sentido da velocidade.','Anula a massa.','Depende do campo elétrico.'],answer:1,explanation:'Trabalho é força na direção do deslocamento. Como a força é perpendicular à velocidade, o trabalho é nulo e o módulo da velocidade não muda.'}
     ]
   },
-  'fisica::Magnetismo e Eletromagnetismo::Força Magnética sobre Condutores com Corrente': {
+  'fisica::Eletricidade e Magnetismo::Força Magnética sobre Condutores com Corrente': {
     intro: 'Um fio percorrido por corrente em um campo magnético sofre força. Aprenda a calcular F = BiL sen θ, a determinar seu sentido e a analisar a interação entre fios paralelos.',
     article: `
       <section id="forca"><h2>Força sobre um condutor</h2>
@@ -111,7 +111,7 @@ export const fisicaMagnetismo = {
       {question:'Dois fios paralelos separados por 0,1 m conduzem 10 A cada, no mesmo sentido. A força por metro é:',options:['2 × 10⁻⁶ N/m','2 × 10⁻⁵ N/m','2 × 10⁻⁴ N/m','2 × 10⁻³ N/m','2 × 10⁻² N/m'],answer:2,explanation:'F/L = μ0i1i2/(2πd) = (4π × 10⁻⁷ × 100)/(2π × 0,1) = 2 × 10⁻⁴ N/m.'}
     ]
   },
-  'fisica::Magnetismo e Eletromagnetismo::Indução Eletromagnética': {
+  'fisica::Eletricidade e Magnetismo::Indução Eletromagnética': {
     intro: 'A variação do fluxo magnético gera tensão elétrica. Aprenda a lei de Faraday, a lei de Lenz e o surgimento de corrente induzida em espiras e condutores em movimento.',
     article: `
       <section id="fluxo"><h2>Fluxo magnético</h2>
@@ -141,7 +141,7 @@ export const fisicaMagnetismo = {
       {question:'Um ímã parado dentro de uma bobina não induz corrente porque:',options:['O fluxo é nulo.','O fluxo não varia.','A bobina não tem espiras.','A corrente é alternada.','O campo é uniforme.'],answer:1,explanation:'A indução depende da variação do fluxo. Com o ímã parado, o fluxo é constante e a fem induzida é nula.'}
     ]
   },
-  'fisica::Magnetismo e Eletromagnetismo::Transformadores': {
+  'fisica::Eletricidade e Magnetismo::Transformadores': {
     intro: 'Transformadores alteram tensões alternadas por indução. Aprenda a relação de espiras, a conservação de potência e por que a transmissão em alta tensão reduz perdas.',
     article: `
       <section id="funcionamento"><h2>Como funciona um transformador</h2>

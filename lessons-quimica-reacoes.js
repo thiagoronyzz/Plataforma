@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaReacoes = {
-  'quimica::Reações Químicas::Leis Ponderais (Lavoisier e Proust)': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Leis Ponderais (Lavoisier e Proust)': {
     intro: 'As leis ponderais descrevem como as massas se comportam nas reações. Lavoisier garantiu a conservação; Proust, as proporções fixas.',
     article: `
       <section id="lavoisier"><h2>Lei da conservação da massa</h2>
@@ -30,7 +30,7 @@ export const quimicaReacoes = {
       {question:'Ao queimar um palito ao ar livre, as cinzas pesam menos que o palito original porque:',options:['a massa se perde','gases formados escapam para o ambiente','a lei de Lavoisier não vale','houve ganho de energia','a madeira desaparece'],answer:1,explanation:'CO₂ e vapor de água vão para a atmosfera; em sistema fechado, a massa total seria conservada.'}
     ]
   },
-  'quimica::Reações Químicas::Tipos de Reação': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Tipos de Reação': {
     intro: 'Síntese, análise, simples troca e dupla troca organizam as reações químicas. Aprenda a classificá-las e a prever quando cada uma ocorre.',
     article: `
       <section id="composicao"><h2>Síntese ou composição</h2>
@@ -60,7 +60,7 @@ export const quimicaReacoes = {
       {question:'Na dupla troca AgNO₃ + NaCl → AgCl + NaNO₃, a reação é favorecida pela:',options:['formação de gás','formação de precipitado de AgCl','liberação de calor apenas','formação de água','presença de catalisador'],answer:1,explanation:'O cloreto de prata é pouco solúvel e precipita, deslocando o equilíbrio no sentido dos produtos.'}
     ]
   },
-  'quimica::Reações Químicas::Balanceamento de Equações': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Balanceamento de Equações': {
     intro: 'Balancear é igualar o número de átomos de cada elemento nos dois lados da equação. Aprenda o método por tentativa e as estratégias que economizam tempo.',
     article: `
       <section id="principio"><h2>O princípio da conservação</h2>
@@ -90,7 +90,7 @@ export const quimicaReacoes = {
       {question:'A ordem prática recomendada para balancear por tentativa é:',options:['oxigênio, hidrogênio, ametais, metais','metais, ametais, hidrogênio, oxigênio','hidrogênio primeiro','carbono sempre primeiro','qualquer ordem, sem diferença'],answer:1,explanation:'Deixar hidrogênio e oxigênio para o final funciona porque eles aparecem em várias substâncias e podem ser ajustados por último.'}
     ]
   },
-  'quimica::Reações Químicas::Número de Oxidação (NOX)': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Número de Oxidação (NOX)': {
     intro: 'O número de oxidação indica a carga que um átomo teria se as ligações fossem iônicas. Dominar as regras permite identificar oxidações e reduções.',
     article: `
       <section id="conceito"><h2>O que é número de oxidação</h2>
@@ -120,7 +120,7 @@ export const quimicaReacoes = {
       {question:'No íon NO₃⁻, o NOX do nitrogênio é:',options:['+3','+4','+5','−3','0'],answer:2,explanation:'x + 3(−2) = −1, então x = +5.'}
     ]
   },
-  'quimica::Reações Químicas::Reações de Oxirredução': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Reações de Oxirredução': {
     intro: 'Em reações de oxirredução, elétrons são transferidos: um elemento oxida (perde) e outro reduz (ganha). Aprenda a identificar quem é quem e por que isso importa.',
     article: `
       <section id="conceito"><h2>Oxidação e redução</h2>
@@ -150,7 +150,7 @@ export const quimicaReacoes = {
       {question:'Em uma pilha, o eletrodo em que ocorre a oxidação é o:',options:['cátodo','ânodo','eletrólito','ponte salina','terminal positivo'],answer:1,explanation:'No ânodo ocorre a oxidação (perda de elétrons); no cátodo, a redução.'}
     ]
   },
-  'quimica::Reações Químicas::Previsão de Produtos': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Previsão de Produtos': {
     intro: 'Prever produtos exige reconhecer padrões de reatividade e condições de ocorrência. Veja como decidir se uma reação acontece e o que ela forma.',
     article: `
       <section id="reatividade"><h2>Simples troca e a fila de reatividade</h2>

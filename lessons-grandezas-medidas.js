@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const grandezasMedidas = {
-  'matematica::Grandezas e Medidas::Unidades de Medida e Conversões': {
+  'matematica::Proporcionalidade e Porcentagem::Unidades de Medida e Conversões': {
     intro: 'Medir é comparar com uma unidade. Aprenda a converter comprimento, massa, capacidade, área e volume sem perder a escala de grandeza.',
     article: `
       <section id="sistema"><h2>Uma unidade para cada grandeza</h2>
@@ -29,7 +29,7 @@ export const grandezasMedidas = {
       {question:'Uma garrafa com 4 500 mL de água contém:',options:['0,45 L','4,5 L','45 L','450 L','4 500 L'],answer:1,explanation:'1 L = 1 000 mL. Dividindo 4 500 por 1 000, obtemos 4,5 L. O volume também pode ser escrito como 4 500 cm³.'}
     ]
   },
-  'matematica::Grandezas e Medidas::Notação Científica': {
+  'matematica::Proporcionalidade e Porcentagem::Notação Científica': {
     intro: 'A notação científica escreve números muito grandes ou muito pequenos como um coeficiente entre 1 e 10 multiplicado por uma potência de base 10.',
     article: `
       <section id="ideia"><h2>Um formato para números de qualquer escala</h2>
@@ -57,7 +57,7 @@ export const grandezasMedidas = {
       {question:'Qual número é maior: 3,2 × 10⁻³ ou 4,1 × 10⁻⁴?',options:['4,1 × 10⁻⁴, pois 4,1 > 3,2.','3,2 × 10⁻³, pois 0,0032 > 0,00041.','Os dois são iguais.','3,2 × 10⁻³, pois o expoente é negativo.','Não é possível comparar.'],answer:1,explanation:'3,2 × 10⁻³ = 0,0032 e 4,1 × 10⁻⁴ = 0,00041. Como 0,0032 é maior, o primeiro número é maior. O expoente −3 representa uma potência de 10 maior que −4.'}
     ]
   },
-  'matematica::Grandezas e Medidas::Escalas': {
+  'matematica::Proporcionalidade e Porcentagem::Escalas': {
     intro: 'Uma escala relaciona a medida no desenho ou mapa com a medida real. Entenda a razão, converta unidades e não aplique a escala linear a áreas.',
     article: `
       <section id="razao"><h2>Escala é uma razão entre duas medidas</h2>
@@ -85,7 +85,7 @@ export const grandezasMedidas = {
       {question:'Em uma planta de escala 1 : 100, uma área de 4 cm² no papel corresponde a:',options:['4 m²','40 m²','400 m²','4 000 m²','40 000 m²'],answer:0,explanation:'A escala linear é 1 : 100, mas para área usamos 100² = 10 000. Então 4 cm² × 10 000 = 40 000 cm² = 4 m². O fator linear não pode ser aplicado diretamente à área.'}
     ]
   },
-  'matematica::Grandezas e Medidas::Vazão': {
+  'matematica::Proporcionalidade e Porcentagem::Vazão': {
     intro: 'Vazão é a quantidade de volume que passa por unidade de tempo. Aprenda a calcular tempo, volume e vazão, cuidando das unidades.',
     article: `
       <section id="conceito"><h2>Volume por unidade de tempo</h2>

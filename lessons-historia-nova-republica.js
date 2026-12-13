@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaNovaRepublica = {
-  'historia::Redemocratização e Nova República::Diretas Já e Eleição de Tancredo Neves': {
+  'historia::República Populista, Ditadura e Redemocratização::Diretas Já e Eleição de Tancredo Neves': {
     intro: 'A campanha das Diretas Já mobilizou milhões em 1984, mas a emenda foi rejeitada. A transição terminou em eleição indireta, com Tancredo Neves e José Sarney.',
     article: `
       <section id="campanha"><h2>A campanha</h2>
@@ -29,7 +29,7 @@ export const historiaNovaRepublica = {
       {question:'A Constituinte foi convocada em:',options:['1986','1984','1985','1988','1989'],answer:0,explanation:'Resultou na Constituição de 1988.'}
     ]
   },
-  'historia::Redemocratização e Nova República::Constituição de 1988': {
+  'historia::República Populista, Ditadura e Redemocratização::Constituição de 1988': {
     intro: 'A Constituição de 1988 ampliou direitos sociais, garantiu eleições diretas e descentralizou o poder, sendo chamada de Constituição Cidadã.',
     article: `
       <section id="processo"><h2>O processo constituinte</h2>
@@ -58,7 +58,7 @@ export const historiaNovaRepublica = {
       {question:'A Constituição é chamada de analítica porque:',options:['detalha muitos direitos e regras','tem poucos artigos','não trata de direitos sociais','foi outorgada','foi revista em 1967'],answer:0,explanation:'Sua extensão exige emendas frequentes.'}
     ]
   },
-  'historia::Redemocratização e Nova República::Governo Collor e Impeachment': {
+  'historia::República Populista, Ditadura e Redemocratização::Governo Collor e Impeachment': {
     intro: 'Primeiro presidente eleito em 1989, Collor adotou um confisco da poupança, abriu o mercado e caiu em 1992 por suspeita de corrupção, em um impeachment que mobilizou os jovens.',
     article: `
       <section id="eleicao"><h2>A eleição de 1989</h2>
@@ -87,7 +87,7 @@ export const historiaNovaRepublica = {
       {question:'Collor renunciou em:',options:['dezembro de 1992','setembro de 1992','março de 1990','janeiro de 1995','março de 1991'],answer:0,explanation:'Antes da conclusão do julgamento no Senado.'}
     ]
   },
-  'historia::Redemocratização e Nova República::Plano Real e Governo FHC': {
+  'historia::República Populista, Ditadura e Redemocratização::Plano Real e Governo FHC': {
     intro: 'O Plano Real, em 1994, controlou a inflação com nova moeda e âncora cambial. Fernando Henrique Cardoso governou por dois mandatos, com estabilização e reformas liberais.',
     article: `
       <section id="itamar"><h2>Itamar e a preparação</h2>
@@ -116,7 +116,7 @@ export const historiaNovaRepublica = {
       {question:'A desvalorização do real ocorreu em:',options:['1999','1994','1997','2002','2008'],answer:0,explanation:'Após pressões das crises asiática e russa.'}
     ]
   },
-  'historia::Redemocratização e Nova República::Governo Lula e Políticas Sociais': {
+  'historia::República Populista, Ditadura e Redemocratização::Governo Lula e Políticas Sociais': {
     intro: 'Lula governou de 2003 a 2010, combinando estabilidade econômica, expansão do crédito e programas sociais que reduziram a pobreza e a desigualdade.',
     article: `
       <section id="chegada"><h2>A chegada ao poder</h2>
@@ -145,7 +145,7 @@ export const historiaNovaRepublica = {
       {question:'A desigualdade caiu nos anos 2000 devido a:',options:['transferências de renda, salário mínimo e emprego','queda do PIB','aumento da informalidade','fim dos sindicatos','redução do crédito'],answer:0,explanation:'Foi uma combinação de políticas distributivas e crescimento.'}
     ]
   },
-  'historia::Redemocratização e Nova República::Governos Recentes e Brasil Contemporâneo': {
+  'historia::República Populista, Ditadura e Redemocratização::Governos Recentes e Brasil Contemporâneo': {
     intro: 'De 2011 ao presente, o Brasil viveu crise econômica, impeachment, reformas liberais, pandemia e disputas institucionais, em um cenário de polarização política.',
     article: `
       <section id="dilma"><h2>Dilma e a crise</h2>

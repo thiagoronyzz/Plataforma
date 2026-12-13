@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaCinetica = {
-  'quimica::Cinética Química::Velocidade de Reação': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Velocidade de Reação': {
     intro: 'Cinética estuda a rapidez das reações. Medir velocidade é acompanhar o consumo de reagentes ou a formação de produtos ao longo do tempo.',
     article: `
       <section id="conceito"><h2>Definição de velocidade</h2>
@@ -30,7 +30,7 @@ export const quimicaCinetica = {
       {question:'Geralmente, a velocidade de uma reação ao longo do tempo:',options:['aumenta','diminui','permanece constante','zera','dobra'],answer:1,explanation:'Com o consumo dos reagentes, a frequência de colisões eficazes cai.'}
     ]
   },
-  'quimica::Cinética Química::Fatores que Afetam a Velocidade': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Fatores que Afetam a Velocidade': {
     intro: 'Concentração, temperatura, superfície de contato, pressão e catalisador alteram a rapidez de uma reação. Saber como cada um age evita confusões em provas.',
     article: `
       <section id="concentracao"><h2>Concentração dos reagentes</h2>
@@ -60,7 +60,7 @@ export const quimicaCinetica = {
       {question:'Comprimir um sistema gasoso sem variar a temperatura:',options:['aumenta a concentração e a velocidade','diminui a velocidade','não afeta a velocidade','muda a estequiometria','impede a reação'],answer:0,explanation:'Com volume menor, a concentração em mol/L aumenta, elevando a velocidade.'}
     ]
   },
-  'quimica::Cinética Química::Energia de Ativação': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Energia de Ativação': {
     intro: 'A energia de ativação é a barreira que separa reagentes e produtos. Entender seu papel explica por que reações favoráveis podem demorar séculos.',
     article: `
       <section id="conceito"><h2>Barreira energética</h2>
@@ -90,7 +90,7 @@ export const quimicaCinetica = {
       {question:'Uma reação com ΔH muito negativo pode ser lenta porque:',options:['tem Ea elevada','tem Ea nula','não tem produtos','é reversível','não tem reagentes'],answer:0,explanation:'A favorabilidade energética não garante rapidez; a barreira cinética pode ser grande.'}
     ]
   },
-  'quimica::Cinética Química::Gráficos de Perfil de Reação': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Gráficos de Perfil de Reação': {
     intro: 'O perfil de reação mostra a energia ao longo do caminho. Com ele, identifica-se Ea, ΔH e o efeito de catalisadores sem fazer contas.',
     article: `
       <section id="leitura"><h2>Como ler o perfil</h2>
@@ -120,7 +120,7 @@ export const quimicaCinetica = {
       {question:'Em um mecanismo com várias etapas, a etapa determinante é a que tem:',options:['menor pico','maior pico','mais produtos','mais reagentes','catalisador'],answer:1,explanation:'A etapa com maior barreira energética é a mais lenta e limita a velocidade global.'}
     ]
   },
-  'quimica::Cinética Química::Catalisadores': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Catalisadores': {
     intro: 'Catalisadores aceleram reações sem serem consumidos. Eles sustentam da produção de amônia à digestão dos alimentos, e são a base de grande parte da indústria química.',
     article: `
       <section id="conceito"><h2>O que é um catalisador</h2>
@@ -150,7 +150,7 @@ export const quimicaCinetica = {
       {question:'Enzimas são catalisadores que se destacam por:',options:['alta seletividade e condições brandas','serem consumidas','aumentarem ΔH','atuarem só em alta temperatura','não terem estrutura'],answer:0,explanation:'Cada enzima atua sobre substrato específico em condições suaves de pH e temperatura.'}
     ]
   },
-  'quimica::Cinética Química::Lei da Velocidade': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Lei da Velocidade': {
     intro: 'A lei da velocidade relaciona a rapidez da reação com as concentrações dos reagentes por meio de constantes e expoentes determinados experimentalmente.',
     article: `
       <section id="expressao"><h2>A expressão da velocidade</h2>

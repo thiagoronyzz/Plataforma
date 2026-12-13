@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaAlgebra = {
-  'matematica::Fundamentos da Álgebra e Equações::Expressões Algébricas': {
+  'matematica::Álgebra e Equações::Expressões Algébricas': {
     intro: 'Expressões algébricas usam letras para representar números desconhecidos ou variáveis. Traduzir situações em linguagem algébrica é a primeira habilidade de toda a álgebra.',
     article: `
       <section id="linguagem"><h2>Da frase à expressão</h2>
@@ -32,7 +32,7 @@ export const matematicaAlgebra = {
       {question:'Um serviço cobra 5 reais pela primeira hora e 3 por hora adicional. Após 4 horas, o custo é:',options:['R$ 12,00','R$ 14,00','R$ 15,00','R$ 17,00','R$ 20,00'],answer:1,explanation:'C(4) = 5 + 3 · 3 = 14 reais.'}
     ]
   },
-  'matematica::Fundamentos da Álgebra e Equações::Operações com Monômios e Polinômios': {
+  'matematica::Álgebra e Equações::Operações com Monômios e Polinômios': {
     intro: 'Monômios são termos algébricos simples; polinômios são somas de monômios. Somar, subtrair e multiplicar exige respeitar coeficientes, expoentes e sinais.',
     article: `
       <section id="monomios"><h2>Monômios e grau</h2>
@@ -65,7 +65,7 @@ export const matematicaAlgebra = {
       {question:'O resultado de 12x⁵ ÷ 4x² é:',options:['3x³','3x⁷','8x³','3x²','48x³'],answer:0,explanation:'Dividem-se os coeficientes (12/4 = 3) e subtraem-se os expoentes (5 − 2 = 3): 3x³.'}
     ]
   },
-  'matematica::Fundamentos da Álgebra e Equações::Produtos Notáveis': {
+  'matematica::Álgebra e Equações::Produtos Notáveis': {
     intro: 'Produtos notáveis são multiplicações que aparecem com tanta frequência que valem uma fórmula. Reconhecê-los economiza contas e evita erros de distribuição.',
     article: `
       <section id="quadrado-soma"><h2>Quadrado da soma e da diferença</h2>
@@ -98,7 +98,7 @@ export const matematicaAlgebra = {
       {question:'A expressão x² + 6x + 9 é equivalente a:',options:['(x + 3)²','(x + 9)²','(x + 3)(x − 3)','(x + 6)²','x(x + 6) + 9'],answer:0,explanation:'x² + 2 · x · 3 + 3² = (x + 3)².'}
     ]
   },
-  'matematica::Fundamentos da Álgebra e Equações::Fatoração': {
+  'matematica::Álgebra e Equações::Fatoração': {
     intro: 'Fatorar é escrever uma expressão como produto. É o caminho mais rápido para simplificar frações algébricas e resolver equações sem fórmula.',
     article: `
       <section id="evidencia"><h2>Fator comum em evidência</h2>
@@ -132,7 +132,7 @@ export const matematicaAlgebra = {
       {question:'Simplificando (x² − 9)/(x − 3), para x ≠ 3, obtemos:',options:['x − 3','x + 3','x² + 3','3','x'],answer:1,explanation:'x² − 9 = (x + 3)(x − 3). Cancelando (x − 3), resta x + 3.'}
     ]
   },
-  'matematica::Fundamentos da Álgebra e Equações::Equação do Primeiro Grau': {
+  'matematica::Álgebra e Equações::Equação do Primeiro Grau': {
     intro: 'Resolver uma equação do primeiro grau é isolar a incógnita usando operações inversas. Com o mesmo método, resolvem-se problemas de idade, repartição e porcentagem.',
     article: `
       <section id="principio"><h2>Princípio da balança</h2>
@@ -164,7 +164,7 @@ export const matematicaAlgebra = {
       {question:'A equação 2(x + 3) = 2x + 6 é:',options:['impossível','uma identidade, válida para todo x','válida apenas para x = 0','válida apenas para x = 3','válida apenas para x = 6'],answer:1,explanation:'Desenvolvendo, obtemos 2x + 6 = 2x + 6, verdadeira para qualquer valor de x.'}
     ]
   },
-  'matematica::Fundamentos da Álgebra e Equações::Equação do Segundo Grau': {
+  'matematica::Álgebra e Equações::Equação do Segundo Grau': {
     intro: 'A equação do segundo grau tem até duas raízes. Bhaskara, soma e produto e fatoração são caminhos diferentes para o mesmo resultado.',
     article: `
       <section id="formas"><h2>Forma completa e incompleta</h2>
@@ -197,7 +197,7 @@ export const matematicaAlgebra = {
       {question:'“O quadrado de um número menos o triplo dele é 10.” A raiz positiva é:',options:['2','3','5','10','−2'],answer:2,explanation:'x² − 3x − 10 = 0 tem raízes 5 e −2. A positiva é 5.'}
     ]
   },
-  'matematica::Fundamentos da Álgebra e Equações::Inequações do Primeiro Grau': {
+  'matematica::Álgebra e Equações::Inequações do Primeiro Grau': {
     intro: 'Inequações descrevem intervalos, não valores isolados. Resolver é como resolver equações, com um cuidado extra: o sinal da desigualdade ao multiplicar ou dividir por negativo.',
     article: `
       <section id="regras"><h2>Regras de equivalência</h2>
@@ -229,7 +229,7 @@ export const matematicaAlgebra = {
       {question:'Uma empresa tem custo 500 + 8x e receita 15x. O lucro é positivo a partir de:',options:['50 unidades','60 unidades','72 unidades','80 unidades','100 unidades'],answer:2,explanation:'15x > 500 + 8x implica 7x > 500, então x > 71,43. Como a produção é inteira, a partir de 72 unidades.'}
     ]
   },
-  'matematica::Fundamentos da Álgebra e Equações::Inequações do Segundo Grau': {
+  'matematica::Álgebra e Equações::Inequações do Segundo Grau': {
     intro: 'Inequações do segundo grau usam o estudo do sinal da parábola. Com raízes e concavidade, o conjunto solução aparece imediatamente.',
     article: `
       <section id="metodo"><h2>Método de resolução</h2>

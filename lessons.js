@@ -133,7 +133,7 @@ export const lessons = {
   ...fisicaOndulatoria2,
   ...fisicaGravitacao,
   ...fisicaModerna,
-  'matematica::Fundamentos da Matemática::Sistema de Numeração Decimal': {
+  'matematica::Números e Operações::Sistema de Numeração Decimal': {
     intro: 'Entenda por que a posição de um algarismo muda seu valor e como as trocas em grupos de dez permitem representar quantidades grandes e pequenas.',
     article: `
       <section id="agrupamentos"><h2>Contar e agrupar</h2>

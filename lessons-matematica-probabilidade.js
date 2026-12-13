@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaProbabilidade = {
-  'matematica::Probabilidade::Conceito de Probabilidade': {
+  'matematica::Estatística e Probabilidade::Conceito de Probabilidade': {
     intro: 'Probabilidade mede a chance de um evento ocorrer. Entender espaço amostral, evento e a escala de 0 a 1 é o primeiro passo para não confundir “possível” com “provável”.',
     article: `
       <section id="experimento"><h2>Experimento, espaço amostral e evento</h2>
@@ -32,7 +32,7 @@ export const matematicaProbabilidade = {
       {question:'Ao lançar uma moeda 1 000 vezes, espera-se que o número de caras:',options:['seja exatamente 500','fique próximo de 500','seja sempre maior que 500','seja zero','cresça com o tempo'],answer:1,explanation:'A frequência tende a se aproximar da probabilidade teórica (50%), mas não de forma exata.'}
     ]
   },
-  'matematica::Probabilidade::Probabilidade de Evento Simples': {
+  'matematica::Estatística e Probabilidade::Probabilidade de Evento Simples': {
     intro: 'Evento simples é aquele com um único resultado. Calcular sua probabilidade exige apenas contar casos favoráveis e possíveis — e cuidar para não repetir nem esquecer resultados.',
     article: `
       <section id="calculo"><h2>Cálculo direto</h2>
@@ -64,7 +64,7 @@ export const matematicaProbabilidade = {
       {question:'A fórmula casos favoráveis/casos possíveis exige que os resultados:',options:['sejam todos iguais','sejam equiprováveis','sejam no máximo 10','incluam o zero','sejam independentes'],answer:1,explanation:'Só é válida quando todos os resultados do espaço amostral têm a mesma probabilidade.'}
     ]
   },
-  'matematica::Probabilidade::Conectivos E/Ou': {
+  'matematica::Estatística e Probabilidade::Conectivos E/Ou': {
     intro: '“E” indica que dois eventos ocorrem juntos; “ou” indica que pelo menos um ocorre. Distinguir os conectivos muda completamente o cálculo.',
     article: `
       <section id="ou"><h2>União: o conectivo “ou”</h2>
@@ -97,7 +97,7 @@ export const matematicaProbabilidade = {
       {question:'Em uma turma de 30 alunos, 10 são meninos da manhã. A probabilidade de sortear um deles é:',options:['1/10','1/5','1/3','1/2','2/3'],answer:2,explanation:'10/30 = 1/3.'}
     ]
   },
-  'matematica::Probabilidade::Probabilidade Complementar': {
+  'matematica::Estatística e Probabilidade::Probabilidade Complementar': {
     intro: 'Às vezes é mais fácil calcular a chance de algo não acontecer. O complementar transforma problemas difíceis em contas simples.',
     article: `
       <section id="definicao"><h2>O evento complementar</h2>
@@ -129,7 +129,7 @@ export const matematicaProbabilidade = {
       {question:'Se P(A) = 0,35, então P(Aᶜ) é:',options:['0,35','0,45','0,55','0,65','1,35'],answer:3,explanation:'P(Aᶜ) = 1 − 0,35 = 0,65.'}
     ]
   },
-  'matematica::Probabilidade::Probabilidade Condicional': {
+  'matematica::Estatística e Probabilidade::Probabilidade Condicional': {
     intro: 'Probabilidade condicional é a chance de um evento dado que outro já ocorreu. Ela reduz o espaço amostral e aparece em tabelas, testes e sorteios sem reposição.',
     article: `
       <section id="formula"><h2>A fórmula</h2>
@@ -161,7 +161,7 @@ export const matematicaProbabilidade = {
       {question:'Com 60% de meninas e 30% delas praticando esporte, a chance de sortear uma menina esportista é:',options:['9%','18%','30%','45%','90%'],answer:1,explanation:'0,6 · 0,3 = 0,18 = 18%.'}
     ]
   },
-  'matematica::Probabilidade::Probabilidade com Análise Combinatória': {
+  'matematica::Estatística e Probabilidade::Probabilidade com Análise Combinatória': {
     intro: 'Quando o espaço amostral é grande, contar caso a caso é inviável. Combinando análise combinatória e probabilidade, a conta fica curta e precisa.',
     article: `
       <section id="ideia"><h2>Contar para calcular</h2>

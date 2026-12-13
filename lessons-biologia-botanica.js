@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const biologiaBotanica = {
-  'biologia::Botânica::Evolução e Classificação das Plantas': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Evolução e Classificação das Plantas': {
     intro: 'A conquista do ambiente terrestre exigiu uma sequência de inovações: cutícula, estômatos, vasos, semente e flor. Cada grupo de plantas guarda uma etapa dessa história.',
     article: `
       <section id="origem"><h2>Da água para a terra</h2>
@@ -28,7 +28,7 @@ export const biologiaBotanica = {
       {question:'A flor resolve o problema da reprodução terrestre porque:',options:['produz oxigênio','favorece a polinização sem água livre','impede a meiose','substitui o fruto','reduz a transpiração'],answer:1,explanation:'O polinizador transporta o gameta masculino pelo ar.'}
     ]
   },
-  'biologia::Botânica::Histologia Vegetal': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Histologia Vegetal': {
     intro: 'Tecidos vegetais se organizam em meristemas, tecidos de revestimento, de preenchimento e de condução. Cada um resolve uma necessidade da vida fixa e exposta ao sol.',
     article: `
       <section id="meristemas"><h2>Meristemas</h2>
@@ -57,7 +57,7 @@ export const biologiaBotanica = {
       {question:'O tecido que dá flexibilidade a caules jovens é o:',options:['esclerênquima','colênquima','súber','floema','meristema apical'],answer:1,explanation:'Paredes espessadas irregularmente permitem dobrar sem quebrar.'}
     ]
   },
-  'biologia::Botânica::Morfologia Vegetal': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Morfologia Vegetal': {
     intro: 'Raiz, caule, folha, flor, fruto e semente são órgãos construídos a partir dos mesmos tecidos, moldados pela função que exercem no ambiente.',
     article: `
       <section id="raiz"><h2>Raiz</h2>
@@ -86,7 +86,7 @@ export const biologiaBotanica = {
       {question:'Folhas de cacto reduzem-se a espinhos para:',options:['aumentar a fotossíntese','diminuir a perda de água','atrair insetos','armazenar sementes','absorver sais'],answer:1,explanation:'Menor superfície significa menor transpiração.'}
     ]
   },
-  'biologia::Botânica::Fisiologia Vegetal': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Fisiologia Vegetal': {
     intro: 'Plantas produzem o próprio alimento, mas precisam de água, luz, gases e sais. Transporte, hormônios e ritmos diários coordenam esse funcionamento.',
     article: `
       <section id="fotossintese"><h2>Fotossíntese e vias</h2>
@@ -115,7 +115,7 @@ export const biologiaBotanica = {
       {question:'O amadurecimento de frutos é estimulado por:',options:['etileno','auxina','citocinina','giberelina','ABA'],answer:0,explanation:'O etileno é um gás que coordena o amadurecimento.'}
     ]
   },
-  'biologia::Botânica::Reprodução Vegetal': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Reprodução Vegetal': {
     intro: 'Do encontro de gametas à dispersão da semente, a reprodução vegetal alterna gerações e usa o vento, a água e os animais como parceiros.',
     article: `
       <section id="ciclo"><h2>Alternância de gerações</h2>

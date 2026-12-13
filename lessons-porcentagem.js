@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const porcentagem = {
-  'matematica::Porcentagem::Conceito de Porcentagem': {
+  'matematica::Proporcionalidade e Porcentagem::Conceito de Porcentagem': {
     intro: 'Porcentagem é uma razão com denominador 100. Entenda o significado, compare percentuais e evite confundir pontos percentuais com variação relativa.',
     article: `
       <section id="significado"><h2>“Por cento” significa dividir por cem</h2>
@@ -29,7 +29,7 @@ export const porcentagem = {
       {question:'Uma loja oferece 20% de desconto em um produto de R$ 250. O valor do desconto é:',options:['R$ 20','R$ 25','R$ 50','R$ 200','R$ 300'],answer:2,explanation:'20% de 250 = 0,20 × 250 = 50 reais. O preço final seria 250 − 50 = 200 reais; a pergunta pede o valor do desconto.'}
     ]
   },
-  'matematica::Porcentagem::Cálculo de Porcentagem': {
+  'matematica::Proporcionalidade e Porcentagem::Cálculo de Porcentagem': {
     intro: 'Calcular porcentagem é aplicar uma razão de base 100. Use fatores, atalhos mentais e a relação parte-todo para resolver com segurança.',
     article: `
       <section id="metodo"><h2>A fórmula e o significado</h2>
@@ -57,7 +57,7 @@ export const porcentagem = {
       {question:'Em uma turma de 40 estudantes, 65% participaram de um evento. Quantos participaram?',options:['20','24','26','28','30'],answer:2,explanation:'65% de 40 = 0,65 × 40 = 26. Outro caminho: 50% de 40 = 20 e 15% de 40 = 6; somando, 26.'}
     ]
   },
-  'matematica::Porcentagem::Aumentos e Reduções Sucessivas': {
+  'matematica::Proporcionalidade e Porcentagem::Aumentos e Reduções Sucessivas': {
     intro: 'Aumentos e descontos mudam a base de cálculo. Use fatores multiplicativos para encadear variações sem somar percentuais.',
     article: `
       <section id="fator"><h2>O fator de aumento e de desconto</h2>
@@ -85,7 +85,7 @@ export const porcentagem = {
       {question:'Dois descontos sucessivos de 20% equivalem a um desconto total de:',options:['40%','36%','20%','4%','44%'],answer:1,explanation:'Multiplicamos os fatores: 0,80 × 0,80 = 0,64. O cliente paga 64% do preço original, então o desconto total é 36%, e não 40%.'}
     ]
   },
-  'matematica::Porcentagem::Porcentagem Reversa': {
+  'matematica::Proporcionalidade e Porcentagem::Porcentagem Reversa': {
     intro: 'Quando o valor final já inclui aumento ou desconto, não aplique a taxa sobre ele. Aprenda a desfazer a variação e recuperar o valor original.',
     article: `
       <section id="ideia"><h2>Desfazer uma variação percentual</h2>

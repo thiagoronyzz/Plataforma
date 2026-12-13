@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const biologiaMolecular = {
-  'biologia::Biologia Molecular::Ácidos Nucleicos (DNA e RNA)': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Ácidos Nucleicos (DNA e RNA)': {
     intro: 'O DNA guarda a receita da vida, e o RNA leva essa receita até a fábrica de proteínas. A estrutura explica a função.',
     article: `
       <section id="estrutura"><h2>A dupla hélice</h2>
@@ -29,7 +29,7 @@ export const biologiaMolecular = {
       {question:"Se uma fita tem 5'-ATGCC-3', a complementar é:",options:["3'-TACGG-5'","5'-TACGG-3'","5'-ATGCC-3'","3'-UACGG-5'","3'-ATGCC-5'"],answer:0,explanation:'As fitas são antiparalelas e complementares base a base.'}
     ]
   },
-  'biologia::Biologia Molecular::Replicação do DNA': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Replicação do DNA': {
     intro: 'Antes de cada divisão, a célula copia seu DNA. A replicação é semiconservativa e extremamente fiel.',
     article: `
       <section id="semiconservativa"><h2>Semiconservativa</h2>
@@ -58,7 +58,7 @@ export const biologiaMolecular = {
       {question:'O encurtamento dos telômeros está relacionado a:',options:['aumento da telomerase','senescência celular','maior recombinação','síntese de proteína','replicação do RNA'],answer:1,explanation:'A cada divisão somática as extremidades ficam menores.'}
     ]
   },
-  'biologia::Biologia Molecular::Transcrição': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Transcrição': {
     intro: 'Transcrever é passar a informação do DNA para o RNA. É o primeiro passo para transformar gene em proteína.',
     article: `
       <section id="etapas"><h2>Iniciação, alongamento e término</h2>
@@ -87,7 +87,7 @@ export const biologiaMolecular = {
       {question:'A cauda poli-A do mRNA serve para:',options:['codificar aminoácidos','proteger e aumentar a estabilidade','abrir a dupla hélice','formar o ribossomo','encerrar a tradução'],answer:1,explanation:'Ela retarda a degradação do mRNA no citoplasma.'}
     ]
   },
-  'biologia::Biologia Molecular::Tradução e Código Genético': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Tradução e Código Genético': {
     intro: 'Traduzir é converter a linguagem das bases em sequência de aminoácidos. O ribossomo é a máquina que faz essa leitura.',
     article: `
       <section id="codigo"><h2>O código de três letras</h2>
@@ -116,7 +116,7 @@ export const biologiaMolecular = {
       {question:'Um mRNA com 90 nucleotídeos codificantes gera no máximo:',options:['30 códons','90 códons','270 códons','45 códons','10 códons'],answer:0,explanation:'90 dividido por 3 resulta em 30 códons.'}
     ]
   },
-  'biologia::Biologia Molecular::Mutações': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Mutações': {
     intro: 'Erros na sequência do DNA são a origem da variação genética. Sem mutação não haveria evolução, mas ela também causa doenças.',
     article: `
       <section id="tipos"><h2>Tipos de mutação pontual</h2>
@@ -145,7 +145,7 @@ export const biologiaMolecular = {
       {question:'Mutações em células somáticas:',options:['são herdadas pelos filhos','não são herdadas, mas podem causar câncer','não ocorrem','afetam só o DNA mitocondrial','são sempre silenciosas'],answer:1,explanation:'Apenas mutações em células germinativas são transmitidas.'}
     ]
   },
-  'biologia::Biologia Molecular::Divisão Celular (Mitose e Meiose)': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Divisão Celular (Mitose e Meiose)': {
     intro: 'Mitose gera cópias idênticas; meiose produz diversidade. As duas divisões sustentam, respectivamente, o crescimento e a reprodução sexuada.',
     article: `
       <section id="ciclo"><h2>O ciclo celular</h2>

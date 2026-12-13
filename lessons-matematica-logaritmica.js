@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaLogaritmica = {
-  'matematica::Função Logarítmica::Logaritmo': {
+  'matematica::Funções Exponencial, Logarítmica e Trigonométrica::Logaritmo': {
     intro: 'Logaritmo é o expoente que responde “a que potência devo elevar a base?”. Entenda a definição, as condições de existência e as notações usuais.',
     article: `
       <section id="definicao"><h2>Definição: um expoente</h2>
@@ -31,7 +31,7 @@ export const matematicaLogaritmica = {
       {question:'Se logₓ 27 = 3, então x é:',options:['3','9','27','81','1/3'],answer:0,explanation:'Pela definição, x³ = 27, logo x = 3.'}
     ]
   },
-  'matematica::Função Logarítmica::Propriedades Operatórias dos Logaritmos': {
+  'matematica::Funções Exponencial, Logarítmica e Trigonométrica::Propriedades Operatórias dos Logaritmos': {
     intro: 'As propriedades transformam multiplicações em somas, divisões em subtrações e potências em produtos. Elas simplificam cálculos e resolvem equações.',
     article: `
       <section id="produto"><h2>Logaritmo do produto e do quociente</h2>
@@ -61,7 +61,7 @@ export const matematicaLogaritmica = {
       {question:'Sabendo que log 2 ≈ 0,301, o valor de log 8 é aproximadamente:',options:['0,602','0,903','1,204','2,408','3,010'],answer:1,explanation:'8 = 2³, então log 8 = 3 × 0,301 ≈ 0,903.'}
     ]
   },
-  'matematica::Função Logarítmica::Mudança de Base': {
+  'matematica::Funções Exponencial, Logarítmica e Trigonométrica::Mudança de Base': {
     intro: 'Sua calculadora só tem log e ln, mas os problemas usam bases variadas. A mudança de base resolve isso e revela relações elegantes entre logaritmos.',
     article: `
       <section id="formula"><h2>A fórmula da mudança de base</h2>
@@ -91,7 +91,7 @@ export const matematicaLogaritmica = {
       {question:'Resolvendo log₂x + log₄x = 3, obtemos:',options:['x = 2','x = 4','x = 8','x = 16','x = 1'],answer:1,explanation:'Como log₄x = 0,5 log₂x, a soma é 1,5 log₂x = 3, então log₂x = 2 e x = 4.'}
     ]
   },
-  'matematica::Função Logarítmica::Equações e Inequações Logarítmicas': {
+  'matematica::Funções Exponencial, Logarítmica e Trigonométrica::Equações e Inequações Logarítmicas': {
     intro: 'Resolver equações logarítmicas exige condensar, igualar e conferir as condições de existência. Nas inequações, o valor da base decide o sentido.',
     article: `
       <section id="condicoes"><h2>Primeiro, as condições de existência</h2>
@@ -120,7 +120,7 @@ export const matematicaLogaritmica = {
       {question:'Em log₃(2x − 1) = 2, a condição de existência exige:',options:['x > 0,5','x > 1','x > 2','x > 5','nenhuma condição'],answer:0,explanation:'O logaritmando precisa ser positivo: 2x − 1 > 0, ou seja, x > 0,5.'}
     ]
   },
-  'matematica::Função Logarítmica::Função Logarítmica': {
+  'matematica::Funções Exponencial, Logarítmica e Trigonométrica::Função Logarítmica': {
     intro: 'A função logarítmica é a inversa da exponencial. Domínio positivo, crescimento lento e muitas aplicações em escalas: pH, decibéis e magnitudes.',
     article: `
       <section id="definicao"><h2>Definição e gráfico</h2>

@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaDinamica3 = {
-  'fisica::Dinâmica III::Trabalho de uma Força': {
+  'fisica::Cinemática e Dinâmica::Trabalho de uma Força': {
     intro: 'Trabalho mede a energia transferida por uma força ao longo de um deslocamento. Aprenda a fórmula W = F·d·cos θ, a interpretar os sinais e a reconhecer forças que não realizam trabalho.',
     article: `
       <section id="definicao"><h2>Trabalho de uma força constante</h2>
@@ -30,7 +30,7 @@ export const fisicaDinamica3 = {
       {question:'No gráfico F × d, o trabalho de uma força variável é dado por:',options:['A inclinação da curva.','A área sob a curva.','O comprimento da curva.','O valor máximo de F.','O valor médio de d.'],answer:1,explanation:'A área sob o gráfico F × d tem unidade N·m = J e corresponde numericamente ao trabalho. Partes abaixo do eixo contam como trabalho negativo.'}
     ]
   },
-  'fisica::Dinâmica III::Energia Cinética e Teorema Trabalho-Energia': {
+  'fisica::Cinemática e Dinâmica::Energia Cinética e Teorema Trabalho-Energia': {
     intro: 'A energia cinética depende da massa e do quadrado da velocidade. O teorema trabalho-energia liga a variação dessa energia ao trabalho total e explica por que a distância de frenagem cresce tão rápido.',
     article: `
       <section id="energia-cinetica"><h2>Energia cinética</h2>
@@ -57,7 +57,7 @@ export const fisicaDinamica3 = {
       {question:'Se a velocidade de um carro dobra, a distância de frenagem para a mesma força de atrito:',options:['Dobra.','Triplica.','Quadruplica.','Cai à metade.','Permanece igual.'],answer:2,explanation:'d = m·v²/(2F). A distância é proporcional ao quadrado da velocidade, então dobrar v multiplica d por 4.'}
     ]
   },
-  'fisica::Dinâmica III::Energia Potencial Gravitacional': {
+  'fisica::Cinemática e Dinâmica::Energia Potencial Gravitacional': {
     intro: 'A energia potencial gravitacional é energia armazenada pela posição em um campo gravitacional. Aprenda a calcular Ep = mgh, a escolher o nível de referência e a relacionar o trabalho do peso com essa energia.',
     article: `
       <section id="definicao"><h2>Energia armazenada pela altura</h2>
@@ -84,7 +84,7 @@ export const fisicaDinamica3 = {
       {question:'Dois caminhos diferentes ligam a mesma altura inicial à mesma altura final. O trabalho do peso:',options:['É maior no caminho mais longo.','É maior no caminho mais curto.','É o mesmo nos dois caminhos.','Depende do atrito.','É nulo.'],answer:2,explanation:'O peso é uma força conservativa: seu trabalho depende apenas do desnível entre as posições inicial e final, não do caminho percorrido.'}
     ]
   },
-  'fisica::Dinâmica III::Energia Potencial Elástica': {
+  'fisica::Cinemática e Dinâmica::Energia Potencial Elástica': {
     intro: 'Molas armazenam energia ao serem deformadas. Aprenda a lei de Hooke, a calcular a energia potencial elástica kx²/2 e a interpretar o trabalho no gráfico força × deformação.',
     article: `
       <section id="hooke"><h2>Lei de Hooke</h2>
@@ -111,7 +111,7 @@ export const fisicaDinamica3 = {
       {question:'No gráfico F × x de uma mola ideal, a energia armazenada corresponde:',options:['À inclinação da reta.','À área do triângulo sob a reta.','Ao comprimento da reta.','Ao valor máximo de F.','Ao dobro da força máxima.'],answer:1,explanation:'A área sob o gráfico força × deformação é o trabalho realizado, que fica armazenado como energia potencial elástica, igual a k·x²/2.'}
     ]
   },
-  'fisica::Dinâmica III::Conservação da Energia Mecânica': {
+  'fisica::Cinemática e Dinâmica::Conservação da Energia Mecânica': {
     intro: 'Sem atrito, a energia mecânica se conserva: o que se perde em altura se ganha em velocidade. Aprenda o balanço entre energia cinética, potencial gravitacional e elástica, e como o atrito altera esse quadro.',
     article: `
       <section id="energia-mecanica"><h2>Energia mecânica</h2>
@@ -138,7 +138,7 @@ export const fisicaDinamica3 = {
       {question:'No ponto mais alto do lançamento vertical, sem resistência do ar, é correto afirmar que:',options:['A energia cinética é máxima.','A energia potencial é mínima.','A energia cinética é nula e a potencial é máxima.','A energia mecânica é nula.','A velocidade é máxima.'],answer:2,explanation:'No ponto mais alto, a velocidade se anula momentaneamente. Toda a energia mecânica está na forma potencial gravitacional.'}
     ]
   },
-  'fisica::Dinâmica III::Quantidade de Movimento': {
+  'fisica::Cinemática e Dinâmica::Quantidade de Movimento': {
     intro: 'Quantidade de movimento mede o “movimento acumulado” de um corpo e é uma grandeza vetorial. Aprenda a calculá-la, a usar sua conservação e a analisar recuos e explosões.',
     article: `
       <section id="definicao"><h2>Quantidade de movimento</h2>
@@ -165,7 +165,7 @@ export const fisicaDinamica3 = {
       {question:'Em uma explosão de um corpo inicialmente em repouso, a quantidade de movimento total dos fragmentos:',options:['Aumenta.','Diminui.','Permanece nula.','Torna-se igual à energia.','Depende da temperatura.'],answer:2,explanation:'Sem força externa resultante, a quantidade de movimento total se conserva. Como era nula antes, a soma vetorial dos fragmentos continua nula, embora a energia cinética aumente.'}
     ]
   },
-  'fisica::Dinâmica III::Impulso e Teorema do Impulso': {
+  'fisica::Cinemática e Dinâmica::Impulso e Teorema do Impulso': {
     intro: 'Impulso mede o efeito de uma força ao longo do tempo e é igual à variação da quantidade de movimento. Entenda por que airbags e colchões reduzem a força de um impacto aumentando o tempo de contato.',
     article: `
       <section id="impulso"><h2>Impulso de uma força</h2>
@@ -192,7 +192,7 @@ export const fisicaDinamica3 = {
       {question:'No gráfico F × t de uma força variável, o impulso corresponde:',options:['À inclinação da curva.','À área sob a curva.','Ao valor máximo da força.','Ao tempo total.','À média das forças.'],answer:1,explanation:'A área sob o gráfico força × tempo tem unidade N·s e representa o impulso. É o mesmo raciocínio da área no gráfico F × d para o trabalho.'}
     ]
   },
-  'fisica::Dinâmica III::Colisões': {
+  'fisica::Cinemática e Dinâmica::Colisões': {
     intro: 'Em qualquer colisão sem forças externas relevantes, a quantidade de movimento se conserva; a energia cinética, não necessariamente. Aprenda a classificar colisões e a calcular velocidades finais e perdas de energia.',
     article: `
       <section id="conservacao"><h2>O que sempre se conserva</h2>

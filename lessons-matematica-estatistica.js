@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaEstatistica = {
-  'matematica::Estatística e Análise de Dados::Leitura e Interpretação de Tabelas': {
+  'matematica::Estatística e Probabilidade::Leitura e Interpretação de Tabelas': {
     intro: 'Tabelas organizam dados em linhas e colunas. Aprenda a ler títulos, unidades e totais, calcular participações e variações e perceber quando uma tabela engana.',
     article: `
       <section id="anatomia"><h2>A anatomia de uma tabela</h2>
@@ -30,7 +30,7 @@ export const matematicaEstatistica = {
       {question:'Antes de somar uma coluna em uma tabela, é essencial verificar:',options:['se a fonte é recente','se a unidade é a mesma em todas as células e se não há subcategorias repetidas','se há gráfico acompanhando','se os números são inteiros','se a tabela tem mais de duas colunas'],answer:1,explanation:'Somar unidades diferentes ou incluir totais parciais junto com as partes gera resultados sem significado e contagens duplicadas.'}
     ]
   },
-  'matematica::Estatística e Análise de Dados::Leitura e Interpretação de Gráficos': {
+  'matematica::Estatística e Probabilidade::Leitura e Interpretação de Gráficos': {
     intro: 'Gráficos comunicam dados por meio de formas. Aprenda a ler eixos, escalas e tipos de gráfico — e a reconhecer quando uma escolha visual distorce a informação.',
     article: `
       <section id="tipos"><h2>Para cada dado, um gráfico</h2>
@@ -59,7 +59,7 @@ export const matematicaEstatistica = {
       {question:'Duas séries crescem juntas em um gráfico. A conclusão correta é:',options:['uma causa a outra','há correlação, mas causalidade não está provada','os dados estão errados','a escala é certamente inadequada','não há relação entre as séries'],answer:1,explanation:'Coincidência de tendências mostra correlação; para afirmar causalidade seria preciso um estudo que isole outros fatores.'}
     ]
   },
-  'matematica::Estatística e Análise de Dados::Média Aritmética e Média Ponderada': {
+  'matematica::Estatística e Probabilidade::Média Aritmética e Média Ponderada': {
     intro: 'A média resume um conjunto em um número. Saiba quando usar a média simples, quando usar pesos e como a média é afetada por valores extremos.',
     article: `
       <section id="simples"><h2>Média aritmética simples</h2>
@@ -88,7 +88,7 @@ export const matematicaEstatistica = {
       {question:'Um conjunto de salários tem um valor muito acima dos demais. Qual medida é mais adequada para representar o conjunto?',options:['média aritmética','mediana','moda','amplitude','desvio padrão'],answer:1,explanation:'A mediana é resistente a valores extremos; a média seria puxada para cima pelo salário discrepante.'}
     ]
   },
-  'matematica::Estatística e Análise de Dados::Moda e Mediana': {
+  'matematica::Estatística e Probabilidade::Moda e Mediana': {
     intro: 'Moda e mediana descrevem o conjunto por posição e frequência, sem depender da soma de todos os valores. Aprenda a encontrá-las e a escolher a medida mais informativa.',
     article: `
       <section id="ordenar"><h2>O primeiro passo é ordenar</h2>
@@ -119,7 +119,7 @@ export const matematicaEstatistica = {
       {question:'Em dados agrupados em classes, a moda corresponde a:',options:['o ponto médio da primeira classe','a classe com maior frequência','a classe com menor frequência','a média das classes','o limite superior da última classe'],answer:1,explanation:'A moda é a classe modal, isto é, a de maior frequência; o ponto médio não é a moda.'}
     ]
   },
-  'matematica::Estatística e Análise de Dados::Desvio Padrão e Variância': {
+  'matematica::Estatística e Probabilidade::Desvio Padrão e Variância': {
     intro: 'Duas turmas podem ter a mesma média e comportamentos completamente diferentes. Variância e desvio padrão medem o quanto os dados se espalham em torno da média.',
     article: `
       <section id="dispersao"><h2>Por que medir a dispersão</h2>

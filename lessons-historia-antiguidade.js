@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaAntiguidade = {
-  'historia::Antiguidade::Mesopotâmia e Egito': {
+  'historia::Antiguidade e Idade Média::Mesopotâmia e Egito': {
     intro: 'As primeiras civilizações nasceram junto a rios. Controlar a cheia, registrar o excedente e organizar o trabalho coletivo criou Estado, escrita e hierarquia social.',
     article: `
       <section id="rios"><h2>Civilizações de rio</h2>
@@ -29,7 +29,7 @@ export const historiaAntiguidade = {
       {question:'A diferença entre as cheias do Nilo e as dos rios mesopotâmicos é que as do Nilo eram:',options:['irregulares e destrutivas','previsíveis e fertilizantes','inexistentes','provocadas por vulcões','controladas por Roma'],answer:1,explanation:'A regularidade permitiu calendário agrícola e estabilidade política.'}
     ]
   },
-  'historia::Antiguidade::Grécia Antiga': {
+  'historia::Antiguidade e Idade Média::Grécia Antiga': {
     intro: 'A Grécia não foi um país, mas um conjunto de pólis rivais. Ainda assim, criou a democracia, o teatro, a filosofia e uma noção de cidadania que atravessa o mundo.',
     article: `
       <section id="polis"><h2>A pólis</h2>
@@ -58,7 +58,7 @@ export const historiaAntiguidade = {
       {question:'Tucídides é importante por:',options:['escrever mitos','buscar causas humanas para os acontecimentos','criar a democracia','fundar Alexandria','codificar leis'],answer:1,explanation:'Ele analisou a guerra como resultado de interesses e decisões.'}
     ]
   },
-  'historia::Antiguidade::Roma Antiga': {
+  'historia::Antiguidade e Idade Média::Roma Antiga': {
     intro: 'Roma passou de cidade a república e de república a império que dominou o Mediterrâneo. Seu direito e suas instituições influenciam até hoje.',
     article: `
       <section id="monarquia"><h2>Monarquia e República</h2>

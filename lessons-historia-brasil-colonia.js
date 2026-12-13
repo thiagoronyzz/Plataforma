@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaBrasilColonia = {
-  'historia::Brasil Colônia::Período Pré-Colonial': {
+  'historia::Brasil Colonial e Imperial::Período Pré-Colonial': {
     intro: 'Entre 1500 e 1530, Portugal não colonizou o Brasil: explorou pau-brasil, montou feitorias e reagiu à presença francesa. Foi um período de reconhecimento e comércio.',
     article: `
       <section id="exploracao"><h2>Exploração do pau-brasil</h2>
@@ -29,7 +29,7 @@ export const historiaBrasilColonia = {
       {question:'O período pré-colonial é assim chamado porque:',options:['não havia habitantes','não houve colonização estruturada','não houve contato europeu','durou um século','foi pacífico'],answer:1,explanation:'Havia exploração e contato, mas sem povoamento organizado.'}
     ]
   },
-  'historia::Brasil Colônia::Administração Colonial': {
+  'historia::Brasil Colonial e Imperial::Administração Colonial': {
     intro: 'Para ocupar um território enorme com poucos recursos, Portugal testou capitanias hereditárias e depois centralizou o poder no governo-geral, sem abandonar a lógica de exploração.',
     article: `
       <section id="capitanias"><h2>Capitanias hereditárias</h2>
@@ -58,7 +58,7 @@ export const historiaBrasilColonia = {
       {question:'O Conselho Ultramarino, criado em 1642, servia para:',options:['centralizar decisões sobre a colônia','organizar quilombos','administrar a Índia','criar universidades','comandar o exército espanhol'],answer:0,explanation:'Ele concentrava a decisão em Lisboa.'}
     ]
   },
-  'historia::Brasil Colônia::Economia Açucareira': {
+  'historia::Brasil Colonial e Imperial::Economia Açucareira': {
     intro: 'O açúcar organizou a colônia: terras, engenhos, escravizados e um comércio atlântico que enriqueceu senhores e intermediários, mas não a maioria da população.',
     article: `
       <section id="engenho"><h2>O engenho</h2>
@@ -87,7 +87,7 @@ export const historiaBrasilColonia = {
       {question:'A dependência de alimentos importados era consequência de:',options:['prioridade dada à lavoura de exportação','clima desfavorável','falta de terra','proibição de plantar','ausência de mão de obra'],answer:0,explanation:'Terras e capital se concentravam na cana.'}
     ]
   },
-  'historia::Brasil Colônia::Escravidão, Tráfico Negreiro e Resistência (quilombos)': {
+  'historia::Brasil Colonial e Imperial::Escravidão, Tráfico Negreiro e Resistência (quilombos)': {
     intro: 'A escravidão foi a base do trabalho colonial e durou quase quatro séculos. A violência cotidiana conviveu com formas variadas de resistência, da fuga à preservação cultural.',
     article: `
       <section id="trafico"><h2>O tráfico atlântico</h2>
@@ -116,7 +116,7 @@ export const historiaBrasilColonia = {
       {question:'A Lei do Ventre Livre, de 1871, determinava:',options:['liberdade aos nascidos de mãe escravizada','fim imediato da escravidão','alforria aos maiores de 60 anos','proibição do tráfico','indenização aos senhores'],answer:0,explanation:'Foi uma medida gradual, que não libertou os adultos.'}
     ]
   },
-  'historia::Brasil Colônia::Povos Indígenas': {
+  'historia::Brasil Colonial e Imperial::Povos Indígenas': {
     intro: 'Havia milhões de indígenas no território em 1500, com línguas e modos de vida diversos. A colonização os tratou como mão de obra, aliados ou obstáculos, e a resistência foi constante.',
     article: `
       <section id="diversidade"><h2>Diversidade</h2>
@@ -145,7 +145,7 @@ export const historiaBrasilColonia = {
       {question:'Uma consequência cultural da presença indígena no Brasil é:',options:['o uso da mandioca na alimentação','a língua inglesa','o cultivo do trigo','a arquitetura gótica','o sistema feudal'],answer:0,explanation:'Hábitos alimentares e vocabulário incorporaram contribuições indígenas.'}
     ]
   },
-  'historia::Brasil Colônia::União Ibérica (1580–1640)': {
+  'historia::Brasil Colonial e Imperial::União Ibérica (1580–1640)': {
     intro: 'Por sessenta anos, Portugal e Espanha tiveram o mesmo rei. Para o Brasil, isso significou fim temporário da linha de Tordesilhas, expansão territorial e invasões holandesas.',
     article: `
       <section id="origem"><h2>A crise sucessória</h2>
@@ -174,7 +174,7 @@ export const historiaBrasilColonia = {
       {question:'A Restauração de 1640 levou ao trono português:',options:['Dom João IV','Filipe IV','Dom Sebastião','Dom Pedro II','Dom José I'],answer:0,explanation:'A dinastia de Bragança assumiu o trono.'}
     ]
   },
-  'historia::Brasil Colônia::Invasões (francesas e holandesas)': {
+  'historia::Brasil Colonial e Imperial::Invasões (francesas e holandesas)': {
     intro: 'Franceses e holandeses tentaram se instalar no Brasil. As invasões testaram a defesa colonial e deixaram marcas na economia, na arquitetura e na política.',
     article: `
       <section id="franceses"><h2>Invasões francesas</h2>
@@ -203,7 +203,7 @@ export const historiaBrasilColonia = {
       {question:'Um efeito econômico da expulsão foi:',options:['concorrência antilhana no açúcar','aumento do preço do ouro','fim do tráfico','criação de manufaturas','monopólio inglês'],answer:0,explanation:'Os holandeses implantaram o cultivo nas Antilhas.'}
     ]
   },
-  'historia::Brasil Colônia::Entradas e Bandeiras': {
+  'historia::Brasil Colonial e Imperial::Entradas e Bandeiras': {
     intro: 'Sertanistas paulistas avançaram para o interior em busca de indígenas e metais. Suas expedições ampliaram fronteiras e descobriram ouro, mas foram também empresas de apresamento.',
     article: `
       <section id="diferenca"><h2>Entradas e bandeiras</h2>
@@ -232,7 +232,7 @@ export const historiaBrasilColonia = {
       {question:'As monções eram:',options:['expedições fluviais de comércio','tropas de cavalaria','festas religiosas','impostos sobre o ouro','aldeamentos indígenas'],answer:0,explanation:'Ligavam São Paulo às áreas de mineração do interior.'}
     ]
   },
-  'historia::Brasil Colônia::Economia Mineradora e Ciclo do Ouro': {
+  'historia::Brasil Colonial e Imperial::Economia Mineradora e Ciclo do Ouro': {
     intro: 'O ouro deslocou o centro econômico para o sudeste, criou cidades e uma sociedade urbana, mas também multiplicou impostos, fiscalização e conflitos.',
     article: `
       <section id="descoberta"><h2>Descoberta e ocupação</h2>
@@ -261,7 +261,7 @@ export const historiaBrasilColonia = {
       {question:'O barroco mineiro teve como destaque:',options:['Aleijadinho e Mestre Ataíde','Frans Post','Gregório de Matos','Tomás Antônio Gonzaga','Padre Vieira'],answer:0,explanation:'A arte sacra mineira é marcada por esses artistas.'}
     ]
   },
-  'historia::Brasil Colônia::Sociedade Colonial': {
+  'historia::Brasil Colonial e Imperial::Sociedade Colonial': {
     intro: 'A sociedade colonial era hierárquica e violenta, organizada em torno da terra e da escravidão, mas incluía grupos intermediários e formas de mobilidade.',
     article: `
       <section id="hierarquia"><h2>Hierarquia social</h2>
@@ -290,7 +290,7 @@ export const historiaBrasilColonia = {
       {question:'O sincretismo religioso no Brasil colonial resultou de:',options:['mistura de catolicismo, práticas africanas e indígenas','proibição de cultos','isolamento das populações','reforma protestante','expulsão dos jesuítas'],answer:0,explanation:'A convivência forçada produziu combinações religiosas.'}
     ]
   },
-  'historia::Brasil Colônia::Revoltas Coloniais': {
+  'historia::Brasil Colonial e Imperial::Revoltas Coloniais': {
     intro: 'Houve revoltas por impostos, por comércio e por independência. Distinguir movimentos nativistas de separatistas ajuda a entender como o descontentamento colonial evoluiu.',
     article: `
       <section id="nativistas"><h2>Revoltas nativistas</h2>
@@ -319,7 +319,7 @@ export const historiaBrasilColonia = {
       {question:'A Revolução Pernambucana de 1817 proclamou:',options:['uma república','uma monarquia absoluta','a união com a Espanha','o retorno do ouro','a independência da Bahia'],answer:0,explanation:'Chegou a formar governo próprio antes da repressão.'}
     ]
   },
-  'historia::Brasil Colônia::Reformas Pombalinas': {
+  'historia::Brasil Colonial e Imperial::Reformas Pombalinas': {
     intro: 'Marquês de Pombal tentou modernizar Portugal e aumentar a arrecadação colonial. Suas reformas reorganizaram a administração, a educação e a relação com os indígenas.',
     article: `
       <section id="contexto"><h2>O contexto das reformas</h2>

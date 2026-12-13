@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaGravitacao = {
-  'fisica::Gravitação::Modelos de Universo': {
+  'fisica::Estática, Hidrostática e Gravitação::Modelos de Universo': {
     intro: 'A humanidade mudou várias vezes de ideia sobre o lugar da Terra no cosmos. Aprenda como os modelos geocêntrico e heliocêntrico foram substituídos e como chegamos ao Universo em expansão.',
     article: `
       <section id="geocentrico"><h2>O modelo geocêntrico</h2>
@@ -30,7 +30,7 @@ export const fisicaGravitacao = {
       {question:'A observação de Hubble de que galáxias distantes se afastam indica que:',options:['A Terra é o centro do Universo.','O Universo está em expansão.','As galáxias estão paradas.','A luz não se propaga no vácuo.','O Sol é uma galáxia.'],answer:1,explanation:'A velocidade de afastamento proporcional à distância é evidência da expansão do Universo, sem centro privilegiado.'}
     ]
   },
-  'fisica::Gravitação::Lei da Gravitação Universal': {
+  'fisica::Estática, Hidrostática e Gravitação::Lei da Gravitação Universal': {
     intro: 'Duas massas quaisquer se atraem com força proporcional às massas e inversamente proporcional ao quadrado da distância. Aprenda a calcular essa força e a interpretar seu alcance.',
     article: `
       <section id="lei"><h2>A lei</h2>
@@ -57,7 +57,7 @@ export const fisicaGravitacao = {
       {question:'A distância usada na lei da gravitação é medida:',options:['Entre as superfícies dos corpos.','Entre os centros dos corpos.','Entre os polos.','Do solo ao topo.','Entre as massas menores.'],answer:1,explanation:'Para corpos esféricos, a distância é entre os centros, pois a massa se comporta como concentrada no centro.'}
     ]
   },
-  'fisica::Gravitação::Aceleração Gravitacional': {
+  'fisica::Estática, Hidrostática e Gravitação::Aceleração Gravitacional': {
     intro: 'A aceleração da gravidade depende da massa do astro e do raio. Aprenda a calcular g, a entender sua variação com a altitude e a comparar planetas.',
     article: `
       <section id="formula"><h2>De onde vem g</h2>
@@ -84,7 +84,7 @@ export const fisicaGravitacao = {
       {question:'A ausência de peso aparente em uma estação espacial em órbita ocorre porque:',options:['A gravidade é nula ali.','A estação e os astronautas estão em queda livre orbital.','A massa se anula.','A Terra deixa de atrair.','O vácuo elimina o peso.'],answer:1,explanation:'A gravidade ainda atua, mas tudo cai junto com a mesma aceleração centrípeta, gerando a sensação de imponderabilidade.'}
     ]
   },
-  'fisica::Gravitação::Leis de Kepler': {
+  'fisica::Estática, Hidrostática e Gravitação::Leis de Kepler': {
     intro: 'Kepler descreveu o movimento dos planetas com três leis. Aprenda as órbitas elípticas, a lei das áreas e a relação entre período e raio médio.',
     article: `
       <section id="primeira"><h2>Primeira lei: elipses</h2>
@@ -111,7 +111,7 @@ export const fisicaGravitacao = {
       {question:'A segunda lei de Kepler é consequência da conservação de:',options:['Massa.','Momento angular.','Carga elétrica.','Energia potencial apenas.','Temperatura.'],answer:1,explanation:'A conservação do momento angular implica maior velocidade quando a distância ao centro é menor.'}
     ]
   },
-  'fisica::Gravitação::Velocidade Orbital e Satélites': {
+  'fisica::Estática, Hidrostática e Gravitação::Velocidade Orbital e Satélites': {
     intro: 'Satélites permanecem em órbita porque a gravidade fornece a força centrípeta. Aprenda a calcular a velocidade orbital, a velocidade de escape e as condições de uma órbita geoestacionária.',
     article: `
       <section id="orbital"><h2>Velocidade orbital</h2>
@@ -138,7 +138,7 @@ export const fisicaGravitacao = {
       {question:'Os astronautas flutuam na estação espacial porque:',options:['A gravidade é nula.','Estão em queda livre orbital junto com a estação.','Não têm massa.','O vácuo os empurra.','A Terra não os atrai.'],answer:1,explanation:'A gravidade ainda atua, mas estação e astronautas caem juntos com a mesma aceleração, gerando a sensação de ausência de peso.'}
     ]
   },
-  'fisica::Gravitação::Energia no Campo Gravitacional': {
+  'fisica::Estática, Hidrostática e Gravitação::Energia no Campo Gravitacional': {
     intro: 'A energia potencial gravitacional em grandes distâncias é negativa e tem origem no infinito. Aprenda a calcular essa energia, o balanço total e a relação com a velocidade de escape.',
     article: `
       <section id="potencial"><h2>Energia potencial gravitacional</h2>

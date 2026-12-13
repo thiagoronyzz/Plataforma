@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const biologiaEvolucao = {
-  'biologia::Evolução, Forma e Função dos Seres Vivos::Origem da Vida': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Origem da Vida': {
     intro: 'Como a matéria inerte se organizou em algo vivo é uma das perguntas mais antigas da ciência. As respostas mudaram muito desde Pasteur.',
     article: `
       <section id="abiogenese"><h2>Biogênese e abiogênese</h2>
@@ -29,7 +29,7 @@ export const biologiaEvolucao = {
       {question:'LUCA representa:',options:['o primeiro ser vivo','o último ancestral comum de toda a vida atual','uma bactéria atual','um vírus','um fóssil de planta'],answer:1,explanation:'Todos os seres atuais descendem dessa população ancestral.'}
     ]
   },
-  'biologia::Evolução, Forma e Função dos Seres Vivos::Teorias Evolutivas': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Teorias Evolutivas': {
     intro: 'Lamarck e Darwin propuseram explicar a mudança das espécies. A diferença entre eles é o mecanismo, não a constatação de que há evolução.',
     article: `
       <section id="lamarck"><h2>Lamarck</h2>
@@ -58,7 +58,7 @@ export const biologiaEvolucao = {
       {question:'Bactérias resistentes surgem porque:',options:['o antibiótico ensina a resistir','há variantes resistentes selecionadas pela droga','a bactéria se adapta por vontade','ocorre mutação dirigida','o antibiótico é fraco'],answer:1,explanation:'A exposição elimina as sensíveis e seleciona as resistentes.'}
     ]
   },
-  'biologia::Evolução, Forma e Função dos Seres Vivos::Evidências da Evolução': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Evidências da Evolução': {
     intro: 'Nenhuma observação isolada prova a evolução. O que convence é a convergência de evidências vindas de áreas independentes.',
     article: `
       <section id="fosseis"><h2>Fósseis e tempo geológico</h2>
@@ -87,7 +87,7 @@ export const biologiaEvolucao = {
       {question:'Fósseis de transição são importantes porque:',options:['mostram formas com características de dois grupos','provam que não há evolução','são sempre completos','só existem em laboratório','indicam mutação dirigida'],answer:0,explanation:'Eles documentam a passagem gradual entre grupos.'}
     ]
   },
-  'biologia::Evolução, Forma e Função dos Seres Vivos::Mecanismos Evolutivos': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Mecanismos Evolutivos': {
     intro: 'Seleção natural é o mecanismo mais famoso, mas não o único. Deriva, fluxo gênico e mutação também mudam as populações.',
     article: `
       <section id="variacao"><h2>Fontes de variação</h2>
@@ -116,7 +116,7 @@ export const biologiaEvolucao = {
       {question:'A cauda do pavão é explicada por:',options:['seleção natural contra predadores','seleção sexual','deriva genética','fluxo gênico','mutação neutra'],answer:1,explanation:'O ornamento aumenta o sucesso reprodutivo, apesar do custo de sobrevivência.'}
     ]
   },
-  'biologia::Evolução, Forma e Função dos Seres Vivos::Especiação e Isolamento Reprodutivo': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Especiação e Isolamento Reprodutivo': {
     intro: 'Uma espécie pode se dividir em duas. O que separa não é a aparência, mas a capacidade de gerar descendentes férteis.',
     article: `
       <section id="conceito"><h2>O conceito biológico de espécie</h2>
@@ -145,7 +145,7 @@ export const biologiaEvolucao = {
       {question:'A ausência de fluxo gênico entre populações separadas leva a:',options:['convergência imediata','acúmulo de diferenças genéticas','extinção sempre','reversão ao ancestral','perda de mutações'],answer:1,explanation:'Sem troca de genes, cada grupo diverge por seleção e deriva.'}
     ]
   },
-  'biologia::Evolução, Forma e Função dos Seres Vivos::Adaptação, Forma e Função': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Adaptação, Forma e Função': {
     intro: 'A forma de um ser vivo não é desenho livre: é resultado de seleção, restrições históricas e compromissos entre funções.',
     article: `
       <section id="adaptacao"><h2>O que é adaptação</h2>
@@ -174,7 +174,7 @@ export const biologiaEvolucao = {
       {question:'A existência de traços imperfeitos é explicada por:',options:['falha da seleção em tudo','restrições históricas e compromissos','criação independente','deriva apenas','mutação dirigida'],answer:1,explanation:'A evolução trabalha sobre estruturas herdadas, não a partir do zero.'}
     ]
   },
-  'biologia::Evolução, Forma e Função dos Seres Vivos::Evolução Humana': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Evolução Humana': {
     intro: 'A espécie humana é um ramo entre muitos primatas. Fósseis e DNA contam uma história de bipedismo, cérebro grande e migrações.',
     article: `
       <section id="primatas"><h2>Nosso lugar entre os primatas</h2>

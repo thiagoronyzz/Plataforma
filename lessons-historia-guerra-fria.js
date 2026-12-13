@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaGuerraFria = {
-  'historia::Guerra Fria::Mundo Bipolar (EUA × URSS)': {
+  'historia::Guerra Fria, Globalização e Descolonização::Mundo Bipolar (EUA × URSS)': {
     intro: 'Após 1945, Estados Unidos e União Soviética dividiram o mundo em áreas de influência, disputando ideologia, economia e poder militar sem confronto direto.',
     article: `
       <section id="origens"><h2>Origens da bipolaridade</h2>
@@ -29,7 +29,7 @@ export const historiaGuerraFria = {
       {question:'A détente dos anos 1970 foi:',options:['um período de redução de tensões','uma guerra nuclear','a criação do Comecon','o fim da URSS','a divisão da Alemanha'],answer:0,explanation:'Gerou acordos de limitação de armas.'}
     ]
   },
-  'historia::Guerra Fria::Corrida Armamentista e Corrida Espacial': {
+  'historia::Guerra Fria, Globalização e Descolonização::Corrida Armamentista e Corrida Espacial': {
     intro: 'A disputa por mísseis, satélites e viagens espaciais foi uma forma de mostrar poder tecnológico e militar, com efeitos na ciência e na educação.',
     article: `
       <section id="armas"><h2>A corrida nuclear</h2>
@@ -58,7 +58,7 @@ export const historiaGuerraFria = {
       {question:'Chernobyl, em 1986, foi:',options:['um acidente nuclear na Ucrânia','um teste espacial','um tratado','uma batalha','um satélite'],answer:0,explanation:'Expôs os riscos civis da tecnologia nuclear.'}
     ]
   },
-  'historia::Guerra Fria::Conflitos Indiretos e Revolução Cubana': {
+  'historia::Guerra Fria, Globalização e Descolonização::Conflitos Indiretos e Revolução Cubana': {
     intro: 'Coreia, Vietnã, Cuba e Afeganistão foram palcos de guerras por procuração, em que as superpotências apoiavam lados opostos sem se enfrentar diretamente.',
     article: `
       <section id="coreia"><h2>Coreia e Vietnã</h2>
@@ -87,7 +87,7 @@ export const historiaGuerraFria = {
       {question:'A URSS invadiu o Afeganistão em:',options:['1979','1959','1968','1989','1975'],answer:0,explanation:'O conflito se estendeu até 1989.'}
     ]
   },
-  'historia::Guerra Fria::Revolução Chinesa': {
+  'historia::Guerra Fria, Globalização e Descolonização::Revolução Chinesa': {
     intro: 'Em 1949, o Partido Comunista Chinês venceu a guerra civil e proclamou a República Popular, transformando o país em potência e abrindo um novo eixo no socialismo mundial.',
     article: `
       <section id="colapso"><h2>Do império à república</h2>
@@ -116,7 +116,7 @@ export const historiaGuerraFria = {
       {question:'As reformas de Deng Xiaoping começaram em:',options:['1978','1949','1958','1966','1989'],answer:0,explanation:'Criaram zonas econômicas especiais.'}
     ]
   },
-  'historia::Guerra Fria::Queda do Muro de Berlim e Fim da URSS': {
+  'historia::Guerra Fria, Globalização e Descolonização::Queda do Muro de Berlim e Fim da URSS': {
     intro: 'A crise econômica soviética, as reformas de Gorbachev e as pressões dos países do Leste levaram à queda do Muro, em 1989, e à dissolução da URSS, em 1991.',
     article: `
       <section id="crise"><h2>A crise soviética</h2>

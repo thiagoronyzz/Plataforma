@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaEstequiometria = {
-  'quimica::Estequiometria::Mol e Número de Avogadro': {
+  'quimica::Estequiometria, Gases e Soluções::Mol e Número de Avogadro': {
     intro: 'O mol é a ponte entre o mundo das partículas e as massas que se pesam no laboratório. Entenda a constante de Avogadro e por que ela existe.',
     article: `
       <section id="mol"><h2>O que é mol</h2>
@@ -30,7 +30,7 @@ export const quimicaEstequiometria = {
       {question:'Nas CNTP, 1 mol de gás ideal ocupa aproximadamente:',options:['1 L','22,4 L','24,5 L','2,24 L','44,8 L'],answer:1,explanation:'O volume molar nas CNTP é 22,4 L por mol.'}
     ]
   },
-  'quimica::Estequiometria::Massa Molar': {
+  'quimica::Estequiometria, Gases e Soluções::Massa Molar': {
     intro: 'A massa molar conecta a fórmula de uma substância à sua massa em gramas por mol. É o primeiro cálculo de qualquer problema estequiométrico.',
     article: `
       <section id="conceito"><h2>Massa atômica e massa molar</h2>
@@ -60,7 +60,7 @@ export const quimicaEstequiometria = {
       {question:'Para preparar 0,25 mol de NaCl (M = 58,5 g/mol), a massa necessária é aproximadamente:',options:['5,85 g','11,7 g','14,6 g','23,4 g','58,5 g'],answer:2,explanation:'m = 0,25 × 58,5 ≈ 14,6 g.'}
     ]
   },
-  'quimica::Estequiometria::Cálculo de Fórmulas': {
+  'quimica::Estequiometria, Gases e Soluções::Cálculo de Fórmulas': {
     intro: 'A partir da composição percentual ou das massas de cada elemento, é possível chegar à fórmula mínima e à fórmula molecular de um composto.',
     article: `
       <section id="percentual"><h2>Fórmula percentual</h2>
@@ -90,7 +90,7 @@ export const quimicaEstequiometria = {
       {question:'A determinação da massa molar experimental é necessária para:',options:['calcular a porcentagem','passar da fórmula mínima à molecular','balancear equações','medir o pH','determinar o NOX'],answer:1,explanation:'Comparar a massa molar com a massa da fórmula mínima fornece o fator n.'}
     ]
   },
-  'quimica::Estequiometria::Volume Molar dos Gases': {
+  'quimica::Estequiometria, Gases e Soluções::Volume Molar dos Gases': {
     intro: 'Nas mesmas condições de temperatura e pressão, um mol de qualquer gás ocupa o mesmo volume. Esse é o atalho que liga estequiometria e gases.',
     article: `
       <section id="lei"><h2>A lei de Avogadro</h2>
@@ -120,7 +120,7 @@ export const quimicaEstequiometria = {
       {question:'Em uma mistura de 3 mols de N₂ e 1 mol de O₂, a fração molar do N₂ é:',options:['0,25','0,33','0,5','0,75','1'],answer:3,explanation:'3/4 = 0,75, então a pressão parcial do N₂ é 75% da pressão total.'}
     ]
   },
-  'quimica::Estequiometria::Relações Estequiométricas': {
+  'quimica::Estequiometria, Gases e Soluções::Relações Estequiométricas': {
     intro: 'Relações estequiométricas são as proporções entre reagentes e produtos. Com a equação balanceada, qualquer quantidade pode ser convertida em outra.',
     article: `
       <section id="base"><h2>O papel da equação balanceada</h2>
@@ -150,7 +150,7 @@ export const quimicaEstequiometria = {
       {question:'Em N₂ + 3H₂ → 2NH₃, 2 L de N₂ reagem com:',options:['1 L de H₂','2 L de H₂','3 L de H₂','6 L de H₂','4 L de H₂'],answer:3,explanation:'A proporção em volume é 1 : 3; para 2 L de N₂, são necessários 6 L de H₂.'}
     ]
   },
-  'quimica::Estequiometria::Reagente Limitante e em Excesso': {
+  'quimica::Estequiometria, Gases e Soluções::Reagente Limitante e em Excesso': {
     intro: 'Quando as quantidades não seguem a proporção, um reagente acaba antes. Identificar o limitante é o que garante o cálculo correto do produto.',
     article: `
       <section id="conceito"><h2>Limitante e excesso</h2>
@@ -180,7 +180,7 @@ export const quimicaEstequiometria = {
       {question:'Se as quantidades dos reagentes estão exatamente na proporção da equação:',options:['há excesso de um deles','não há excesso','a reação não ocorre','o produto dobra','o limitante é o de maior massa'],answer:1,explanation:'Quando todos os quocientes coincidem, a mistura é estequiométrica e não sobra reagente.'}
     ]
   },
-  'quimica::Estequiometria::Rendimento de Reações': {
+  'quimica::Estequiometria, Gases e Soluções::Rendimento de Reações': {
     intro: 'Nem toda reação converte 100% dos reagentes em produto. O rendimento compara o que se obteve com o que a estequiometria previa.',
     article: `
       <section id="conceito"><h2>Rendimento teórico e real</h2>
@@ -210,7 +210,7 @@ export const quimicaEstequiometria = {
       {question:'Para produzir 100 t de um produto com rendimento de 80%, a quantidade teórica necessária é:',options:['80 t','100 t','120 t','125 t','180 t'],answer:3,explanation:'100/0,80 = 125 t: é preciso planejar 125 t teóricas para obter 100 t reais.'}
     ]
   },
-  'quimica::Estequiometria::Pureza de Reagentes': {
+  'quimica::Estequiometria, Gases e Soluções::Pureza de Reagentes': {
     intro: 'Reagentes reais vêm com impurezas. A pureza indica a fração que realmente reage e precisa entrar no cálculo antes da estequiometria.',
     article: `
       <section id="conceito"><h2>Pureza e impureza</h2>

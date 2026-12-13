@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaPolimeros = {
-  'quimica::Polímeros::Conceito de Polímero': {
+  'quimica::Química Orgânica e Polímeros::Conceito de Polímero': {
     intro: 'Plástico, borracha, celulose e DNA têm algo em comum: são macromoléculas formadas pela repetição de unidades menores.',
     article: `
       <section id="definicao"><h2>Monômero e polímero</h2>
@@ -29,7 +29,7 @@ export const quimicaPolimeros = {
       {question:'A massa molar de um polímero é expressa como média porque:',options:['todas as cadeias são iguais','há distribuição de tamanhos','não tem carbono','é um sal','é sempre monômero'],answer:1,explanation:'A amostra contém cadeias de comprimentos variados.'}
     ]
   },
-  'quimica::Polímeros::Polímeros de Adição': {
+  'quimica::Química Orgânica e Polímeros::Polímeros de Adição': {
     intro: 'A polimerização por adição cresce pela abertura de duplas ligações. É o caminho do polietileno, do PVC e do poliestireno.',
     article: `
       <section id="mecanismo"><h2>Como a cadeia cresce</h2>
@@ -58,7 +58,7 @@ export const quimicaPolimeros = {
       {question:'O ABS é um exemplo de:',options:['homopolímero','copolímero de três monômeros','polímero natural','oligômero','termorrígido simples'],answer:1,explanation:'Une acrilonitrila, butadieno e estireno.'}
     ]
   },
-  'quimica::Polímeros::Polímeros de Condensação': {
+  'quimica::Química Orgânica e Polímeros::Polímeros de Condensação': {
     intro: 'Na condensação, os monômeros se unem e liberam uma molécula pequena. É assim que nascem o náilon e o PET.',
     article: `
       <section id="mecanismo"><h2>União com perda</h2>
@@ -87,7 +87,7 @@ export const quimicaPolimeros = {
       {question:'A ligação peptídica das proteínas é uma ligação do tipo:',options:['éster','amida','éter','aldol','acetálica'],answer:1,explanation:'É formada entre o grupo carboxila e o grupo amina de aminoácidos.'}
     ]
   },
-  'quimica::Polímeros::Borrachas': {
+  'quimica::Química Orgânica e Polímeros::Borrachas': {
     intro: 'Uma borracha precisa esticar e voltar ao lugar. Essa elasticidade vem de cadeias longas com poucas ligações entre si.',
     article: `
       <section id="natural"><h2>Borracha natural</h2>
@@ -116,7 +116,7 @@ export const quimicaPolimeros = {
       {question:'A borracha vulcanizada não funde como o polietileno porque:',options:['tem cadeias curtas','possui rede de ligações cruzadas','é inorgânica','não tem carbono','é solúvel em água'],answer:1,explanation:'A rede impede o deslizamento das cadeias sob calor.'}
     ]
   },
-  'quimica::Polímeros::Plásticos, Fibras e Contexto Ambiental': {
+  'quimica::Química Orgânica e Polímeros::Plásticos, Fibras e Contexto Ambiental': {
     intro: 'Cada aplicação pede um polímero com propriedades específicas. E todo plástico usado vira um problema de destinação.',
     article: `
       <section id="plasticos"><h2>Plásticos e suas siglas</h2>

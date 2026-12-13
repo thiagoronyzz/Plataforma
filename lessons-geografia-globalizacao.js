@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const geografiaGlobalizacao = {
-  'geografia::Globalização::Conceito e Fases da Globalização': {
+  'geografia::Economia, Indústria e Globalização::Conceito e Fases da Globalização': {
     intro: 'A globalização é a intensificação das relações entre lugares, com fases distintas desde as grandes navegações até a economia digital.',
     article: `
       <section id="conceito"><h2>Conceito</h2>
@@ -29,7 +29,7 @@ export const geografiaGlobalizacao = {
       {question:'Uma crítica à globalização é:',options:['concentração de poder econômico','excesso de regulação','fim do comércio','isolamento dos países','fim das empresas'],answer:0,explanation:'Além de precarização e impactos ambientais.'}
     ]
   },
-  'geografia::Globalização::Organismos Internacionais': {
+  'geografia::Economia, Indústria e Globalização::Organismos Internacionais': {
     intro: 'FMI, Banco Mundial e OMC moldam a economia global, com poder de condicionar políticas nacionais, o que gera críticas e disputas.',
     article: `
       <section id="bretton"><h2>Bretton Woods</h2>
@@ -58,7 +58,7 @@ export const geografiaGlobalizacao = {
       {question:'A Rodada Doha tratava sobretudo de:',options:['comércio agrícola e desenvolvimento','armas nucleares','mudança climática','migração','direitos humanos'],answer:0,explanation:'A rodada foi interrompida sem acordo final.'}
     ]
   },
-  'geografia::Globalização::Blocos Econômicos': {
+  'geografia::Economia, Indústria e Globalização::Blocos Econômicos': {
     intro: 'Blocos econômicos reduzem barreiras entre países vizinhos, em níveis que vão de zonas de livre comércio a uniões políticas e monetárias.',
     article: `
       <section id="niveis"><h2>Níveis de integração</h2>
@@ -87,7 +87,7 @@ export const geografiaGlobalizacao = {
       {question:'O Brexit foi:',options:['a saída britânica da UE','a entrada no euro','a criação do Mercosul','o fim da OMC','o acordo USMCA'],answer:0,explanation:'A saída foi concluída em 2020.'}
     ]
   },
-  'geografia::Globalização::Comércio Internacional e Fluxos Financeiros': {
+  'geografia::Economia, Indústria e Globalização::Comércio Internacional e Fluxos Financeiros': {
     intro: 'O comércio de bens cresce, mas os fluxos financeiros são muito maiores e mais voláteis, capazes de desestabilizar economias em poucas horas.',
     article: `
       <section id="comercio"><h2>Comércio internacional</h2>
@@ -116,7 +116,7 @@ export const geografiaGlobalizacao = {
       {question:'Reservas internacionais servem para:',options:['pagar importações e conter crises cambiais','financiar empresas','pagar salários','reduzir impostos','investir em bolsas'],answer:0,explanation:'São mantidas pelo Banco Central.'}
     ]
   },
-  'geografia::Globalização::Revolução Técnico-Científico-Informacional': {
+  'geografia::Economia, Indústria e Globalização::Revolução Técnico-Científico-Informacional': {
     intro: 'A revolução técnico-científico-informacional uniu ciência, técnica e informação, reorganizando a produção e criando redes globais de comunicação e controle.',
     article: `
       <section id="definicao"><h2>O que é</h2>
@@ -145,7 +145,7 @@ export const geografiaGlobalizacao = {
       {question:'Um impacto ambiental da revolução informacional é:',options:['consumo de energia e minerais raros','fim da poluição','redução do lixo eletrônico','fim do consumo','queda da demanda de energia'],answer:0,explanation:'Data centers e equipamentos exigem recursos.'}
     ]
   },
-  'geografia::Globalização::Globalização e Desigualdade': {
+  'geografia::Economia, Indústria e Globalização::Globalização e Desigualdade': {
     intro: 'A globalização reduziu a pobreza em alguns países e ampliou desigualdades em outros. O resultado depende da posição de cada país nas cadeias globais e das políticas internas.',
     article: `
       <section id="entre"><h2>Desigualdade entre países</h2>

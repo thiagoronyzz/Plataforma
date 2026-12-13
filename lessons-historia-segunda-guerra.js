@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaSegundaGuerra = {
-  'historia::Segunda Guerra Mundial::Causas e Início do Conflito': {
+  'historia::Imperialismo e Guerras Mundiais::Causas e Início do Conflito': {
     intro: 'A invasão da Polônia em 1º de setembro de 1939 iniciou a guerra, mas o caminho foi aberto pelo revanchismo de Versalhes, pela crise de 1929 e pela política de apaziguamento.',
     article: `
       <section id="causas"><h2>Causas profundas</h2>
@@ -29,7 +29,7 @@ export const historiaSegundaGuerra = {
       {question:'Pearl Harbor, em 1941, levou à guerra:',options:['os Estados Unidos','a Espanha','o Brasil','a Suíça','a Argentina'],answer:0,explanation:'O ataque japonês rompeu a neutralidade americana.'}
     ]
   },
-  'historia::Segunda Guerra Mundial::Principais Acontecimentos e Frentes de Batalha': {
+  'historia::Imperialismo e Guerras Mundiais::Principais Acontecimentos e Frentes de Batalha': {
     intro: 'Stalingrado, Midway e o Dia D mudaram o rumo da guerra. A produção industrial e a mobilização total definiram a vitória dos Aliados.',
     article: `
       <section id="europa"><h2>Frente Europeia</h2>
@@ -58,7 +58,7 @@ export const historiaSegundaGuerra = {
       {question:'A Força Expedicionária Brasileira lutou:',options:['na Itália','na Normandia','na URSS','no Pacífico','na África'],answer:0,explanation:'Cerca de 25 mil brasileiros participaram.'}
     ]
   },
-  'historia::Segunda Guerra Mundial::Holocausto': {
+  'historia::Imperialismo e Guerras Mundiais::Holocausto': {
     intro: 'O regime nazista organizou o assassinato sistemático de seis milhões de judeus, além de ciganos, pessoas com deficiência, homossexuais e opositores políticos.',
     article: `
       <section id="perseguicao"><h2>Da perseguição ao extermínio</h2>
@@ -87,7 +87,7 @@ export const historiaSegundaGuerra = {
       {question:'O conceito de genocídio foi formulado por:',options:['Raphael Lemkin','Hannah Arendt','Winston Churchill','Franklin Roosevelt','Primo Levi'],answer:0,explanation:'Foi incorporado pela Convenção da ONU de 1948.'}
     ]
   },
-  'historia::Segunda Guerra Mundial::Fim da Guerra e Consequências': {
+  'historia::Imperialismo e Guerras Mundiais::Fim da Guerra e Consequências': {
     intro: 'A rendição alemã em maio de 1945 e a japonesa em setembro encerraram a guerra e abriram uma nova ordem mundial, marcada pela ONU e pela Guerra Fria.',
     article: `
       <section id="fim"><h2>O fim dos combates</h2>

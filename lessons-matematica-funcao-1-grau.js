@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaFuncaoPrimeiroGrau = {
-  'matematica::Função do Primeiro Grau::Plano Cartesiano': {
+  'matematica::Funções Elementares::Plano Cartesiano': {
     intro: 'O plano cartesiano transforma pares de números em pontos e permite ler gráficos com segurança. Aqui você aprende a localizar pontos, identificar quadrantes e interpretar coordenadas em situações reais.',
     article: `
       <section id="eixos"><h2>Dois eixos, quatro regiões</h2>
@@ -34,7 +34,7 @@ export const matematicaFuncaoPrimeiroGrau = {
       {question:'Um aplicativo registra (quantidade, custo). O par (8, 36) significa que:',options:['8 unidades custam R$ 36','36 unidades custam R$ 8','8 unidades custam R$ 8','a quantidade é 36 e o custo é 8','o custo é sempre 8 reais'],answer:0,explanation:'O primeiro valor do par é a abscissa, que representa a quantidade; o segundo é a ordenada, que representa o custo. Portanto, 8 unidades custam R$ 36.'}
     ]
   },
-  'matematica::Função do Primeiro Grau::Conceito de Função': {
+  'matematica::Funções Elementares::Conceito de Função': {
     intro: 'Função é uma regra que associa cada valor de entrada a uma única saída. Entender domínio, contradomínio e imagem evita erros em gráficos, tabelas e problemas de contexto.',
     article: `
       <section id="definicao"><h2>Uma entrada, uma única saída</h2>
@@ -65,7 +65,7 @@ export const matematicaFuncaoPrimeiroGrau = {
       {question:'No plano cartesiano, se alguma reta vertical cruza o gráfico em dois pontos, então:',options:['a relação é uma função constante','a relação é uma função do primeiro grau','a relação não é função','o domínio é vazio','a imagem é o conjunto dos reais'],answer:2,explanation:'Dois pontos na mesma vertical têm a mesma entrada com saídas diferentes. Isso contraria a definição de função.'}
     ]
   },
-  'matematica::Função do Primeiro Grau::Lei de Formação': {
+  'matematica::Funções Elementares::Lei de Formação (1º grau)': {
     intro: 'A lei de formação é a fórmula que descreve a função. Aprenda a escrevê-la a partir de tabelas, gráficos e enunciados e a usá-la para prever valores.',
     article: `
       <section id="forma"><h2>A forma f(x) = ax + b</h2>
@@ -96,7 +96,7 @@ export const matematicaFuncaoPrimeiroGrau = {
       {question:'Uma função do primeiro grau tem f(0) = 10 e f(4) = 26. Sua lei é:',options:['f(x) = 4x + 10','f(x) = 10x + 4','f(x) = 16x + 10','f(x) = 26x','f(x) = 4x − 10'],answer:0,explanation:'b = f(0) = 10. A taxa é (26 − 10)/4 = 4. Assim f(x) = 4x + 10.'}
     ]
   },
-  'matematica::Função do Primeiro Grau::Coeficiente Angular e Coeficiente Linear': {
+  'matematica::Funções Elementares::Coeficiente Angular e Coeficiente Linear': {
     intro: 'Os coeficientes a e b controlam a inclinação e o ponto de partida da reta. Interpretá-los permite descrever crescimento, decrescimento e comparações entre funções sem desenhar o gráfico.',
     article: `
       <section id="angular"><h2>Coeficiente angular: a taxa de variação</h2>
@@ -127,7 +127,7 @@ export const matematicaFuncaoPrimeiroGrau = {
       {question:'Um plano A custa 50 + 2g e um plano B custa 20 + 5g. Os custos se igualam em:',options:['g = 5','g = 8','g = 10','g = 15','g = 25'],answer:2,explanation:'Igualando: 50 + 2g = 20 + 5g, então 30 = 3g e g = 10. Nesse ponto, ambos custam R$ 70,00.'}
     ]
   },
-  'matematica::Função do Primeiro Grau::Gráfico da Função do Primeiro Grau': {
+  'matematica::Funções Elementares::Gráfico da Função do Primeiro Grau': {
     intro: 'O gráfico de uma função do primeiro grau é sempre uma reta. Com dois pontos bem escolhidos, você desenha e interpreta qualquer uma delas — e reconhece situações em que a reta representa um fenômeno real.',
     article: `
       <section id="reta"><h2>Por que a reta</h2>
@@ -159,7 +159,7 @@ export const matematicaFuncaoPrimeiroGrau = {
       {question:'Entre duas funções do primeiro grau com coeficientes angulares 1 e 4, a mais inclinada é a de coeficiente:',options:['1, porque cresce mais devagar','4, porque varia mais por unidade de x','1, porque tem menor taxa','depende apenas do coeficiente linear','não é possível comparar'],answer:1,explanation:'Quanto maior o módulo do coeficiente angular, maior a variação de y para cada unidade de x. Assim, a de coeficiente 4 é mais inclinada.'}
     ]
   },
-  'matematica::Função do Primeiro Grau::Raiz ou Zero da Função': {
+  'matematica::Funções Elementares::Raiz ou Zero da Função': {
     intro: 'A raiz é o valor de x que anula a função. É o ponto em que o gráfico cruza o eixo horizontal e, em problemas aplicados, costuma indicar o instante do equilíbrio ou do fim de um recurso.',
     article: `
       <section id="definicao"><h2>O que é raiz</h2>
@@ -191,7 +191,7 @@ export const matematicaFuncaoPrimeiroGrau = {
       {question:'Uma empresa tem receita R(x) = 25x e custo C(x) = 400 + 15x. O ponto de equilíbrio ocorre em:',options:['x = 10','x = 25','x = 30','x = 40','x = 50'],answer:3,explanation:'Igualando receita e custo: 25x = 400 + 15x, então 10x = 400 e x = 40 unidades. Nesse ponto, receita e custo valem R$ 1.000,00.'}
     ]
   },
-  'matematica::Função do Primeiro Grau::Estudo do Sinal': {
+  'matematica::Funções Elementares::Estudo do Sinal (1º grau)': {
     intro: 'Estudar o sinal é dizer em que intervalos a função é positiva, negativa ou nula. Com a raiz e o coeficiente angular, essa análise sai em uma linha — e resolve inequações com rapidez.',
     article: `
       <section id="ideia"><h2>A raiz divide a reta em dois trechos</h2>

@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaFuncaoSegundoGrau = {
-  'matematica::Função do Segundo Grau::Lei de Formação': {
+  'matematica::Funções Elementares::Lei de Formação (2º grau)': {
     intro: 'A função do segundo grau descreve trajetórias, áreas e lucros que crescem e depois caem. Reconhecer sua lei de formação é o primeiro passo para resolver esses problemas.',
     article: `
       <section id="forma"><h2>A forma f(x) = ax² + bx + c</h2>
@@ -31,7 +31,7 @@ export const matematicaFuncaoSegundoGrau = {
       {question:'Na função f(x) = 3x², os coeficientes b e c valem:',options:['3 e 3','1 e 0','0 e 0','0 e 3','3 e 0'],answer:2,explanation:'A expressão completa é 3x² + 0x + 0, portanto b = 0 e c = 0.'}
     ]
   },
-  'matematica::Função do Segundo Grau::Coeficientes e suas Interpretações': {
+  'matematica::Funções Elementares::Coeficientes e suas Interpretações': {
     intro: 'Cada coeficiente da função quadrática informa algo sobre a parábola: a decide a concavidade, c indica o corte vertical e b participa da posição do vértice.',
     article: `
       <section id="a"><h2>O coeficiente a e a concavidade</h2>
@@ -61,7 +61,7 @@ export const matematicaFuncaoSegundoGrau = {
       {question:'Uma função quadrática tem a > 0. Sobre ela é correto afirmar que:',options:['tem valor máximo no vértice','tem valor mínimo no vértice','não tem raízes reais','é sempre crescente','seu gráfico é uma reta'],answer:1,explanation:'Concavidade para cima significa que a parábola desce até o vértice e depois sobe: o vértice é o ponto de mínimo.'}
     ]
   },
-  'matematica::Função do Segundo Grau::Discriminante e Raízes': {
+  'matematica::Funções Elementares::Discriminante e Raízes': {
     intro: 'O discriminante Δ decide quantas raízes reais a equação tem antes de qualquer conta longa. Com ele e a fórmula de Bhaskara, você resolve e interpreta qualquer função quadrática.',
     article: `
       <section id="discriminante"><h2>O que é o discriminante</h2>
@@ -91,7 +91,7 @@ export const matematicaFuncaoSegundoGrau = {
       {question:'Um objeto lançado tem altura h(t) = −5t² + 20t. Ele retorna ao solo em:',options:['t = 2','t = 4','t = 5','t = 20','t = 25'],answer:1,explanation:'Fazemos h = 0: −5t² + 20t = 0, ou seja, −5t(t − 4) = 0. As soluções são t = 0 (lançamento) e t = 4 segundos (retorno ao solo).'}
     ]
   },
-  'matematica::Função do Segundo Grau::Soma e Produto das Raízes': {
+  'matematica::Funções Elementares::Soma e Produto das Raízes': {
     intro: 'As relações de Girard ligam raízes e coeficientes: com elas você escreve a equação a partir das raízes e confere resultados sem refazer Bhaskara.',
     article: `
       <section id="relacoes"><h2>Soma e produto</h2>
@@ -122,7 +122,7 @@ export const matematicaFuncaoSegundoGrau = {
       {question:'Se as raízes de uma equação são iguais a 4, a soma e o produto valem, respectivamente:',options:['4 e 4','8 e 16','8 e 8','16 e 8','4 e 16'],answer:1,explanation:'Raiz dupla significa x₁ = x₂ = 4. A soma é 8 e o produto é 16, gerando x² − 8x + 16 = 0.'}
     ]
   },
-  'matematica::Função do Segundo Grau::Vértice da Parábola': {
+  'matematica::Funções Elementares::Vértice da Parábola': {
     intro: 'O vértice é o ponto mais alto ou mais baixo da parábola. Suas coordenadas resolvem a maioria dos problemas de máximo e mínimo do ENEM.',
     article: `
       <section id="formulas"><h2>Coordenadas do vértice</h2>
@@ -153,7 +153,7 @@ export const matematicaFuncaoSegundoGrau = {
       {question:'Se uma parábola tem raízes 2 e 8, a abscissa do vértice é:',options:['2','4','5','6','8'],answer:2,explanation:'O vértice fica no eixo de simetria, no ponto médio das raízes: (2 + 8)/2 = 5.'}
     ]
   },
-  'matematica::Função do Segundo Grau::Gráfico da Função do Segundo Grau': {
+  'matematica::Funções Elementares::Gráfico da Função do Segundo Grau': {
     intro: 'Desenhar a parábola exige poucos pontos: raízes, vértice e o corte no eixo y. Com esses elementos, o esboço fica correto e rápido.',
     article: `
       <section id="roteiro"><h2>Roteiro de construção</h2>
@@ -185,7 +185,7 @@ export const matematicaFuncaoSegundoGrau = {
       {question:'Duas parábolas têm o mesmo coeficiente a e coeficientes lineares diferentes. Elas:',options:['têm a mesma abertura e podem estar deslocadas','têm aberturas diferentes','são sempre iguais','não podem ser comparadas','têm o mesmo vértice obrigatoriamente'],answer:0,explanation:'O coeficiente a determina a abertura. Coeficientes diferentes deslocam a parábola, mantendo a mesma forma.'}
     ]
   },
-  'matematica::Função do Segundo Grau::Estudo do Sinal': {
+  'matematica::Funções Elementares::Estudo do Sinal (2º grau)': {
     intro: 'O estudo do sinal da função quadrática combina concavidade, discriminante e raízes. É a ferramenta para resolver inequações do segundo grau sem decorar regras soltas.',
     article: `
       <section id="casos"><h2>Três situações, um raciocínio</h2>
@@ -217,7 +217,7 @@ export const matematicaFuncaoSegundoGrau = {
       {question:'Uma empresa tem lucro L(x) = −x² + 10x − 16. Ela tem lucro positivo quando:',options:['x < 2 ou x > 8','2 < x < 8','x > 10','x < 10','para qualquer x'],answer:1,explanation:'As raízes de x² − 10x + 16 = 0 são 2 e 8. Como a = −1, o lucro é positivo entre as raízes: de 2 a 8 unidades.'}
     ]
   },
-  'matematica::Função do Segundo Grau::Problemas de Máximos e Mínimos': {
+  'matematica::Funções Elementares::Problemas de Máximos e Mínimos': {
     intro: 'Muitos problemas de otimização do ENEM terminam numa coordenada de vértice. Aprenda a montar a função, identificar o extremo e responder com a unidade correta.',
     article: `
       <section id="estrategia"><h2>Estratégia em quatro passos</h2>
@@ -247,7 +247,7 @@ export const matematicaFuncaoSegundoGrau = {
       {question:'Uma empresa produz no máximo 8 unidades por dia e seu lucro é L(x) = −2x² + 40x − 150. Nesse domínio, o lucro máximo ocorre em:',options:['x = 8','x = 10','x = 20','x = 0','x = 5'],answer:0,explanation:'O vértice está em x = 10, fora do domínio. Como a parábola cresce até 10, no intervalo de 0 a 8 o maior valor ocorre em x = 8.'}
     ]
   },
-  'matematica::Função do Segundo Grau::Interação entre Função do Primeiro e do Segundo Grau': {
+  'matematica::Funções Elementares::Interação entre Função do Primeiro e do Segundo Grau': {
     intro: 'Comparar uma reta e uma parábola permite descobrir em que pontos os gráficos se cruzam e em que intervalos uma função supera a outra — base de muitos problemas de custo e receita.',
     article: `
       <section id="interseccao"><h2>Interseção de reta e parábola</h2>

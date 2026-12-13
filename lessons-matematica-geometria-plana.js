@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaGeometriaPlana = {
-  'matematica::Geometria Plana::Conceitos Fundamentais': {
+  'matematica::Geometria Plana e Trigonometria::Conceitos Fundamentais': {
     intro: 'Ponto, reta e plano são as peças básicas da geometria. Reconhecer posições relativas e usar a notação correta é o que permite ler figuras e resolver problemas de medida.',
     article: `
       <section id="entes"><h2>Os entes primitivos</h2>
@@ -32,7 +32,7 @@ export const matematicaGeometriaPlana = {
       {question:'Sobre retas paralelas é correto afirmar que:',options:['se cruzam em um ponto','formam sempre ângulos retos','não se encontram no plano','têm comprimento limitado','são sempre coincidentes'],answer:2,explanation:'Retas paralelas mantêm sempre a mesma distância e não têm ponto em comum no plano.'}
     ]
   },
-  'matematica::Geometria Plana::Ângulos': {
+  'matematica::Geometria Plana e Trigonometria::Ângulos': {
     intro: 'Ângulo é a abertura entre duas semirretas de mesma origem. Classificar, somar e relacionar ângulos resolve boa parte dos problemas de figuras planas.',
     article: `
       <section id="medida"><h2>Medida e classificação</h2>
@@ -66,7 +66,7 @@ export const matematicaGeometriaPlana = {
       {question:'A medida cujo suplemento é igual ao triplo do próprio ângulo é:',options:['30°','45°','60°','90°','135°'],answer:1,explanation:'Seja x o ângulo: 180° − x = 3x, então 4x = 180° e x = 45°. O suplemento é 135°, que é o triplo de 45°.'}
     ]
   },
-  'matematica::Geometria Plana::Polígonos': {
+  'matematica::Geometria Plana e Trigonometria::Polígonos': {
     intro: 'Polígonos são figuras fechadas formadas por segmentos. Com duas fórmulas você calcula a soma dos ângulos internos e o número de diagonais de qualquer um deles.',
     article: `
       <section id="definicao"><h2>Definição e nomenclatura</h2>
@@ -99,7 +99,7 @@ export const matematicaGeometriaPlana = {
       {question:'Um polígono regular cujo ângulo interno mede 135° tem quantos lados?',options:['6','7','8','9','10'],answer:2,explanation:'(n − 2) · 180/n = 135 leva a 180n − 360 = 135n, então 45n = 360 e n = 8. Trata-se do octógono regular.'}
     ]
   },
-  'matematica::Geometria Plana::Quadriláteros e suas Propriedades': {
+  'matematica::Geometria Plana e Trigonometria::Quadriláteros e suas Propriedades': {
     intro: 'Quatro lados, quatro ângulos e uma família de figuras com propriedades próprias. Distinguir paralelogramo, retângulo, losango, quadrado e trapézio é decisivo em problemas de área e perímetro.',
     article: `
       <section id="familia"><h2>A família dos quadriláteros</h2>
@@ -133,7 +133,7 @@ export const matematicaGeometriaPlana = {
       {question:'Qual figura é, ao mesmo tempo, retângulo e losango?',options:['trapézio isósceles','paralelogramo qualquer','quadrado','pentágono regular','retângulo não quadrado'],answer:2,explanation:'O quadrado tem quatro ângulos retos (como o retângulo) e quatro lados iguais (como o losango), reunindo as duas propriedades.'}
     ]
   },
-  'matematica::Geometria Plana::Triângulos': {
+  'matematica::Geometria Plana e Trigonometria::Triângulos': {
     intro: 'O triângulo é a figura mais rígida da geometria: define estruturas, permite calcular ângulos e serve de base para áreas e semelhanças. Aqui você organiza classificação, soma dos ângulos e condições de existência.',
     article: `
       <section id="classificacao"><h2>Classificação por lados e por ângulos</h2>
@@ -167,7 +167,7 @@ export const matematicaGeometriaPlana = {
       {question:'Em um triângulo equilátero, cada ângulo interno mede:',options:['30°','45°','60°','90°','120°'],answer:2,explanation:'Como os três ângulos são iguais e somam 180°, cada um mede 180°/3 = 60°.'}
     ]
   },
-  'matematica::Geometria Plana::Triângulo Retângulo e Teorema de Pitágoras': {
+  'matematica::Geometria Plana e Trigonometria::Triângulo Retângulo e Teorema de Pitágoras': {
     intro: 'O teorema de Pitágoras relaciona os três lados do triângulo retângulo e resolve distâncias, alturas e diagonais em situações do dia a dia.',
     article: `
       <section id="relacao"><h2>A relação fundamental</h2>
@@ -199,7 +199,7 @@ export const matematicaGeometriaPlana = {
       {question:'Em um triângulo retângulo, a altura relativa à hipotenusa mede 6 e uma projeção mede 4. A outra projeção mede:',options:['3','6','9','12','16'],answer:2,explanation:'Pela relação h² = m · n: 36 = 4n, então n = 9.'}
     ]
   },
-  'matematica::Geometria Plana::Teorema de Tales e Semelhança de Triângulos': {
+  'matematica::Geometria Plana e Trigonometria::Teorema de Tales e Semelhança de Triângulos': {
     intro: 'Proporcionalidade é o elo entre figuras semelhantes. Com Tales e os critérios de semelhança, você calcula alturas inacessíveis, amplia mapas e resolve plantas em escala.',
     article: `
       <section id="tales"><h2>O Teorema de Tales</h2>
@@ -233,7 +233,7 @@ export const matematicaGeometriaPlana = {
       {question:'Dois triângulos têm dois ângulos iguais. Pelo critério AA, eles são:',options:['congruentes','semelhantes','equiláteros','retângulos','impossíveis de comparar'],answer:1,explanation:'Dois ângulos iguais garantem o terceiro também igual (soma 180°), o que caracteriza semelhança pelo critério AA.'}
     ]
   },
-  'matematica::Geometria Plana::Circunferência e Círculo': {
+  'matematica::Geometria Plana e Trigonometria::Circunferência e Círculo': {
     intro: 'Circunferência é a linha; círculo é a região. Distinguir os dois e dominar raio, diâmetro, arcos e ângulos resolve problemas de rodas, relógios, pizzas e pistas.',
     article: `
       <section id="elementos"><h2>Elementos da circunferência</h2>
@@ -266,7 +266,7 @@ export const matematicaGeometriaPlana = {
       {question:'Dobrando o raio de uma circunferência, sua área:',options:['dobra','triplica','fica quatro vezes maior','fica oito vezes maior','não muda'],answer:2,explanation:'A área depende do quadrado do raio. Ao dobrar r, a área é multiplicada por 2² = 4.'}
     ]
   },
-  'matematica::Geometria Plana::Áreas de Figuras Planas': {
+  'matematica::Geometria Plana e Trigonometria::Áreas de Figuras Planas': {
     intro: 'Cada figura tem sua fórmula, mas todas derivam de uma ideia simples: área é a medida da superfície. Organize as fórmulas e evite os erros de unidade mais comuns.',
     article: `
       <section id="formulas"><h2>Fórmulas essenciais</h2>
@@ -296,7 +296,7 @@ export const matematicaGeometriaPlana = {
       {question:'Um terreno retangular de 15 m por 8 m será coberto com grama. A área a cobrir é:',options:['23 m²','46 m²','60 m²','120 m²','240 m²'],answer:3,explanation:'A = 15 · 8 = 120 m². O perímetro seria 46 m, mas a grama depende da superfície.'}
     ]
   },
-  'matematica::Geometria Plana::Composição e Decomposição de Figuras': {
+  'matematica::Geometria Plana e Trigonometria::Composição e Decomposição de Figuras': {
     intro: 'Poucas figuras aparecem isoladas em provas. O caminho é decompor a figura em partes conhecidas ou somar e subtrair áreas para obter a medida pedida.',
     article: `
       <section id="estrategia"><h2>Somar e subtrair áreas</h2>

@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaAtomistica = {
-  'quimica::Atomística::Modelos Atômicos': {
+  'quimica::Matéria, Misturas e Atomística::Modelos Atômicos': {
     intro: 'O átomo foi imaginado de formas diferentes ao longo do tempo, cada modelo explicando novas evidências. Conheça Dalton, Thomson, Rutherford, Bohr e o modelo quântico.',
     article: `
       <section id="dalton"><h2>Dalton: a esfera maciça</h2>
@@ -34,7 +34,7 @@ export const quimicaAtomistica = {
       {question:'Na descrição quântica atual, os elétrons são descritos por:',options:['órbitas circulares exatas','orbitais, regiões de probabilidade','uma massa positiva contínua','esferas maciças','cargas no núcleo'],answer:1,explanation:'O modelo quântico substituiu órbitas por orbitais, que indicam a probabilidade de encontrar o elétron em cada região.'}
     ]
   },
-  'quimica::Atomística::Estrutura do Átomo': {
+  'quimica::Matéria, Misturas e Atomística::Estrutura do Átomo': {
     intro: 'Prótons, nêutrons e elétrons definem o átomo. Aprenda a calcular número atômico, massa, nêutrons e a contar partículas em átomos e íons.',
     article: `
       <section id="particulas"><h2>As três partículas</h2>
@@ -64,7 +64,7 @@ export const quimicaAtomistica = {
       {question:'Ao formar um ânion, o átomo:',options:['perde prótons','ganha elétrons','perde nêutrons','ganha prótons','mantém o número de elétrons'],answer:1,explanation:'Ânions se formam pelo ganho de elétrons, resultando em carga negativa.'}
     ]
   },
-  'quimica::Atomística::Isótopos, Isóbaros e Isótonos': {
+  'quimica::Matéria, Misturas e Atomística::Isótopos, Isóbaros e Isótonos': {
     intro: 'Átomos podem ter o mesmo Z, o mesmo A ou o mesmo número de nêutrons. Distinguir isótopos, isóbaros e isótonos é essencial para calcular massas atômicas e interpretar aplicações nucleares.',
     article: `
       <section id="isotopos"><h2>Isótopos: mesmo Z, diferente A</h2>
@@ -94,7 +94,7 @@ export const quimicaAtomistica = {
       {question:'Na⁺, Mg²⁺ e F⁻ têm em comum:',options:['o mesmo número de prótons','o mesmo número de nêutrons','o mesmo número de elétrons','a mesma massa','o mesmo número atômico'],answer:2,explanation:'Todos têm 10 elétrons, como o neônio: são isoeletrônicos, embora tenham Z diferentes.'}
     ]
   },
-  'quimica::Atomística::Distribuição Eletrônica': {
+  'quimica::Matéria, Misturas e Atomística::Distribuição Eletrônica': {
     intro: 'Os elétrons ocupam níveis e subníveis em ordem de energia crescente. Aprenda o diagrama de Pauling, a distribuição de átomos e íons e como localizar a camada de valência.',
     article: `
       <section id="niveis"><h2>Níveis, subníveis e orbitais</h2>
@@ -124,7 +124,7 @@ export const quimicaAtomistica = {
       {question:'No íon Fe²⁺, os elétrons são retirados primeiramente do subnível:',options:['3d','4s','3p','2p','3s'],answer:1,explanation:'Na formação do cátion, saem primeiro os elétrons do nível mais externo (4s), e não os do 3d.'}
     ]
   },
-  'quimica::Atomística::Íons': {
+  'quimica::Matéria, Misturas e Atomística::Íons': {
     intro: 'Íons são átomos com carga elétrica por perda ou ganho de elétrons. Aprenda a determiná-los, nomeá-los e comparar seus tamanhos.',
     article: `
       <section id="formacao"><h2>Cátions e ânions</h2>
@@ -154,7 +154,7 @@ export const quimicaAtomistica = {
       {question:'Entre os íons isoeletrônicos Al³⁺, Mg²⁺, Na⁺ e F⁻, o de maior raio é:',options:['Al³⁺','Mg²⁺','Na⁺','F⁻','todos têm o mesmo raio'],answer:3,explanation:'Com o mesmo número de elétrons, quanto menor o número atômico, menor a atração nuclear e maior o raio: F⁻ (Z = 9) é o maior.'}
     ]
   },
-  'quimica::Atomística::Alotropia': {
+  'quimica::Matéria, Misturas e Atomística::Alotropia': {
     intro: 'Um mesmo elemento pode formar substâncias simples diferentes. Entenda a alotropia, os principais casos e por que grafita e diamante são tão distintos.',
     article: `
       <section id="conceito"><h2>O que é alotropia</h2>

@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fundamentos2 = {
-  'matematica::Fundamentos da Matemática::Frações': {
+  'matematica::Números e Operações::Frações': {
     intro: 'Uma fração pode ser parte de um todo, uma divisão ou uma razão entre quantidades. Entenda o papel do denominador, simplifique, compare e opere com significado.',
     article: `
       <section id="significado"><h2>O que uma fração representa</h2>
@@ -31,7 +31,7 @@ export const fundamentos2 = {
       {question:'Quantos pedaços de 1/8 de metro cabem em uma fita de 3/4 de metro?',options:['3','4','6','8','12'],answer:2,explanation:'Dividimos 3/4 por 1/8: 3/4 × 8/1 = 24/4 = 6. Conferindo, 6 × 1/8 = 3/4.'}
     ]
   },
-  'matematica::Fundamentos da Matemática::Potenciação': {
+  'matematica::Números e Operações::Potenciação': {
     intro: 'Uma potência representa uma multiplicação repetida, mas suas propriedades permitem calcular rápido. Entenda base, expoente, sinais e a relação com a notação científica.',
     article: `
       <section id="significado"><h2>O que a potência indica</h2>
@@ -65,7 +65,7 @@ export const fundamentos2 = {
       {question:'O número 0,00042 escrito em notação científica é:',options:['4,2 × 10⁻⁴','4,2 × 10⁻³','4,2 × 10⁴','4,2 × 10⁻⁵','42 × 10⁻³'],answer:0,explanation:'Deslocamos a vírgula quatro casas para a direita até obter 4,2; isso corresponde a multiplicar por 10⁴, então dividimos por 10⁴: 4,2 × 10⁻⁴ = 0,00042.'}
     ]
   },
-  'matematica::Fundamentos da Matemática::Radiciação': {
+  'matematica::Números e Operações::Radiciação': {
     intro: 'Raiz é a operação inversa da potência. Aprenda o significado do índice, simplifique radicais, estime valores e aplique em geometria.',
     article: `
       <section id="significado"><h2>O que é uma raiz</h2>

@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaSistemas = {
-  'matematica::Sistemas de Equações::Conceito de Sistema de Equações': {
+  'matematica::Álgebra e Equações::Conceito de Sistema de Equações': {
     intro: 'Um sistema reúne equações que devem ser satisfeitas ao mesmo tempo. Entenda o que é solução, quantas soluções podem existir e o que isso significa no plano cartesiano.',
     article: `
       <section id="definicao"><h2>Duas equações, uma resposta</h2>
@@ -29,7 +29,7 @@ export const matematicaSistemas = {
       {question:'Geometricamente, a solução de um sistema de duas equações do primeiro grau com duas incógnitas é:',options:['a área entre as retas','o ponto de interseção das retas','a inclinação das retas','a origem do plano','o coeficiente linear'],answer:1,explanation:'Cada equação é uma reta; o par que satisfaz ambas corresponde exatamente ao ponto comum às duas.'}
     ]
   },
-  'matematica::Sistemas de Equações::Métodos de Resolução de Sistemas': {
+  'matematica::Álgebra e Equações::Métodos de Resolução de Sistemas': {
     intro: 'Substituição e adição resolvem qualquer sistema linear. Escolha o método mais econômico, cuide dos sinais e confira a solução no final.',
     article: `
       <section id="substituicao"><h2>Método da substituição</h2>
@@ -58,7 +58,7 @@ export const matematicaSistemas = {
       {question:'Se, ao resolver um sistema, aparecer 0 = 0, isso indica:',options:['sistema impossível','sistema possível e indeterminado','erro de conta obrigatório','solução única','que x = 0'],answer:1,explanation:'Uma identidade 0 = 0 mostra que as equações são dependentes: há infinitas soluções.'}
     ]
   },
-  'matematica::Sistemas de Equações::Problemas com Sistemas': {
+  'matematica::Álgebra e Equações::Problemas com Sistemas': {
     intro: 'Problemas de sistemas exigem traduzir o enunciado para duas equações. Aprenda a escolher as incógnitas, montar as relações e interpretar a solução no contexto.',
     article: `
       <section id="modelagem"><h2>Do texto ao sistema</h2>

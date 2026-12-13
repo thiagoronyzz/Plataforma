@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaOndulatoria1 = {
-  'fisica::Ondulatória I::Conceitos Fundamentais': {
+  'fisica::Ondas e Óptica::Conceitos Fundamentais (ondulatória)': {
     intro: 'Ondas transportam energia sem transportar matéria. Conheça comprimento de onda, amplitude, frequência, período e a relação fundamental entre essas grandezas.',
     article: `
       <section id="onda"><h2>O que é uma onda</h2>
@@ -25,7 +25,7 @@ export const fisicaOndulatoria1 = {
       {question:'O comprimento de onda é a distância entre:',options:['Dois vales quaisquer.','Duas cristas consecutivas.','A crista e o vale.','Dois pontos com amplitudes diferentes.','A origem e a primeira crista.'],answer:1,explanation:'O comprimento de onda é a distância entre dois pontos consecutivos em fase, como duas cristas ou dois vales consecutivos.'}
     ]
   },
-  'fisica::Ondulatória I::Classificação das Ondas': {
+  'fisica::Ondas e Óptica::Classificação das Ondas': {
     intro: 'Ondas diferem pela necessidade de meio e pela direção de vibração. Aprenda a classificar ondas mecânicas e eletromagnéticas, transversais e longitudinais.',
     article: `
       <section id="mecanicas"><h2>Ondas mecânicas e eletromagnéticas</h2>
@@ -50,7 +50,7 @@ export const fisicaOndulatoria1 = {
       {question:'Qual das ondas abaixo é mecânica?',options:['Ondas de rádio','Luz visível','Raios X','Som','Radiação gama'],answer:3,explanation:'O som precisa de um meio material para se propagar e é uma onda mecânica. Rádio, luz, raios X e raios gama são eletromagnéticas.'}
     ]
   },
-  'fisica::Ondulatória I::Equação Fundamental da Ondulatória': {
+  'fisica::Ondas e Óptica::Equação Fundamental da Ondulatória': {
     intro: 'A relação v = λf conecta velocidade, comprimento de onda e frequência. Aprenda a aplicá-la e a entender o que muda quando a onda troca de meio.',
     article: `
       <section id="equacao"><h2>A relação fundamental</h2>
@@ -76,7 +76,7 @@ export const fisicaOndulatoria1 = {
       {question:'Uma onda sonora de 170 Hz se propaga a 340 m/s. Seu comprimento de onda é:',options:['0,5 m','1 m','2 m','4 m','170 m'],answer:2,explanation:'λ = v/f = 340 ÷ 170 = 2 m. O período correspondente é 1/170 s.'}
     ]
   },
-  'fisica::Ondulatória I::Espectro Sonoro e Eletromagnético': {
+  'fisica::Ondas e Óptica::Espectro Sonoro e Eletromagnético': {
     intro: 'O ouvido humano e os instrumentos científicos ocupam faixas diferentes do espectro. Conheça os limites do som audível e a organização das ondas eletromagnéticas.',
     article: `
       <section id="som"><h2>Espectro sonoro</h2>
@@ -101,7 +101,7 @@ export const fisicaOndulatoria1 = {
       {question:'Qual das ondas abaixo NÃO se propaga no vácuo?',options:['Luz visível','Ondas de rádio','Raios X','Som','Radiação gama'],answer:3,explanation:'O som é uma onda mecânica e precisa de um meio material. As demais são ondas eletromagnéticas e se propagam no vácuo.'}
     ]
   },
-  'fisica::Ondulatória I::Fenômenos Ondulatórios': {
+  'fisica::Ondas e Óptica::Fenômenos Ondulatórios': {
     intro: 'Reflexão, refração, difração, interferência, ressonância e efeito Doppler explicam desde o eco até o som da ambulância. Conheça os principais fenômenos e suas aplicações.',
     article: `
       <section id="reflexao"><h2>Reflexão e refração</h2>

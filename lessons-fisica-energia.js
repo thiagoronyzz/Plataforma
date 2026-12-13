@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaEnergia = {
-  'fisica::Energia e suas Transformações::Ferramental Matemático': {
+  'fisica::Energia, Potência e Rendimento::Ferramental Matemático': {
     intro: 'Antes das leis da Física, organize grandezas, unidades e relações. Este subtópico reúne conversões, manipulação de fórmulas e leitura de gráficos usados em todo o curso.',
     article: `
       <section id="grandezas"><h2>Grandezas, unidades e o SI</h2>
@@ -25,7 +25,7 @@ export const fisicaEnergia = {
       {question:'Um veículo percorre 300 km em 4 horas. Sua velocidade média é:',options:['60 km/h','70 km/h','75 km/h','80 km/h','100 km/h'],answer:2,explanation:'Velocidade média é distância dividida pelo tempo: 300 ÷ 4 = 75 km/h. Em m/s, isso seria aproximadamente 20,8 m/s.'}
     ]
   },
-  'fisica::Energia e suas Transformações::Tipos de Energia': {
+  'fisica::Energia, Potência e Rendimento::Tipos de Energia': {
     intro: 'Energia é a capacidade de produzir transformações. Conheça as formas mecânicas, térmicas, químicas, elétricas, nucleares e radiante, com suas unidades e fórmulas principais.',
     article: `
       <section id="conceito"><h2>Energia é uma grandeza escalar</h2>
@@ -51,7 +51,7 @@ export const fisicaEnergia = {
       {question:'Qual das grandezas abaixo NÃO é uma forma de energia?',options:['Energia cinética','Energia potencial elástica','Energia química','Quantidade de movimento','Energia térmica'],answer:3,explanation:'Quantidade de movimento é uma grandeza vetorial dada por m·v, medida em kg·m/s. Ela não é uma forma de energia, embora esteja relacionada ao movimento.'}
     ]
   },
-  'fisica::Energia e suas Transformações::Transformações e Conservação de Energia': {
+  'fisica::Energia, Potência e Rendimento::Transformações e Conservação de Energia': {
     intro: 'A energia muda de forma, mas não desaparece em um sistema isolado. Aprenda a usar a conservação da energia mecânica e a reconhecer quando parte dela se dissipa.',
     article: `
       <section id="transformacoes"><h2>Energia se transforma</h2>
@@ -77,7 +77,7 @@ export const fisicaEnergia = {
       {question:'Um corpo de 10 kg possui 500 J de energia cinética. Sua velocidade é:',options:['5 m/s','10 m/s','20 m/s','25 m/s','50 m/s'],answer:1,explanation:'500 = 10·v²/2 = 5v², então v² = 100 e v = 10 m/s. A energia de 500 J corresponde a essa velocidade para a massa de 10 kg.'}
     ]
   },
-  'fisica::Energia e suas Transformações::Fontes e Matrizes Energéticas': {
+  'fisica::Energia, Potência e Rendimento::Fontes e Matrizes Energéticas': {
     intro: 'De onde vem a energia que usamos? Conheça fontes renováveis e não renováveis, a matriz energética e as unidades usadas para medir produção e consumo.',
     article: `
       <section id="fontes"><h2>Fontes renováveis e não renováveis</h2>
@@ -102,7 +102,7 @@ export const fisicaEnergia = {
       {question:'A matriz elétrica brasileira é historicamente marcada pela grande participação de:',options:['Usinas nucleares','Hidrelétricas','Carvão mineral','Energia geotérmica','Petróleo para geração elétrica'],answer:1,explanation:'O Brasil possui grande capacidade hidrelétrica, complementada por biomassa, eólica, solar e termelétricas. A composição varia ao longo do tempo e depende das condições hidrológicas.'}
     ]
   },
-  'fisica::Energia e suas Transformações::Impactos Ambientais e Contexto Energético': {
+  'fisica::Energia, Potência e Rendimento::Impactos Ambientais e Contexto Energético': {
     intro: 'Toda escolha energética envolve impactos. Aprenda a comparar fontes pelo ciclo de vida, pelo uso do território e pelas emissões, evitando conclusões simplistas.',
     article: `
       <section id="impactos"><h2>Impactos diretos e indiretos</h2>

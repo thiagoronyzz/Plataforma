@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaRepublicaVelha = {
-  'historia::República Velha::Estrutura Política': {
+  'historia::República Velha e Era Vargas::Estrutura Política': {
     intro: 'A Primeira República foi formalmente democrática e praticamente oligárquica. Eleições existiam, mas o resultado era definido antes das urnas.',
     article: `
       <section id="constituicao"><h2>O desenho constitucional</h2>
@@ -29,7 +29,7 @@ export const historiaRepublicaVelha = {
       {question:'A República da Espada foi o período:',options:['dos presidentes militares','das oligarquias civis','do Estado Novo','da ditadura militar','do governo Vargas'],answer:0,explanation:'Deodoro e Floriano governaram nessa fase.'}
     ]
   },
-  'historia::República Velha::Positivismo e a República': {
+  'historia::República Velha e Era Vargas::Positivismo e a República': {
     intro: 'A república brasileira nasceu sob forte influência do positivismo, que prometia ordem, ciência e progresso conduzidos por uma elite esclarecida.',
     article: `
       <section id="comte"><h2>O positivismo de Comte</h2>
@@ -58,7 +58,7 @@ export const historiaRepublicaVelha = {
       {question:'Uma crítica ao positivismo é que ele:',options:['tende a naturalizar hierarquias sociais','nega a ciência','defende a monarquia','rejeita a federação','proíbe a instrução'],answer:0,explanation:'A visão orgânica da sociedade dificultava ver conflitos.'}
     ]
   },
-  'historia::República Velha::Economia Cafeeira e Imigração': {
+  'historia::República Velha e Era Vargas::Economia Cafeeira e Imigração': {
     intro: 'O café financiou a república, atraiu imigrantes e criou uma economia dependente de exportação, cujo preço era sustentado pelo Estado.',
     article: `
       <section id="expansao"><h2>Expansão do café</h2>
@@ -87,7 +87,7 @@ export const historiaRepublicaVelha = {
       {question:'A crise de 1929 afetou o Brasil porque:',options:['o país dependia da exportação de café','não havia comércio externo','a indústria era dominante','o café era proibido','não havia bancos'],answer:0,explanation:'A queda de preços expôs a vulnerabilidade externa.'}
     ]
   },
-  'historia::República Velha::Ciclo da Borracha': {
+  'historia::República Velha e Era Vargas::Ciclo da Borracha': {
     intro: 'Entre 1870 e 1910, o látex amazônico enriqueceu Manaus e Belém, atraiu migrantes e produziu uma sociedade marcada por riqueza e violência.',
     article: `
       <section id="auge"><h2>O auge do látex</h2>
@@ -116,7 +116,7 @@ export const historiaRepublicaVelha = {
       {question:'Um impacto social do ciclo foi:',options:['migração nordestina para os seringais','fim das desigualdades','urbanização do Sudeste','fim da escravidão','criação de sindicatos rurais'],answer:0,explanation:'Cearenses foram recrutados sobretudo em períodos de seca.'}
     ]
   },
-  'historia::República Velha::Movimentos Sociais': {
+  'historia::República Velha e Era Vargas::Movimentos Sociais': {
     intro: 'Canudos, Contestado, greves operárias e revoltas urbanas mostraram que a república excluía a maioria. A resposta do Estado foi quase sempre repressão.',
     article: `
       <section id="canudos"><h2>Canudos</h2>
@@ -145,7 +145,7 @@ export const historiaRepublicaVelha = {
       {question:'A Lei Adolfo Gordo, de 1907, previa:',options:['expulsão de estrangeiros acusados de agitação','direito de greve','redução da jornada','criação de sindicatos','salário mínimo'],answer:0,explanation:'Era instrumento de repressão ao movimento operário.'}
     ]
   },
-  'historia::República Velha::Tenentismo': {
+  'historia::República Velha e Era Vargas::Tenentismo': {
     intro: 'Jovens oficiais se rebelaram contra a ordem oligárquica, cobrando moralização política e voto secreto. O movimento abriu caminho para 1930.',
     article: `
       <section id="origem"><h2>Origem do movimento</h2>
@@ -174,7 +174,7 @@ export const historiaRepublicaVelha = {
       {question:'Uma limitação do tenentismo foi:',options:['desconfiança da mobilização popular','defesa da fraude','apoio ao coronelismo','falta de crítica à corrupção','recusa de reformas'],answer:0,explanation:'Isso favoreceu soluções autoritárias, como o Estado Novo.'}
     ]
   },
-  'historia::República Velha::Cultura e Semana de Arte Moderna (1922)': {
+  'historia::República Velha e Era Vargas::Cultura e Semana de Arte Moderna (1922)': {
     intro: 'Entre 1910 e 1920, o Brasil urbanizou-se, alfabetizou-se em parte e passou a discutir identidade. A Semana de 1922 foi o marco dessa inquietação.',
     article: `
       <section id="contexto"><h2>Transformações culturais</h2>
@@ -203,7 +203,7 @@ export const historiaRepublicaVelha = {
       {question:'A consolidação do samba contou com:',options:['gravações em disco e rádio','proibição oficial','apoio da Igreja','escolas técnicas','financiamento estrangeiro'],answer:0,explanation:'Disco e rádio ampliaram o alcance da música popular.'}
     ]
   },
-  'historia::República Velha::Crise da República Velha e Revolução de 1930': {
+  'historia::República Velha e Era Vargas::Crise da República Velha e Revolução de 1930': {
     intro: 'A crise de 1929, a ruptura da aliança café com leite e a insatisfação militar derrubaram a Primeira República. Vargas assumiu e iniciou uma nova ordem.',
     article: `
       <section id="crise"><h2>A crise do arranjo</h2>

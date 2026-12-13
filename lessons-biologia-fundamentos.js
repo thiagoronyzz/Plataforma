@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const biologiaFundamentos = {
-  'biologia::Fundamentos da Biologia::O que é Vida': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::O que é Vida': {
     intro: 'Definir vida parece simples até tentarmos traçar a fronteira. Bactérias, vírus e cristais obrigam a pensar no que separa o vivo do não vivo.',
     article: `
       <section id="caracteristicas"><h2>O que todos os seres vivos têm</h2>
@@ -28,7 +28,7 @@ export const biologiaFundamentos = {
       {question:'Transmitir informação genética aos descendentes está ligado à:',options:['homeostase','hereditariedade','irritabilidade','adaptação','respiração'],answer:1,explanation:'A hereditariedade garante continuidade das características.'}
     ]
   },
-  'biologia::Fundamentos da Biologia::Níveis de Organização Biológica': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Níveis de Organização Biológica': {
     intro: 'A vida se organiza em camadas, de átomos a biosfera. Cada nível tem propriedades que não existem nos anteriores.',
     article: `
       <section id="escala"><h2>A escala da organização</h2>
@@ -57,7 +57,7 @@ export const biologiaFundamentos = {
       {question:'Um protozoário unicelular é, ao mesmo tempo:',options:['tecido e órgão','célula e organismo','população e comunidade','organela e tecido','ecossistema e bioma'],answer:1,explanation:'Em unicelulares, a única célula cumpre todas as funções do ser.'}
     ]
   },
-  'biologia::Fundamentos da Biologia::Introdução à Célula': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Introdução à Célula': {
     intro: 'Toda a diversidade da vida se apoia em uma unidade básica: a célula. Conhecer sua estrutura é entender o chão comum dos seres vivos.',
     article: `
       <section id="teoria"><h2>A teoria celular</h2>
@@ -86,7 +86,7 @@ export const biologiaFundamentos = {
       {question:'Bactérias são classificadas como:',options:['eucariontes','procariontes','vírus','fungos','protistas'],answer:1,explanation:'Não possuem núcleo delimitado por membrana.'}
     ]
   },
-  'biologia::Fundamentos da Biologia::Noções de Moléculas e Nutrientes': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Noções de Moléculas e Nutrientes': {
     intro: 'O corpo é feito de água, proteínas, gorduras e açúcares. Saber o papel de cada molécula explica por que a dieta precisa ser variada.',
     article: `
       <section id="agua"><h2>Água e sais</h2>
@@ -115,7 +115,7 @@ export const biologiaFundamentos = {
       {question:'Vitaminas e minerais são chamados de micronutrientes porque:',options:['não têm função','são necessários em pequenas quantidades','não têm energia','são orgânicos sempre','só existem em plantas'],answer:1,explanation:'São exigidos em doses pequenas, mas essenciais ao metabolismo.'}
     ]
   },
-  'biologia::Fundamentos da Biologia::Noções de Metabolismo e Energia': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Noções de Metabolismo e Energia': {
     intro: 'Toda atividade celular custa energia. O metabolismo é o conjunto de reações que capta, transforma e gasta essa energia.',
     article: `
       <section id="vias"><h2>Anabolismo e catabolismo</h2>
@@ -144,7 +144,7 @@ export const biologiaFundamentos = {
       {question:'O anabolismo caracteriza-se por:',options:['liberar energia ao degradar','consumir energia ao sintetizar','ocorrer só em plantas','não usar enzimas','produzir apenas água'],answer:1,explanation:'São reações de construção que exigem ATP.'}
     ]
   },
-  'biologia::Fundamentos da Biologia::Método Científico': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Método Científico': {
     intro: 'Ciência não é opinião bem formulada: é um método que obriga a testar ideias e aceitar quando elas falham.',
     article: `
       <section id="etapas"><h2>Do problema ao teste</h2>

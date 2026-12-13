@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaDemocratico = {
-  'historia::Período Democrático (1945–1964)::Redemocratização de 1945 e Governo Dutra': {
+  'historia::República Populista, Ditadura e Redemocratização::Redemocratização de 1945 e Governo Dutra': {
     intro: 'A queda do Estado Novo abriu dezoito anos de experiência democrática, com eleições, partidos e participação popular, encerrados pelo golpe de 1964.',
     article: `
       <section id="redemocratizacao"><h2>A redemocratização</h2>
@@ -29,7 +29,7 @@ export const historiaDemocratico = {
       {question:'Uma limitação da democracia de 1945-1964 era:',options:['exclusão do voto dos analfabetos','falta de partidos','ausência de eleições','censura total','proibição do Congresso'],answer:0,explanation:'A maioria da população ficava fora das eleições.'}
     ]
   },
-  'historia::Período Democrático (1945–1964)::Retorno e Segundo Governo Vargas (1951–1954)': {
+  'historia::República Populista, Ditadura e Redemocratização::Retorno e Segundo Governo Vargas (1951–1954)': {
     intro: 'Vargas voltou pelo voto em 1950. Governou entre nacionalismo e pressão conservadora, até o suicídio em 1954, que transformou sua morte em arma política.',
     article: `
       <section id="volta"><h2>A volta pelo voto</h2>
@@ -58,7 +58,7 @@ export const historiaDemocratico = {
       {question:'A carta-testamento denunciava:',options:['pressões de grupos internacionais e oligarquias','o comunismo','a Petrobras','o voto feminino','a Constituição de 1946'],answer:0,explanation:'O texto se tornou símbolo do nacionalismo.'}
     ]
   },
-  'historia::Período Democrático (1945–1964)::Governo JK, Plano de Metas e Construção de Brasília': {
+  'historia::República Populista, Ditadura e Redemocratização::Governo JK, Plano de Metas e Construção de Brasília': {
     intro: 'Juscelino Kubitschek prometeu cinquenta anos em cinco. O Plano de Metas modernizou o país, atraiu capital estrangeiro e transferiu a capital para o Planalto Central.',
     article: `
       <section id="plano"><h2>O Plano de Metas</h2>
@@ -87,7 +87,7 @@ export const historiaDemocratico = {
       {question:'A cultura do período incluiu:',options:['bossa nova e cinema novo','o modernismo de 1922','o romantismo','a arte barroca','o parnasianismo'],answer:0,explanation:'Foram movimentos marcantes dos anos 1950 e 1960.'}
     ]
   },
-  'historia::Período Democrático (1945–1964)::Jânio Quadros e João Goulart': {
+  'historia::República Populista, Ditadura e Redemocratização::Jânio Quadros e João Goulart': {
     intro: 'Em menos de quatro anos, o país teve uma renúncia, uma crise militar e um governo parlamentarista. A instabilidade abriu caminho para o golpe.',
     article: `
       <section id="janio"><h2>A eleição e a renúncia de Jânio</h2>
@@ -116,7 +116,7 @@ export const historiaDemocratico = {
       {question:'Jânio adotou política externa:',options:['independente, com aproximação de países socialistas','totalmente alinhada aos EUA','de isolamento','de guerra','de ruptura com a ONU'],answer:0,explanation:'Isso alarmou setores conservadores.'}
     ]
   },
-  'historia::Período Democrático (1945–1964)::Reformas de Base e Crise Política': {
+  'historia::República Populista, Ditadura e Redemocratização::Reformas de Base e Crise Política': {
     intro: 'As reformas de base pretendiam mudar terra, educação, saúde e cidade. A resistência a elas e o medo do comunismo uniram setores que apoiaram o golpe de 1964.',
     article: `
       <section id="propostas"><h2>As reformas propostas</h2>
