@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaGeometriaAnalitica = {
-  'matematica::Geometria Analítica::Plano Cartesiano': {
+  'matematica::Geometria Espacial e Analítica::Plano Cartesiano': {
     intro: 'Na geometria analítica, figuras viram equações. Tudo começa com o plano cartesiano: localizar pontos, ler coordenadas e reconhecer regiões do plano.',
     article: `
       <section id="coordenadas"><h2>Coordenadas e posição</h2>
@@ -34,7 +34,7 @@ export const matematicaGeometriaAnalitica = {
       {question:'Os pontos (2, 5) e (5, 2):',options:['são o mesmo ponto','têm a mesma ordenada','são distintos, pois a ordem importa','estão no mesmo quadrante e são simétricos','têm a mesma abscissa'],answer:2,explanation:'Como o par é ordenado, trocar as coordenadas muda o ponto: (2, 5) e (5, 2) são diferentes.'}
     ]
   },
-  'matematica::Geometria Analítica::Distância entre Dois Pontos': {
+  'matematica::Geometria Espacial e Analítica::Distância entre Dois Pontos': {
     intro: 'A distância entre dois pontos vem do teorema de Pitágoras aplicado às diferenças de coordenadas. É a fórmula mais usada da geometria analítica.',
     article: `
       <section id="formula"><h2>A fórmula</h2>
@@ -65,7 +65,7 @@ export const matematicaGeometriaAnalitica = {
       {question:'Sobre a distância entre dois pontos, é correto afirmar:',options:['pode ser negativa','depende da ordem dos pontos','é sempre positiva ou nula','é a soma das diferenças','é sempre inteira'],answer:2,explanation:'A distância é um comprimento, portanto nunca negativa; é nula apenas quando os pontos coincidem.'}
     ]
   },
-  'matematica::Geometria Analítica::Ponto Médio': {
+  'matematica::Geometria Espacial e Analítica::Ponto Médio': {
     intro: 'O ponto médio é a média das coordenadas. Com ele você encontra centros, divide segmentos e calcula o baricentro de triângulos.',
     article: `
       <section id="formula"><h2>Fórmula do ponto médio</h2>
@@ -97,7 +97,7 @@ export const matematicaGeometriaAnalitica = {
       {question:'A distância do ponto médio de (0, 0) e (8, 6) até a origem é:',options:['3','4','5','10','14'],answer:2,explanation:'O ponto médio é (4, 3) e sua distância à origem é √(16 + 9) = 5.'}
     ]
   },
-  'matematica::Geometria Analítica::Equação da Reta': {
+  'matematica::Geometria Espacial e Analítica::Equação da Reta': {
     intro: 'Toda reta pode ser descrita por uma equação. Nas formas geral e reduzida, ela informa inclinação, posição e permite prever valores.',
     article: `
       <section id="formas"><h2>Forma geral e forma reduzida</h2>
@@ -129,7 +129,7 @@ export const matematicaGeometriaAnalitica = {
       {question:'A reta x = 4 é:',options:['horizontal','vertical','crescente','decrescente','paralela ao eixo x'],answer:1,explanation:'Todos os pontos têm abscissa 4, formando uma reta vertical, paralela ao eixo y.'}
     ]
   },
-  'matematica::Geometria Analítica::Coeficiente Angular e Linear da Reta': {
+  'matematica::Geometria Espacial e Analítica::Coeficiente Angular e Linear da Reta': {
     intro: 'O coeficiente angular mede a inclinação; o linear, o ponto de partida. Juntos, descrevem completamente qualquer reta não vertical.',
     article: `
       <section id="angular"><h2>Coeficiente angular</h2>
@@ -163,7 +163,7 @@ export const matematicaGeometriaAnalitica = {
       {question:'Um serviço custa C(x) = 2,5x + 6. Para 10 unidades, o custo é:',options:['16','25','31','36','62,5'],answer:2,explanation:'C(10) = 2,5 · 10 + 6 = 31.'}
     ]
   },
-  'matematica::Geometria Analítica::Paralelismo e Perpendicularidade': {
+  'matematica::Geometria Espacial e Analítica::Paralelismo e Perpendicularidade': {
     intro: 'Duas condições ligam retas: paralelas têm coeficientes angulares iguais; perpendiculares têm produto −1. Com elas você resolve ângulos retos, distâncias e construções.',
     article: `
       <section id="paralelas"><h2>Retas paralelas</h2>
@@ -197,7 +197,7 @@ export const matematicaGeometriaAnalitica = {
       {question:'A mediatriz de um segmento é:',options:['paralela ao segmento','perpendicular ao segmento pelo ponto médio','a própria reta do segmento','uma reta vertical sempre','a bissetriz do ângulo reto'],answer:1,explanation:'A mediatriz passa pelo ponto médio formando ângulo reto com o segmento e reúne os pontos equidistantes das extremidades.'}
     ]
   },
-  'matematica::Geometria Analítica::Equação da Circunferência': {
+  'matematica::Geometria Espacial e Analítica::Equação da Circunferência': {
     intro: 'Uma circunferência no plano é descrita por uma equação do segundo grau. Reconhecer centro e raio a partir da equação (e o contrário) resolve posições e interseções.',
     article: `
       <section id="reduzida"><h2>Forma reduzida</h2>

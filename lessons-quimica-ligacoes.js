@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaLigacoes = {
-  'quimica::Ligações Químicas, Propriedades dos Compostos e Polaridade::Ligação Iônica': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Ligação Iônica': {
     intro: 'Na ligação iônica, elétrons são transferidos de um metal para um ametal, gerando íons que se atraem. Entenda a formação, a fórmula e as propriedades dos compostos iônicos.',
     article: `
       <section id="formacao"><h2>Transferência de elétrons</h2>
@@ -30,7 +30,7 @@ export const quimicaLigacoes = {
       {question:'No cristal de NaCl, cada íon Na⁺ está rodeado por:',options:['um Cl⁻','dois Cl⁻','quatro Cl⁻','seis Cl⁻','oito Cl⁻'],answer:3,explanation:'A estrutura cúbica de face centrada do NaCl tem coordenação 6: cada íon tem seis vizinhos de carga oposta.'}
     ]
   },
-  'quimica::Ligações Químicas, Propriedades dos Compostos e Polaridade::Ligação Covalente': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Ligação Covalente': {
     intro: 'Na ligação covalente, átomos compartilham elétrons. Entenda ligações simples, duplas e triplas, a estrutura de Lewis e as propriedades dos compostos moleculares.',
     article: `
       <section id="compartilhamento"><h2>Compartilhar elétrons</h2>
@@ -60,7 +60,7 @@ export const quimicaLigacoes = {
       {question:'Qual composto apresenta expansão do octeto?',options:['H₂O','CH₄','SF₆','NH₃','CO₂'],answer:2,explanation:'O enxofre, do 3º período, pode acomodar mais de oito elétrons, como no SF₆, com seis ligações.'}
     ]
   },
-  'quimica::Ligações Químicas, Propriedades dos Compostos e Polaridade::Ligação Metálica': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Ligação Metálica': {
     intro: 'Nos metais, os cátions ficam fixos em uma rede e os elétrons circulam livremente. Esse “mar de elétrons” explica brilho, condutividade e maleabilidade.',
     article: `
       <section id="modelo"><h2>O mar de elétrons</h2>
@@ -90,7 +90,7 @@ export const quimicaLigacoes = {
       {question:'Ao fundir um metal, sua condutividade elétrica:',options:['aumenta','diminui','não se altera','dobra','vira zero instantaneamente'],answer:1,explanation:'A agitação térmica no estado líquido dificulta o movimento ordenado dos elétrons, reduzindo a condutividade.'}
     ]
   },
-  'quimica::Ligações Químicas, Propriedades dos Compostos e Polaridade::Geometria Molecular': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Geometria Molecular': {
     intro: 'A forma das moléculas depende dos pares de elétrons ao redor do átomo central. Aprenda a prever geometrias lineares, angulares, piramidais e tetraédricas.',
     article: `
       <section id="vsepr"><h2>Repulsão entre pares de elétrons</h2>
@@ -120,7 +120,7 @@ export const quimicaLigacoes = {
       {question:'Uma molécula com cinco pares de elétrons ao redor do átomo central tem geometria de referência:',options:['linear','tetraédrica','bipiramidal trigonal','octaédrica','angular'],answer:2,explanation:'Cinco pares se organizam em bipirâmide trigonal, como no PCl₅.'}
     ]
   },
-  'quimica::Ligações Químicas, Propriedades dos Compostos e Polaridade::Polaridade de Ligações e Moléculas': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Polaridade de Ligações e Moléculas': {
     intro: 'Ligações podem ser polares e moléculas podem ser apolares. A diferença está na geometria: os dipolos podem se cancelar. Aprenda a prever solubilidade e interações.',
     article: `
       <section id="ligacao"><h2>Polaridade da ligação</h2>
@@ -150,7 +150,7 @@ export const quimicaLigacoes = {
       {question:'Qual molécula é polar?',options:['CO₂','CCl₄','BF₃','NH₃','CH₄'],answer:3,explanation:'O NH₃ é piramidal e assimétrico, com dipolos que não se cancelam; as demais são simétricas e apolares.'}
     ]
   },
-  'quimica::Ligações Químicas, Propriedades dos Compostos e Polaridade::Forças Intermoleculares': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Forças Intermoleculares': {
     intro: 'Entre moléculas atuam forças mais fracas que as ligações, mas decisivas para pontos de ebulição e solubilidade. Conheça dipolo-dipolo, ligações de hidrogênio e dispersão de London.',
     article: `
       <section id="tipos"><h2>Três tipos de força</h2>
@@ -180,7 +180,7 @@ export const quimicaLigacoes = {
       {question:'Comparando metano e decano, ambos apolares, o decano tem ponto de ebulição maior porque:',options:['faz ligações de hidrogênio','é polar','tem mais elétrons e maior superfície, aumentando as forças de London','é iônico','tem menor massa molar'],answer:2,explanation:'Com mais elétrons e maior área de contato, as forças de dispersão se intensificam e o ponto de ebulição sobe.'}
     ]
   },
-  'quimica::Ligações Químicas, Propriedades dos Compostos e Polaridade::Propriedades dos Compostos': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Propriedades dos Compostos': {
     intro: 'A forma de ligação determina ponto de fusão, condutividade, dureza e solubilidade. Compare compostos iônicos, moleculares, metálicos e redes covalentes.',
     article: `
       <section id="panorama"><h2>Quatro famílias de materiais</h2>

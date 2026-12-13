@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaGlobalizacao = {
-  'historia::Globalização e Mundo Contemporâneo::Nova Ordem Mundial': {
+  'historia::Guerra Fria, Globalização e Descolonização::Nova Ordem Mundial': {
     intro: 'Com o fim da URSS, o mundo passou de bipolar para uma ordem com uma superpotência militar, blocos econômicos e novos polos de poder.',
     article: `
       <section id="unipolar"><h2>De bipolar a multipolar</h2>
@@ -29,7 +29,7 @@ export const historiaGlobalizacao = {
       {question:'Os atentados de 11 de setembro de 2001 levaram a:',options:['guerra ao terror e invasões no Afeganistão e Iraque','fim da ONU','criação da UE','fim da OMC','unificação da Coreia'],answer:0,explanation:'Marcaram a política externa americana na década.'}
     ]
   },
-  'historia::Globalização e Mundo Contemporâneo::Globalização': {
+  'historia::Guerra Fria, Globalização e Descolonização::Globalização': {
     intro: 'A globalização intensificou fluxos de capitais, mercadorias, pessoas e informações, com empresas transnacionais e redes digitais, mas com efeitos desiguais.',
     article: `
       <section id="conceito"><h2>O que é globalização</h2>
@@ -58,7 +58,7 @@ export const historiaGlobalizacao = {
       {question:'O Brasil se inseriu na globalização principalmente como:',options:['exportador de commodities','maior exportador de tecnologia','produtor de semicondutores','importador de alimentos','fim das exportações'],answer:0,explanation:'O que gera vulnerabilidade a preços internacionais.'}
     ]
   },
-  'historia::Globalização e Mundo Contemporâneo::Terrorismo e Conflitos Contemporâneos': {
+  'historia::Guerra Fria, Globalização e Descolonização::Terrorismo e Conflitos Contemporâneos': {
     intro: 'O terrorismo jihadista, as guerras no Oriente Médio e as tensões geopolíticas redefiniram a segurança internacional no século XXI.',
     article: `
       <section id="terrorismo"><h2>O terrorismo como fenômeno</h2>
@@ -87,7 +87,7 @@ export const historiaGlobalizacao = {
       {question:'O número de deslocados no mundo, segundo a ONU em 2022, superava:',options:['100 milhões','1 milhão','10 milhões','500 milhões','2 bilhões'],answer:0,explanation:'Inclui refugiados e deslocados internos.'}
     ]
   },
-  'historia::Globalização e Mundo Contemporâneo::Direitos Humanos e Movimentos Sociais Globais': {
+  'historia::Guerra Fria, Globalização e Descolonização::Direitos Humanos e Movimentos Sociais Globais': {
     intro: 'Direitos humanos, movimentos feministas, antirracistas, ambientais e LGBTQIA+ se tornaram globais, com conquistas e resistências no século XXI.',
     article: `
       <section id="dhu"><h2>Direitos humanos</h2>

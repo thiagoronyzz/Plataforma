@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaImperio = {
-  'historia::Brasil Império::Contexto: Iluminismo, Revolução Francesa e Independências Americanas': {
+  'historia::Brasil Colonial e Imperial::Contexto: Iluminismo, Revolução Francesa e Independências Americanas': {
     intro: 'A independência do Brasil não foi um raio em céu claro. Ela combinou crise do Antigo Regime, ideias iluministas e o exemplo das independências americanas.',
     article: `
       <section id="antigo"><h2>A crise do Antigo Regime</h2>
@@ -29,7 +29,7 @@ export const historiaImperio = {
       {question:'A independência brasileira é chamada de conservadora porque:',options:['manteve monarquia, escravidão e propriedade','aboliu a escravidão','criou república federativa','dividiu o território','acabou com o latifúndio'],answer:0,explanation:'Houve ruptura política sem revolução social.'}
     ]
   },
-  'historia::Brasil Império::Independências na América Latina': {
+  'historia::Brasil Colonial e Imperial::Independências na América Latina': {
     intro: 'Entre 1810 e 1825, quase toda a América espanhola rompeu com Madri. O processo foi militar, fragmentado e marcado por projetos rivais de nação.',
     article: `
       <section id="causas"><h2>Causas</h2>
@@ -58,7 +58,7 @@ export const historiaImperio = {
       {question:'O caudilhismo se baseia em:',options:['liderança carismática e militar','eleições regulares','burocracia técnica','partidos de massa','sindicalismo'],answer:0,explanation:'Surgiu em contextos de instituições frágeis.'}
     ]
   },
-  'historia::Brasil Império::Transferência da Corte Portuguesa ao Brasil': {
+  'historia::Brasil Colonial e Imperial::Transferência da Corte Portuguesa ao Brasil': {
     intro: 'Em 1808, a corte portuguesa atravessou o Atlântico fugindo de Napoleão. A mudança transformou o Rio de Janeiro em sede do império e abriu caminho para a independência.',
     article: `
       <section id="fuga"><h2>A fuga</h2>
@@ -87,7 +87,7 @@ export const historiaImperio = {
       {question:'A Revolução Pernambucana de 1817 expressava descontentamento com:',options:['impostos e domínio dos portugueses','a abolição','a abertura dos portos','a vinda da corte','o fim do tráfico'],answer:0,explanation:'O movimento chegou a proclamar república por alguns meses.'}
     ]
   },
-  'historia::Brasil Império::Independência do Brasil': {
+  'historia::Brasil Colonial e Imperial::Independência do Brasil': {
     intro: 'A independência foi rápida na corte e lenta nas províncias. O novo país nasceu como monarquia constitucional, com escravidão e guerra em várias regiões.',
     article: `
       <section id="processo"><h2>O processo político</h2>
@@ -116,7 +116,7 @@ export const historiaImperio = {
       {question:'O voto na Constituição de 1824 era:',options:['censitário e indireto','universal e secreto','feminino','proporcional','obrigatório para todos'],answer:0,explanation:'Exigia renda mínima e excluía a maior parte da população.'}
     ]
   },
-  'historia::Brasil Império::Primeiro Reinado (D. Pedro I, Constituição de 1824)': {
+  'historia::Brasil Colonial e Imperial::Primeiro Reinado (D. Pedro I, Constituição de 1824)': {
     intro: 'O primeiro reinado foi curto e turbulento: guerra, dívida, derrota na Cisplatina e choque entre imperador e elites parlamentares.',
     article: `
       <section id="constituinte"><h2>Da Constituinte à Constituição</h2>
@@ -145,7 +145,7 @@ export const historiaImperio = {
       {question:'A abdicação de Dom Pedro I ocorreu em:',options:['1824','1828','1831','1834','1840'],answer:2,explanation:'Em 7 de abril de 1831, após forte crise política.'}
     ]
   },
-  'historia::Brasil Império::Período Regencial': {
+  'historia::Brasil Colonial e Imperial::Período Regencial': {
     intro: 'Sem imperador no trono, o país foi governado por regentes. Foi o laboratório das reformas liberais e o palco das maiores revoltas provinciais do Império.',
     article: `
       <section id="regências"><h2>As regências</h2>
@@ -174,7 +174,7 @@ export const historiaImperio = {
       {question:'A maioridade de Dom Pedro II foi antecipada em:',options:['1834','1837','1840','1845','1848'],answer:2,explanation:'Buscava-se um poder central que contivesse as revoltas.'}
     ]
   },
-  'historia::Brasil Império::Segundo Reinado': {
+  'historia::Brasil Colonial e Imperial::Segundo Reinado': {
     intro: 'Durante quase cinquenta anos, o Brasil foi governado por Dom Pedro II, com café, ferrovias, imigração e um parlamento que alternava liberais e conservadores.',
     article: `
       <section id="politica"><h2>O arranjo político</h2>
@@ -203,7 +203,7 @@ export const historiaImperio = {
       {question:'A república foi proclamada em:',options:['1888','1889','1891','1894','1930'],answer:1,explanation:'Em 15 de novembro de 1889, por militares e republicanos.'}
     ]
   },
-  'historia::Brasil Império::Guerra do Paraguai': {
+  'historia::Brasil Colonial e Imperial::Guerra do Paraguai': {
     intro: 'O maior conflito armado da América do Sul devastou o Paraguai e fortaleceu o exército brasileiro, com consequências políticas duradouras.',
     article: `
       <section id="contexto"><h2>Contexto platino</h2>
@@ -232,7 +232,7 @@ export const historiaImperio = {
       {question:'Sobre as perdas paraguaias, o mais correto é afirmar que:',options:['houve catástrofe demográfica, com números debatidos','não houve perdas','foram pequenas','atingiram apenas soldados','não há registros'],answer:0,explanation:'As estimativas variam e foram usadas politicamente.'}
     ]
   },
-  'historia::Brasil Império::Movimento Abolicionista e Abolição da Escravidão': {
+  'historia::Brasil Colonial e Imperial::Movimento Abolicionista e Abolição da Escravidão': {
     intro: 'A abolição foi resultado de pressão social, ação de escravizados e crise do regime. Foi também uma ruptura sem reparação, cujos efeitos atravessam a história do país.',
     article: `
       <section id="movimento"><h2>O movimento abolicionista</h2>
@@ -261,7 +261,7 @@ export const historiaImperio = {
       {question:'Após a abolição, a população liberta:',options:['enfrentou falta de terra, trabalho e políticas sociais','recebeu terras do Estado','teve acesso garantido à escola','ganhou indenização','foi integrada ao funcionalismo'],answer:0,explanation:'Não houve reparação, o que perpetuou desigualdades.'}
     ]
   },
-  'historia::Brasil Império::Proclamação da República': {
+  'historia::Brasil Colonial e Imperial::Proclamação da República': {
     intro: 'A república não nasceu de um levante popular: foi um golpe militar com apoio de elites descontentes, em um país que seguia excludente.',
     article: `
       <section id="causas"><h2>Causas do desgaste</h2>

@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaTabela = {
-  'quimica::Tabela Periódica e suas Propriedades::Organização da Tabela Periódica': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Organização da Tabela Periódica': {
     intro: 'A tabela periódica organiza os elementos em ordem crescente de número atômico, revelando repetições de propriedades. Entenda grupos, períodos e a lógica por trás da disposição.',
     article: `
       <section id="historia"><h2>Da massa atômica ao número atômico</h2>
@@ -30,7 +30,7 @@ export const quimicaTabela = {
       {question:'Os elementos do bloco d são conhecidos como:',options:['gases nobres','halogênios','metais de transição','alcalino-terrosos','lantanídeos'],answer:2,explanation:'O bloco d corresponde aos metais de transição, com o subnível d sendo preenchido por último.'}
     ]
   },
-  'quimica::Tabela Periódica e suas Propriedades::Classificação dos Elementos': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Classificação dos Elementos': {
     intro: 'Metais, ametais, semimetais e gases nobres têm comportamentos distintos. Conheça as famílias, as propriedades típicas e como reconhecer cada grupo.',
     article: `
       <section id="familias"><h2>As famílias A</h2>
@@ -60,7 +60,7 @@ export const quimicaTabela = {
       {question:'Os gases nobres são pouco reativos porque:',options:['têm camada de valência completa','têm apenas um elétron','são radioativos','têm massa atômica alta','são ametais'],answer:0,explanation:'A configuração estável (8 elétrons na valência, exceto o He com 2) explica a baixa reatividade.'}
     ]
   },
-  'quimica::Tabela Periódica e suas Propriedades::Propriedades Periódicas': {
+  'quimica::Ligações, Reações e Funções Inorgânicas::Propriedades Periódicas': {
     intro: 'Raio atômico, energia de ionização e eletronegatividade variam de forma regular na tabela. Entenda as tendências e a razão física por trás delas.',
     article: `
       <section id="raio"><h2>Raio atômico</h2>

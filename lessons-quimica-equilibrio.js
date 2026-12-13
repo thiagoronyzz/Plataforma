@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaEquilibrio = {
-  'quimica::Equilíbrio Químico::Conceito de Equilíbrio Dinâmico': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Conceito de Equilíbrio Dinâmico': {
     intro: 'No equilíbrio, as reações direta e inversa ocorrem na mesma velocidade. As concentrações param de mudar, mas o movimento molecular continua.',
     article: `
       <section id="reversibilidade"><h2>Reações reversíveis</h2>
@@ -30,7 +30,7 @@ export const quimicaEquilibrio = {
       {question:'Adicionar catalisador a um sistema em equilíbrio:',options:['aumenta a conversão','não altera a posição do equilíbrio','desloca para os reagentes','aumenta K','elimina o equilíbrio'],answer:1,explanation:'Ele apenas acelera a obtenção do mesmo estado final.'}
     ]
   },
-  'quimica::Equilíbrio Químico::Constante de Equilíbrio': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Constante de Equilíbrio': {
     intro: 'A constante de equilíbrio traduz quantitativamente a posição de um equilíbrio. Seu valor indica se o sistema favorece produtos ou reagentes.',
     article: `
       <section id="expressao"><h2>Expressão de Kc</h2>
@@ -60,7 +60,7 @@ export const quimicaEquilibrio = {
       {question:'Se Q < K, a reação tende a:',options:['formar mais produtos','formar mais reagentes','permanecer igual','parar','inverter'],answer:0,explanation:'Com quociente menor que a constante, o sistema se desloca no sentido direto.'}
     ]
   },
-  'quimica::Equilíbrio Químico::Princípio de Le Chatelier': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Princípio de Le Chatelier': {
     intro: 'Quando um sistema em equilíbrio é perturbado, ele se desloca para minimizar a perturbação. Esse é o princípio de Le Chatelier.',
     article: `
       <section id="principio"><h2>O enunciado do princípio</h2>
@@ -90,7 +90,7 @@ export const quimicaEquilibrio = {
       {question:'A adição de catalisador a um equilíbrio:',options:['desloca para produtos','desloca para reagentes','não desloca','aumenta K','diminui K'],answer:2,explanation:'Ele acelera ambos os sentidos igualmente, sem alterar a posição de equilíbrio.'}
     ]
   },
-  'quimica::Equilíbrio Químico::Equilíbrio Iônico': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Equilíbrio Iônico': {
     intro: 'Ácidos e bases fracos se ionizam parcialmente em água, estabelecendo equilíbrios iônicos descritos por constantes como Ka, Kb e Kw.',
     article: `
       <section id="ka"><h2>Constante de ionização de ácidos</h2>
@@ -120,7 +120,7 @@ export const quimicaEquilibrio = {
       {question:'Uma solução 0,1 mol/L de ácido acético tem pH aproximadamente:',options:['1','2,87','7','11,13','13'],answer:1,explanation:'[H⁺] ≈ 1,34 × 10⁻³ mol/L, o que dá pH ≈ 2,87.'}
     ]
   },
-  'quimica::Equilíbrio Químico::pH e pOH': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::pH e pOH': {
     intro: 'pH mede a acidez de forma logarítmica. Compreender a escala, os cálculos e as aplicações é essencial em química, biologia e saúde.',
     article: `
       <section id="escala"><h2>A escala de pH</h2>
@@ -150,7 +150,7 @@ export const quimicaEquilibrio = {
       {question:'Uma queda de 2 unidades no pH significa que a acidez:',options:['dobrou','caiu à metade','aumentou 100 vezes','aumentou 2 vezes','não mudou'],answer:2,explanation:'Cada unidade corresponde a fator 10; duas unidades, fator 100.'}
     ]
   },
-  'quimica::Equilíbrio Químico::Hidrólise de Sais': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Hidrólise de Sais': {
     intro: 'Soluções de sais podem ser ácidas, básicas ou neutras. A hidrólise explica por que o NaCl é neutro, mas o Na₂CO₃ é básico.',
     article: `
       <section id="conceito"><h2>O que é hidrólise</h2>
@@ -180,7 +180,7 @@ export const quimicaEquilibrio = {
       {question:'O caráter básico de soluções de sabão se deve à hidrólise de:',options:['cátion sódio','ânion de ácido graxo fraco','água pura','oxigênio dissolvido','cloreto'],answer:1,explanation:'O ânion proveniente de ácido fraco reage com água liberando OH⁻.'}
     ]
   },
-  'quimica::Equilíbrio Químico::Solução-Tampão': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Solução-Tampão': {
     intro: 'Soluções-tampão resistem a variações de pH. São essenciais no sangue, em experimentos bioquímicos e em processos industriais.',
     article: `
       <section id="conceito"><h2>O que é uma solução-tampão</h2>
@@ -210,7 +210,7 @@ export const quimicaEquilibrio = {
       {question:'O principal tampão do sangue é:',options:['HCl/NaCl','H₂CO₃/HCO₃⁻','NaOH/NaCl','H₂SO₄/SO₄²⁻','CH₄/CO₂'],answer:1,explanation:'O sistema bicarbonato mantém o pH sanguíneo entre 7,35 e 7,45.'}
     ]
   },
-  'quimica::Equilíbrio Químico::Produto de Solubilidade (Kps)': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Produto de Solubilidade (Kps)': {
     intro: 'Kps descreve o equilíbrio entre um sólido pouco solúvel e seus íons em solução. É a ferramenta para prever precipitação e separar íons.',
     article: `
       <section id="conceito"><h2>Equilíbrio de solubilidade</h2>

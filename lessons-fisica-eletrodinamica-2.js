@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaEletrodinamica2 = {
-  'fisica::Eletrodinâmica II::Força Eletromotriz e Resistência Interna': {
+  'fisica::Eletricidade e Magnetismo::Força Eletromotriz e Resistência Interna': {
     intro: 'Uma pilha real não entrega toda a sua força eletromotriz ao circuito. Entenda o papel da resistência interna, a diferença entre fem e tensão nos terminais e o que é a corrente de curto-circuito.',
     article: `
       <section id="fem"><h2>Força eletromotriz</h2>
@@ -27,7 +27,7 @@ export const fisicaEletrodinamica2 = {
       {question:'Uma pilha velha “arria” ao ligar um aparelho porque:',options:['A fem aumenta.','A resistência interna aumenta e a queda r·i cresce.','A corrente diminui a fem a zero.','O aparelho consome menos corrente.','A tensão em aberto aumenta.'],answer:1,explanation:'Com o desgaste, a resistência interna cresce. Para a mesma corrente, a queda r·i aumenta e a tensão útil cai, fazendo o aparelho parar.'}
     ]
   },
-  'fisica::Eletrodinâmica II::Equação do Gerador': {
+  'fisica::Eletricidade e Magnetismo::Equação do Gerador': {
     intro: 'A equação U = ε − r·i descreve o comportamento de um gerador real. Aprenda a interpretar seu gráfico, a calcular potências e a avaliar o rendimento do gerador.',
     article: `
       <section id="equacao"><h2>A equação do gerador</h2>
@@ -54,7 +54,7 @@ export const fisicaEletrodinamica2 = {
       {question:'A potência útil de um gerador é máxima quando a resistência externa é:',options:['Muito maior que r.','Igual a r.','Nula.','Muito menor que r.','Infinita.'],answer:1,explanation:'Com R = r, a potência transferida é máxima e vale ε²/(4r). Nesse ponto, o rendimento é 50%.'}
     ]
   },
-  'fisica::Eletrodinâmica II::Associação de Geradores': {
+  'fisica::Eletricidade e Magnetismo::Associação de Geradores': {
     intro: 'Associar pilhas permite obter mais tensão ou mais corrente. Aprenda as regras da associação em série e em paralelo e quando usar cada uma.',
     article: `
       <section id="serie"><h2>Associação em série</h2>
@@ -81,7 +81,7 @@ export const fisicaEletrodinamica2 = {
       {question:'Associar em paralelo geradores com fem diferentes é problemático porque:',options:['A tensão se anula.','O gerador de maior fem tende a carregar o outro.','A resistência interna se torna infinita.','A corrente fica nula.','A fem dobra.'],answer:1,explanation:'Com fem diferentes, circulam correntes internas do gerador de maior fem para o de menor, gerando perdas e aquecimento.'}
     ]
   },
-  'fisica::Eletrodinâmica II::Receptores': {
+  'fisica::Eletricidade e Magnetismo::Receptores': {
     intro: 'Receptores transformam energia elétrica em outras formas além de calor. Aprenda a equação U = ε′ + r′i e a distinguir receptores de resistores comuns.',
     article: `
       <section id="definicao"><h2>O que é um receptor</h2>
@@ -108,7 +108,7 @@ export const fisicaEletrodinamica2 = {
       {question:'Um resistor comum difere de um receptor porque:',options:['Não tem resistência.','Toda a energia elétrica se dissipa em calor.','Tem fem maior que a tensão.','Não obedece à lei de Ohm.','Converte energia em mecânica.'],answer:1,explanation:'No resistor, U = Ri e toda a energia se dissipa como calor. No receptor, parte é convertida em energia útil, representada por ε′.'}
     ]
   },
-  'fisica::Eletrodinâmica II::Circuitos com Gerador e Receptor': {
+  'fisica::Eletricidade e Magnetismo::Circuitos com Gerador e Receptor': {
     intro: 'Em um circuito completo, gerador, receptor e resistores dividem a tensão. Aprenda a calcular a corrente e a conferir o balanço de potências.',
     article: `
       <section id="circuito"><h2>Circuito com gerador e receptor</h2>
@@ -135,7 +135,7 @@ export const fisicaEletrodinamica2 = {
       {question:'No balanço de potências do circuito, a potência total gerada é igual a:',options:['Apenas à potência útil do receptor.','À potência útil do receptor mais as dissipações Joule.','Apenas às dissipações Joule.','Ao produto das tensões.','À corrente ao quadrado.'],answer:1,explanation:'A energia se conserva: εi = ε′i + (r + r′ + R)i². A potência gerada se divide entre energia útil e calor.'}
     ]
   },
-  'fisica::Eletrodinâmica II::Capacitores': {
+  'fisica::Eletricidade e Magnetismo::Capacitores': {
     intro: 'Capacitores armazenam carga e energia em um campo elétrico. Aprenda a calcular capacitância, energia armazenada e as associações em série e em paralelo.',
     article: `
       <section id="capacitancia"><h2>Capacitância</h2>

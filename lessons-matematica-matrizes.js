@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaMatrizes = {
-  'matematica::Matrizes::Conceito e Classificação de Matrizes': {
+  'matematica::Álgebra e Equações::Conceito e Classificação de Matrizes': {
     intro: 'Matriz é uma tabela de números organizada em linhas e colunas. Entenda a notação, os tipos especiais e as operações de igualdade e transposição.',
     article: `
       <section id="notacao"><h2>Linhas, colunas e elementos</h2>
@@ -31,7 +31,7 @@ export const matematicaMatrizes = {
       {question:'Duas matrizes são iguais quando:',options:['têm o mesmo número de elementos','têm a mesma ordem e elementos correspondentes iguais','têm a mesma diagonal','têm o mesmo traço','têm a mesma transposta'],answer:1,explanation:'A igualdade matricial exige mesma ordem e igualdade em cada posição aᵢⱼ = bᵢⱼ.'}
     ]
   },
-  'matematica::Matrizes::Operações com Matrizes': {
+  'matematica::Álgebra e Equações::Operações com Matrizes': {
     intro: 'Somar, multiplicar por escalar e multiplicar matrizes têm regras próprias. Entenda as condições de cada operação e por que a multiplicação não é comutativa.',
     article: `
       <section id="soma"><h2>Soma, subtração e escalar</h2>

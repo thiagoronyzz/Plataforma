@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaDinamica2 = {
-  'fisica::Dinâmica II::Decomposição de Forças': {
+  'fisica::Cinemática e Dinâmica::Decomposição de Forças': {
     intro: 'Uma força inclinada pode ser substituída por duas componentes perpendiculares. Aprenda a decompor forças com seno e cosseno, escolher os eixos e usar as componentes para analisar o equilíbrio.',
     article: `
       <section id="porque-decompor"><h2>Por que decompor uma força</h2>
@@ -27,7 +27,7 @@ export const fisicaDinamica2 = {
       {question:'Ao decompor uma força, qual componente é obtida com o seno do ângulo medido em relação à horizontal?',options:['A horizontal.','A vertical.','A resultante.','A normal.','O atrito.'],answer:1,explanation:'Com o ângulo na horizontal, a componente vertical é oposta ao ângulo e usa o seno. A horizontal, adjacente, usa o cosseno.'}
     ]
   },
-  'fisica::Dinâmica II::Plano Inclinado': {
+  'fisica::Cinemática e Dinâmica::Plano Inclinado': {
     intro: 'No plano inclinado, o peso precisa ser decomposto. Aprenda por que a aceleração sem atrito independe da massa, como calcular a normal e como o atrito altera a descida e a subida.',
     article: `
       <section id="decomposicao"><h2>Decompondo o peso</h2>
@@ -54,7 +54,7 @@ export const fisicaDinamica2 = {
       {question:'A força normal em um plano inclinado é menor que o peso porque:',options:['A gravidade diminui na rampa.','A massa do corpo diminui.','Parte do peso atua ao longo do plano.','O atrito anula o peso.','A rampa reduz a aceleração da gravidade.'],answer:2,explanation:'O peso é decomposto em uma componente ao longo do plano e outra perpendicular. A normal equilibra apenas a componente perpendicular, que vale m·g·cos θ.'}
     ]
   },
-  'fisica::Dinâmica II::Rampas e Aplicações': {
+  'fisica::Cinemática e Dinâmica::Rampas e Aplicações': {
     intro: 'Rampas trocam força por distância. Entenda a vantagem mecânica, o papel do atrito, como calcular forças para subir ou segurar um corpo e como interpretar inclinações em porcentagem.',
     article: `
       <section id="vantagem"><h2>A rampa como máquina simples</h2>
@@ -81,7 +81,7 @@ export const fisicaDinamica2 = {
       {question:'Uma inclinação de 10% significa que, para cada 10 m na horizontal, a rampa sobe:',options:['0,1 m','1 m','2 m','5 m','10 m'],answer:1,explanation:'10% = 0,10 = h/d. Com d = 10 m, h = 1 m. A tangente do ângulo é 0,10, cerca de 5,7°.'}
     ]
   },
-  'fisica::Dinâmica II::Dinâmica do MCU': {
+  'fisica::Cinemática e Dinâmica::Dinâmica do MCU': {
     intro: 'No movimento circular uniforme existe aceleração mesmo com velocidade constante em módulo. Aprenda a identificar a força centrípeta, calcular seu módulo e analisar curvas, pêndulos e voltas verticais.',
     article: `
       <section id="forca-centripeta"><h2>A força centrípeta não é uma nova força</h2>

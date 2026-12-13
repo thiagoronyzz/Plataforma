@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaTermologia2 = {
-  'fisica::Termologia II::Comportamento dos Gases': {
+  'fisica::Termologia e Termodinâmica::Comportamento dos Gases': {
     intro: 'Gases respondem a pressão, volume e temperatura de forma previsível. Entenda o modelo de gás ideal, por que a temperatura deve estar em kelvin e como as três grandezas se relacionam.',
     article: `
       <section id="variaveis"><h2>As variáveis de estado de um gás</h2>
@@ -28,7 +28,7 @@ export const fisicaTermologia2 = {
       {question:'A pressão de um gás em recipiente fechado aumenta quando a temperatura sobe porque:',options:['As partículas ficam maiores.','O número de partículas aumenta.','As colisões com as paredes ficam mais frequentes e violentas.','O volume do recipiente diminui.','A massa do gás aumenta.'],answer:2,explanation:'Com temperatura maior, a energia cinética média das partículas cresce. Elas batem nas paredes com mais frequência e mais intensidade, elevando a pressão.'}
     ]
   },
-  'fisica::Termologia II::Transformações Gasosas': {
+  'fisica::Termologia e Termodinâmica::Transformações Gasosas': {
     intro: 'Isotérmica, isobárica e isovolumétrica: cada transformação congela uma variável e simplifica a lei geral dos gases. Aprenda as três equações, os gráficos e a resolver casos combinados.',
     article: `
       <section id="isotermica"><h2>Transformação isotérmica</h2>
@@ -58,7 +58,7 @@ export const fisicaTermologia2 = {
       {question:'No gráfico V × T de uma transformação isobárica, usando temperatura em kelvin, obtém-se:',options:['Uma reta que passa pela origem.','Uma reta que corta o eixo vertical.','Uma hipérbole.','Uma reta horizontal.','Uma curva exponencial.'],answer:0,explanation:'V é diretamente proporcional a T absoluta. A representação é uma reta que passa pela origem, o que não ocorre se a temperatura for dada em Celsius.'}
     ]
   },
-  'fisica::Termologia II::Equação de Clapeyron': {
+  'fisica::Termologia e Termodinâmica::Equação de Clapeyron': {
     intro: 'A equação pV = nRT liga pressão, volume, temperatura e quantidade de matéria. Aprenda a usar a constante dos gases, converter massa em mols e resolver problemas com dados em unidades diferentes.',
     article: `
       <section id="equacao"><h2>A equação de estado do gás ideal</h2>
@@ -85,7 +85,7 @@ export const fisicaTermologia2 = {
       {question:'Meio mol de gás ideal ocupa 4 L a 300 K. A pressão é aproximadamente:',options:['1,5 atm','3,1 atm','4,0 atm','6,2 atm','12,3 atm'],answer:1,explanation:'p = 0,5 × 0,082 × 300 ÷ 4 = 12,3 ÷ 4 ≈ 3,1 atm. A temperatura já está em kelvin e as unidades são coerentes.'}
     ]
   },
-  'fisica::Termologia II::Primeira Lei da Termodinâmica': {
+  'fisica::Termologia e Termodinâmica::Primeira Lei da Termodinâmica': {
     intro: 'Energia não some: ela é transferida como calor ou trabalho e altera a energia interna. Aprenda a aplicar ΔU = Q − W com a convenção de sinais e a reconhecer transformações isotérmicas, adiabáticas e isovolumétricas.',
     article: `
       <section id="energia-interna"><h2>Energia interna</h2>
@@ -116,7 +116,7 @@ export const fisicaTermologia2 = {
       {question:'Um gás percorre um ciclo completo e retorna ao estado inicial. A variação da energia interna no ciclo é:',options:['Positiva.','Negativa.','Nula.','Igual ao calor recebido.','Igual ao trabalho realizado.'],answer:2,explanation:'A energia interna é função do estado. Voltando ao estado inicial, a temperatura final é igual à inicial, então ΔU = 0 e Q = W no ciclo.'}
     ]
   },
-  'fisica::Termologia II::Máquinas Térmicas e a Segunda Lei da Termodinâmica': {
+  'fisica::Termologia e Termodinâmica::Máquinas Térmicas e a Segunda Lei da Termodinâmica': {
     intro: 'Máquinas térmicas convertem parte do calor em trabalho — nunca tudo. Entenda o balanço energético, o rendimento, o ciclo de Carnot e por que a segunda lei proíbe rendimento de 100%.',
     article: `
       <section id="maquina"><h2>Como funciona uma máquina térmica</h2>

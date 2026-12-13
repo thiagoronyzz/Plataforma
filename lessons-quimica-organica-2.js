@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaOrganica2 = {
-  'quimica::Química Orgânica II::Isomeria Plana': {
+  'quimica::Química Orgânica e Polímeros::Isomeria Plana': {
     intro: 'Moléculas com a mesma fórmula molecular podem ter estruturas diferentes. A isomeria plana é o primeiro conjunto dessas diferenças.',
     article: `
       <section id="conceito"><h2>Mesma fórmula, estruturas diferentes</h2>
@@ -29,7 +29,7 @@ export const quimicaOrganica2 = {
       {question:'Metoxipropano e etoxietano exemplificam isomeria de:',options:['cadeia','metameria','função','posição','espacial'],answer:1,explanation:'O oxigênio ocupa posições diferentes na cadeia, com a mesma fórmula C₄H₁₀O.'}
     ]
   },
-  'quimica::Química Orgânica II::Isomeria Espacial': {
+  'quimica::Química Orgânica e Polímeros::Isomeria Espacial': {
     intro: 'Duas moléculas podem ter a mesma fórmula plana e ainda assim serem diferentes no espaço. A isomeria espacial trata dessa terceira dimensão.',
     article: `
       <section id="geometrica"><h2>Isomeria geométrica</h2>
@@ -59,7 +59,7 @@ export const quimicaOrganica2 = {
       {question:'Uma mistura racêmica:',options:['desvia para a direita','desvia para a esquerda','não desvia a luz','tem apenas um enantiômero','é sempre sólida'],answer:2,explanation:'Os desvios iguais e opostos se anulam.'}
     ]
   },
-  'quimica::Química Orgânica II::Reações Orgânicas': {
+  'quimica::Química Orgânica e Polímeros::Reações Orgânicas': {
     intro: 'Reações orgânicas são transformações em que ligações se rompem e outras se formam. Reconhecer o tipo de reação ajuda a prever o produto.',
     article: `
       <section id="substituicao"><h2>Substituição</h2>
@@ -87,7 +87,7 @@ export const quimicaOrganica2 = {
       {question:'O descoramento da água de bromo é usado como teste de:',options:['insaturação','acidez','quiralidade','aromaticidade','polaridade'],answer:0,explanation:'Alcenos e alcinos adicionam bromo e consomem a cor.'}
     ]
   },
-  'quimica::Química Orgânica II::Reações de Combustão': {
+  'quimica::Química Orgânica e Polímeros::Reações de Combustão': {
     intro: 'Queimar um combustível é uma reação de oxidação rápida que libera energia. A conta por trás da chama envolve estequiometria e entalpia.',
     article: `
       <section id="completa"><h2>Combustão completa</h2>
@@ -115,7 +115,7 @@ export const quimicaOrganica2 = {
       {question:'A queima de combustíveis é uma reação:',options:['endotérmica','exotérmica','de substituição','de polimerização','de neutralização'],answer:1,explanation:'Libera calor para o ambiente.'}
     ]
   },
-  'quimica::Química Orgânica II::Sabão e Detergente': {
+  'quimica::Química Orgânica e Polímeros::Sabão e Detergente': {
     intro: 'Limpar gordura com água parece impossível, porque óleo e água não se misturam. Sabões e detergentes resolvem o problema com uma molécula de duas caras.',
     article: `
       <section id="saponificacao"><h2>Da gordura ao sabão</h2>

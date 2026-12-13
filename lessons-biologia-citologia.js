@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const biologiaCitologia = {
-  'biologia::Citologia e Moléculas da Vida::Água e Sais Minerais': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Água e Sais Minerais': {
     intro: 'A água é o meio onde a vida acontece, e os sais são os sinais elétricos que a mantêm funcionando. As propriedades da água explicam quase tudo na célula.',
     article: `
       <section id="propriedades"><h2>As propriedades da água</h2>
@@ -29,7 +29,7 @@ export const biologiaCitologia = {
       {question:'O íon ligado ao transporte de oxigênio na hemoglobina é o:',options:['sódio','ferro','cálcio','iodo','potássio'],answer:1,explanation:'O ferro no grupo heme liga reversivelmente o oxigênio.'}
     ]
   },
-  'biologia::Citologia e Moléculas da Vida::Biomoléculas Orgânicas': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Biomoléculas Orgânicas': {
     intro: 'Carboidratos, lipídios, proteínas e ácidos nucleicos são polímeros construídos por ligações específicas. A estrutura química explica a função.',
     article: `
       <section id="carboidratos"><h2>Carboidratos</h2>
@@ -58,7 +58,7 @@ export const biologiaCitologia = {
       {question:'O fosfolipídio é adequado à membrana porque:',options:['é totalmente apolar','tem cabeça polar e caudas apolares','é proteína','não tem carbono','é solúvel em água em qualquer forma'],answer:1,explanation:'A natureza anfifílica permite formar a bicamada.'}
     ]
   },
-  'biologia::Citologia e Moléculas da Vida::Organização Celular': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Organização Celular': {
     intro: 'A célula tem regiões com funções distintas: membrana, citoplasma e núcleo. Comparar células animais, vegetais e bacterianas revela o essencial de cada tipo.',
     article: `
       <section id="regioes"><h2>As três regiões básicas</h2>
@@ -87,7 +87,7 @@ export const biologiaCitologia = {
       {question:'O glicocálix participa principalmente de:',options:['respiração','reconhecimento e adesão celular','fotossíntese','divisão','transcrição'],answer:1,explanation:'Os carboidratos superficiais identificam e aderem células.'}
     ]
   },
-  'biologia::Citologia e Moléculas da Vida::Membrana Plasmática e Transportes Celulares': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Membrana Plasmática e Transportes Celulares': {
     intro: 'A membrana não é uma parede inerte: é uma fronteira viva, que decide o que passa e como passa.',
     article: `
       <section id="mosaico"><h2>Modelo do mosaico fluido</h2>
@@ -116,7 +116,7 @@ export const biologiaCitologia = {
       {question:'A entrada de uma bactéria por um macrófago ocorre por:',options:['difusão simples','fagocitose','transporte ativo de íons','osmose','difusão facilitada'],answer:1,explanation:'A fagocitose é uma forma de endocitose de partículas grandes.'}
     ]
   },
-  'biologia::Citologia e Moléculas da Vida::Citoplasma e Organelas': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Citoplasma e Organelas': {
     intro: 'Dentro da célula, cada organela tem uma tarefa. Conhecer o papel de cada uma é entender como a célula produz, transporta e recicla.',
     article: `
       <section id="energia"><h2>Mitocôndrias e cloroplastos</h2>
@@ -145,7 +145,7 @@ export const biologiaCitologia = {
       {question:'O retículo endoplasmático liso está relacionado a:',options:['síntese de proteínas','síntese de lipídios e desintoxicação','digestão de bactérias','duplicação do DNA','transporte de elétrons'],answer:1,explanation:'Ele não tem ribossomos e atua em lipídios e detoxificação.'}
     ]
   },
-  'biologia::Citologia e Moléculas da Vida::Núcleo Celular': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Núcleo Celular': {
     intro: 'O núcleo guarda o DNA e controla quais genes são usados. É o centro de comando da célula eucarionte.',
     article: `
       <section id="estrutura"><h2>Carioteca e nucléolo</h2>

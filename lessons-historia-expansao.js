@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaExpansao = {
-  'historia::Expansão Marítima::Contexto Europeu': {
+  'historia::Transição para a Modernidade::Contexto Europeu': {
     intro: 'A expansão marítima não nasceu de curiosidade isolada: foi resposta a uma crise econômica, a uma disputa por rotas e a uma tecnologia que tornou o oceano navegável.',
     article: `
       <section id="crise"><h2>A crise do comércio mediterrânico</h2>
@@ -29,7 +29,7 @@ export const historiaExpansao = {
       {question:'A expansão combinava interesses:',options:['apenas comerciais','apenas religiosos','comerciais, políticos e religiosos','somente científicos','exclusivamente militares'],answer:2,explanation:'Cada expedição reunia lucro, poder estatal e missão religiosa.'}
     ]
   },
-  'historia::Expansão Marítima::Povos Pré-Colombianos': {
+  'historia::Transição para a Modernidade::Povos Pré-Colombianos': {
     intro: 'Antes de 1492, a América abrigava milhões de pessoas, impérios tributários, cidades planejadas e sistemas agrícolas sofisticados. A conquista destruiu a maior parte desse mundo.',
     article: `
       <section id="maias"><h2>Maias</h2>
@@ -58,7 +58,7 @@ export const historiaExpansao = {
       {question:'O fator que mais reduziu a população indígena após 1492 foi:',options:['guerra de cavalaria','epidemias de doenças europeias','fome generalizada','terremotos','migração para a Europa'],answer:1,explanation:'Populações sem imunidade foram dizimadas por varíola e outras doenças.'}
     ]
   },
-  'historia::Expansão Marítima::Navegações Portuguesas': {
+  'historia::Transição para a Modernidade::Navegações Portuguesas': {
     intro: 'Percorrendo a costa africana passo a passo, Portugal contornou o continente e abriu a rota marítima para a Índia, base de um império de feitorias.',
     article: `
       <section id="africa"><h2>O caminho africano</h2>
@@ -87,7 +87,7 @@ export const historiaExpansao = {
       {question:'O açúcar produzido nas ilhas atlânticas foi importante por:',options:['testar o modelo de plantation escravista','acabar com o tráfico','financiar a Reforma','criar a moeda portuguesa','abrir o mercado asiático'],answer:0,explanation:'Ali se combinou monocultura, latifúndio e trabalho escravizado.'}
     ]
   },
-  'historia::Expansão Marítima::Navegações Espanholas': {
+  'historia::Transição para a Modernidade::Navegações Espanholas': {
     intro: 'Buscando a Ásia pelo oeste, Castela encontrou um continente. Em poucas décadas, conquistou impérios e organizou a exploração de prata com trabalho forçado.',
     article: `
       <section id="colombo"><h2>Colombo e o encontro</h2>
@@ -116,7 +116,7 @@ export const historiaExpansao = {
       {question:'O sistema de frotas servia para:',options:['proteger o transporte de metais','acelerar o comércio','eliminar o contrabando','transportar missionários','controlar a imigração'],answer:0,explanation:'Comboios escoltados reduziam o risco de ataques.'}
     ]
   },
-  'historia::Expansão Marítima::Tratado de Tordesilhas e Disputas Coloniais': {
+  'historia::Transição para a Modernidade::Tratado de Tordesilhas e Disputas Coloniais': {
     intro: 'Um meridiano dividiu o mundo entre Portugal e Espanha. O acordo nunca foi aceito por outros países e, na prática, foi sendo desfeito pela ocupação do território.',
     article: `
       <section id="bulas"><h2>Das bulas ao tratado</h2>
@@ -145,7 +145,7 @@ export const historiaExpansao = {
       {question:'O princípio do uti possidetis valoriza:',options:['a linha do meridiano','a ocupação efetiva do território','a decisão papal','o tamanho da frota','a compra de terras'],answer:1,explanation:'Quem ocupa tem direito à posse, segundo essa lógica.'}
     ]
   },
-  'historia::Expansão Marítima::Chegada ao Brasil e Primeiros Contatos': {
+  'historia::Transição para a Modernidade::Chegada ao Brasil e Primeiros Contatos': {
     intro: 'A carta de Caminha é o primeiro documento sobre o Brasil. Mais que um relato de descoberta, é o retrato de um encontro marcado por expectativas, estranhamento e violência futura.',
     article: `
       <section id="chegada"><h2>A chegada</h2>

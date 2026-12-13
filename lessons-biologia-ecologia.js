@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const biologiaEcologia = {
-  'biologia::Ecologia::Conceitos Fundamentais': {
+  'biologia::Ecologia e Meio Ambiente::Conceitos Fundamentais': {
     intro: 'Ecologia estuda as relações entre seres vivos e ambiente. Antes de qualquer cálculo, é preciso fixar quem é quem no ecossistema.',
     article: `
       <section id="definicoes"><h2>População, comunidade, ecossistema</h2>
@@ -29,7 +29,7 @@ export const biologiaEcologia = {
       {question:'A biosfera pode ser definida como:',options:['um bioma','o conjunto de todos os ecossistemas do planeta','uma população','uma comunidade','o habitat de uma espécie'],answer:1,explanation:'É a camada do planeta onde há vida.'}
     ]
   },
-  'biologia::Ecologia::Cadeia e Teia Alimentar': {
+  'biologia::Ecologia e Meio Ambiente::Cadeia e Teia Alimentar': {
     intro: 'A cadeia alimentar mostra quem come quem. A teia mostra que o mundo real é mais emaranhado do que uma fila.',
     article: `
       <section id="cadeia"><h2>A cadeia e seus níveis</h2>
@@ -58,7 +58,7 @@ export const biologiaEcologia = {
       {question:'O ser humano é difícil de posicionar em um nível trófico porque:',options:['é grande','é onívoro e ocupa vários níveis','não come plantas','é decompositor','não participa de cadeias'],answer:1,explanation:'Sua dieta variada o coloca em posições diferentes.'}
     ]
   },
-  'biologia::Ecologia::Fluxo de Energia e Pirâmides Ecológicas': {
+  'biologia::Ecologia e Meio Ambiente::Fluxo de Energia e Pirâmides Ecológicas': {
     intro: 'A energia entra pelo sol e sai como calor. Em cada transferência, a maior parte se perde, e isso limita o tamanho das cadeias.',
     article: `
       <section id="fluxo"><h2>Fluxo unidirecional</h2>
@@ -87,7 +87,7 @@ export const biologiaEcologia = {
       {question:'Produtividade primária líquida é:',options:['toda a matéria produzida','o que resta após a respiração dos produtores','a energia consumida pelos herbívoros','a biomassa dos predadores','o total de decompositores'],answer:1,explanation:'É a produção bruta menos o gasto respiratório.'}
     ]
   },
-  'biologia::Ecologia::Ciclos Biogeoquímicos': {
+  'biologia::Ecologia e Meio Ambiente::Ciclos Biogeoquímicos': {
     intro: 'A matéria não se perde: ela circula entre seres vivos, solo, água e atmosfera. Esses são os ciclos biogeoquímicos.',
     article: `
       <section id="carbono"><h2>Ciclo do carbono</h2>
@@ -116,7 +116,7 @@ export const biologiaEcologia = {
       {question:'A desnitrificação devolve o nitrogênio ao ambiente como:',options:['nitrato','amônia','N₂ atmosférico','nitrito','aminoácido'],answer:2,explanation:'Bactérias convertem nitrato em gás nitrogênio.'}
     ]
   },
-  'biologia::Ecologia::Relações Ecológicas': {
+  'biologia::Ecologia e Meio Ambiente::Relações Ecológicas': {
     intro: 'Nenhum ser vivo vive isolado. Competição, predação e cooperação moldam as populações e a estrutura das comunidades.',
     article: `
       <section id="harmonicas"><h2>Relações harmônicas</h2>
@@ -145,7 +145,7 @@ export const biologiaEcologia = {
       {question:'No parasitismo, o parasita geralmente:',options:['mata o hospedeiro imediatamente','retira nutrientes sem matar de imediato','beneficia o hospedeiro','é sempre externo','não depende do hospedeiro'],answer:1,explanation:'Matar o hospedeiro rapidamente reduziria seu próprio recurso.'}
     ]
   },
-  'biologia::Ecologia::Dinâmica de Populações e Comunidades': {
+  'biologia::Ecologia e Meio Ambiente::Dinâmica de Populações e Comunidades': {
     intro: 'Populações crescem, estabilizam ou declinam. Entender essas curvas ajuda a prever pragas, epidemias e riscos de extinção.',
     article: `
       <section id="crescimento"><h2>Crescimento populacional</h2>
@@ -174,7 +174,7 @@ export const biologiaEcologia = {
       {question:'Uma espécie invasora sem predador natural pode:',options:['aumentar a riqueza local','reduzir a riqueza por competição','não afetar a comunidade','virar produtora','impedir a sucessão'],answer:1,explanation:'Sem controle populacional, ela desloca espécies nativas.'}
     ]
   },
-  'biologia::Ecologia::Biomas Brasileiros e Mundiais': {
+  'biologia::Ecologia e Meio Ambiente::Biomas Brasileiros e Mundiais': {
     intro: 'O Brasil concentra grande parte da biodiversidade do planeta. Cada bioma tem clima, solo e vegetação próprios.',
     article: `
       <section id="brasileiros"><h2>Os biomas brasileiros</h2>

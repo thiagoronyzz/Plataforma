@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaRadioatividade = {
-  'quimica::Radioatividade::Conceitos Fundamentais': {
+  'quimica::Eletroquímica e Radioatividade::Conceitos Fundamentais': {
     intro: 'Radioatividade é a emissão espontânea de partículas e energia por núcleos instáveis. Entenda a origem do fenômeno e o que distingue radiação de contaminação.',
     article: `
       <section id="origem"><h2>Instabilidade nuclear</h2>
@@ -30,7 +30,7 @@ export const quimicaRadioatividade = {
       {question:'O urânio-238 (Z = 92) possui quantos nêutrons?',options:['92','146','238','330','46'],answer:1,explanation:'238 − 92 = 146 nêutrons.'}
     ]
   },
-  'quimica::Radioatividade::Emissões Radioativas': {
+  'quimica::Eletroquímica e Radioatividade::Emissões Radioativas': {
     intro: 'Partículas alfa, beta e radiação gama têm naturezas, cargas e poderes de penetração distintos. Reconhecê-las é essencial para interpretar decaimentos.',
     article: `
       <section id="alfa"><h2>Partícula alfa (α)</h2>
@@ -60,7 +60,7 @@ export const quimicaRadioatividade = {
       {question:'Após emitir uma partícula alfa, o número de massa do núcleo:',options:['aumenta 4','aumenta 2','não muda','diminui 4','diminui 2'],answer:3,explanation:'A alfa leva 4 unidades de massa, então A diminui em 4.'}
     ]
   },
-  'quimica::Radioatividade::Leis da Radioatividade': {
+  'quimica::Eletroquímica e Radioatividade::Leis da Radioatividade': {
     intro: 'As leis de Soddy e Fajans permitem prever o nuclídeo formado em cada decaimento, usando apenas a conservação de massa e de carga.',
     article: `
       <section id="conservacao"><h2>Conservação nas transmutações</h2>
@@ -90,7 +90,7 @@ export const quimicaRadioatividade = {
       {question:'A emissão de pósitron altera o número atômico em:',options:['+1','−1','−2','+2','0'],answer:1,explanation:'Um próton se converte em nêutron, reduzindo Z em uma unidade.'}
     ]
   },
-  'quimica::Radioatividade::Meia-vida e Decaimento': {
+  'quimica::Eletroquímica e Radioatividade::Meia-vida e Decaimento': {
     intro: 'A meia-vida mede o ritmo do decaimento radioativo e permite calcular idades e atividades. É o conceito mais cobrado em exercícios de radioatividade.',
     article: `
       <section id="definicao"><h2>O que é meia-vida</h2>
@@ -120,7 +120,7 @@ export const quimicaRadioatividade = {
       {question:'Um radioisótopo com meia-vida de 6 horas é útil em diagnóstico porque:',options:['permanece muito tempo no corpo','reduz a dose acumulada rapidamente','emite apenas alfa','não é radioativo','tem massa alta'],answer:1,explanation:'Meia-vida curta faz a atividade cair rápido, diminuindo a exposição do paciente.'}
     ]
   },
-  'quimica::Radioatividade::Fissão e Fusão Nuclear': {
+  'quimica::Eletroquímica e Radioatividade::Fissão e Fusão Nuclear': {
     intro: 'Fissão divide núcleos pesados; fusão une núcleos leves. Ambas liberam energia, mas por caminhos opostos e com desafios tecnológicos distintos.',
     article: `
       <section id="fissao"><h2>Fissão nuclear</h2>
@@ -150,7 +150,7 @@ export const quimicaRadioatividade = {
       {question:'A energia liberada em processos nucleares vem da:',options:['combustão do material','conversão de massa em energia','ionização de átomos','quebra de ligações químicas','fricção'],answer:1,explanation:'O defeito de massa é convertido em energia, conforme E = mc².'}
     ]
   },
-  'quimica::Radioatividade::Aplicações': {
+  'quimica::Eletroquímica e Radioatividade::Aplicações (radioatividade)': {
     intro: 'Da medicina ao combate a pragas, a radioatividade tem usos controlados e benefícios mensuráveis. Conheça aplicações e os cuidados de radioproteção.',
     article: `
       <section id="medicina"><h2>Medicina nuclear</h2>

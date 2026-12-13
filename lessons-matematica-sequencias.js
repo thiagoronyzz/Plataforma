@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaSequencias = {
-  'matematica::Sequências e Progressões::Sequências Numéricas': {
+  'matematica::Funções Elementares::Sequências Numéricas': {
     intro: 'Sequência é uma lista ordenada de números regida por uma lei. Aprenda a identificar padrões, escrever o termo geral e calcular termos distantes sem listar todos.',
     article: `
       <section id="ideia"><h2>O que é uma sequência</h2>
@@ -29,7 +29,7 @@ export const matematicaSequencias = {
       {question:'Em 3, 6, 11, 18, 27, …, as diferenças entre termos consecutivos são:',options:['constantes e iguais a 3','3, 5, 7, 9','multiplicadas por 2','sempre ímpares e decrescentes','iguais aos termos anteriores'],answer:1,explanation:'6 − 3 = 3, 11 − 6 = 5, 18 − 11 = 7 e 27 − 18 = 9: as diferenças crescem de 2 em 2.'}
     ]
   },
-  'matematica::Sequências e Progressões::Progressão Aritmética': {
+  'matematica::Funções Elementares::Progressão Aritmética': {
     intro: 'Na progressão aritmética, cada termo é o anterior mais uma razão constante. Domine o termo geral, a soma dos termos e a interpolação de meios.',
     article: `
       <section id="definicao"><h2>Definição e termo geral</h2>
@@ -58,7 +58,7 @@ export const matematicaSequencias = {
       {question:'Em uma PA de 16 termos, se a₁ = 5 e r = 4, o último termo é:',options:['60','64','65','69','72'],answer:2,explanation:'a₁₆ = 5 + 15 × 4 = 65.'}
     ]
   },
-  'matematica::Sequências e Progressões::Sequências Lógicas': {
+  'matematica::Funções Elementares::Sequências Lógicas': {
     intro: 'Sequências lógicas testam a capacidade de reconhecer padrões: somas que crescem, multiplicações, quadrados, letras e figuras. Aprenda a investigar antes de responder.',
     article: `
       <section id="estrategia"><h2>Como investigar um padrão</h2>
@@ -88,7 +88,7 @@ export const matematicaSequencias = {
       {question:'Em 2, 10, 4, 20, 6, 30, …, o padrão é:',options:['somar 8 sempre','posições ímpares crescem 2 e pares crescem 10','multiplicar por 2','quadrados dos naturais','números primos'],answer:1,explanation:'Os termos das posições ímpares são 2, 4, 6 (PA de razão 2) e os das pares, 10, 20, 30 (PA de razão 10).'}
     ]
   },
-  'matematica::Sequências e Progressões::Sequência de Fibonacci': {
+  'matematica::Funções Elementares::Sequência de Fibonacci': {
     intro: 'Na sequência de Fibonacci, cada termo é a soma dos dois anteriores. Ela aparece em plantas, na arte e em problemas de contagem — e gera a razão áurea.',
     article: `
       <section id="definicao"><h2>A regra e os primeiros termos</h2>
@@ -117,7 +117,7 @@ export const matematicaSequencias = {
       {question:'Em Fibonacci, o número de casais de coelhos do 6º mês, começando com 1 casal no 1º mês, é:',options:['5','8','13','6','10'],answer:1,explanation:'A contagem segue 1, 1, 2, 3, 5, 8: no 6º mês há 8 casais.'}
     ]
   },
-  'matematica::Sequências e Progressões::Progressão Geométrica': {
+  'matematica::Funções Elementares::Progressão Geométrica': {
     intro: 'Na progressão geométrica, cada termo é o anterior multiplicado por uma razão. Aprenda o termo geral, a soma dos termos e a soma infinita — base dos juros compostos e do decaimento.',
     article: `
       <section id="definicao"><h2>Definição e termo geral</h2>

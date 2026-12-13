@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaEstatica = {
-  'fisica::Estática::Equilíbrio de um Ponto Material': {
+  'fisica::Estática, Hidrostática e Gravitação::Equilíbrio de um Ponto Material': {
     intro: 'Um ponto material está em equilíbrio quando a resultante das forças sobre ele é nula. Aprenda a decompor forças, montar as equações de equilíbrio e resolver casos de tração e compressão.',
     article: `
       <section id="condicao"><h2>A condição de equilíbrio</h2>
@@ -27,7 +27,7 @@ export const fisicaEstatica = {
       {question:'Ao aumentar o ângulo que dois cabos simétricos formam com a vertical, mantendo o peso, a tração em cada cabo:',options:['Diminui.','Permanece igual.','Aumenta.','Torna-se nula.','Torna-se igual ao peso.'],answer:2,explanation:'A componente vertical de cada tração é T·cos θ. Com θ maior, cos θ diminui e T precisa aumentar para sustentar o mesmo peso.'}
     ]
   },
-  'fisica::Estática::Momento de uma Força': {
+  'fisica::Estática, Hidrostática e Gravitação::Momento de uma Força': {
     intro: 'O momento de uma força mede sua capacidade de girar um corpo em torno de um ponto. Aprenda a fórmula M = F·d·sen θ, a convenção de sinais e o papel do braço de alavanca.',
     article: `
       <section id="definicao"><h2>Momento de uma força</h2>
@@ -54,7 +54,7 @@ export const fisicaEstatica = {
       {question:'Para soltar um parafuso com mais facilidade, usa-se uma chave mais longa porque:',options:['A força aplicada aumenta.','O braço de alavanca aumenta e o momento cresce.','A massa da chave diminui.','O atrito desaparece.','A força fica paralela ao braço.'],answer:1,explanation:'Com a mesma força, aumentar a distância ao eixo aumenta o braço e, portanto, o momento. Isso facilita vencer a resistência do parafuso.'}
     ]
   },
-  'fisica::Estática::Equilíbrio de Corpo Extenso': {
+  'fisica::Estática, Hidrostática e Gravitação::Equilíbrio de Corpo Extenso': {
     intro: 'Um corpo extenso pode girar, então não basta anular a resultante: é preciso anular também o momento resultante. Aprenda a resolver vigas, apoios e balanças com as duas condições de equilíbrio.',
     article: `
       <section id="duas-condicoes"><h2>As duas condições de equilíbrio</h2>
@@ -81,7 +81,7 @@ export const fisicaEstatica = {
       {question:'O peso de uma viga homogênea é considerado aplicado:',options:['Em uma das extremidades.','No centro de gravidade, no ponto médio.','Fora da viga.','Em dois pontos quaisquer.','No apoio mais carregado.'],answer:1,explanation:'Em corpos homogêneos e simétricos, o centro de gravidade coincide com o centro geométrico. O peso total pode ser tratado como força concentrada nesse ponto.'}
     ]
   },
-  'fisica::Estática::Alavancas': {
+  'fisica::Estática, Hidrostática e Gravitação::Alavancas': {
     intro: 'Alavancas multiplicam forças trocando distância por esforço. Aprenda a lei das alavancas, a identificar os três tipos e a calcular vantagem mecânica em situações do cotidiano.',
     article: `
       <section id="partes"><h2>Partes de uma alavanca</h2>
@@ -109,7 +109,7 @@ export const fisicaEstatica = {
       {question:'Na alavanca interpotente, como a pinça, a força aplicada é:',options:['Sempre menor que a carga.','Sempre igual à carga.','Maior que a carga, mas com ganho de velocidade.','Nula.','Sempre o dobro da carga.'],answer:2,explanation:'Como o braço resistente é maior que o potente, a vantagem mecânica é menor que 1 e a força aplicada precisa superar a carga. Em compensação, a extremidade se move mais rápido.'}
     ]
   },
-  'fisica::Estática::Centro de Gravidade': {
+  'fisica::Estática, Hidrostática e Gravitação::Centro de Gravidade': {
     intro: 'O centro de gravidade é o ponto onde se pode considerar aplicado o peso de um corpo. Aprenda a localizá-lo, calcular centros de massa e usar essa posição para avaliar estabilidade e tombamento.',
     article: `
       <section id="definicao"><h2>Centro de gravidade e centro de massa</h2>

@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaHidrostatica = {
-  'fisica::Hidrostática::Conceitos Fundamentais': {
+  'fisica::Estática, Hidrostática e Gravitação::Conceitos Fundamentais': {
     intro: 'Pressão e densidade são as grandezas que organizam todo o estudo dos fluidos. Aprenda a calculá-las, a converter unidades e a entender por que a pressão de um líquido depende da profundidade.',
     article: `
       <section id="pressao"><h2>Pressão</h2>
@@ -27,7 +27,7 @@ export const fisicaHidrostatica = {
       {question:'A pressão em um ponto de um fluido em repouso:',options:['Atua apenas para baixo.','Atua apenas nas paredes.','Atua igualmente em todas as direções.','Depende da direção da força.','É uma grandeza vetorial.'],answer:2,explanation:'A pressão é escalar. Em um ponto de fluido em repouso, ela se manifesta igualmente em todas as direções.'}
     ]
   },
-  'fisica::Hidrostática::Princípio Fundamental da Hidrostática': {
+  'fisica::Estática, Hidrostática e Gravitação::Princípio Fundamental da Hidrostática': {
     intro: 'A pressão em um líquido cresce com a profundidade. Aprenda a lei p = p₀ + ρgh, a calcular a pressão em qualquer ponto e a entender o papel da pressão atmosférica na superfície.',
     article: `
       <section id="lei"><h2>A lei fundamental</h2>
@@ -54,7 +54,7 @@ export const fisicaHidrostatica = {
       {question:'A pressão efetiva (manométrica) é:',options:['A pressão atmosférica.','A soma da absoluta com a atmosférica.','A diferença entre a absoluta e a atmosférica.','A pressão no vácuo.','Sempre nula.'],answer:2,explanation:'A pressão efetiva mede quanto a pressão absoluta supera a atmosférica. Por isso, manômetros marcam zero quando estão abertos ao ambiente.'}
     ]
   },
-  'fisica::Hidrostática::Teorema de Stevin': {
+  'fisica::Estática, Hidrostática e Gravitação::Teorema de Stevin': {
     intro: 'O teorema de Stevin diz que a diferença de pressão entre dois pontos de um fluido depende apenas do desnível entre eles. Aprenda a usar Δp = ρgΔh em problemas de mergulho, barragens e tubulações.',
     article: `
       <section id="enunciado"><h2>Diferença de pressão</h2>
@@ -81,7 +81,7 @@ export const fisicaHidrostatica = {
       {question:'Barragens são mais espessas na base porque:',options:['O concreto é mais barato embaixo.','A pressão da água aumenta com a profundidade.','A água é mais densa no fundo.','A gravidade é maior no fundo.','A pressão atmosférica é maior ali.'],answer:1,explanation:'A pressão hidrostática cresce com a profundidade. A base precisa suportar empuxo maior que a parte superior.'}
     ]
   },
-  'fisica::Hidrostática::Pressão Atmosférica': {
+  'fisica::Estática, Hidrostática e Gravitação::Pressão Atmosférica': {
     intro: 'A atmosfera tem peso e exerce pressão sobre tudo. Entenda o valor de 1 atm, o funcionamento do barômetro de Torricelli e por que a pressão cai com a altitude.',
     article: `
       <section id="origem"><h2>O peso do ar</h2>
@@ -108,7 +108,7 @@ export const fisicaHidrostatica = {
       {question:'Em grandes altitudes, a água ferve abaixo de 100 °C porque:',options:['A água é mais densa.','A pressão externa é menor.','A gravidade é maior.','O calor específico da água diminui.','O vapor desaparece.'],answer:1,explanation:'A ebulição ocorre quando a pressão de vapor iguala a pressão externa. Com pressão atmosférica menor, isso acontece em temperatura menor.'}
     ]
   },
-  'fisica::Hidrostática::Vasos Comunicantes': {
+  'fisica::Estática, Hidrostática e Gravitação::Vasos Comunicantes': {
     intro: 'Em recipientes conectados, um mesmo líquido atinge o mesmo nível. Aprenda a usar essa propriedade, a comparar líquidos imiscíveis e a resolver problemas de equilíbrio em tubos em U.',
     article: `
       <section id="principio"><h2>O princípio dos vasos comunicantes</h2>
@@ -135,7 +135,7 @@ export const fisicaHidrostatica = {
       {question:'Se um dos ramos de um tubo em U for fechado e pressurizado, o nível do líquido:',options:['Permanece igual nos dois ramos.','Desloca-se para o lado de menor pressão.','Sempre sobe no lado fechado.','Desaparece.','Torna-se nulo.'],answer:1,explanation:'O líquido se desloca até as pressões se igualarem. O lado com maior pressão empurra o líquido para o outro ramo.'}
     ]
   },
-  'fisica::Hidrostática::Princípio de Pascal': {
+  'fisica::Estática, Hidrostática e Gravitação::Princípio de Pascal': {
     intro: 'A pressão aplicada a um fluido confinado se transmite integralmente a todos os pontos. Aprenda a usar essa propriedade em prensas hidráulicas e a relacionar forças, áreas e deslocamentos.',
     article: `
       <section id="enunciado"><h2>O princípio de Pascal</h2>
@@ -162,7 +162,7 @@ export const fisicaHidrostatica = {
       {question:'Bolhas de ar no circuito hidráulico de freio são indesejáveis porque:',options:['Aumentam a pressão.','O ar se comprime e absorve parte da pressão.','O ar é mais denso que o fluido.','Congelam o fluido.','Aumentam a área dos pistões.'],answer:1,explanation:'O ar é compressível. Em vez de transmitir a pressão integralmente, ele se comprime, prejudicando a resposta do freio.'}
     ]
   },
-  'fisica::Hidrostática::Princípio de Arquimedes e Empuxo': {
+  'fisica::Estática, Hidrostática e Gravitação::Princípio de Arquimedes e Empuxo': {
     intro: 'Todo corpo imerso recebe uma força vertical para cima igual ao peso do fluido deslocado. Aprenda a calcular o empuxo, o peso aparente e as condições de flutuação.',
     article: `
       <section id="empuxo"><h2>O empuxo</h2>
@@ -189,7 +189,7 @@ export const fisicaHidrostatica = {
       {question:'Uma pedra de densidade maior que a da água, colocada na água, afunda porque:',options:['O empuxo é nulo.','O peso é maior que o empuxo máximo.','A água perde densidade.','A gravidade aumenta dentro da água.','O volume da pedra diminui.'],answer:1,explanation:'Totalmente submersa, a pedra desloca um volume de água cujo peso é menor que o peso da pedra. A resultante aponta para baixo.'}
     ]
   },
-  'fisica::Hidrostática::Hidrodinâmica': {
+  'fisica::Estática, Hidrostática e Gravitação::Hidrodinâmica': {
     intro: 'Em fluidos em movimento, vazão, velocidade e pressão se relacionam. Aprenda a equação da continuidade, a equação de Bernoulli e o teorema de Torricelli.',
     article: `
       <section id="vazao"><h2>Vazão e continuidade</h2>

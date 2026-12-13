@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaCinematica1 = {
-  'fisica::Cinemática I::Conceitos Fundamentais': {
+  'fisica::Cinemática e Dinâmica::Conceitos Fundamentais': {
     intro: 'Cinemática descreve o movimento sem investigar suas causas. Comece distinguindo posição, deslocamento, distância percorrida e velocidade.',
     article: `
       <section id="referencial"><h2>Movimento depende do referencial</h2>
@@ -25,7 +25,7 @@ export const fisicaCinematica1 = {
       {question:'Um atleta percorre 400 m em 80 s. Sua rapidez média é:',options:['4 m/s','5 m/s','8 m/s','10 m/s','20 m/s'],answer:1,explanation:'Rapidez média = distância ÷ tempo = 400 ÷ 80 = 5 m/s. Se o atleta desse uma volta completa em uma pista, o deslocamento seria zero.'}
     ]
   },
-  'fisica::Cinemática I::Movimento Uniforme': {
+  'fisica::Cinemática e Dinâmica::Movimento Uniforme': {
     intro: 'No movimento uniforme, a velocidade é constante e a posição varia linearmente com o tempo. Aprenda a usar a função horária e a interpretar seus gráficos.',
     article: `
       <section id="definicao"><h2>Velocidade constante</h2>
@@ -51,7 +51,7 @@ export const fisicaCinematica1 = {
       {question:'Dois trens se movem em sentidos opostos, um a 20 m/s e outro a 30 m/s. A velocidade de aproximação entre eles é:',options:['10 m/s','20 m/s','30 m/s','50 m/s','60 m/s'],answer:3,explanation:'Em sentidos opostos, somamos os módulos: 20 + 30 = 50 m/s. Se estivessem no mesmo sentido, subtrairíamos: 30 − 20 = 10 m/s.'}
     ]
   },
-  'fisica::Cinemática I::Movimento Uniformemente Variado': {
+  'fisica::Cinemática e Dinâmica::Movimento Uniformemente Variado': {
     intro: 'No movimento uniformemente variado, a aceleração é constante e a velocidade varia de forma linear. Aprenda as equações horárias e a escolher a mais adequada.',
     article: `
       <section id="aceleracao"><h2>Aceleração constante</h2>
@@ -77,7 +77,7 @@ export const fisicaCinematica1 = {
       {question:'Um corpo parte do repouso e acelera a 2 m/s² por 100 m. Sua velocidade final é:',options:['10 m/s','14 m/s','20 m/s','40 m/s','200 m/s'],answer:2,explanation:'Usando Torricelli: v² = v₀² + 2aΔs = 0 + 2 × 2 × 100 = 400. Portanto, v = 20 m/s.'}
     ]
   },
-  'fisica::Cinemática I::Queda Livre e Lançamento Vertical': {
+  'fisica::Cinemática e Dinâmica::Queda Livre e Lançamento Vertical': {
     intro: 'Perto da superfície terrestre, corpos em queda livre sofrem aceleração aproximadamente constante. Aprenda a tratar queda e lançamento vertical com as equações do MUV.',
     article: `
       <section id="queda"><h2>Queda livre</h2>
@@ -103,7 +103,7 @@ export const fisicaCinematica1 = {
       {question:'Uma bola lançada verticalmente para cima a 30 m/s, com g = 10 m/s², retorna ao ponto de lançamento após:',options:['2 s','3 s','4 s','6 s','9 s'],answer:3,explanation:'O tempo de subida é 30 ÷ 10 = 3 s. Sem resistência do ar, a descida leva o mesmo tempo, totalizando 6 s.'}
     ]
   },
-  'fisica::Cinemática I::Análise e Interpretação de Gráficos Cinemáticos': {
+  'fisica::Cinemática e Dinâmica::Análise e Interpretação de Gráficos Cinemáticos': {
     intro: 'Gráficos de posição e velocidade concentram informações sobre o movimento. Aprenda a extrair velocidade, aceleração, deslocamento e sentido a partir deles.',
     article: `
       <section id="posicao-tempo"><h2>Gráfico posição × tempo</h2>

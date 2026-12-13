@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fundamentos = {
-  'matematica::Fundamentos da Matemática::Operações Fundamentais': {
+  'matematica::Números e Operações::Operações Fundamentais': {
     intro: 'Adição, subtração, multiplicação e divisão descrevem relações diferentes. Aprenda a escolhê-las, calcular e conferir o resultado no contexto.',
     article: `
     <section id="sentido"><h2>Qual operação representa a situação?</h2><p>Uma conta não começa pelo número que aparece primeiro no enunciado. Começa pela relação entre as quantidades. A adição reúne quantidades ou incorpora uma variação positiva: 120 livros já existentes mais 35 recebidos dão 155. A subtração pode representar retirada, comparação ou a busca da parte que falta: se há 155 livros ao final e 120 no início, a entrada foi de 35.</p><p>A multiplicação reúne parcelas iguais. Se cada uma de 6 caixas contém 24 livros, o total é 6 × 24. A divisão pode responder a duas perguntas distintas: distribuir 144 livros igualmente em 6 caixas (quantos por caixa?) ou formar caixas de 24 livros com 144 unidades (quantas caixas?). Em ambos os casos, a igualdade é 144 ÷ 6 = 24 e 144 ÷ 24 = 6.</p><figure class="visual-block"><figcaption>A mesma relação vista de três maneiras</figcaption><p>6 caixas × 24 livros por caixa = 144 livros</p><p>144 livros ÷ 6 caixas = 24 livros por caixa</p><p>144 livros ÷ 24 livros por caixa = 6 caixas</p></figure><p>As unidades ajudam a identificar a operação: caixas × livros por caixa resultam em livros. Se o resultado pedido é um preço por unidade, por exemplo, dividir o preço total pelo número de unidades pode fazer sentido; somar essas grandezas não faz.</p></section>
@@ -17,7 +17,7 @@ export const fundamentos = {
       {question:'Ao separar 95 objetos em grupos de 7, uma pessoa afirma que há 12 grupos completos e restam 11 objetos. Qual é a análise correta?',options:['Está correta: 12 × 7 + 11 = 95.','Está incorreta: o resto deve ser menor que 7; há 13 grupos e restam 4.','Está incorreta: há 14 grupos completos e não sobra nenhum.','Está incorreta: há 12 grupos e restam 4.','Não é possível verificar sem calcular com números decimais.'],answer:1,explanation:'Embora 12 × 7 + 11 = 95, 11 ainda contém um grupo de 7. Logo, 95 = 13 × 7 + 4. O resto 4 é menor que o divisor.'}
     ]
   },
-  'matematica::Fundamentos da Matemática::Números Decimais e Operações': {
+  'matematica::Números e Operações::Números Decimais e Operações': {
     intro: 'Relacione vírgula, valor posicional e operações para calcular medidas, preços e taxas sem depender de regras mecânicas.',
     article: `
     <section id="representacao"><h2>O que uma escrita decimal representa?</h2><p>Um número decimal é uma forma de representar uma quantidade usando potências de dez. Por exemplo, 2,35 = 2 + 3/10 + 5/100 = 235/100. A escrita 2,350 representa o mesmo número: acrescentar um zero à direita da parte decimal não altera a quantidade.</p><p>A posição do algarismo, porém, é essencial. Em 0,05, o 5 indica centésimos; em 0,5, indica décimos. Como 5/100 é dez vezes menor que 5/10, esses valores não podem ser tratados como iguais.</p><figure class="visual-block"><figcaption>Representações equivalentes</figcaption><p>0,5 = 5/10 = 50/100 = 0,50</p><p>0,05 = 5/100 — uma quantidade dez vezes menor.</p></figure></section>
@@ -34,7 +34,7 @@ export const fundamentos = {
       {question:'Uma medida de 12,386 m será apresentada com duas casas decimais. Qual é o valor arredondado?',options:['12,30 m','12,38 m','12,39 m','12,40 m','13,00 m'],answer:2,explanation:'O algarismo dos milésimos é 6; portanto, ao arredondar para centésimos, 12,38 passa a 12,39 m.'}
     ]
   },
-  'matematica::Fundamentos da Matemática::Conjuntos Numéricos': {
+  'matematica::Números e Operações::Conjuntos Numéricos': {
     intro: 'Reconheça naturais, inteiros, racionais, irracionais e reais pela forma como seus elementos podem ser representados.',
     article: `
     <section id="necessidade"><h2>Por que organizar números em conjuntos?</h2><p>Contar pessoas requer números como 0, 1 e 2. Expressar uma dívida pode exigir −2; dividir uma pizza entre três pessoas conduz a 1/3. Para descrever a diagonal de um quadrado de lado 1, aparece √2. Essas situações mostram que diferentes problemas levam a diferentes tipos de número.</p><p>Um conjunto numérico reúne números que compartilham determinada propriedade. Um mesmo número pode pertencer a vários conjuntos ao mesmo tempo: 4 é natural, inteiro, racional e real. A pergunta “qual é o menor conjunto da lista ao qual ele pertence?” exige olhar para a inclusão entre eles.</p></section>
@@ -51,7 +51,7 @@ export const fundamentos = {
       {question:'Qual afirmação é correta?',options:['Todo inteiro é natural.','Todo real é racional.','Todo natural é inteiro.','Nenhuma raiz quadrada é racional.','Um número racional não pode ser inteiro.'],answer:2,explanation:'Pela inclusão ℕ ⊂ ℤ, todo natural é inteiro. Existem inteiros negativos, reais irracionais, raízes racionais e inteiros que também são racionais.'}
     ]
   },
-  'matematica::Fundamentos da Matemática::Números Negativos e Operações com Inteiros': {
+  'matematica::Números e Operações::Números Negativos e Operações com Inteiros': {
     intro: 'Interprete números negativos na reta e em situações de variação; entenda as regras de sinais e o que elas representam.',
     article: `
     <section id="reta"><h2>Valores abaixo de uma referência</h2><p>Um número negativo indica uma posição ou quantidade com sinal em relação a uma referência escolhida. Em um extrato, −20 reais pode representar um saldo devedor; em uma escala de temperatura, −3 °C está três graus abaixo de 0 °C. O significado concreto depende da grandeza e do referencial.</p><p>Na reta numérica, os valores aumentam da esquerda para a direita. Assim, −8 &lt; −3: −8 fica mais à esquerda, embora 8 seja maior que 3. O módulo é a distância até zero, sempre não negativa: |−8| = 8 e |3| = 3. Ter módulo maior não implica ser maior como número.</p><figure class="visual-block"><figcaption>Ordem na reta numérica</figcaption><p>−5 &nbsp; — &nbsp; −4 &nbsp; — &nbsp; −3 &nbsp; — &nbsp; −2 &nbsp; — &nbsp; −1 &nbsp; — &nbsp; 0 &nbsp; — &nbsp; 1 &nbsp; →</p><p>Quanto mais à direita, maior é o número.</p></figure></section>

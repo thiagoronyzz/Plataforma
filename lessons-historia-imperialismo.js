@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaImperialismo = {
-  'historia::Imperialismo::Revolução Industrial': {
+  'historia::Imperialismo e Guerras Mundiais::Revolução Industrial': {
     intro: 'A industrialização iniciada na Inglaterra no século XVIII criou a fábrica, a produção em massa e a necessidade de mercados e matérias-primas, empurrando as potências à expansão imperialista.',
     article: `
       <section id="primeira"><h2>A primeira Revolução Industrial</h2>
@@ -29,7 +29,7 @@ export const historiaImperialismo = {
       {question:'Uma consequência social da industrialização foi:',options:['crescimento urbano desordenado e pobreza operária','aumento imediato dos salários','fim do trabalho infantil','igualdade entre operários e patrões','queda da população urbana'],answer:0,explanation:'Jornadas longas e moradia precária marcaram o período.'}
     ]
   },
-  'historia::Imperialismo::Neocolonialismo e Partilha da África': {
+  'historia::Imperialismo e Guerras Mundiais::Neocolonialismo e Partilha da África': {
     intro: 'Na Conferência de Berlim, potências europeias dividiram a África em territórios que não respeitavam fronteiras, povos ou línguas, com consequências que chegam ao presente.',
     article: `
       <section id="berlim"><h2>A Conferência de Berlim</h2>
@@ -58,7 +58,7 @@ export const historiaImperialismo = {
       {question:'Em 1896, a Etiópia venceu:',options:['a Itália, em Adua','a Grã-Bretanha, no Cairo','a França, em Argel','a Bélgica, no Congo','a Alemanha, em Tanganica'],answer:0,explanation:'Foi uma das principais vitórias anticoloniais.'}
     ]
   },
-  'historia::Imperialismo::Imperialismo na Ásia': {
+  'historia::Imperialismo e Guerras Mundiais::Imperialismo na Ásia': {
     intro: 'Na Ásia, o imperialismo assumiu formas variadas: colônias, protetorados, concessões e zonas de influência. A China foi partilhada sem ser colônia, e o Japão se tornou potência imperialista.',
     article: `
       <section id="india"><h2>Índia e Sudeste Asiático</h2>
@@ -87,7 +87,7 @@ export const historiaImperialismo = {
       {question:'O Sião manteve a independência porque:',options:['negociou concessões e serviu de zona-tampão','venceu todas as guerras','era deserto','não tinha recursos','foi protegido pela ONU'],answer:0,explanation:'Equilibrou interesses britânicos e franceses.'}
     ]
   },
-  'historia::Imperialismo::Consequências e Tensões Pré-Guerra': {
+  'historia::Imperialismo e Guerras Mundiais::Consequências e Tensões Pré-Guerra': {
     intro: 'A corrida imperialista gerou rivalidades, alianças e uma corrida armamentista que tornaram a guerra provável, ainda que não inevitável.',
     article: `
       <section id="rivalidades"><h2>Rivalidades coloniais</h2>

@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaAfricaAsia = {
-  'historia::África, Ásia e Oriente Médio::Civilizações Africanas Pré-Coloniais': {
+  'historia::Guerra Fria, Globalização e Descolonização::Civilizações Africanas Pré-Coloniais': {
     intro: 'Antes da colonização europeia, a África tinha reinos, cidades comerciais e tradições intelectuais próprias, contrariando a imagem de um continente sem história.',
     article: `
       <section id="nilo"><h2>Egito e Núbia</h2>
@@ -29,7 +29,7 @@ export const historiaAfricaAsia = {
       {question:'As cidades swahili prosperaram com o comércio:',options:['do oceano Índico','do Atlântico','do Saara','do Mediterrâneo apenas','do Pacífico'],answer:0,explanation:'Ligavam África, Arábia, Índia e China.'}
     ]
   },
-  'historia::África, Ásia e Oriente Médio::Cultura Africana e Influência no Brasil': {
+  'historia::Guerra Fria, Globalização e Descolonização::Cultura Africana e Influência no Brasil': {
     intro: 'A herança africana está na língua, na religião, na música, na culinária e nas técnicas do Brasil, resultado de tráfico, resistência e criação cultural.',
     article: `
       <section id="trafico"><h2>Tráfico e diáspora</h2>
@@ -58,7 +58,7 @@ export const historiaAfricaAsia = {
       {question:'A Lei 10.639, de 2003, tornou obrigatório:',options:['o ensino de história e cultura afro-brasileira','o voto feminino','o ensino religioso','a educação militar','o ensino de latim'],answer:0,explanation:'Alterou a LDB e valorizou a história africana.'}
     ]
   },
-  'historia::África, Ásia e Oriente Médio::Descolonização Afro-Asiática': {
+  'historia::Guerra Fria, Globalização e Descolonização::Descolonização Afro-Asiática': {
     intro: 'Após 1945, dezenas de países da Ásia e da África conquistaram a independência, em processos negociados ou em guerras, criando o Terceiro Mundo.',
     article: `
       <section id="contexto"><h2>Condições da descolonização</h2>
@@ -87,7 +87,7 @@ export const historiaAfricaAsia = {
       {question:'As colônias portuguesas se tornaram independentes em:',options:['1975','1960','1962','1947','1980'],answer:0,explanation:'Após a Revolução dos Cravos, em 1974.'}
     ]
   },
-  'historia::África, Ásia e Oriente Médio::Conflitos no Oriente Médio': {
+  'historia::Guerra Fria, Globalização e Descolonização::Conflitos no Oriente Médio': {
     intro: 'A criação de Israel, as guerras árabe-israelenses, a questão palestina e o petróleo tornaram o Oriente Médio uma das regiões mais conflituosas do mundo.',
     article: `
       <section id="origens"><h2>Origens do conflito</h2>
@@ -116,7 +116,7 @@ export const historiaAfricaAsia = {
       {question:'Os Acordos de Oslo, em 1993, criaram:',options:['a Autoridade Nacional Palestina','o Estado da Palestina','o Estado de Israel','a OPEP','a ONU'],answer:0,explanation:'Não resolveram os temas centrais do conflito.'}
     ]
   },
-  'historia::África, Ásia e Oriente Médio::Apartheid': {
+  'historia::Guerra Fria, Globalização e Descolonização::Apartheid': {
     intro: 'Entre 1948 e 1994, a África do Sul viveu um regime de segregação racial institucionalizada, derrotado pela resistência negra e pela pressão internacional.',
     article: `
       <section id="regime"><h2>O regime do apartheid</h2>

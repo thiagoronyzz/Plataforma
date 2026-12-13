@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaPotenciaEficiencia = {
-  'fisica::Potência e Eficiência::Potência Mecânica': {
+  'fisica::Energia, Potência e Rendimento::Potência Mecânica': {
     intro: 'Potência mede a rapidez com que o trabalho é realizado ou a energia é transferida. Aprenda a calcular potência média e a relacioná-la com força e velocidade.',
     article: `
       <section id="definicao"><h2>Potência é trabalho por tempo</h2>
@@ -26,7 +26,7 @@ export const fisicaPotenciaEficiencia = {
       {question:'Se uma máquina realiza o mesmo trabalho em metade do tempo, sua potência:',options:['Cai pela metade.','Permanece igual.','Dobra.','Quadruplica.','Fica nula.'],answer:2,explanation:'P = W/t. Com o mesmo trabalho e metade do tempo, a potência dobra.'}
     ]
   },
-  'fisica::Potência e Eficiência::Potência Térmica': {
+  'fisica::Energia, Potência e Rendimento::Potência Térmica': {
     intro: 'Potência térmica mede a rapidez com que o calor é transferido ou produzido. Ela aparece em aquecedores, motores, resistências e processos industriais.',
     article: `
       <section id="definicao"><h2>Calor por unidade de tempo</h2>
@@ -52,7 +52,7 @@ export const fisicaPotenciaEficiencia = {
       {question:'Um aquecedor com perdas fornece 800 W úteis e consome 1 000 W. Seu rendimento é:',options:['20%','80%','100%','125%','800%'],answer:1,explanation:'η = P_útil/P_total = 800/1 000 = 0,80 = 80%. Os 200 W restantes se perdem para o ambiente ou em outros processos.'}
     ]
   },
-  'fisica::Potência e Eficiência::Potência Elétrica': {
+  'fisica::Energia, Potência e Rendimento::Potência Elétrica': {
     intro: 'Potência elétrica é a taxa de conversão de energia elétrica em outras formas. Aprenda as relações entre tensão, corrente e resistência.',
     article: `
       <section id="formula"><h2>P = U·I</h2>
@@ -78,7 +78,7 @@ export const fisicaPotenciaEficiencia = {
       {question:'Um aparelho de 1 000 W ligado por 2 h consome:',options:['0,5 kWh','1 kWh','2 kWh','1 000 kWh','7 200 kWh'],answer:2,explanation:'E = P·t = 1 kW × 2 h = 2 kWh. Em joules, seria 2 × 3,6 × 10⁶ = 7,2 × 10⁶ J.'}
     ]
   },
-  'fisica::Potência e Eficiência::Consumo de Energia Elétrica': {
+  'fisica::Energia, Potência e Rendimento::Consumo de Energia Elétrica': {
     intro: 'A conta de luz cobra energia, não potência. Aprenda a calcular o consumo em kWh e a estimar o custo mensal dos aparelhos.',
     article: `
       <section id="kwh"><h2>Energia em kWh</h2>
@@ -104,7 +104,7 @@ export const fisicaPotenciaEficiencia = {
       {question:'Um chuveiro de 5 500 W usado 30 min por dia consome, em 30 dias:',options:['2,75 kWh','27,5 kWh','82,5 kWh','165 kWh','4 950 kWh'],answer:2,explanation:'Consumo diário = 5,5 kW × 0,5 h = 2,75 kWh. Em 30 dias: 2,75 × 30 = 82,5 kWh.'}
     ]
   },
-  'fisica::Potência e Eficiência::Rendimento e Eficiência': {
+  'fisica::Energia, Potência e Rendimento::Rendimento e Eficiência': {
     intro: 'Nenhuma máquina converte toda a energia recebida em trabalho útil. O rendimento mede a fração aproveitada e nunca ultrapassa 100%.',
     article: `
       <section id="rendimento"><h2>Rendimento</h2>
@@ -130,7 +130,7 @@ export const fisicaPotenciaEficiencia = {
       {question:'Potência e rendimento são conceitos diferentes porque:',options:['Potência mede a rapidez da energia; rendimento mede a fração útil.','Potência é sempre maior que 100%.','Rendimento é medido em watts.','Potência não depende do tempo.','Rendimento é a energia total.'],answer:0,explanation:'Potência é energia por tempo; rendimento é a razão entre a parte útil e a total. Uma máquina pode ser potente e pouco eficiente, ou o contrário.'}
     ]
   },
-  'fisica::Potência e Eficiência::Eficiência Energética em Contexto': {
+  'fisica::Energia, Potência e Rendimento::Eficiência Energética em Contexto': {
     intro: 'Eficiência energética vai além de fórmulas: envolve escolhas de equipamentos, hábitos, transporte e construção. Aprenda a comparar soluções pelo serviço prestado.',
     article: `
       <section id="servico"><h2>Eficiência pelo serviço</h2>

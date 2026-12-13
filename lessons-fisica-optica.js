@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaOptica = {
-  'fisica::Óptica::Conceitos Fundamentais': {
+  'fisica::Ondas e Óptica::Conceitos Fundamentais (óptica)': {
     intro: 'A luz é uma onda eletromagnética que transporta energia e informação. Aprenda o que são fontes de luz, como ela se propaga, o que é o espectro visível e como comparar a velocidade da luz nos meios.',
     article: `
       <section id="luz"><h2>O que é luz</h2>
@@ -27,7 +27,7 @@ export const fisicaOptica = {
       {question:'A luz, ao passar do vácuo para o vidro, tem:',options:['Maior velocidade e mesma frequência.','Menor velocidade e mesma frequência.','Maior frequência e mesma velocidade.','Menor frequência e maior velocidade.','Mesma velocidade e mesma frequência.'],answer:1,explanation:'A frequência é determinada pela fonte e não muda. No vidro, v = c/n é menor, então o comprimento de onda diminui.'}
     ]
   },
-  'fisica::Óptica::Óptica Física': {
+  'fisica::Ondas e Óptica::Óptica Física': {
     intro: 'Interferência, difração e polarização revelam a natureza ondulatória da luz. Aprenda esses fenômenos e por que eles não se explicam apenas pela óptica geométrica.',
     article: `
       <section id="interferencia"><h2>Interferência</h2>
@@ -54,7 +54,7 @@ export const fisicaOptica = {
       {question:'A difração do som é mais perceptível que a da luz porque:',options:['O som é mais rápido.','O comprimento de onda do som é muito maior.','A luz não sofre difração.','O som é transversal.','A luz tem mais energia.'],answer:1,explanation:'A difração é significativa quando o obstáculo é comparável ao comprimento de onda. O som tem comprimentos de onda de centímetros a metros; a luz, de nanômetros.'}
     ]
   },
-  'fisica::Óptica::Óptica da Visão': {
+  'fisica::Ondas e Óptica::Óptica da Visão': {
     intro: 'O olho é um sistema óptico que forma imagens na retina. Entenda como o cristalino ajusta o foco e como miopia, hipermetropia e presbiopia são corrigidas.',
     article: `
       <section id="olho"><h2>O olho como sistema óptico</h2>
@@ -81,7 +81,7 @@ export const fisicaOptica = {
       {question:'O cristalino ajusta o foco em objetos a diferentes distâncias por meio de:',options:['Mudança do tamanho da retina.','Acomodação, alterando sua curvatura.','Movimento da pupila.','Alteração da cor da íris.','Mudança da pressão ocular.'],answer:1,explanation:'Na acomodação, os músculos ciliares alteram a curvatura do cristalino, mudando sua distância focal.'}
     ]
   },
-  'fisica::Óptica::Princípios da Óptica Geométrica': {
+  'fisica::Ondas e Óptica::Princípios da Óptica Geométrica': {
     intro: 'Sombras, câmeras escuras e eclipses são explicados pela propagação retilínea da luz. Aprenda os princípios da óptica geométrica e a diferença entre sombra e penumbra.',
     article: `
       <section id="retilinear"><h2>Propagação retilínea</h2>
@@ -108,7 +108,7 @@ export const fisicaOptica = {
       {question:'Um eclipse solar ocorre quando:',options:['A Terra fica entre o Sol e a Lua.','A Lua fica entre o Sol e a Terra.','O Sol fica entre a Terra e a Lua.','A Lua e a Terra se afastam.','A luz do Sol é polarizada.'],answer:1,explanation:'No eclipse solar, a Lua se posiciona entre o Sol e a Terra e projeta sua sombra sobre parte do planeta.'}
     ]
   },
-  'fisica::Óptica::Reflexão da Luz': {
+  'fisica::Ondas e Óptica::Reflexão da Luz': {
     intro: 'Espelhos planos formam imagens virtuais simétricas. Aprenda as leis da reflexão, as propriedades da imagem e como calcular o desvio de um raio ao girar o espelho.',
     article: `
       <section id="leis"><h2>Leis da reflexão</h2>
@@ -135,7 +135,7 @@ export const fisicaOptica = {
       {question:'A reflexão difusa ocorre em superfícies:',options:['Perfeitamente lisas.','Irregulares, espalhando a luz em várias direções.','Transparentes.','Opacas e lisas.','Metálicas polidas.'],answer:1,explanation:'Superfícies irregulares refletem a luz em direções variadas. É o que permite ver a maioria dos objetos de diferentes posições.'}
     ]
   },
-  'fisica::Óptica::Espelhos Esféricos': {
+  'fisica::Ondas e Óptica::Espelhos Esféricos': {
     intro: 'Espelhos côncavos e convexos formam imagens diferentes conforme a posição do objeto. Aprenda a usar a equação dos espelhos, o foco e o aumento.',
     article: `
       <section id="tipos"><h2>Espelhos côncavos e convexos</h2>
@@ -162,7 +162,7 @@ export const fisicaOptica = {
       {question:'Um objeto a 5 cm de um espelho côncavo de f = 10 cm produz imagem:',options:['Real a 10 cm.','Virtual a 10 cm.','Real a 5 cm.','Virtual a 5 cm.','No infinito.'],answer:1,explanation:'1/10 = 1/5 + 1/p′ → 1/p′ = −1/10 → p′ = −10 cm. A imagem é virtual, direita e ampliada.'}
     ]
   },
-  'fisica::Óptica::Refração da Luz': {
+  'fisica::Ondas e Óptica::Refração da Luz': {
     intro: 'A luz muda de direção ao passar entre meios com índices diferentes. Aprenda a lei de Snell, o índice de refração e a reflexão total interna.',
     article: `
       <section id="snell"><h2>Lei de Snell-Descartes</h2>
@@ -189,7 +189,7 @@ export const fisicaOptica = {
       {question:'A reflexão total interna só ocorre quando a luz passa:',options:['Do menos para o mais refringente.','Do mais para o menos refringente.','Entre meios de mesmo índice.','No vácuo.','Por um espelho plano.'],answer:1,explanation:'É necessário que a luz tente sair de um meio mais refringente para um menos refringente, com ângulo acima do limite.'}
     ]
   },
-  'fisica::Óptica::Lentes Esféricas': {
+  'fisica::Ondas e Óptica::Lentes Esféricas': {
     intro: 'Lentes convergentes e divergentes controlam a direção dos raios. Aprenda a equação das lentes, a formação de imagens e o conceito de dioptria.',
     article: `
       <section id="tipos"><h2>Lentes convergentes e divergentes</h2>
@@ -216,7 +216,7 @@ export const fisicaOptica = {
       {question:'Uma lente divergente forma, de um objeto real, imagem:',options:['Real e invertida.','Virtual, direita e menor.','Virtual, invertida e maior.','Real, direita e maior.','No infinito.'],answer:1,explanation:'A lente divergente tem f negativo; a imagem é sempre virtual, direita e menor, independentemente da posição do objeto.'}
     ]
   },
-  'fisica::Óptica::Instrumentos Ópticos': {
+  'fisica::Ondas e Óptica::Instrumentos Ópticos': {
     intro: 'Lentes e espelhos combinados ampliam a visão e registram imagens. Entenda câmera, lupa, microscópio, luneta e os princípios de aumento e formação de imagem.',
     article: `
       <section id="camera"><h2>Câmera fotográfica</h2>

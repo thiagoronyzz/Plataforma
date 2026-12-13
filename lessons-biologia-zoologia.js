@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const biologiaZoologia = {
-  'biologia::Zoologia::Vírus': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Vírus': {
     intro: 'Vírus ficam na fronteira do que se chama de vivo: têm informação genética e evoluem, mas não têm célula nem metabolismo. Entender essa natureza explica por que são tão difíceis de combater.',
     article: `
       <section id="estrutura"><h2>Estrutura mínima</h2>
@@ -28,7 +28,7 @@ export const biologiaZoologia = {
       {question:'Príons são:',options:['vírus gigantes','proteínas com conformação infecciosa','bactérias sem parede','viroides de plantas','fungos unicelulares'],answer:1,explanation:'São proteínas alteradas, sem ácido nucleico.'}
     ]
   },
-  'biologia::Zoologia::Evolução e Classificação dos Animais': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Evolução e Classificação dos Animais': {
     intro: 'Animais são pluricelulares heterótrofos por ingestão. A história do grupo é contada pela simetria, pelos folhetos germinativos e pela cavidade corporal.',
     article: `
       <section id="origem"><h2>Origem animal</h2>
@@ -56,7 +56,7 @@ export const biologiaZoologia = {
       {question:'A clivagem radial e indeterminada permite:',options:['formação de gêmeos idênticos','maior número de ovos','desenvolvimento direto','ausência de mesoderme','simetria radial'],answer:0,explanation:'Cada célula inicial mantém a capacidade de formar um embrião completo.'}
     ]
   },
-  'biologia::Zoologia::Invertebrados I': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Invertebrados I': {
     intro: 'Poríferos, cnidários, platelmintos e nematelmintos mostram a passagem de uma organização simples para sistemas completos, com boca e ânus separados.',
     article: `
       <section id="poriferos"><h2>Poríferos</h2>
@@ -86,7 +86,7 @@ export const biologiaZoologia = {
       {question:'A tênia vive no intestino e absorve nutrientes porque:',options:['tem tubo digestivo curto','não possui tubo digestivo e absorve pela superfície','digere fora do corpo','usa cnidocitos','filtra água'],answer:1,explanation:'O alimento já digerido é absorvido diretamente.'}
     ]
   },
-  'biologia::Zoologia::Invertebrados II': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Invertebrados II': {
     intro: 'Moluscos, anelídeos, artrópodes e equinodermos ocupam quase todos os ambientes. A diversidade de formas se apoia em conchas, esqueletos e sistemas circulatórios variados.',
     article: `
       <section id="moluscos"><h2>Moluscos</h2>
@@ -115,7 +115,7 @@ export const biologiaZoologia = {
       {question:'O sistema ambulacral dos equinodermos serve para:',options:['fotossíntese','locomoção e alimentação','respiração aérea','produção de concha','excreção de ureia'],answer:1,explanation:'Os pés tubulares funcionam por pressão hidráulica.'}
     ]
   },
-  'biologia::Zoologia::Vertebrados': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Vertebrados': {
     intro: 'Vertebrados são cordados com coluna vertebral, crânio e encéfalo protegido. Peixes, anfíbios, répteis, aves e mamíferos mostram soluções sucessivas para viver fora da água.',
     article: `
       <section id="cordados"><h2>O que é um cordado</h2>
@@ -143,7 +143,7 @@ export const biologiaZoologia = {
       {question:'A endotermia de aves e mamíferos depende de:',options:['exposição ao sol','alto metabolismo com produção de calor','baixa atividade','respiração cutânea','excreção de amônia'],answer:1,explanation:'O calor é gerado internamente pela atividade metabólica.'}
     ]
   },
-  'biologia::Zoologia::Fisiologia Comparada': {
+  'biologia::Evolução e Diversidade dos Seres Vivos::Fisiologia Comparada': {
     intro: 'Comparar sistemas mostra como o mesmo problema, transportar gases, nutrientes e resíduos, recebe soluções diferentes conforme o ambiente e o tamanho do animal.',
     article: `
       <section id="respiracao"><h2>Respiração</h2>

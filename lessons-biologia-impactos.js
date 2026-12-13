@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const biologiaImpactos = {
-  'biologia::Impactos e Problemas Ambientais::Poluição': {
+  'biologia::Ecologia e Meio Ambiente::Poluição': {
     intro: 'Poluição é qualquer alteração que prejudica o ambiente. O efeito depende do poluente, da concentração e do tempo de exposição.',
     article: `
       <section id="tipos"><h2>Tipos de poluente</h2>
@@ -29,7 +29,7 @@ export const biologiaImpactos = {
       {question:'A poluição térmica da água reduz:',options:['a temperatura','o oxigênio dissolvido','a salinidade','a correnteza','o volume'],answer:1,explanation:'A água mais quente dissolve menos oxigênio.'}
     ]
   },
-  'biologia::Impactos e Problemas Ambientais::Desmatamento e Perda de Biodiversidade': {
+  'biologia::Ecologia e Meio Ambiente::Desmatamento e Perda de Biodiversidade': {
     intro: 'O Brasil perdeu grandes áreas de vegetação nativa em poucas décadas. O efeito vai além da paisagem: atinge clima, água e espécies.',
     article: `
       <section id="causas"><h2>Causas do desmatamento</h2>
@@ -58,7 +58,7 @@ export const biologiaImpactos = {
       {question:'Espécies endêmicas são especialmente vulneráveis porque:',options:['têm grande área de distribuição','ocorrem apenas em uma área restrita','são sempre grandes','não têm predadores','reproduzem rápido'],answer:1,explanation:'A perda daquele habitat específico elimina a espécie.'}
     ]
   },
-  'biologia::Impactos e Problemas Ambientais::Aquecimento Global e Mudanças Climáticas': {
+  'biologia::Ecologia e Meio Ambiente::Aquecimento Global e Mudanças Climáticas': {
     intro: 'O clima muda por causas naturais, mas o ritmo atual está ligado à ação humana. Os efeitos já aparecem nos ecossistemas.',
     article: `
       <section id="causas"><h2>Causas</h2>
@@ -87,7 +87,7 @@ export const biologiaImpactos = {
       {question:'Cultivar variedades resistentes à seca é uma medida de:',options:['mitigação','adaptação','reflorestamento','eficiência energética','captura de carbono'],answer:1,explanation:'Prepara a produção para o clima já alterado.'}
     ]
   },
-  'biologia::Impactos e Problemas Ambientais::Camada de Ozônio e Chuva Ácida': {
+  'biologia::Ecologia e Meio Ambiente::Camada de Ozônio e Chuva Ácida': {
     intro: 'São dois problemas distintos, muitas vezes confundidos. Um trata da radiação ultravioleta; o outro, da acidez da chuva.',
     article: `
       <section id="ozonio"><h2>Destruição do ozônio</h2>
@@ -116,7 +116,7 @@ export const biologiaImpactos = {
       {question:'Em lagos acidificados, um efeito observado é:',options:['aumento de peixes','liberação de alumínio tóxico','aumento do pH','redução de nutrientes apenas','aumento da alcalinidade'],answer:1,explanation:'O alumínio liberado do solo é tóxico para organismos aquáticos.'}
     ]
   },
-  'biologia::Impactos e Problemas Ambientais::Lixo, Resíduos e Saneamento': {
+  'biologia::Ecologia e Meio Ambiente::Lixo, Resíduos e Saneamento': {
     intro: 'Cada brasileiro gera cerca de um quilo de lixo por dia. O destino desse material decide se ele volta como recurso ou como contaminação.',
     article: `
       <section id="residuos"><h2>Classificação e destinação</h2>
@@ -145,7 +145,7 @@ export const biologiaImpactos = {
       {question:'A ordem de prioridade na gestão de resíduos começa por:',options:['aterro','incineração','evitar a geração','reciclagem','exportação'],answer:2,explanation:'Evitar é sempre o caminho de menor impacto e custo.'}
     ]
   },
-  'biologia::Impactos e Problemas Ambientais::Sustentabilidade e Desenvolvimento Sustentável': {
+  'biologia::Ecologia e Meio Ambiente::Sustentabilidade e Desenvolvimento Sustentável': {
     intro: 'Sustentabilidade não é parar o crescimento: é crescer sem destruir a base que sustenta esse crescimento.',
     article: `
       <section id="conceito"><h2>O conceito</h2>
@@ -174,7 +174,7 @@ export const biologiaImpactos = {
       {question:'A maior parte das emissões brasileiras está ligada a:',options:['energia elétrica apenas','desmatamento e agropecuária','transportes marítimos','mineração','indústria química'],answer:1,explanation:'Mudança de uso da terra tem peso decisivo no perfil nacional.'}
     ]
   },
-  'biologia::Impactos e Problemas Ambientais::Legislação Ambiental e Unidades de Conservação': {
+  'biologia::Ecologia e Meio Ambiente::Legislação Ambiental e Unidades de Conservação': {
     intro: 'A legislação transforma intenção em regra. Conhecer os instrumentos ajuda a avaliar se a proteção funciona na prática.',
     article: `
       <section id="base"><h2>A base constitucional</h2>

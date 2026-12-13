@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaCinematica2 = {
-  'fisica::Cinemática II::Cinemática Vetorial': {
+  'fisica::Cinemática e Dinâmica::Cinemática Vetorial': {
     intro: 'Na cinemática vetorial, posição, velocidade e aceleração são vetores. A direção e o sentido importam, especialmente em trajetórias curvas.',
     article: `
       <section id="vetores"><h2>Posição, velocidade e aceleração</h2>
@@ -25,7 +25,7 @@ export const fisicaCinematica2 = {
       {question:'A aceleração é uma grandeza:',options:['Escalar, pois só tem módulo.','Vetorial, com módulo, direção e sentido.','Sempre nula.','Medida em metros.','Igual à velocidade.'],answer:1,explanation:'A aceleração é vetorial: indica como a velocidade varia em módulo, direção ou sentido. Sua unidade é m/s².'}
     ]
   },
-  'fisica::Cinemática II::Lançamento Horizontal e Oblíquo': {
+  'fisica::Cinemática e Dinâmica::Lançamento Horizontal e Oblíquo': {
     intro: 'Lançamentos combinam movimento uniforme na horizontal e movimento uniformemente variado na vertical. A independência entre os eixos simplifica os cálculos.',
     article: `
       <section id="horizontal"><h2>Lançamento horizontal</h2>
@@ -49,7 +49,7 @@ export const fisicaCinematica2 = {
       {question:'Na situação anterior, a altura máxima, com g = 10 m/s², é:',options:['20 m','30 m','45 m','90 m','180 m'],answer:2,explanation:'h_max = v_0y²/(2g) = 900/20 = 45 m. O tempo de subida é 30/10 = 3 s.'}
     ]
   },
-  'fisica::Cinemática II::Movimento Circular Uniforme': {
+  'fisica::Cinemática e Dinâmica::Movimento Circular Uniforme': {
     intro: 'No movimento circular uniforme, o módulo da velocidade é constante, mas a direção muda continuamente. Período, frequência e aceleração centrípeta descrevem esse movimento.',
     article: `
       <section id="periodo"><h2>Período, frequência e velocidade angular</h2>
@@ -75,7 +75,7 @@ export const fisicaCinematica2 = {
       {question:'Dois pontos giram no mesmo eixo. O ponto mais afastado do centro tem:',options:['Menor velocidade linear.','Maior velocidade linear.','A mesma velocidade linear.','Velocidade nula.','Menor velocidade angular.'],answer:1,explanation:'A velocidade angular é a mesma para todos os pontos do corpo rígido, mas v = ωR. Quanto maior o raio, maior a velocidade linear.'}
     ]
   },
-  'fisica::Cinemática II::Acoplamento de Engrenagens e Polias': {
+  'fisica::Cinemática e Dinâmica::Acoplamento de Engrenagens e Polias': {
     intro: 'Engrenagens e polias transmitem movimento rotacional. No contato ou na correia, a velocidade tangencial é a mesma, o que relaciona raios, números de dentes e rotações.',
     article: `
       <section id="acoplamento"><h2>Velocidade tangencial comum</h2>

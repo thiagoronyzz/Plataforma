@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaMilitar = {
-  'historia::Regime Militar::Golpe de 1964 e Contexto': {
+  'historia::República Populista, Ditadura e Redemocratização::Golpe de 1964 e Contexto': {
     intro: 'O golpe de 1964 não foi um raio em céu claro: resultou de radicalização política, medo do comunismo e articulação de elites civis e militares.',
     article: `
       <section id="contexto"><h2>Contexto internacional e interno</h2>
@@ -29,7 +29,7 @@ export const historiaMilitar = {
       {question:'Um fator de apoio civil ao golpe foi:',options:['o medo de reformas que afetassem a propriedade','a defesa da reforma agrária','o apoio aos sindicatos','a oposição aos militares','a defesa do parlamentarismo'],answer:0,explanation:'Elites e setores médios temiam mudanças sociais.'}
     ]
   },
-  'historia::Regime Militar::Atos Institucionais (AI-1 ao AI-5)': {
+  'historia::República Populista, Ditadura e Redemocratização::Atos Institucionais (AI-1 ao AI-5)': {
     intro: 'Os atos institucionais foram decretos que alteraram a Constituição sem passar pelo Congresso. A sequência mostra o fechamento gradual do regime até o AI-5, em 1968.',
     article: `
       <section id="ai1"><h2>AI-1 e AI-2</h2>
@@ -58,7 +58,7 @@ export const historiaMilitar = {
       {question:'O AI-5 vigorou até:',options:['1978','1974','1979','1985','1969'],answer:0,explanation:'Foi revogado no processo de abertura.'}
     ]
   },
-  'historia::Regime Militar::Milagre Econômico': {
+  'historia::República Populista, Ditadura e Redemocratização::Milagre Econômico': {
     intro: 'Entre 1968 e 1973, a economia cresceu em ritmo acelerado. O "milagre" se apoiou em endividamento externo e em concentração de renda.',
     article: `
       <section id="crescimento"><h2>Os números</h2>
@@ -87,7 +87,7 @@ export const historiaMilitar = {
       {question:'Uma herança do período foi:',options:['infraestrutura e dívida externa elevada','fim da indústria','redução das estatais','fim da urbanização','equilíbrio fiscal'],answer:0,explanation:'Obras ficaram, mas o endividamento se tornou problema.'}
     ]
   },
-  'historia::Regime Militar::Repressão, Censura e Resistência': {
+  'historia::República Populista, Ditadura e Redemocratização::Repressão, Censura e Resistência': {
     intro: 'O regime combinou vigilância, tortura e censura com uma sociedade que resistiu de várias formas: na política, na Igreja, no movimento estudantil e nos sindicatos.',
     article: `
       <section id="aparelho"><h2>O aparelho repressivo</h2>
@@ -116,7 +116,7 @@ export const historiaMilitar = {
       {question:'A Comissão Nacional da Verdade foi instalada em:',options:['2012','1979','1985','1988','2002'],answer:0,explanation:'Apurou violações de direitos humanos do período.'}
     ]
   },
-  'historia::Regime Militar::Cultura e Resistência Artística': {
+  'historia::República Populista, Ditadura e Redemocratização::Cultura e Resistência Artística': {
     intro: 'Sob censura, artistas criaram linguagens indiretas. A música, o cinema, o teatro e a televisão se tornaram campo de disputa política.',
     article: `
       <section id="musica"><h2>Música</h2>
@@ -145,7 +145,7 @@ export const historiaMilitar = {
       {question:'A censura obrigou artistas a:',options:['usar linguagem indireta e metafórica','abandonar a arte','fazer apenas propaganda','emigrar todos','aderir ao regime'],answer:0,explanation:'Metáforas e ironia driblavam a proibição.'}
     ]
   },
-  'historia::Regime Militar::Crise Econômica dos Anos 80': {
+  'historia::República Populista, Ditadura e Redemocratização::Crise Econômica dos Anos 80': {
     intro: 'A dívida externa, a inflação e a estagnação marcaram os anos 1980. O governo enfrentou a crise com planos heterodoxos e perdeu apoio.',
     article: `
       <section id="divida"><h2>A crise da dívida</h2>
@@ -174,7 +174,7 @@ export const historiaMilitar = {
       {question:'Uma conquista social do fim dos anos 1980 foi:',options:['a criação do SUS na Constituição de 1988','o fim da CLT','a privatização da saúde','o fim dos sindicatos','a redução da jornada a seis horas'],answer:0,explanation:'A saúde passou a ser direito universal.'}
     ]
   },
-  'historia::Regime Militar::Abertura Política': {
+  'historia::República Populista, Ditadura e Redemocratização::Abertura Política': {
     intro: 'A abertura foi lenta e conduzida pelo governo, mas ganhou força com a sociedade. Terminou com eleições indiretas em 1985 e com a Constituinte de 1987.',
     article: `
       <section id="geisel"><h2>Geisel e a distensão</h2>

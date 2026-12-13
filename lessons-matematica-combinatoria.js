@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaCombinatoria = {
-  'matematica::Análise Combinatória::Princípio Fundamental da Contagem': {
+  'matematica::Contagem e Conjuntos::Princípio Fundamental da Contagem': {
     intro: 'Contar sem listar é o objetivo da análise combinatória. O princípio multiplicativo resolve desde senhas até cardápios e placas de automóvel.',
     article: `
       <section id="principio"><h2>O princípio multiplicativo</h2>
@@ -33,7 +33,7 @@ export const matematicaCombinatoria = {
       {question:'Para ir de A a B há 3 ônibus ou 2 trens. O número de opções é:',options:['6','5','3','2','1'],answer:1,explanation:'São alternativas exclusivas, então somamos: 3 + 2 = 5.'}
     ]
   },
-  'matematica::Análise Combinatória::Permutação Simples': {
+  'matematica::Contagem e Conjuntos::Permutação Simples': {
     intro: 'Permutar é trocar a ordem dos elementos. Quando todos entram no arranjo e a ordem importa, o número de possibilidades é o fatorial do total.',
     article: `
       <section id="fatorial"><h2>Fatorial</h2>
@@ -67,7 +67,7 @@ export const matematicaCombinatoria = {
       {question:'O valor de 0! é:',options:['0','1','2','indefinido','infinito'],answer:1,explanation:'Por convenção, 0! = 1, o que mantém a consistência das fórmulas de contagem.'}
     ]
   },
-  'matematica::Análise Combinatória::Permutação com Repetição': {
+  'matematica::Contagem e Conjuntos::Permutação com Repetição': {
     intro: 'Quando há elementos repetidos, contar todas as ordens superestima o resultado. A correção é dividir pelo fatorial das repetições — como nos anagramas.',
     article: `
       <section id="formula"><h2>A fórmula</h2>
@@ -100,7 +100,7 @@ export const matematicaCombinatoria = {
       {question:'Quantos anagramas tem a palavra ESCOLA (todas as letras distintas)?',options:['120','360','720','1 440','5 040'],answer:2,explanation:'Permutação simples de 6 letras: 6! = 720.'}
     ]
   },
-  'matematica::Análise Combinatória::Arranjo': {
+  'matematica::Contagem e Conjuntos::Arranjo': {
     intro: 'Arranjo é escolher e ordenar parte dos elementos. Aparece em pódios, senhas e qualquer situação em que a ordem dos escolhidos importa.',
     article: `
       <section id="formula"><h2>A fórmula do arranjo</h2>
@@ -133,7 +133,7 @@ export const matematicaCombinatoria = {
       {question:'A(4, 4) é igual a:',options:['4','12','16','24','256'],answer:3,explanation:'A(4, 4) = 4! = 24, o caso de permutação simples.'}
     ]
   },
-  'matematica::Análise Combinatória::Combinação': {
+  'matematica::Contagem e Conjuntos::Combinação': {
     intro: 'Na combinação, a ordem não importa: escolher A e B é o mesmo que escolher B e A. É o modelo de comissões, apertos de mão e sorteios.',
     article: `
       <section id="formula"><h2>A fórmula da combinação</h2>
@@ -166,7 +166,7 @@ export const matematicaCombinatoria = {
       {question:'Escolher 3 pessoas entre 10 para cargos distintos difere de formar uma comissão porque:',options:['o número de pessoas muda','a ordem importa nos cargos distintos','a comissão exige mais pessoas','o sorteio é sempre arranjo','não há diferença'],answer:1,explanation:'Cargos distintos tornam a ordem relevante (arranjo, 720); na comissão a ordem não importa (combinação, 120).'}
     ]
   },
-  'matematica::Análise Combinatória::Permutação Circular': {
+  'matematica::Contagem e Conjuntos::Permutação Circular': {
     intro: 'Em uma mesa redonda, girar todos os convidados não cria uma nova disposição. Por isso, a permutação circular tem uma fórmula própria.',
     article: `
       <section id="formula"><h2>A fórmula</h2>
@@ -198,7 +198,7 @@ export const matematicaCombinatoria = {
       {question:'Em uma mesa redonda com lugares numerados, o número de disposições de 5 pessoas é:',options:['24','60','120','240','720'],answer:2,explanation:'Com lugares fixos não há rotação livre, então usamos permutação simples: 5! = 120.'}
     ]
   },
-  'matematica::Análise Combinatória::Problemas com Restrições': {
+  'matematica::Contagem e Conjuntos::Problemas com Restrições': {
     intro: 'Problemas reais raramente são livres: alguém deve ficar junto, outro não pode estar no meio, alguns lugares são fixos. Blocos, exclusões e casos são as ferramentas.',
     article: `
       <section id="blocos"><h2>Elementos que ficam juntos</h2>

@@ -77,6 +77,9 @@ import { historiaNovaRepublica } from './lessons-historia-nova-republica.js';
 import { historiaGuerraFria } from './lessons-historia-guerra-fria.js';
 import { historiaGlobalizacao } from './lessons-historia-globalizacao.js';
 import { historiaAfricaAsia } from './lessons-historia-africa-asia.js';
+import { geografiaCapitalismo } from './lessons-geografia-capitalismo.js';
+import { geografiaIndustria } from './lessons-geografia-industria.js';
+import { geografiaGlobalizacao } from './lessons-geografia-globalizacao.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -130,7 +133,7 @@ export const lessons = {
   ...fisicaOndulatoria2,
   ...fisicaGravitacao,
   ...fisicaModerna,
-  'matematica::Fundamentos da Matemática::Sistema de Numeração Decimal': {
+  'matematica::Números e Operações::Sistema de Numeração Decimal': {
     intro: 'Entenda por que a posição de um algarismo muda seu valor e como as trocas em grupos de dez permitem representar quantidades grandes e pequenas.',
     article: `
       <section id="agrupamentos"><h2>Contar e agrupar</h2>
@@ -234,5 +237,8 @@ export const lessons = {
   ...historiaNovaRepublica,
   ...historiaGuerraFria,
   ...historiaGlobalizacao,
-  ...historiaAfricaAsia
+  ...historiaAfricaAsia,
+  ...geografiaCapitalismo,
+  ...geografiaIndustria,
+  ...geografiaGlobalizacao
 };

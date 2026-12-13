@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaVargas = {
-  'historia::Era Vargas::Revolução de 1930 e Governo Provisório': {
+  'historia::República Velha e Era Vargas::Revolução de 1930 e Governo Provisório': {
     intro: 'Em 1930, um movimento armado levou Getúlio Vargas ao poder. O governo provisório dissolveu a ordem oligárquica, centralizou o Estado e criou as bases da política de massas.',
     article: `
       <section id="posse"><h2>A posse e a dissolução</h2>
@@ -29,7 +29,7 @@ export const historiaVargas = {
       {question:'A política trabalhista de Vargas buscava:',options:['atrair trabalhadores urbanos e controlar sindicatos','abolir o trabalho assalariado','proibir greves com violência apenas','extinguir a indústria','acabar com o Ministério do Trabalho'],answer:0,explanation:'Combinava concessão de direitos e tutela estatal.'}
     ]
   },
-  'historia::Era Vargas::Revolução Constitucionalista de 1932': {
+  'historia::República Velha e Era Vargas::Revolução Constitucionalista de 1932': {
     intro: 'São Paulo pegou em armas contra Vargas exigindo constituição e autonomia. Perdeu militarmente, mas conquistou parte de suas demandas políticas.',
     article: `
       <section id="causas"><h2>Motivos do levante</h2>
@@ -58,7 +58,7 @@ export const historiaVargas = {
       {question:'A memória de 9 de julho costuma destacar:',options:['o civismo e a constitucionalização','a luta por terras','o movimento operário','a questão religiosa','o tenentismo'],answer:0,explanation:'O caráter de elite do movimento fica em segundo plano.'}
     ]
   },
-  'historia::Era Vargas::Governo Constitucional (1934–1937)': {
+  'historia::República Velha e Era Vargas::Governo Constitucional (1934–1937)': {
     intro: 'Com a Constituição de 1934, o Brasil teve um breve período constitucional. Polarização ideológica, levantes e medo do comunismo abriram caminho para o golpe de 1937.',
     article: `
       <section id="constituicao"><h2>A Constituição de 1934</h2>
@@ -87,7 +87,7 @@ export const historiaVargas = {
       {question:'O Estado Novo começou em:',options:['10 de novembro de 1937','3 de novembro de 1930','9 de julho de 1932','29 de outubro de 1945','31 de março de 1964'],answer:0,explanation:'O Congresso foi fechado e uma Constituição foi outorgada.'}
     ]
   },
-  'historia::Era Vargas::Estado Novo (1937–1945)': {
+  'historia::República Velha e Era Vargas::Estado Novo (1937–1945)': {
     intro: 'O Estado Novo foi uma ditadura centralizadora, com censura, propaganda e intervenção econômica. Durou até 1945, quando a pressão pela redemocratização derrubou Vargas.',
     article: `
       <section id="regime"><h2>O regime</h2>
@@ -116,7 +116,7 @@ export const historiaVargas = {
       {question:'Vargas foi deposto em:',options:['29 de outubro de 1945','24 de agosto de 1954','10 de novembro de 1937','3 de novembro de 1930','31 de janeiro de 1951'],answer:0,explanation:'A pressão pela redemocratização encerrou o Estado Novo.'}
     ]
   },
-  'historia::Era Vargas::Trabalhismo, CLT e Populismo': {
+  'historia::República Velha e Era Vargas::Trabalhismo, CLT e Populismo': {
     intro: 'Vargas construiu uma relação direta com os trabalhadores, oferecendo direitos e recebendo apoio político. Essa troca, com controle estatal, definiu o populismo brasileiro.',
     article: `
       <section id="lei"><h2>Direitos e controle</h2>
@@ -145,7 +145,7 @@ export const historiaVargas = {
       {question:'O PTB foi criado em:',options:['1945','1930','1937','1950','1964'],answer:0,explanation:'Deu continuidade organizada ao trabalhismo.'}
     ]
   },
-  'historia::Era Vargas::Industrialização e Nacionalismo Econômico': {
+  'historia::República Velha e Era Vargas::Industrialização e Nacionalismo Econômico': {
     intro: 'O Estado passou a investir diretamente na indústria, com empresas estatais e planejamento, em um projeto de substituição de importações.',
     article: `
       <section id="isb"><h2>Substituição de importações</h2>
@@ -174,7 +174,7 @@ export const historiaVargas = {
       {question:'A concentração industrial beneficiou sobretudo:',options:['São Paulo','o Nordeste','a Amazônia','o Centro-Oeste','Minas Gerais'],answer:0,explanation:'O estado recebeu a maior parte dos investimentos.'}
     ]
   },
-  'historia::Era Vargas::Brasil na Segunda Guerra Mundial': {
+  'historia::República Velha e Era Vargas::Brasil na Segunda Guerra Mundial': {
     intro: 'O Brasil negociou com os dois lados, mas a pressão estratégica e o afundamento de navios levaram o país a entrar na guerra ao lado dos Aliados.',
     article: `
       <section id="neutralidade"><h2>Neutralidade e negociação</h2>

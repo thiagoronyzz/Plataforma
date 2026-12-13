@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaColigativas = {
-  'quimica::Propriedades Coligativas::Conceito Geral': {
+  'quimica::Estequiometria, Gases e Soluções::Conceito Geral': {
     intro: 'Propriedades coligativas dependem apenas do número de partículas dissolvidas, não da identidade do soluto. É o que conecta sal na estrada e anticongelante no radiador.',
     article: `
       <section id="conceito"><h2>O que são propriedades coligativas</h2>
@@ -30,7 +30,7 @@ export const quimicaColigativas = {
       {question:'Comparando 1 mol de glicose com 1 mol de NaCl em mesmo solvente, o efeito maior é do:',options:['glicose','NaCl','igual para ambos','nenhum','depende da cor'],answer:1,explanation:'O NaCl gera 2 mols de partículas, dobrando o efeito coligativo.'}
     ]
   },
-  'quimica::Propriedades Coligativas::Ebulioscopia': {
+  'quimica::Estequiometria, Gases e Soluções::Ebulioscopia': {
     intro: 'Adicionar soluto eleva o ponto de ebulição do solvente. Entender por que isso ocorre resolve desde questões de prova até o cozimento mais rápido de alimentos.',
     article: `
       <section id="conceito"><h2>Elevação do ponto de ebulição</h2>
@@ -60,7 +60,7 @@ export const quimicaColigativas = {
       {question:'Na panela de pressão, o cozimento é mais rápido porque:',options:['a pressão interna eleva o ponto de ebulição','o soluto aumenta a temperatura','a água ferve a 90 °C','o vapor esfria','há menos partículas'],answer:0,explanation:'Com pressão maior, a água ferve acima de 100 °C, acelerando as reações de cozimento.'}
     ]
   },
-  'quimica::Propriedades Coligativas::Crioscopia': {
+  'quimica::Estequiometria, Gases e Soluções::Crioscopia': {
     intro: 'Solutos abaixam o ponto de congelamento do solvente. Esse efeito explica o sal nas estradas, o gelo de sorvete com sal e a proteção contra congelamento em motores.',
     article: `
       <section id="conceito"><h2>Abaixamento do ponto de congelamento</h2>
@@ -90,7 +90,7 @@ export const quimicaColigativas = {
       {question:'Por que a crioscopia é preferida para determinar massas molares?',options:['porque o efeito é maior que o ebuliométrico','porque não depende do soluto','porque dispensa balança','porque ocorre a 100 °C','porque usa volume'],answer:0,explanation:'Kc da água é cerca de 3,6 vezes Ke, gerando variações maiores e mais fáceis de medir.'}
     ]
   },
-  'quimica::Propriedades Coligativas::Tonoscopia': {
+  'quimica::Estequiometria, Gases e Soluções::Tonoscopia': {
     intro: 'A pressão de vapor de um líquido cai quando há soluto não volátil dissolvido. É o efeito coligativo que explica os outros três.',
     article: `
       <section id="conceito"><h2>Pressão de vapor e tonoscopia</h2>
@@ -120,7 +120,7 @@ export const quimicaColigativas = {
       {question:'Conservar alimentos com açúcar funciona porque:',options:['o açúcar mata bactérias por calor','a água disponível diminui, dificultando microrganismos','o açúcar aumenta a pressão de vapor','o pH sobe','o alimento congela'],answer:1,explanation:'A redução da atividade de água cria ambiente desfavorável ao crescimento microbiano.'}
     ]
   },
-  'quimica::Propriedades Coligativas::Osmose e Pressão Osmótica': {
+  'quimica::Estequiometria, Gases e Soluções::Osmose e Pressão Osmótica': {
     intro: 'Osmose é a passagem de solvente por uma membrana semipermeável. A pressão osmótica resultante é decisiva em células vivas, soro e conservação de alimentos.',
     article: `
       <section id="osmose"><h2>O que é osmose</h2>

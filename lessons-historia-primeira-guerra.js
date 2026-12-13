@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaPrimeiraGuerra = {
-  'historia::Primeira Guerra Mundial::Causas': {
+  'historia::Imperialismo e Guerras Mundiais::Causas': {
     intro: 'O assassinato do arquiduque Francisco Ferdinando foi o gatilho, mas a guerra resultou de rivalidades imperiais, alianças rígidas, nacionalismos e corrida armamentista.',
     article: `
       <section id="estruturais"><h2>Causas estruturais</h2>
@@ -29,7 +29,7 @@ export const historiaPrimeiraGuerra = {
       {question:'A guerra de movimento fracassou e deu lugar a:',options:['guerra de trincheiras e impasse','paz imediata','guerra naval apenas','conflito nuclear','rendição alemã'],answer:0,explanation:'A Batalha do Marne frustrou o plano alemão.'}
     ]
   },
-  'historia::Primeira Guerra Mundial::O Conflito': {
+  'historia::Imperialismo e Guerras Mundiais::O Conflito': {
     intro: 'De 1914 a 1918, a guerra combinou trincheiras, tecnologia industrial e mobilização total, matando cerca de 10 milhões de soldados e transformando a Europa.',
     article: `
       <section id="frentes"><h2>Frentes de batalha</h2>
@@ -58,7 +58,7 @@ export const historiaPrimeiraGuerra = {
       {question:'O armistício foi assinado em:',options:['11 de novembro de 1918','28 de junho de 1914','7 de maio de 1919','11 de novembro de 1919','1º de agosto de 1914'],answer:0,explanation:'Encerrou os combates na Frente Ocidental.'}
     ]
   },
-  'historia::Primeira Guerra Mundial::Tratado de Versalhes e Consequências': {
+  'historia::Imperialismo e Guerras Mundiais::Tratado de Versalhes e Consequências': {
     intro: 'O Tratado de Versalhes impôs à Alemanha perdas territoriais, desarmamento e indenizações que alimentaram ressentimento e, mais tarde, o nazismo.',
     article: `
       <section id="conferencia"><h2>A Conferência de Paris</h2>

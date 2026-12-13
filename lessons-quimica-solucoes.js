@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaSolucoes = {
-  'quimica::Soluções::Dispersões e Coloides': {
+  'quimica::Estequiometria, Gases e Soluções::Dispersões e Coloides': {
     intro: 'Misturas podem ser homogêneas, heterogêneas ou intermediárias. Entender dispersões e coloides explica leite, neblina e tintas.',
     article: `
       <section id="dispersoes"><h2>O que é uma dispersão</h2>
@@ -30,7 +30,7 @@ export const quimicaSolucoes = {
       {question:'Coloides permanecem dispersos principalmente por causa de:',options:['altas temperaturas','repulsão entre cargas e movimento browniano','baixa densidade do disperso','dissolução iônica','ligações covalentes'],answer:1,explanation:'Cargas superficiais iguais repelem as partículas e o movimento browniano as mantém em suspensão.'}
     ]
   },
-  'quimica::Soluções::Conceito de Solução': {
+  'quimica::Estequiometria, Gases e Soluções::Conceito de Solução': {
     intro: 'Solução é uma mistura homogênea de duas ou mais substâncias. Reconhecer soluto, solvente e as propriedades que delas decorrem é a base de toda a química de soluções.',
     article: `
       <section id="definicao"><h2>Definição e componentes</h2>
@@ -60,7 +60,7 @@ export const quimicaSolucoes = {
       {question:'Em 500 g de água com 25 g de açúcar, o soluto é:',options:['a água','o açúcar','a mistura','o oxigênio','não há soluto'],answer:1,explanation:'O açúcar, em menor quantidade, é o soluto; a água é o solvente.'}
     ]
   },
-  'quimica::Soluções::Classificação das Soluções': {
+  'quimica::Estequiometria, Gases e Soluções::Classificação das Soluções': {
     intro: 'Soluções se classificam pelo estado físico, pela condutividade e, principalmente, pela quantidade de soluto em relação à saturação.',
     article: `
       <section id="estado"><h2>Pelo estado físico</h2>
@@ -90,7 +90,7 @@ export const quimicaSolucoes = {
       {question:'O latão (cobre e zinco) é um exemplo de solução:',options:['gasosa','líquida','sólida','coloidal','aquosa'],answer:2,explanation:'Ligas metálicas são soluções sólidas, homogêneas em escala atômica.'}
     ]
   },
-  'quimica::Soluções::Curvas de Solubilidade': {
+  'quimica::Estequiometria, Gases e Soluções::Curvas de Solubilidade': {
     intro: 'A solubilidade varia com a temperatura e a pressão. As curvas de solubilidade mostram esse comportamento e permitem prever cristalizações.',
     article: `
       <section id="conceito"><h2>Solubilidade e coeficiente</h2>
@@ -120,7 +120,7 @@ export const quimicaSolucoes = {
       {question:'A lei de Henry relaciona a solubilidade de um gás com:',options:['o volume do líquido','a pressão parcial do gás','a cor do gás','a massa molar do solvente','o pH'],answer:1,explanation:'A solubilidade é proporcional à pressão parcial do gás sobre o líquido.'}
     ]
   },
-  'quimica::Soluções::Concentração Comum, Molaridade e Título': {
+  'quimica::Estequiometria, Gases e Soluções::Concentração Comum, Molaridade e Título': {
     intro: 'Concentração mede quanto soluto há em cada volume ou massa de solução. As três formas mais usadas são a comum, a molaridade e o título.',
     article: `
       <section id="comum"><h2>Concentração comum</h2>
@@ -150,7 +150,7 @@ export const quimicaSolucoes = {
       {question:'1 ppm, em solução aquosa diluída, corresponde aproximadamente a:',options:['1 g/L','1 mg/L','1 mol/L','1 kg/L','1%'],answer:1,explanation:'1 parte por milhão equivale a 1 mg de soluto por litro de solução, para densidade próxima de 1.'}
     ]
   },
-  'quimica::Soluções::Diluição de Soluções': {
+  'quimica::Estequiometria, Gases e Soluções::Diluição de Soluções': {
     intro: 'Diluir é acrescentar solvente mantendo a quantidade de soluto. A concentração cai, mas o número de mols permanece o mesmo.',
     article: `
       <section id="principio"><h2>O princípio da diluição</h2>
@@ -180,7 +180,7 @@ export const quimicaSolucoes = {
       {question:'Diluir um efluente antes do descarte:',options:['elimina a poluição','reduz a concentração, mas não a carga total','aumenta a toxicidade','é proibido por lei','não altera nada'],answer:1,explanation:'A massa de poluente é a mesma; apenas a concentração por litro diminui.'}
     ]
   },
-  'quimica::Soluções::Mistura de Soluções': {
+  'quimica::Estequiometria, Gases e Soluções::Mistura de Soluções': {
     intro: 'Ao misturar soluções, as quantidades de soluto e de solvente se somam. O cálculo difere conforme o soluto seja o mesmo ou diferentes.',
     article: `
       <section id="mesmo"><h2>Mistura de soluções de mesmo soluto</h2>

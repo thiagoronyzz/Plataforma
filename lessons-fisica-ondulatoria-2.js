@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaOndulatoria2 = {
-  'fisica::Ondulatória II::Ondas Estacionárias': {
+  'fisica::Ondas e Óptica::Ondas Estacionárias': {
     intro: 'Quando duas ondas iguais se propagam em sentidos opostos, formam um padrão que não se desloca: a onda estacionária. Aprenda a identificar nós, ventres e harmônicos.',
     article: `
       <section id="formacao"><h2>Como se formam</h2>
@@ -27,7 +27,7 @@ export const fisicaOndulatoria2 = {
       {question:'Uma onda estacionária, comparada a uma onda viajante, caracteriza-se por:',options:['Transportar mais energia.','Não transportar energia ao longo do meio.','Ter amplitude nula em todos os pontos.','Não ter frequência.','Viajar mais rápido.'],answer:1,explanation:'A energia fica confinada entre os nós e oscila entre formas cinética e potencial, sem transporte ao longo do meio.'}
     ]
   },
-  'fisica::Ondulatória II::Cordas Vibrantes': {
+  'fisica::Ondas e Óptica::Cordas Vibrantes': {
     intro: 'Cordas de instrumentos produzem som pela vibração em harmônicos. Aprenda a calcular frequências, a relação com tensão e densidade linear e a afinação de instrumentos.',
     article: `
       <section id="frequencias"><h2>Frequências na corda</h2>
@@ -54,7 +54,7 @@ export const fisicaOndulatoria2 = {
       {question:'Pressionar a corda contra o braço do violão produz som mais agudo porque:',options:['A tensão aumenta muito.','O comprimento vibrante diminui.','A densidade linear aumenta.','A corda fica mais pesada.','O ar fica mais denso.'],answer:1,explanation:'Com L menor, f = v/(2L) aumenta. O músico reduz o comprimento vibrante para obter notas mais agudas.'}
     ]
   },
-  'fisica::Ondulatória II::Tubos Sonoros': {
+  'fisica::Ondas e Óptica::Tubos Sonoros': {
     intro: 'Tubos de ar produzem som por ondas estacionárias. Aprenda as frequências em tubos abertos e fechados e por que instrumentos de sopro têm timbres diferentes.',
     article: `
       <section id="aberto"><h2>Tubo aberto nas duas extremidades</h2>
@@ -81,7 +81,7 @@ export const fisicaOndulatoria2 = {
       {question:'Um tubo fechado de mesmo comprimento que um aberto produz som:',options:['Uma oitava acima.','Uma oitava abaixo.','Na mesma frequência.','Sem harmônicos.','Sempre mais agudo.'],answer:1,explanation:'A fundamental do fechado é v/(4L), metade da do aberto (v/(2L)), o que corresponde a uma oitava abaixo.'}
     ]
   },
-  'fisica::Ondulatória II::Acústica': {
+  'fisica::Ondas e Óptica::Acústica': {
     intro: 'O som é uma onda mecânica longitudinal. Aprenda como ele se propaga, o que é intensidade sonora, como se mede em decibéis e quais são os limites da audição.',
     article: `
       <section id="som"><h2>Natureza do som</h2>
@@ -108,7 +108,7 @@ export const fisicaOndulatoria2 = {
       {question:'A faixa de audição humana vai aproximadamente de:',options:['2 Hz a 2 kHz','20 Hz a 20 kHz','200 Hz a 200 kHz','20 kHz a 200 kHz','0 Hz a 1 kHz'],answer:1,explanation:'O ouvido humano percebe de cerca de 20 Hz a 20 kHz. Abaixo disso há infrassom; acima, ultrassom.'}
     ]
   },
-  'fisica::Ondulatória II::Ressonância e Batimento': {
+  'fisica::Ondas e Óptica::Ressonância e Batimento': {
     intro: 'Todo sistema tem frequências naturais de vibração. Aprenda o que é ressonância, como ela pode amplificar movimentos e como dois sons próximos produzem batimentos.',
     article: `
       <section id="ressonancia"><h2>Ressonância</h2>
@@ -135,7 +135,7 @@ export const fisicaOndulatoria2 = {
       {question:'Na ressonância, a energia da vibração vem:',options:['Do nada.','Da fonte externa que excita o sistema.','Da massa do objeto.','Da gravidade.','Do campo magnético terrestre.'],answer:1,explanation:'A fonte externa fornece energia em fase a cada ciclo. Sem ela, a vibração decai por dissipação.'}
     ]
   },
-  'fisica::Ondulatória II::Movimento Harmônico Simples (MHS)': {
+  'fisica::Ondas e Óptica::Movimento Harmônico Simples (MHS)': {
     intro: 'O MHS descreve oscilações como pêndulos e molas. Aprenda o período, a frequência, a aceleração e a energia de um oscilador harmônico.',
     article: `
       <section id="mhs"><h2>O que é MHS</h2>
@@ -162,7 +162,7 @@ export const fisicaOndulatoria2 = {
       {question:'No ponto de equilíbrio do MHS, a velocidade é:',options:['Nula.','Máxima.','Igual à aceleração.','Negativa sempre.','Constante e nula.'],answer:1,explanation:'A energia potencial é mínima no equilíbrio e a cinética é máxima, então a velocidade atinge seu maior módulo.'}
     ]
   },
-  'fisica::Ondulatória II::Ondas Gravitacionais': {
+  'fisica::Ondas e Óptica::Ondas Gravitacionais': {
     intro: 'Ondas gravitacionais são ondulações do espaço-tempo previstas por Einstein e detectadas em 2015. Entenda o que são, como se formam e por que sua descoberta é importante.',
     article: `
       <section id="previsao"><h2>A previsão de Einstein</h2>

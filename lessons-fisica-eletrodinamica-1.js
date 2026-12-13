@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaEletrodinamica1 = {
-  'fisica::Eletrodinâmica I::Corrente Elétrica': {
+  'fisica::Eletricidade e Magnetismo::Corrente Elétrica': {
     intro: 'Corrente elétrica é o movimento ordenado de cargas. Aprenda a calcular sua intensidade e a diferenciar o sentido convencional do movimento real dos elétrons.',
     article: `
       <section id="definicao"><h2>Corrente elétrica</h2>
@@ -26,7 +26,7 @@ export const fisicaEletrodinamica1 = {
       {question:'Para que haja corrente elétrica em um condutor, é necessário:',options:['Apenas que ele esteja em repouso.','Portadores de carga livres e uma diferença de potencial.','Que ele seja um isolante.','Que não haja resistência.','Apenas que ele tenha massa.'],answer:1,explanation:'A corrente exige cargas livres e uma ddp que as impulsione. Sem ddp, não há movimento ordenado sustentado.'}
     ]
   },
-  'fisica::Eletrodinâmica I::Efeitos da Corrente Elétrica': {
+  'fisica::Eletricidade e Magnetismo::Efeitos da Corrente Elétrica': {
     intro: 'A corrente elétrica produz efeitos térmicos, magnéticos, químicos, luminosos e fisiológicos. Reconhecer esses efeitos ajuda a entender aplicações e riscos.',
     article: `
       <section id="termico"><h2>Efeito térmico</h2>
@@ -51,7 +51,7 @@ export const fisicaEletrodinamica1 = {
       {question:'O efeito fisiológico da corrente elétrica pode causar:',options:['Apenas aumento de massa.','Contrações musculares e riscos ao coração.','Produção de campo gravitacional.','Aumento da resistência do corpo a zero.','Ausência total de riscos.'],answer:1,explanation:'A corrente pelo corpo pode causar contrações, queimaduras e arritmias. A gravidade depende da intensidade, do tempo e do caminho percorrido.'}
     ]
   },
-  'fisica::Eletrodinâmica I::Carga Total e Ampère-hora': {
+  'fisica::Eletricidade e Magnetismo::Carga Total e Ampère-hora': {
     intro: 'Baterias armazenam energia química e fornecem carga elétrica. O ampère-hora é uma unidade de carga usada para medir a capacidade de uma bateria.',
     article: `
       <section id="carga"><h2>Carga total fornecida</h2>
@@ -77,7 +77,7 @@ export const fisicaEletrodinamica1 = {
       {question:'A capacidade efetiva de uma bateria pode ser menor que a nominal quando:',options:['A corrente é muito alta ou a bateria está desgastada.','A tensão é exatamente a nominal.','O aparelho está desligado.','A carga é zero.','A bateria é nova e a corrente é baixa.'],answer:0,explanation:'Correntes altas aumentam perdas internas e aquecimento; o desgaste reduz a capacidade ao longo dos ciclos. Por isso, a capacidade real pode ser menor que a nominal.'}
     ]
   },
-  'fisica::Eletrodinâmica I::Primeira Lei de Ohm': {
+  'fisica::Eletricidade e Magnetismo::Primeira Lei de Ohm': {
     intro: 'A primeira lei de Ohm relaciona tensão, corrente e resistência. Ela permite calcular o comportamento de resistores em circuitos.',
     article: `
       <section id="lei"><h2>A relação U = R·I</h2>
@@ -103,7 +103,7 @@ export const fisicaEletrodinamica1 = {
       {question:'Um resistor de 10 Ω é percorrido por 2 A. A potência dissipada é:',options:['5 W','10 W','20 W','40 W','100 W'],answer:3,explanation:'P = R·I² = 10 × 2² = 40 W. Também poderia ser calculada por P = U·I, com U = 10 × 2 = 20 V.'}
     ]
   },
-  'fisica::Eletrodinâmica I::Leis de Kirchhoff': {
+  'fisica::Eletricidade e Magnetismo::Leis de Kirchhoff': {
     intro: 'As leis de Kirchhoff organizam a análise de circuitos: a corrente se conserva nos nós e a tensão se conserva ao longo das malhas.',
     article: `
       <section id="no"><h2>Lei dos nós</h2>
@@ -129,7 +129,7 @@ export const fisicaEletrodinamica1 = {
       {question:'Em uma malha com uma fonte de 12 V e quedas de 4 V e 8 V, a soma algébrica das tensões é:',options:['0 V','4 V','8 V','12 V','24 V'],answer:0,explanation:'A fonte fornece 12 V e os resistores dissipam 4 + 8 = 12 V. A soma algébrica é 12 − 12 = 0, como prevê a lei das malhas.'}
     ]
   },
-  'fisica::Eletrodinâmica I::Circuito Elétrico Simples': {
+  'fisica::Eletricidade e Magnetismo::Circuito Elétrico Simples': {
     intro: 'Um circuito elétrico simples tem fonte, condutores, carga e interruptor. Aprenda a identificar seus elementos e a reconhecer ligações em série e em paralelo.',
     article: `
       <section id="elementos"><h2>Elementos do circuito</h2>
@@ -155,7 +155,7 @@ export const fisicaEletrodinamica1 = {
       {question:'Um curto-circuito ocorre quando:',options:['O circuito é aberto.','Um caminho de resistência muito baixa desvia a corrente.','A resistência aumenta muito.','A fonte é desligada.','A corrente se torna nula.'],answer:1,explanation:'O curto-circuito oferece um caminho de baixa resistência, permitindo corrente elevada e podendo danificar a fonte ou causar incêndio.'}
     ]
   },
-  'fisica::Eletrodinâmica I::Segunda Lei de Ohm': {
+  'fisica::Eletricidade e Magnetismo::Segunda Lei de Ohm': {
     intro: 'A resistência de um condutor depende do material, do comprimento e da área da seção transversal. A segunda lei de Ohm expressa essa relação.',
     article: `
       <section id="formula"><h2>A fórmula da resistência</h2>
@@ -181,7 +181,7 @@ export const fisicaEletrodinamica1 = {
       {question:'Um fio de 10 m tem resistência de 5 Ω. Outro fio do mesmo material e mesma área, com 20 m, terá:',options:['2,5 Ω','5 Ω','10 Ω','20 Ω','40 Ω'],answer:2,explanation:'O comprimento dobrou e a resistência é proporcional a L. Portanto, R = 2 × 5 = 10 Ω.'}
     ]
   },
-  'fisica::Eletrodinâmica I::Circuitos Elétricos': {
+  'fisica::Eletricidade e Magnetismo::Circuitos Elétricos': {
     intro: 'Circuitos elétricos combinam componentes em série e em paralelo. Aprenda a calcular resistência equivalente, corrente e tensão em cada trecho.',
     article: `
       <section id="serie"><h2>Associação em série</h2>

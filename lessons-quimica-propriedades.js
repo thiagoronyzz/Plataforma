@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaPropriedades = {
-  'quimica::Propriedades da Matéria::Estados Físicos da Matéria': {
+  'quimica::Matéria, Misturas e Atomística::Estados Físicos da Matéria': {
     intro: 'Sólidos, líquidos e gases diferem no modo como as partículas se organizam e se movimentam. Entenda os estados, as mudanças de estado e como ler um gráfico de aquecimento.',
     article: `
       <section id="estados"><h2>Três estados, três organizações</h2>
@@ -34,7 +34,7 @@ export const quimicaPropriedades = {
       {question:'Por que a água ferve abaixo de 100 °C em cidades de grande altitude?',options:['porque a água é impura','porque a pressão atmosférica é menor','porque o calor específico aumenta','porque há menos oxigênio','porque a temperatura ambiente é menor'],answer:1,explanation:'O ponto de ebulição depende da pressão externa; em altitude maior, a pressão atmosférica é menor e a água ferve a temperaturas mais baixas.'}
     ]
   },
-  'quimica::Propriedades da Matéria::Propriedades Gerais da Matéria': {
+  'quimica::Matéria, Misturas e Atomística::Propriedades Gerais da Matéria': {
     intro: 'Massa, volume, inércia e porosidade caracterizam toda matéria, mas não identificam substâncias. Entenda o que é geral, o que é específico e por que a distinção importa.',
     article: `
       <section id="conceito"><h2>O que são propriedades gerais</h2>
@@ -64,7 +64,7 @@ export const quimicaPropriedades = {
       {question:'1 litro corresponde a:',options:['1 cm³','10 cm³','1 dm³','1 m³','100 dm³'],answer:2,explanation:'1 L = 1 dm³ = 1 000 cm³ = 1 000 mL. É a equivalência mais usada em medidas de laboratório.'}
     ]
   },
-  'quimica::Propriedades da Matéria::Propriedades Específicas da Matéria': {
+  'quimica::Matéria, Misturas e Atomística::Propriedades Específicas da Matéria': {
     intro: 'Densidade, pontos de fusão e ebulição, solubilidade e dureza identificam substâncias. Aprenda a calculá-las e a usá-las para reconhecer materiais.',
     article: `
       <section id="conceito"><h2>O que identifica uma substância</h2>
@@ -98,7 +98,7 @@ export const quimicaPropriedades = {
       {question:'Para separar sucata de ferro de outros materiais em uma recicladora, a propriedade mais útil é:',options:['a cor','o magnetismo','o sabor','a solubilidade em água','a dureza'],answer:1,explanation:'O ferro é ferromagnético; um eletroímã separa a sucata ferrosa das demais frações.'}
     ]
   },
-  'quimica::Propriedades da Matéria::Substâncias Puras e Misturas': {
+  'quimica::Matéria, Misturas e Atomística::Substâncias Puras e Misturas': {
     intro: 'Substância pura tem composição fixa; mistura reúne duas ou mais substâncias. Aprenda a classificar sistemas, contar fases e usar gráficos para distinguir os dois casos.',
     article: `
       <section id="substancia"><h2>Substância pura: simples ou composta</h2>
@@ -128,7 +128,7 @@ export const quimicaPropriedades = {
       {question:'O granito é classificado como:',options:['substância composta','substância simples','mistura homogênea','mistura heterogênea','solução'],answer:3,explanation:'O granito é uma rocha formada por mica, quartzo e feldspato — três componentes e três fases visíveis.'}
     ]
   },
-  'quimica::Propriedades da Matéria::Transformações Físicas e Químicas': {
+  'quimica::Matéria, Misturas e Atomística::Transformações Físicas e Químicas': {
     intro: 'Em uma transformação física, a substância continua a mesma; na química, novas substâncias se formam. Aprenda a reconhecer as evidências e a evitar falsos indícios.',
     article: `
       <section id="fisica"><h2>Transformações físicas</h2>

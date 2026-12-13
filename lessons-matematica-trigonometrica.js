@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaTrigonometrica = {
-  'matematica::Função Trigonométrica::Funções Seno, Cosseno e Tangente': {
+  'matematica::Funções Exponencial, Logarítmica e Trigonométrica::Funções Seno, Cosseno e Tangente': {
     intro: 'Seno e cosseno descrevem posições no ciclo trigonométrico; a tangente relaciona as duas. Entenda os sinais, os valores notáveis e as relações fundamentais.',
     article: `
       <section id="ciclo"><h2>O ciclo trigonométrico</h2>
@@ -30,7 +30,7 @@ export const matematicaTrigonometrica = {
       {question:'Se sen α = 3/5 e α está no segundo quadrante, então cos α é:',options:['4/5','−4/5','3/5','−3/5','−3/4'],answer:1,explanation:'cos²α = 1 − 9/25 = 16/25, então cos α = ±4/5. No segundo quadrante o cosseno é negativo: −4/5.'}
     ]
   },
-  'matematica::Função Trigonométrica::Gráficos das Funções Trigonométricas': {
+  'matematica::Funções Exponencial, Logarítmica e Trigonométrica::Gráficos das Funções Trigonométricas': {
     intro: 'As funções trigonométricas são periódicas. Aprenda a ler período, amplitude e deslocamentos — e a esboçar gráficos sem tabelas enormes.',
     article: `
       <section id="seno"><h2>Gráfico do seno e do cosseno</h2>
@@ -60,7 +60,7 @@ export const matematicaTrigonometrica = {
       {question:'O gráfico de y = cos x em relação ao de y = sen x é:',options:['idêntico','deslocado de 90°','deslocado de 180°','invertido verticalmente','com período diferente'],answer:1,explanation:'cos x = sen(x + 90°); o gráfico do cosseno é o do seno deslocado 90° para a esquerda.'}
     ]
   },
-  'matematica::Função Trigonométrica::Equações Trigonométricas': {
+  'matematica::Funções Exponencial, Logarítmica e Trigonométrica::Equações Trigonométricas': {
     intro: 'Equações trigonométricas têm infinitas soluções por causa da periodicidade. Aprenda a escrever a solução geral e a restringir ao intervalo pedido.',
     article: `
       <section id="geral"><h2>Por que há infinitas soluções</h2>

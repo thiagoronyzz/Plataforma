@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaOrganica1 = {
-  'quimica::Química Orgânica I::Introdução à Química Orgânica': {
+  'quimica::Química Orgânica e Polímeros::Introdução à Química Orgânica': {
     intro: 'A química orgânica estuda os compostos de carbono. Entender por que o carbono forma tantas substâncias é o primeiro passo do módulo.',
     article: `
       <section id="historia"><h2>De “orgânica” a química do carbono</h2>
@@ -30,7 +30,7 @@ export const quimicaOrganica1 = {
       {question:'Qual composto é normalmente tratado como inorgânico?',options:['etanol','ácido acético','CO₂','metano','glicose'],answer:2,explanation:'O dióxido de carbono é classificado como inorgânico apesar de conter carbono.'}
     ]
   },
-  'quimica::Química Orgânica I::Cadeias Carbônicas': {
+  'quimica::Química Orgânica e Polímeros::Cadeias Carbônicas': {
     intro: 'Classificar cadeias carbônicas é classificar moléculas. Aberta ou fechada, saturada ou insaturada, homogênea ou heterogênea: cada critério revela propriedades.',
     article: `
       <section id="aberta"><h2>Cadeias abertas e fechadas</h2>
@@ -60,7 +60,7 @@ export const quimicaOrganica1 = {
       {question:'Comparando butano e isobutano, o de menor ponto de ebulição é:',options:['butano','isobutano','ambos iguais','depende da cor','não se pode dizer'],answer:1,explanation:'A ramificação reduz a área de contato e enfraquece as forças intermoleculares.'}
     ]
   },
-  'quimica::Química Orgânica I::Funções Orgânicas Oxigenadas': {
+  'quimica::Química Orgânica e Polímeros::Funções Orgânicas Oxigenadas': {
     intro: 'Álcool, fenol, éter, aldeído, cetona, ácido carboxílico e éster são as funções oxigenadas mais cobradas. Reconhecê-las é meio caminho da questão.',
     article: `
       <section id="alcool"><h2>Álcool e fenol</h2>
@@ -90,7 +90,7 @@ export const quimicaOrganica1 = {
       {question:'Ésteres são responsáveis por:',options:['acidez de frutas','aromas característicos de frutas','sabor salgado','cor dos alimentos','alcalinidade'],answer:1,explanation:'Muitos ésteres voláteis têm odores agradáveis e compõem aromas naturais e artificiais.'}
     ]
   },
-  'quimica::Química Orgânica I::Funções Orgânicas Nitrogenadas': {
+  'quimica::Química Orgânica e Polímeros::Funções Orgânicas Nitrogenadas': {
     intro: 'Aminas, amidas, nitrilas e nitrocompostos reúnem as funções nitrogenadas mais comuns, presentes de fármacos a explosivos.',
     article: `
       <section id="aminas"><h2>Aminas</h2>
@@ -120,7 +120,7 @@ export const quimicaOrganica1 = {
       {question:'O composto CH₃CN pertence à função:',options:['amina','amida','nitrila','nitrocomposto','ácido'],answer:2,explanation:'O grupo C≡N caracteriza as nitrilas.'}
     ]
   },
-  'quimica::Química Orgânica I::Propriedades Físicas e Químicas dos Compostos Orgânicos': {
+  'quimica::Química Orgânica e Polímeros::Propriedades Físicas e Químicas dos Compostos Orgânicos': {
     intro: 'Ponto de ebulição, solubilidade e reatividade decorrem da estrutura. Polaridade e forças intermoleculares explicam o comportamento dos compostos orgânicos.',
     article: `
       <section id="intermoleculares"><h2>Forças intermoleculares</h2>
@@ -150,7 +150,7 @@ export const quimicaOrganica1 = {
       {question:'Ácidos carboxílicos são mais ácidos que álcoois porque:',options:['têm mais carbono','o ânion é estabilizado por ressonância','têm maior massa','formam gases','são apolares'],answer:1,explanation:'A carga negativa do carboxilato é distribuída entre dois oxigênios.'}
     ]
   },
-  'quimica::Química Orgânica I::Outras Funções': {
+  'quimica::Química Orgânica e Polímeros::Outras Funções': {
     intro: 'Haletos, compostos sulfurados, organometálicos e derivados de ácido completam o quadro funcional da química orgânica.',
     article: `
       <section id="haletos"><h2>Haletos orgânicos</h2>
@@ -180,7 +180,7 @@ export const quimicaOrganica1 = {
       {question:'Reagentes de Grignard são utilizados para:',options:['formar ligações carbono-carbono','purificar água','medir pH','tingir tecidos','produzir oxigênio'],answer:0,explanation:'São organometálicos reativos que constroem novas ligações C–C.'}
     ]
   },
-  'quimica::Química Orgânica I::Nomenclatura IUPAC': {
+  'quimica::Química Orgânica e Polímeros::Nomenclatura IUPAC': {
     intro: 'A nomenclatura oficial permite nomear qualquer composto orgânico a partir da estrutura. Prefixo, infixo e sufixo contam a história da molécula.',
     article: `
       <section id="estrutura"><h2>Estrutura do nome</h2>
@@ -210,7 +210,7 @@ export const quimicaOrganica1 = {
       {question:'A numeração da cadeia deve começar pela extremidade que:',options:['tem maior massa','dá o menor localizador ao grupo funcional','tem mais hidrogênios','é mais ramificada','é mais longa'],answer:1,explanation:'A regra busca os menores números possíveis para função e insaturação.'}
     ]
   },
-  'quimica::Química Orgânica I::Biomoléculas': {
+  'quimica::Química Orgânica e Polímeros::Biomoléculas': {
     intro: 'Carboidratos, lipídios, proteínas e ácidos nucleicos são as moléculas da vida. Suas estruturas repetem as funções orgânicas estudadas.',
     article: `
       <section id="carboidratos"><h2>Carboidratos</h2>

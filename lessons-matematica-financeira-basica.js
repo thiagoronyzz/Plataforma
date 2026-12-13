@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaFinanceiraBasica = {
-  'matematica::Matemática Financeira Básica::Lucro, Custo e Faturamento': {
+  'matematica::Matemática Financeira::Lucro, Custo e Faturamento': {
     intro: 'Lucro, custo e faturamento são três números diferentes. Entenda como se relacionam, calcule margens com a base correta e encontre o ponto de equilíbrio de um negócio.',
     article: `
       <section id="tres-numeros"><h2>Três números, três significados</h2>
@@ -30,7 +30,7 @@ export const matematicaFinanceiraBasica = {
       {question:'Uma empresa fatura R$ 50 000 e tem custo total de R$ 47 000. Aumentando o volume de vendas com o mesmo preço e o mesmo custo variável, o lucro:',options:['permanece igual, pois a margem é fixa','aumenta, porque cada unidade extra contribui com preço menos custo variável','diminui, porque o custo fixo cresce','dobra exatamente com o volume','não pode ser previsto'],answer:1,explanation:'Acima do ponto de equilíbrio, cada unidade adicional gera receita menos custo variável de lucro; o custo fixo não muda com o volume.'}
     ]
   },
-  'matematica::Matemática Financeira Básica::Juros Simples': {
+  'matematica::Matemática Financeira::Juros Simples': {
     intro: 'Nos juros simples, a taxa incide sempre sobre o capital inicial. Domine a fórmula, converta prazos e resolva problemas de capital, taxa e tempo.',
     article: `
       <section id="formula"><h2>A fórmula e o seu significado</h2>
@@ -60,7 +60,7 @@ export const matematicaFinanceiraBasica = {
       {question:'Se 12% ao ano e 5 meses forem usados sem conversão de unidades na fórmula J = C · i · t, o resultado será:',options:['igual ao correto','12 vezes maior que o correto','12 vezes menor que o correto','o dobro do correto','sempre zero'],answer:1,explanation:'Usar i = 0,12 com t = 5 (meses) equivale a 60% de juros em vez de 5%, pois calcula 12% ao mês. O valor fica 12 vezes maior.'}
     ]
   },
-  'matematica::Matemática Financeira Básica::Descontos': {
+  'matematica::Matemática Financeira::Descontos': {
     intro: 'Desconto não é só subtrair uma porcentagem: há desconto comercial e desconto racional, com bases diferentes. Aprenda a distinguir, calcular e comparar.',
     article: `
       <section id="tipos"><h2>Dois modos de descontar</h2>

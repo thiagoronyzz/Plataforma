@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaSeparacao = {
-  'quimica::Processos de Separação de Misturas::Separação de Misturas Heterogêneas': {
+  'quimica::Matéria, Misturas e Atomística::Separação de Misturas Heterogêneas': {
     intro: 'Em misturas heterogêneas, as fases podem ser vistas ou detectadas — e é por isso que os métodos de separação são mecânicos. Conheça os processos e saiba escolher o mais adequado.',
     article: `
       <section id="solido-solido"><h2>Sólido + sólido</h2>
@@ -30,7 +30,7 @@ export const quimicaSeparacao = {
       {question:'A levigação, usada no garimpo, baseia-se na diferença de:',options:['solubilidade','densidade','temperatura de ebulição','magnetismo','cor'],answer:1,explanation:'A corrente de água arrasta o material menos denso e deixa o mais denso (ouro, por exemplo) no fundo da bateia.'}
     ]
   },
-  'quimica::Processos de Separação de Misturas::Separação de Misturas Homogêneas': {
+  'quimica::Matéria, Misturas e Atomística::Separação de Misturas Homogêneas': {
     intro: 'Em misturas homogêneas não há fases para separar mecanicamente: é preciso usar diferenças de ponto de ebulição, solubilidade ou volatilidade.',
     article: `
       <section id="destilacao"><h2>Destilação simples</h2>
@@ -64,7 +64,7 @@ export const quimicaSeparacao = {
       {question:'A extração por solvente se baseia na diferença de:',options:['densidade','ponto de fusão','solubilidade','condutividade','dureza'],answer:2,explanation:'O soluto migra para o solvente em que é mais solúvel, desde que os dois solventes sejam imiscíveis.'}
     ]
   },
-  'quimica::Processos de Separação de Misturas::Métodos Especiais': {
+  'quimica::Matéria, Misturas e Atomística::Métodos Especiais': {
     intro: 'Alguns métodos separam misturas muito finas ou de composição complexa: cromatografia, destilação do petróleo, liquefação do ar, osmose reversa e troca iônica.',
     article: `
       <section id="cromatografia"><h2>Cromatografia</h2>
@@ -98,7 +98,7 @@ export const quimicaSeparacao = {
       {question:'O craqueamento do petróleo, que quebra moléculas grandes em menores, é um processo:',options:['físico de separação','químico','de filtração','de decantação','de sublimação'],answer:1,explanation:'Romper ligações e formar novas moléculas é transformação química, ao contrário da destilação, que apenas separa.'}
     ]
   },
-  'quimica::Processos de Separação de Misturas::Aplicações Cotidianas': {
+  'quimica::Matéria, Misturas e Atomística::Aplicações Cotidianas': {
     intro: 'Tratamento de água, salinas, café, leite e mineração usam os mesmos métodos de separação estudados em laboratório. Veja como a química explica o dia a dia.',
     article: `
       <section id="eta"><h2>Estação de tratamento de água</h2>

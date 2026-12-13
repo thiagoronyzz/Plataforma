@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaMedieval = {
-  'historia::Idade Média::Feudalismo': {
+  'historia::Antiguidade e Idade Média::Feudalismo': {
     intro: 'O feudalismo não foi um sistema único nem uniforme. Foi um conjunto de relações de dependência que organizou terra, trabalho e poder em boa parte da Europa ocidental.',
     article: `
       <section id="senhorio"><h2>Terra e trabalho</h2>
@@ -29,7 +29,7 @@ export const historiaMedieval = {
       {question:'A burguesia medieval era formada principalmente por:',options:['nobres proprietários de terra','comerciantes e artesãos enriquecidos','servos fugidos','monges','soldados mercenários'],answer:1,explanation:'O grupo ligado ao comércio e ao crédito cresceu nas cidades.'}
     ]
   },
-  'historia::Idade Média::Igreja Medieval e Poder Religioso': {
+  'historia::Antiguidade e Idade Média::Igreja Medieval e Poder Religioso': {
     intro: 'A Igreja foi a instituição mais duradoura da Idade Média. Unia fiéis, terras e saber, e disputou com imperadores a primazia sobre o poder temporal.',
     article: `
       <section id="estrutura"><h2>Organização e riqueza</h2>
@@ -58,7 +58,7 @@ export const historiaMedieval = {
       {question:'O estilo gótico se distingue do românico por:',options:['muros mais espessos','arcos ogivais, vitrais e verticalidade','ausência de torres','pinturas rupestres','uso de concreto'],answer:1,explanation:'A busca por luz e altura marca as catedrais góticas.'}
     ]
   },
-  'historia::Idade Média::Império Bizantino': {
+  'historia::Antiguidade e Idade Média::Império Bizantino': {
     intro: 'Enquanto o Ocidente se fragmentava, Constantinopla manteve Estado centralizado, comércio próspero e herança greco-romana. Bizâncio sobreviveu mil anos ao fim de Roma.',
     article: `
       <section id="fundacao"><h2>Da fundação à grandeza</h2>
@@ -87,7 +87,7 @@ export const historiaMedieval = {
       {question:'A posição de Constantinopla era estratégica porque:',options:['ficava no deserto','controlava rotas entre Mar Negro e Mediterrâneo','era cercada por montanhas','estava longe do comércio','não tinha porto'],answer:1,explanation:'O Bósforo ligava duas áreas comerciais importantes.'}
     ]
   },
-  'historia::Idade Média::Civilização Islâmica': {
+  'historia::Antiguidade e Idade Média::Civilização Islâmica': {
     intro: 'Em menos de um século, o Islã uniu tribos árabes e formou um império da Península Ibérica à Ásia Central, preservando e ampliando o conhecimento grego.',
     article: `
       <section id="origem"><h2>Origem e expansão</h2>
@@ -116,7 +116,7 @@ export const historiaMedieval = {
       {question:'A Península Ibérica islâmica foi importante porque:',options:['isolou a Europa','serviu de ponte cultural e científica','proibiu o comércio','acabou com as cidades','eliminou a agricultura'],answer:1,explanation:'Por ali circularam textos e técnicas entre os dois mundos.'}
     ]
   },
-  'historia::Idade Média::Cruzadas': {
+  'historia::Antiguidade e Idade Média::Cruzadas': {
     intro: 'As Cruzadas foram peregrinações armadas que uniram fé, política e interesses comerciais. Redesenharam o comércio mediterrânico e deixaram marcas duradouras.',
     article: `
       <section id="contexto"><h2>Contexto e motivações</h2>
@@ -145,7 +145,7 @@ export const historiaMedieval = {
       {question:'As ordens militares, como os templários, acumularam:',options:['apenas armas','terras e funções financeiras','bibliotecas','rotas marítimas','cargos papais'],answer:1,explanation:'Elas administravam bens e serviços de crédito.'}
     ]
   },
-  'historia::Idade Média::Crise do Feudalismo e Transição para a Modernidade': {
+  'historia::Antiguidade e Idade Média::Crise do Feudalismo e Transição para a Modernidade': {
     intro: 'Fome, peste e guerra derrubaram a população europeia no século XIV. A crise desorganizou o senhorio e abriu caminho para Estados centralizados e economia de mercado.',
     article: `
       <section id="crise"><h2>A crise do século XIV</h2>

@@ -1,5 +1,5 @@
 export const divisibilidade = {
-  'matematica::Fundamentos da Matemática::Critérios de Divisibilidade': {
+  'matematica::Números e Operações::Critérios de Divisibilidade': {
     intro: 'Use propriedades do sistema decimal para reconhecer divisibilidade e entenda por que os critérios funcionam.',
     article: `
     <section id="significado"><h2>Dividir exatamente</h2><p>Um inteiro a é divisível por um inteiro não nulo b quando existe um inteiro k tal que a = b × k. Em uma divisão de inteiros positivos, isso significa que o resto é zero. Por exemplo, 84 é divisível por 7 porque 84 = 7 × 12; 85 não é, pois 85 = 7 × 12 + 1.</p><p>Os critérios são atalhos que permitem decidir sobre certos divisores sem executar toda a divisão. Eles decorrem do valor posicional dos algarismos, não de coincidências. Não ser divisível por 2, por exemplo, não diz nada sobre ser ou não divisível por 3.</p></section>
@@ -16,7 +16,7 @@ export const divisibilidade = {
       {question:'Uma pessoa afirma que todo número divisível por 2 e por 4 é divisível por 8. Qual exemplo refuta a afirmação?',options:['8','12','16','24','32'],answer:1,explanation:'12 é divisível por 2 e por 4, mas 12 ÷ 8 não é inteiro. Os demais exemplos são divisíveis por 8.'}
     ]
   },
-  'matematica::Fundamentos da Matemática::Múltiplos e Divisores': {
+  'matematica::Números e Operações::Múltiplos e Divisores': {
     intro: 'Diferencie formar múltiplos de encontrar divisores e use essas ideias para resolver problemas de agrupamento e repetição.',
     article: `
     <section id="multiplos"><h2>Múltiplos: resultados de uma multiplicação</h2><p>Um inteiro m é múltiplo de um inteiro n quando m = n × k para algum inteiro k. Por exemplo, 0, 6, 12, 18 e 24 são múltiplos não negativos de 6; −6 também é múltiplo de 6 se considerarmos multiplicadores inteiros. O zero é múltiplo de qualquer inteiro, pois n × 0 = 0.</p><p>Para um número não nulo, há infinitos múltiplos inteiros. Listar alguns deles é útil em problemas de acontecimentos periódicos, mas uma lista curta não prova, por si só, que não há uma solução maior.</p><figure class="visual-block"><figcaption>Múltiplos não negativos de 6 e de 8</figcaption><p>6: 0, 6, 12, 18, <strong>24</strong>, 30, 36, 42, <strong>48</strong>, …</p><p>8: 0, 8, 16, <strong>24</strong>, 32, 40, <strong>48</strong>, …</p><p>24 e 48 são exemplos de múltiplos comuns.</p></figure></section>
@@ -33,7 +33,7 @@ export const divisibilidade = {
       {question:'Quantos divisores positivos tem 36?',options:['6','8','9','10','12'],answer:2,explanation:'São 1, 2, 3, 4, 6, 9, 12, 18 e 36: nove. Na fatoração 2² × 3², há 3 × 3 escolhas de expoentes.'}
     ]
   },
-  'matematica::Fundamentos da Matemática::MMC e MDC': {
+  'matematica::Números e Operações::MMC e MDC': {
     intro: 'Compare o mínimo múltiplo comum e o máximo divisor comum e aprenda a decidir qual ideia usar em cada problema.',
     article: `
     <section id="distincao"><h2>Duas perguntas diferentes</h2><p>O mínimo múltiplo comum de dois inteiros positivos é o menor inteiro positivo que é múltiplo de ambos. O máximo divisor comum é o maior inteiro positivo que divide ambos. Embora os nomes sejam parecidos, eles respondem a perguntas opostas: o MMC procura um encontro entre múltiplos; o MDC procura o maior divisor compartilhado.</p><p>Considere 12 e 18. Os múltiplos positivos de 12 começam em 12, 24, 36; os de 18 começam em 18, 36. Logo, MMC(12, 18) = 36. Os divisores positivos comuns são 1, 2, 3 e 6; portanto, MDC(12, 18) = 6.</p><figure class="visual-block"><figcaption>O mesmo par, duas relações</figcaption><p>12 → 12, 24, <strong>36</strong>, 48, …</p><p>18 → 18, <strong>36</strong>, 54, … &nbsp; Primeiro múltiplo positivo comum: 36.</p><p>Divisores comuns: 1, 2, 3, <strong>6</strong>. &nbsp; Maior divisor comum: 6.</p></figure><p>O zero é múltiplo comum de quaisquer inteiros, mas não é considerado no MMC de números positivos porque buscamos o menor múltiplo <strong>positivo</strong>.</p></section>

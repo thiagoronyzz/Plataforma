@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const razaoProporcao = {
-  'matematica::Razão, Proporção e Regra de Três::Razão': {
+  'matematica::Proporcionalidade e Porcentagem::Razão': {
     intro: 'Razão compara duas grandezas por divisão. Aprenda a distinguir parte-todo de parte-parte, lidar com unidades e interpretar escalas e taxas.',
     article: `
       <section id="ideia"><h2>Comparar por divisão</h2>
@@ -30,7 +30,7 @@ export const razaoProporcao = {
       {question:'A razão entre meninos e meninas é 3 : 5. A fração da turma formada por meninos é:',options:['3/5','5/8','3/8','8/3','5/3'],answer:2,explanation:'A razão 3 : 5 compara meninos com meninas, não com o total. O total é 3 + 5 = 8 partes, então meninos representam 3/8 da turma.'}
     ]
   },
-  'matematica::Razão, Proporção e Regra de Três::Proporção': {
+  'matematica::Proporcionalidade e Porcentagem::Proporção': {
     intro: 'Proporção é a igualdade entre duas razões. Use produtos cruzados para resolver termos desconhecidos e reconheça quando a relação é realmente proporcional.',
     article: `
       <section id="igualdade"><h2>Duas razões iguais</h2>
@@ -58,7 +58,7 @@ export const razaoProporcao = {
       {question:'Qual situação NÃO é necessariamente proporcional?',options:['O preço e a quantidade de um produto com preço por quilograma fixo.','A distância percorrida e o tempo, com velocidade constante.','A idade de duas pessoas ao longo dos anos.','A quantidade de tinta e a área pintada, com a mesma demão.','Os ingredientes de uma receita e o número de porções.'],answer:2,explanation:'As idades aumentam somando a mesma quantidade de anos, mas a razão entre elas muda. Por exemplo, 10 e 15 estão na razão 2 : 3; dez anos depois, 20 e 25 estão na razão 4 : 5.'}
     ]
   },
-  'matematica::Razão, Proporção e Regra de Três::Grandezas Diretamente e Inversamente Proporcionais': {
+  'matematica::Proporcionalidade e Porcentagem::Grandezas Diretamente e Inversamente Proporcionais': {
     intro: 'Duas grandezas podem variar com razão constante ou com produto constante. Aprenda a distinguir proporcionalidade direta e inversa em tabelas, gráficos e problemas.',
     article: `
       <section id="direta"><h2>Proporcionalidade direta</h2>

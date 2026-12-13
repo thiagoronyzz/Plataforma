@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const regraTresDivisao = {
-  'matematica::Razão, Proporção e Regra de Três::Regra de Três Simples': {
+  'matematica::Proporcionalidade e Porcentagem::Regra de Três Simples': {
     intro: 'Regra de três simples resolve problemas com duas grandezas proporcionais. Aprenda a montar a tabela, decidir entre direta e inversa e conferir a resposta.',
     article: `
       <section id="estrutura"><h2>Três valores conhecidos, um desconhecido</h2>
@@ -32,7 +32,7 @@ export const regraTresDivisao = {
       {question:'Qual situação NÃO pode ser modelada por uma regra de três simples como proporção direta?',options:['Preço e quantidade, com preço unitário fixo.','Ingredientes e número de porções, em uma receita.','Distância e tempo, com velocidade constante.','Idade de duas pessoas ao longo dos anos.','Quantidade de tinta e área pintada, com a mesma demão.'],answer:3,explanation:'As idades aumentam somando a mesma quantidade de anos, mas a razão entre elas não permanece constante. Por isso, a relação não é diretamente proporcional.'}
     ]
   },
-  'matematica::Razão, Proporção e Regra de Três::Regra de Três Composta': {
+  'matematica::Proporcionalidade e Porcentagem::Regra de Três Composta': {
     intro: 'Com três ou mais grandezas, analise cada relação separadamente. Aprenda a montar a proporção composta e a decidir o que inverter.',
     article: `
       <section id="ideia"><h2>Quando há mais de duas grandezas</h2>
@@ -63,7 +63,7 @@ export const regraTresDivisao = {
       {question:'Ao montar uma regra de três composta, o primeiro passo é:',options:['inverter todas as razões.','somar os valores da tabela.','identificar as grandezas e a incógnita.','multiplicar todos os números.','ignorar as unidades.'],answer:2,explanation:'Antes de calcular, é preciso saber quais grandezas participam e qual delas é a incógnita. Só então se analisa, uma a uma, se a relação é direta ou inversa.'}
     ]
   },
-  'matematica::Razão, Proporção e Regra de Três::Divisão Proporcional': {
+  'matematica::Proporcionalidade e Porcentagem::Divisão Proporcional': {
     intro: 'Dividir uma quantia em partes proporcionais exige mais do que dividir igualmente. Aprenda a usar partes, coeficiente de proporcionalidade e divisão inversa.',
     article: `
       <section id="ideia"><h2>Partes proporcionais</h2>

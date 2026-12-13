@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const historiaEntreGuerras = {
-  'historia::Período Entre-Guerras::Revolução Russa': {
+  'historia::Imperialismo e Guerras Mundiais::Revolução Russa': {
     intro: 'Em 1917, a Rússia passou da monarquia czarista ao primeiro Estado socialista da história, em um processo que combinou guerra, fome e organização política.',
     article: `
       <section id="czarismo"><h2>A crise do czarismo</h2>
@@ -29,7 +29,7 @@ export const historiaEntreGuerras = {
       {question:'A URSS foi criada em:',options:['1922','1917','1921','1924','1918'],answer:0,explanation:'Uniu as repúblicas soviéticas.'}
     ]
   },
-  'historia::Período Entre-Guerras::Crise de 1929 e New Deal': {
+  'historia::Imperialismo e Guerras Mundiais::Crise de 1929 e New Deal': {
     intro: 'A quebra da Bolsa de Nova York derrubou a economia mundial e mostrou os limites do liberalismo. O New Deal respondeu com intervenção estatal.',
     article: `
       <section id="boom"><h2>Os anos 20 americanos</h2>
@@ -58,7 +58,7 @@ export const historiaEntreGuerras = {
       {question:'A crise se espalhou pelo mundo porque:',options:['os países dependiam de empréstimos e comércio com os EUA','houve invasão militar','todos usavam a mesma moeda','a ONU interveio','o petróleo acabou'],answer:0,explanation:'O padrão-ouro e os empréstimos propagaram a recessão.'}
     ]
   },
-  'historia::Período Entre-Guerras::Nazifascismo e Regimes Totalitários': {
+  'historia::Imperialismo e Guerras Mundiais::Nazifascismo e Regimes Totalitários': {
     intro: 'Fascismo, nazismo e stalinismo combinaram partido único, propaganda e violência. O contexto de crise e humilhação explica seu avanço nos anos 1930.',
     article: `
       <section id="fascismo"><h2>O fascismo italiano</h2>
@@ -87,7 +87,7 @@ export const historiaEntreGuerras = {
       {question:'O Grande Terror de Stálin ocorreu entre:',options:['1936 e 1938','1917 e 1921','1929 e 1932','1941 e 1945','1945 e 1953'],answer:0,explanation:'Foi marcado por expurgos e execuções.'}
     ]
   },
-  'historia::Período Entre-Guerras::Guerra Civil Espanhola': {
+  'historia::Imperialismo e Guerras Mundiais::Guerra Civil Espanhola': {
     intro: 'Entre 1936 e 1939, a Espanha viveu uma guerra civil que antecipou a Segunda Guerra, com intervenção de nazistas, fascistas e soviéticos.',
     article: `
       <section id="republica"><h2>A Segunda República</h2>

@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const biologiaMetabolismo = {
-  'biologia::Metabolismo Energético::Metabolismo e ATP': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Metabolismo e ATP': {
     intro: 'A célula não usa energia de uma vez: ela a converte em ATP, moeda pequena e recarregável. Entender esse ciclo é entender o metabolismo.',
     article: `
       <section id="atp"><h2>A estrutura do ATP</h2>
@@ -29,7 +29,7 @@ export const biologiaMetabolismo = {
       {question:'A fermentação é necessária porque:',options:['produz muito ATP','regenera NAD⁺ e mantém a glicólise','consome oxigênio','forma glicose','elimina o piruvato'],answer:1,explanation:'Sem NAD⁺, a glicólise pararia.'}
     ]
   },
-  'biologia::Metabolismo Energético::Respiração Celular': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Respiração Celular': {
     intro: 'A respiração celular extrai energia da glicose em etapas. É o processo que sustenta a vida de quase todos os organismos complexos.',
     article: `
       <section id="etapas"><h2>Três etapas e seus lugares</h2>
@@ -58,7 +58,7 @@ export const biologiaMetabolismo = {
       {question:'O cianeto é letal porque:',options:['inibe a glicólise','bloqueia a cadeia respiratória e a produção de ATP','destrói o DNA','impede a fotossíntese','aumenta o ATP'],answer:1,explanation:'Sem cadeia respiratória, a produção de ATP despenca.'}
     ]
   },
-  'biologia::Metabolismo Energético::Fermentação': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Fermentação': {
     intro: 'Sem oxigênio, a célula não desiste: muda de rota. A fermentação garante energia rápida, ao custo de baixo rendimento.',
     article: `
       <section id="alcolica"><h2>Fermentação alcoólica</h2>
@@ -87,7 +87,7 @@ export const biologiaMetabolismo = {
       {question:'A fermentação usada na panificação é importante porque o CO₂:',options:['mata a levedura','faz a massa crescer','produz álcool','gera ATP','consome oxigênio'],answer:1,explanation:'As bolhas de gás expandem a massa.'}
     ]
   },
-  'biologia::Metabolismo Energético::Fotossíntese': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Fotossíntese': {
     intro: 'A fotossíntese converte luz em energia química e sustenta quase toda a vida na Terra. Toda cadeia alimentar começa nela.',
     article: `
       <section id="equacao"><h2>A equação e o balanço</h2>
@@ -116,7 +116,7 @@ export const biologiaMetabolismo = {
       {question:'A fotossíntese é uma reação:',options:['exotérmica','endotérmica','de neutralização','anaeróbia obrigatória','apenas química'],answer:1,explanation:'Ela armazena energia da luz nas ligações orgânicas.'}
     ]
   },
-  'biologia::Metabolismo Energético::Quimiossíntese': {
+  'biologia::Citologia, Metabolismo e Biologia Molecular::Quimiossíntese': {
     intro: 'Existem organismos que produzem matéria orgânica sem luz solar. Eles usam a energia de reações químicas inorgânicas.',
     article: `
       <section id="conceito"><h2>Energia sem sol</h2>

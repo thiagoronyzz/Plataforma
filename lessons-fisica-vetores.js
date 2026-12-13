@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaVetores = {
-  'fisica::Vetores::Conceito de Vetor e Grandezas Vetoriais vs. Escalares': {
+  'fisica::Cinemática e Dinâmica::Conceito de Vetor e Grandezas Vetoriais vs. Escalares': {
     intro: 'Algumas grandezas ficam completas apenas com um número e uma unidade; outras exigem direção e sentido. Aprenda a distinguir grandezas escalares e vetoriais.',
     article: `
       <section id="escalares"><h2>Grandezas escalares</h2>
@@ -25,7 +25,7 @@ export const fisicaVetores = {
       {question:'Dois vetores são iguais quando têm:',options:['O mesmo módulo, apenas.','A mesma direção, apenas.','O mesmo sentido, apenas.','O mesmo módulo, a mesma direção e o mesmo sentido.','Módulos opostos e direções perpendiculares.'],answer:3,explanation:'A igualdade vetorial exige coincidência de módulo, direção e sentido. Se o sentido for contrário, os vetores são opostos, mesmo com o mesmo módulo.'}
     ]
   },
-  'fisica::Vetores::Representação Gráfica de Vetores': {
+  'fisica::Cinemática e Dinâmica::Representação Gráfica de Vetores': {
     intro: 'Vetores são representados por setas. O comprimento indica o módulo, a orientação indica a direção e a ponta indica o sentido. Aprenda a ler e desenhar vetores em escala.',
     article: `
       <section id="seta"><h2>A seta como representação</h2>
@@ -50,7 +50,7 @@ export const fisicaVetores = {
       {question:'Um vetor desenhado no plano cartesiano pode ser representado por:',options:['Apenas sua cor.','Suas componentes horizontal e vertical.','Apenas sua massa.','Apenas seu ponto de aplicação.','Um número sem unidade.'],answer:1,explanation:'As componentes horizontal e vertical localizam a ponta do vetor e permitem calcular módulo e direção. Elas são especialmente úteis para somar vetores.'}
     ]
   },
-  'fisica::Vetores::Soma de Vetores (regra do paralelogramo, método poligonal)': {
+  'fisica::Cinemática e Dinâmica::Soma de Vetores (regra do paralelogramo, método poligonal)': {
     intro: 'Somar vetores não é somar seus módulos. A direção e o sentido importam. Aprenda a usar as regras do paralelogramo e do polígono.',
     article: `
       <section id="mesma-direcao"><h2>Vetores na mesma direção</h2>
@@ -76,7 +76,7 @@ export const fisicaVetores = {
       {question:'Dois deslocamentos de 3 km para o leste e 4 km para o norte resultam em um deslocamento de:',options:['1 km','5 km','7 km','12 km','25 km'],answer:1,explanation:'Os deslocamentos são perpendiculares: R² = 3² + 4² = 25, logo R = 5 km. A distância percorrida é 7 km, mas o deslocamento resultante é 5 km.'}
     ]
   },
-  'fisica::Vetores::Decomposição de Vetores (componentes x e y)': {
+  'fisica::Cinemática e Dinâmica::Decomposição de Vetores (componentes x e y)': {
     intro: 'Decompor um vetor é substituí-lo por duas componentes perpendiculares. Isso simplifica somas e análises de forças em planos inclinados e lançamentos.',
     article: `
       <section id="componentes"><h2>Componentes horizontal e vertical</h2>
@@ -102,7 +102,7 @@ export const fisicaVetores = {
       {question:'A direção de um vetor pode ser obtida por:',options:['Vx + Vy','Vx · Vy','tanθ = Vy/Vx','Vx² + Vy²','Apenas pelo módulo'],answer:2,explanation:'A tangente do ângulo com o eixo x é a razão entre as componentes vertical e horizontal. O quadrante deve ser considerado para determinar o ângulo final.'}
     ]
   },
-  'fisica::Vetores::Vetor Resultante': {
+  'fisica::Cinemática e Dinâmica::Vetor Resultante': {
     intro: 'A resultante é o vetor que produz o mesmo efeito que todos os vetores somados. Aprenda a calculá-la por componentes e a reconhecer situações de equilíbrio.',
     article: `
       <section id="resultante"><h2>Resultante de vários vetores</h2>

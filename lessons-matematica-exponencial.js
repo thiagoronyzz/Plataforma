@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const matematicaExponencial = {
-  'matematica::Função Exponencial::Função Exponencial': {
+  'matematica::Funções Exponencial, Logarítmica e Trigonométrica::Função Exponencial': {
     intro: 'Na função exponencial, a variável está no expoente. Entenda o domínio, a imagem e por que o gráfico cresce (ou decai) cada vez mais rápido.',
     article: `
       <section id="definicao"><h2>A variável no expoente</h2>
@@ -31,7 +31,7 @@ export const matematicaExponencial = {
       {question:'Em x = 10, qual é maior: 2x ou 2ˣ?',options:['2x, pois 20 > 8','são iguais','2ˣ, pois 1 024 > 20','depende da base','não é possível comparar'],answer:2,explanation:'2 · 10 = 20 e 2¹⁰ = 1 024. O crescimento exponencial supera o linear rapidamente.'}
     ]
   },
-  'matematica::Função Exponencial::Equações e Inequações Exponenciais': {
+  'matematica::Funções Exponencial, Logarítmica e Trigonométrica::Equações e Inequações Exponenciais': {
     intro: 'Resolver equações exponenciais é reduzir tudo à mesma base. Quando isso não é possível, entra a substituição de variável. Nas inequações, atenção à base.',
     article: `
       <section id="mesma-base"><h2>Reduzir à mesma base</h2>
@@ -60,7 +60,7 @@ export const matematicaExponencial = {
       {question:'Na equação 4ˣ − 3 · 2ˣ + 2 = 0, as soluções são:',options:['x = 0 e x = 1','x = 1 e x = 2','x = −1 e x = 0','x = 2 e x = 4','apenas x = 0'],answer:0,explanation:'Com t = 2ˣ, t² − 3t + 2 = 0 dá t = 1 ou t = 2; então 2ˣ = 1 → x = 0 e 2ˣ = 2 → x = 1.'}
     ]
   },
-  'matematica::Função Exponencial::Crescimento e Decrescimento Exponencial': {
+  'matematica::Funções Exponencial, Logarítmica e Trigonométrica::Crescimento e Decrescimento Exponencial': {
     intro: 'Crescer 2% ao ano não é somar 2: é multiplicar por 1,02. Entenda como taxas fixas geram curvas exponenciais e como modelar o decaimento.',
     article: `
       <section id="taxa"><h2>Taxa constante, valor variável</h2>
@@ -90,7 +90,7 @@ export const matematicaExponencial = {
       {question:'Um equipamento se desvaloriza 15% ao ano. O fator anual usado no modelo é:',options:['0,15','1,15','0,85','1,85','0,015'],answer:2,explanation:'Desvalorizar 15% significa manter 85% do valor: fator 1 − 0,15 = 0,85.'}
     ]
   },
-  'matematica::Função Exponencial::Aplicações': {
+  'matematica::Funções Exponencial, Logarítmica e Trigonométrica::Aplicações': {
     intro: 'Juros, populações, epidemias, radioatividade e tecnologia: a exponencial descreve fenômenos em que a variação depende do valor atual. Veja como montar e interpretar modelos.',
     article: `
       <section id="montagem"><h2>Os quatro elementos de um modelo</h2>

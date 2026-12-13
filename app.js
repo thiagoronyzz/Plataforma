@@ -1,6 +1,7 @@
 import { subjects } from './data.js';
 import { lessons } from './lessons.js';
 import { simulados, simuladoQuestions, simuladoAreas, simuladoMeta } from './simulados-data.js';
+import { resolveLegacyKey, resolveLegacyTopic } from './compat-alias.js';
 
 const main = document.querySelector('#main');
 const progressKey = 'trilha-enem-progress-v1';
@@ -19,7 +20,12 @@ const validKeys = new Set(allTopics.map(item => item.key));
 const readJSON = (key, fallback) => { try { const value = JSON.parse(localStorage.getItem(key)); return value ?? fallback; } catch { return fallback; } };
 const initial = readJSON(progressKey, []);
 // Keep the established storage key and unknown entries untouched for compatibility.
-const completed = new Set(Array.isArray(initial) ? initial.filter(value => typeof value === 'string') : []);
+const completed = new Set(Array.isArray(initial) ? initial.filter(value => typeof value === 'string').map(migrateKey) : []);
+// Links e progresso salvos antes da reorganização do catálogo continuam válidos.
+function migrateKey(key) {
+  if (validKeys.has(key)) return key;
+  return resolveLegacyKey(key) || key;
+}
 function store(key, value) {
   try { localStorage.setItem(key, JSON.stringify(value)); return true; }
   catch { document.querySelector('#storageWarning').hidden = false; return false; }
@@ -51,10 +57,15 @@ function parseRoute() {
   const subject = subjects.find(item => item.id === subjectId);
   if (!subject) return {view:'notfound'};
   if (type === 'materia' && decoded.length === 2) return {view:'materia', subject};
-  const theme = subject.modules.find(item => item.title === themeTitle);
+  const legacy = resolveLegacyTopic(subject.id, themeTitle, topic);
+  const theme = subject.modules.find(item => item.title === themeTitle)
+    || subject.modules.find(item => item.title === legacy?.themeTitle);
   if (!theme) return {view:'notfound'};
   if ((type === 'tema' || type === 'simulado') && decoded.length === 3) return {view:type, subject, theme};
-  if (type === 'subtopico' && decoded.length === 4 && theme.topics.includes(topic)) return {view:'subtopico', subject, theme, topic};
+  if (type === 'subtopico' && decoded.length === 4) {
+    const current = theme.topics.includes(topic) ? topic : (theme.topics.includes(legacy?.topic) ? legacy.topic : null);
+    if (current) return {view:'subtopico', subject, theme, topic:current};
+  }
   return {view:'notfound'};
 }
 function crumb(items) { return `<nav class="breadcrumbs" aria-label="Caminho de navegação">${items.map((item,i) => `${i ? '<span aria-hidden="true">/</span>' : ''}${item.href ? `<a href="${esc(item.href)}">${esc(item.label)}</a>` : `<span aria-current="page">${esc(item.label)}</span>`}`).join('')}</nav>`; }

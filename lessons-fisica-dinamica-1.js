@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const fisicaDinamica1 = {
-  'fisica::Dinâmica I::Leis de Newton': {
+  'fisica::Cinemática e Dinâmica::Leis de Newton': {
     intro: 'As três leis de Newton explicam por que os corpos permanecem em repouso, mudam de velocidade ou interagem. Aprenda a identificar forças e a aplicar a segunda lei.',
     article: `
       <section id="primeira"><h2>Primeira lei: inércia</h2>
@@ -26,7 +26,7 @@ export const fisicaDinamica1 = {
       {question:'A massa de um corpo mede:',options:['A força com que a Terra o atrai.','Sua inércia, ou resistência a mudanças de velocidade.','Seu volume.','Sua densidade.','Sua temperatura.'],answer:1,explanation:'A massa é uma medida da inércia e permanece a mesma em diferentes locais. O peso é a força gravitacional e depende da aceleração da gravidade local.'}
     ]
   },
-  'fisica::Dinâmica I::Noções Básicas de Vetores': {
+  'fisica::Cinemática e Dinâmica::Noções Básicas de Vetores': {
     intro: 'Forças são vetores. Antes de aplicar as leis de Newton, é preciso somá-las e decompor corretamente as forças que atuam em um corpo.',
     article: `
       <section id="forca"><h2>Força é uma grandeza vetorial</h2>
@@ -51,7 +51,7 @@ export const fisicaDinamica1 = {
       {question:'No plano inclinado de ângulo θ, a componente do peso paralela ao plano é:',options:['P·cosθ','P·senθ','P·tanθ','P/θ','P + θ'],answer:1,explanation:'A componente que atua ao longo do plano é P·senθ. A componente perpendicular é P·cosθ, equilibrada pela normal quando não há aceleração nessa direção.'}
     ]
   },
-  'fisica::Dinâmica I::Força Peso e Força Normal': {
+  'fisica::Cinemática e Dinâmica::Força Peso e Força Normal': {
     intro: 'Peso é a força gravitacional; normal é a reação de uma superfície. Elas nem sempre têm o mesmo módulo, e confundi-las é um erro comum.',
     article: `
       <section id="peso"><h2>Força peso</h2>
@@ -77,7 +77,7 @@ export const fisicaDinamica1 = {
       {question:'A massa de um astronauta na Lua, comparada à da Terra, é:',options:['Maior.','Menor.','Igual.','Nula.','Depende da velocidade.'],answer:2,explanation:'A massa é uma propriedade do corpo e não muda com o local. O peso diminui na Lua porque a aceleração da gravidade lunar é menor.'}
     ]
   },
-  'fisica::Dinâmica I::Tração': {
+  'fisica::Cinemática e Dinâmica::Tração': {
     intro: 'Tração é a força transmitida por cordas, cabos e fios. Em cordas ideais, a intensidade é a mesma ao longo do fio e muda conforme o movimento do sistema.',
     article: `
       <section id="conceito"><h2>Força de tração</h2>
@@ -102,7 +102,7 @@ export const fisicaDinamica1 = {
       {question:'A tração em um fio que sustenta um corpo em repouso é:',options:['Sempre maior que o peso.','Sempre menor que o peso.','Igual ao peso.','Nula.','Igual à massa.'],answer:2,explanation:'Sem aceleração, a resultante é nula e a tração equilibra o peso: T = P. Se houver aceleração vertical, a igualdade deixa de valer.'}
     ]
   },
-  'fisica::Dinâmica I::Força de Atrito': {
+  'fisica::Cinemática e Dinâmica::Força de Atrito': {
     intro: 'O atrito surge do contato entre superfícies e se opõe ao movimento ou à tendência de movimento. Aprenda a diferenciar atrito estático e cinético e a calcular sua intensidade.',
     article: `
       <section id="tipos"><h2>Atrito estático e cinético</h2>
@@ -127,7 +127,7 @@ export const fisicaDinamica1 = {
       {question:'Se um corpo está em repouso e a força aplicada é menor que o atrito estático máximo, o corpo:',options:['Acelera.','Move-se com velocidade constante.','Permanece em repouso.','Perde massa.','Tem atrito nulo.'],answer:2,explanation:'O atrito estático se ajusta para equilibrar a força aplicada enquanto ela não supera o máximo. Sem força resultante, o corpo permanece em repouso.'}
     ]
   },
-  'fisica::Dinâmica I::Força Elástica': {
+  'fisica::Cinemática e Dinâmica::Força Elástica': {
     intro: 'Molas e materiais elásticos exercem força quando deformados. A lei de Hooke relaciona força, constante elástica e deformação.',
     article: `
       <section id="hooke"><h2>Lei de Hooke</h2>
@@ -153,7 +153,7 @@ export const fisicaDinamica1 = {
       {question:'No gráfico de força elástica por deformação, a inclinação da reta representa:',options:['A massa','A constante elástica k','A energia','O peso','A velocidade'],answer:1,explanation:'Como F = kx, o gráfico F × x é uma reta que passa pela origem e tem inclinação k. A área sob a reta representa a energia potencial elástica.'}
     ]
   },
-  'fisica::Dinâmica I::Polias': {
+  'fisica::Cinemática e Dinâmica::Polias': {
     intro: 'Polias mudam a direção ou a intensidade de uma força. Aprenda a diferença entre polia fixa e móvel e a calcular vantagens mecânicas em sistemas ideais.',
     article: `
       <section id="fixa"><h2>Polia fixa</h2>
@@ -177,7 +177,7 @@ export const fisicaDinamica1 = {
       {question:'Em uma polia fixa ideal, a tração nos dois lados da corda é:',options:['Diferente, sendo maior no lado do corpo.','Diferente, sendo maior no lado da mão.','A mesma.','Sempre nula.','Igual ao dobro do peso.'],answer:2,explanation:'Em uma corda ideal passando por uma polia ideal, a tração é a mesma ao longo de todo o fio e nos dois lados da polia.'}
     ]
   },
-  'fisica::Dinâmica I::Força em Elevadores e Peso Aparente': {
+  'fisica::Cinemática e Dinâmica::Força em Elevadores e Peso Aparente': {
     intro: 'Dentro de um elevador, a sensação de peso depende da aceleração. Aprenda a calcular a normal e a interpretar o peso aparente em repouso, subida, descida e queda livre.',
     article: `
       <section id="peso-aparente"><h2>Peso aparente</h2>

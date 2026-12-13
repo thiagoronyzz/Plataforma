@@ -1,6 +1,6 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const quimicaTermoquimica = {
-  'quimica::Termoquímica::Reações Exotérmicas e Endotérmicas': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Reações Exotérmicas e Endotérmicas': {
     intro: 'Toda reação química envolve troca de energia com o ambiente. Exotérmicas liberam calor; endotérmicas absorvem. Reconhecer isso é o ponto de partida da termoquímica.',
     article: `
       <section id="conceito"><h2>Energia nas reações</h2>
@@ -30,7 +30,7 @@ export const quimicaTermoquimica = {
       {question:'A fotossíntese é um processo:',options:['exotérmico','endotérmico','sem troca de energia','de combustão','de neutralização'],answer:1,explanation:'Ela absorve energia luminosa e armazena energia química nos produtos, com ΔH positivo.'}
     ]
   },
-  'quimica::Termoquímica::Entalpia e Variação de Entalpia': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Entalpia e Variação de Entalpia': {
     intro: 'Entalpia representa a energia interna trocada a pressão constante. A variação ΔH mede o calor envolvido em uma reação.',
     article: `
       <section id="entalpia"><h2>O conceito de entalpia</h2>
@@ -60,7 +60,7 @@ export const quimicaTermoquimica = {
       {question:'Se 2H₂ + O₂ → 2H₂O tem ΔH = −572 kJ, então H₂ + ½O₂ → H₂O tem ΔH igual a:',options:['−286 kJ','−572 kJ','+286 kJ','+572 kJ','−1144 kJ'],answer:0,explanation:'Dividindo os coeficientes por 2, o ΔH também é dividido por 2.'}
     ]
   },
-  'quimica::Termoquímica::Gráficos de Energia': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Gráficos de Energia': {
     intro: 'Diagramas de energia tornam visível a diferença entre reagentes e produtos. Saber lê-los resolve questões de termoquímica sem contas longas.',
     article: `
       <section id="diagrama"><h2>Como é um diagrama de energia</h2>
@@ -90,7 +90,7 @@ export const quimicaTermoquimica = {
       {question:'Se os reagentes estão em 300 kJ e os produtos em 420 kJ, o ΔH é:',options:['−120 kJ','+120 kJ','+720 kJ','−720 kJ','zero'],answer:1,explanation:'ΔH = 420 − 300 = +120 kJ, caracterizando processo endotérmico.'}
     ]
   },
-  'quimica::Termoquímica::Lei de Hess': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Lei de Hess': {
     intro: 'A lei de Hess permite calcular ΔH de reações que não ocorrem diretamente, somando etapas conhecidas. A entalpia é função de estado.',
     article: `
       <section id="principio"><h2>Entalpia é função de estado</h2>
@@ -120,7 +120,7 @@ export const quimicaTermoquimica = {
       {question:'A lei de Hess é útil principalmente porque:',options:['dispensa balanceamento','permite obter ΔH de reações difíceis de medir','calcula massas molares','determina pH','mede volumes'],answer:1,explanation:'Combina reações conhecidas para chegar ao valor de uma reação não medida diretamente.'}
     ]
   },
-  'quimica::Termoquímica::Energia de Ligação e Cálculo de ΔH': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Energia de Ligação e Cálculo de ΔH': {
     intro: 'Calcular ΔH pela energia de ligação é somar o que se gasta para romper e o que se libera ao formar. É um método direto e muito cobrado em provas.',
     article: `
       <section id="conceito"><h2>Energia de ligação</h2>
@@ -150,7 +150,7 @@ export const quimicaTermoquimica = {
       {question:'Na combustão do metano, o número de ligações C=O formadas é:',options:['1','2','3','4','8'],answer:1,explanation:'Forma-se 1 mol de CO₂, e cada molécula tem duas ligações C=O: total de 2 ligações formadas.'}
     ]
   },
-  'quimica::Termoquímica::Entalpia de Formação e Combustão': {
+  'quimica::Termoquímica, Cinética e Equilíbrio::Entalpia de Formação e Combustão': {
     intro: 'Entalpias padrão de formação e de combustão são os dados tabelados mais usados em termoquímica. Com elas, calcula-se o ΔH de quase qualquer reação.',
     article: `
       <section id="formacao"><h2>Entalpia padrão de formação</h2>
