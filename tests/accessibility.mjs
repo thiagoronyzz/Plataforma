@@ -190,7 +190,22 @@ try {
     '#subtopico/historia/Regime%20Militar/Repress%C3%A3o%2C%20Censura%20e%20Resist%C3%AAncia',
     '#subtopico/historia/Regime%20Militar/Cultura%20e%20Resist%C3%AAncia%20Art%C3%ADstica',
     '#subtopico/historia/Regime%20Militar/Crise%20Econ%C3%B4mica%20dos%20Anos%2080',
-    '#subtopico/historia/Regime%20Militar/Abertura%20Pol%C3%ADtica'];
+    '#subtopico/historia/Regime%20Militar/Abertura%20Pol%C3%ADtica',
+    '#subtopico/historia/Imperialismo/Revolu%C3%A7%C3%A3o%20Industrial',
+    '#subtopico/historia/Imperialismo/Neocolonialismo%20e%20Partilha%20da%20%C3%81frica',
+    '#subtopico/historia/Imperialismo/Imperialismo%20na%20%C3%81sia',
+    '#subtopico/historia/Imperialismo/Consequ%C3%AAncias%20e%20Tens%C3%B5es%20Pr%C3%A9-Guerra',
+    '#subtopico/historia/Primeira%20Guerra%20Mundial/Causas',
+    '#subtopico/historia/Primeira%20Guerra%20Mundial/O%20Conflito',
+    '#subtopico/historia/Primeira%20Guerra%20Mundial/Tratado%20de%20Versalhes%20e%20Consequ%C3%AAncias',
+    '#subtopico/historia/Per%C3%ADodo%20Entre-Guerras/Revolu%C3%A7%C3%A3o%20Russa',
+    '#subtopico/historia/Per%C3%ADodo%20Entre-Guerras/Crise%20de%201929%20e%20New%20Deal',
+    '#subtopico/historia/Per%C3%ADodo%20Entre-Guerras/Nazifascismo%20e%20Regimes%20Totalit%C3%A1rios',
+    '#subtopico/historia/Per%C3%ADodo%20Entre-Guerras/Guerra%20Civil%20Espanhola',
+    '#subtopico/historia/Segunda%20Guerra%20Mundial/Causas%20e%20In%C3%ADcio%20do%20Conflito',
+    '#subtopico/historia/Segunda%20Guerra%20Mundial/Principais%20Acontecimentos%20e%20Frentes%20de%20Batalha',
+    '#subtopico/historia/Segunda%20Guerra%20Mundial/Holocausto',
+    '#subtopico/historia/Segunda%20Guerra%20Mundial/Fim%20da%20Guerra%20e%20Consequ%C3%AAncias'];
   for (const route of routes) {
     await page.goto(base+route,{waitUntil:'networkidle0'});
     await page.waitForSelector('h1');
