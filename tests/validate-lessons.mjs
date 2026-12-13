@@ -4,7 +4,7 @@ import { lessons } from '../lessons.js';
 
 const catalog = new Set(subjects.flatMap(subject => subject.modules.flatMap(module =>
   module.topics.map(topic => `${subject.id}::${module.title}::${topic}`))));
-assert.equal(catalog.size, 978, 'O catálogo deve manter os 978 subtópicos existentes');
+assert.equal(catalog.size, 992, 'O catálogo deve manter os 992 subtópicos da base curricular (matriz do Enem)');
 for (const [key, lesson] of Object.entries(lessons)) {
   assert.ok(catalog.has(key), `A aula ${key} deve corresponder a um subtópico`);
   assert.ok(lesson.intro && lesson.article && lesson.review, `A aula ${key} precisa de introdução, conteúdo e revisão`);
