@@ -64,6 +64,8 @@ import { historiaMedieval } from './lessons-historia-medieval.js';
 import { historiaModerna } from './lessons-historia-moderna.js';
 import { historiaExpansao } from './lessons-historia-expansao.js';
 import { historiaBrasilColonia } from './lessons-historia-brasil-colonia.js';
+import { historiaImperio } from './lessons-historia-imperio.js';
+import { historiaRepublicaVelha } from './lessons-historia-republica-velha.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -208,5 +210,7 @@ export const lessons = {
   ...historiaMedieval,
   ...historiaModerna,
   ...historiaExpansao,
-  ...historiaBrasilColonia
+  ...historiaBrasilColonia,
+  ...historiaImperio,
+  ...historiaRepublicaVelha
 };

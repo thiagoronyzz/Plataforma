@@ -153,7 +153,25 @@ try {
     '#subtopico/historia/Brasil%20Col%C3%B4nia/Economia%20Mineradora%20e%20Ciclo%20do%20Ouro',
     '#subtopico/historia/Brasil%20Col%C3%B4nia/Sociedade%20Colonial',
     '#subtopico/historia/Brasil%20Col%C3%B4nia/Revoltas%20Coloniais',
-    '#subtopico/historia/Brasil%20Col%C3%B4nia/Reformas%20Pombalinas'];
+    '#subtopico/historia/Brasil%20Col%C3%B4nia/Reformas%20Pombalinas',
+    '#subtopico/historia/Brasil%20Imp%C3%A9rio/Contexto%3A%20Iluminismo%2C%20Revolu%C3%A7%C3%A3o%20Francesa%20e%20Independ%C3%AAncias%20Americanas',
+    '#subtopico/historia/Brasil%20Imp%C3%A9rio/Independ%C3%AAncias%20na%20Am%C3%A9rica%20Latina',
+    '#subtopico/historia/Brasil%20Imp%C3%A9rio/Transfer%C3%AAncia%20da%20Corte%20Portuguesa%20ao%20Brasil',
+    '#subtopico/historia/Brasil%20Imp%C3%A9rio/Independ%C3%AAncia%20do%20Brasil',
+    '#subtopico/historia/Brasil%20Imp%C3%A9rio/Primeiro%20Reinado%20%28D.%20Pedro%20I%2C%20Constitui%C3%A7%C3%A3o%20de%201824%29',
+    '#subtopico/historia/Brasil%20Imp%C3%A9rio/Per%C3%ADodo%20Regencial',
+    '#subtopico/historia/Brasil%20Imp%C3%A9rio/Segundo%20Reinado',
+    '#subtopico/historia/Brasil%20Imp%C3%A9rio/Guerra%20do%20Paraguai',
+    '#subtopico/historia/Brasil%20Imp%C3%A9rio/Movimento%20Abolicionista%20e%20Aboli%C3%A7%C3%A3o%20da%20Escravid%C3%A3o',
+    '#subtopico/historia/Brasil%20Imp%C3%A9rio/Proclama%C3%A7%C3%A3o%20da%20Rep%C3%BAblica',
+    '#subtopico/historia/Rep%C3%BAblica%20Velha/Estrutura%20Pol%C3%ADtica',
+    '#subtopico/historia/Rep%C3%BAblica%20Velha/Positivismo%20e%20a%20Rep%C3%BAblica',
+    '#subtopico/historia/Rep%C3%BAblica%20Velha/Economia%20Cafeeira%20e%20Imigra%C3%A7%C3%A3o',
+    '#subtopico/historia/Rep%C3%BAblica%20Velha/Ciclo%20da%20Borracha',
+    '#subtopico/historia/Rep%C3%BAblica%20Velha/Movimentos%20Sociais',
+    '#subtopico/historia/Rep%C3%BAblica%20Velha/Tenentismo',
+    '#subtopico/historia/Rep%C3%BAblica%20Velha/Cultura%20e%20Semana%20de%20Arte%20Moderna%20%281922%29',
+    '#subtopico/historia/Rep%C3%BAblica%20Velha/Crise%20da%20Rep%C3%BAblica%20Velha%20e%20Revolu%C3%A7%C3%A3o%20de%201930'];
   for (const route of routes) {
     await page.goto(base+route,{waitUntil:'networkidle0'});
     await page.waitForSelector('h1');
