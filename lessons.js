@@ -53,6 +53,8 @@ import { biologiaEvolucao } from './lessons-biologia-evolucao.js';
 import { biologiaEcologia } from './lessons-biologia-ecologia.js';
 import { biologiaImpactos } from './lessons-biologia-impactos.js';
 import { biologiaGenetica } from './lessons-biologia-genetica.js';
+import { biologiaFisiologia } from './lessons-biologia-fisiologia.js';
+import { biologiaSaude } from './lessons-biologia-saude.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -186,5 +188,7 @@ export const lessons = {
   ...biologiaEvolucao,
   ...biologiaEcologia,
   ...biologiaImpactos,
-  ...biologiaGenetica
+  ...biologiaGenetica,
+  ...biologiaFisiologia,
+  ...biologiaSaude
 };

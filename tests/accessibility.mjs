@@ -78,7 +78,24 @@ try {
     '#subtopico/biologia/Gen%C3%A9tica/Heran%C3%A7a%20Ligada%20ao%20Sexo',
     '#subtopico/biologia/Gen%C3%A9tica/Intera%C3%A7%C3%A3o%20G%C3%AAnica%20e%20Pleiotropia',
     '#subtopico/biologia/Gen%C3%A9tica/Heredogramas',
-    '#subtopico/biologia/Gen%C3%A9tica/Gen%C3%A9tica%20de%20Popula%C3%A7%C3%B5es'];
+    '#subtopico/biologia/Gen%C3%A9tica/Gen%C3%A9tica%20de%20Popula%C3%A7%C3%B5es',
+    '#subtopico/biologia/Fisiologia%20Humana/Histologia',
+    '#subtopico/biologia/Fisiologia%20Humana/Sistema%20Digest%C3%B3rio',
+    '#subtopico/biologia/Fisiologia%20Humana/Sistema%20Respirat%C3%B3rio',
+    '#subtopico/biologia/Fisiologia%20Humana/Sistema%20Circulat%C3%B3rio',
+    '#subtopico/biologia/Fisiologia%20Humana/Sistema%20Excretor',
+    '#subtopico/biologia/Fisiologia%20Humana/Sistema%20Nervoso',
+    '#subtopico/biologia/Fisiologia%20Humana/Sistema%20End%C3%B3crino',
+    '#subtopico/biologia/Fisiologia%20Humana/Sistema%20Imunol%C3%B3gico',
+    '#subtopico/biologia/Fisiologia%20Humana/Sistema%20Locomotor',
+    '#subtopico/biologia/Fisiologia%20Humana/%C3%93rg%C3%A3os%20dos%20Sentidos',
+    '#subtopico/biologia/Sa%C3%BAde%20e%20Patologias/Microbiologia',
+    '#subtopico/biologia/Sa%C3%BAde%20e%20Patologias/Viroses',
+    '#subtopico/biologia/Sa%C3%BAde%20e%20Patologias/Bacterioses',
+    '#subtopico/biologia/Sa%C3%BAde%20e%20Patologias/Protozooses',
+    '#subtopico/biologia/Sa%C3%BAde%20e%20Patologias/Verminoses',
+    '#subtopico/biologia/Sa%C3%BAde%20e%20Patologias/Micoses%20e%20Ectoparasitoses',
+    '#subtopico/biologia/Sa%C3%BAde%20e%20Patologias/Sa%C3%BAde%20P%C3%BAblica'];
   for (const route of routes) {
     await page.goto(base+route,{waitUntil:'networkidle0'});
     await page.waitForSelector('h1');
