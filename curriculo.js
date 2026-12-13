@@ -251,7 +251,7 @@ export const ancoras = {
     'Geometria Espacial e Analítica': ['H6', 'H7', 'H8', 'H9', 'H20'],
   },
   fisica: {
-    'Cinemática e Dinâmica': ['H2', 'H17', 'H20'],
+    'Cinemática e Dinâmica': ['H2', 'H17', 'H19', 'H20'],
     'Estática, Hidrostática e Gravitação': ['H19', 'H20', 'H2'],
     'Energia, Potência e Rendimento': ['H8', 'H18', 'H23'],
     'Termologia e Termodinâmica': ['H17', 'H21', 'H23'],
@@ -266,13 +266,13 @@ export const ancoras = {
     'Termoquímica, Cinética e Equilíbrio': ['H21', 'H25', 'H26'],
     'Eletroquímica e Radioatividade': ['H22', 'H26', 'H27'],
     'Química Orgânica e Polímeros': ['H18', 'H24', 'H25'],
-    'Química Ambiental': ['H4', 'H10', 'H12', 'H27'],
+    'Química Ambiental': ['H4', 'H10', 'H12', 'H26', 'H27'],
   },
   biologia: {
     'Citologia, Metabolismo e Biologia Molecular': ['H9', 'H13', 'H15'],
     'Genética e Biotecnologia': ['H11', 'H13', 'H29'],
     'Evolução e Diversidade dos Seres Vivos': ['H15', 'H16', 'H28'],
-    'Ecologia e Meio Ambiente': ['H4', 'H9', 'H10', 'H12', 'H30'],
+    'Ecologia e Meio Ambiente': ['H4', 'H9', 'H10', 'H12', 'H28', 'H30'],
     'Fisiologia Humana': ['H14', 'H15', 'H19'],
     'Reprodução e Embriologia': ['H13', 'H14', 'H30'],
     'Saúde e Patologias': ['H7', 'H14', 'H30'],
@@ -280,11 +280,11 @@ export const ancoras = {
   historia: {
     'Antiguidade e Idade Média': ['H1', 'H2', 'H3', 'H26'],
     'Transição para a Modernidade': ['H3', 'H5', 'H16', 'H20'],
-    'Brasil Colonial e Imperial': ['H1', 'H11', 'H12', 'H26'],
+    'Brasil Colonial e Imperial': ['H1', 'H2', 'H11', 'H12', 'H26'],
     'República Velha e Era Vargas': ['H13', 'H16', 'H20', 'H22'],
     'República Populista, Ditadura e Redemocratização': ['H13', 'H15', 'H22', 'H24'],
     'Imperialismo e Guerras Mundiais': ['H7', 'H9', 'H15', 'H17'],
-    'Guerra Fria, Globalização e Descolonização': ['H4', 'H7', 'H9', 'H28'],
+    'Guerra Fria, Globalização e Descolonização': ['H4', 'H7', 'H9', 'H15', 'H28'],
   },
   geografia: {
     'Economia, Indústria e Globalização': ['H16', 'H17', 'H18', 'H19'],
@@ -309,9 +309,9 @@ export const ancoras = {
   },
   linguagens: {
     'Linguagem, Variação e Funções': ['H19', 'H20', 'H25', 'H26', 'H27'],
-    'Texto, Gêneros e Coesão': ['H18', 'H21', 'H22', 'H23'],
+    'Texto, Gêneros e Coesão': ['H18', 'H21', 'H22', 'H23', 'H24'],
     'Semântica, Estilo e Poesia': ['H12', 'H15', 'H16', 'H17'],
-    'Leitura Crítica, Mídia e Cultura': ['H1', 'H2', 'H3', 'H4', 'H13', 'H14', 'H24', 'H28', 'H29', 'H30'],
+    'Leitura Crítica, Mídia e Cultura': ['H1', 'H2', 'H3', 'H4', 'H13', 'H14', 'H22', 'H24', 'H28', 'H29', 'H30'],
     Literatura: ['H12', 'H13', 'H14', 'H15', 'H16', 'H17'],
     'Língua Estrangeira: Leitura e Cultura': ['H5', 'H6', 'H7', 'H8'],
     'Corpo, Movimento e Linguagem': ['H9', 'H10', 'H11'],
@@ -370,3 +370,129 @@ export function detalhesBase(subjectId, tema) {
   }).filter((item) => item.texto);
   return { rotulo: rotuloBase(subjectId, tema), itens, area };
 }
+
+// Subtópicos acrescentados na revisão de dezembro de 2026. Cada um registra a
+// habilidade da matriz que o exige e o objeto de conhecimento correspondente,
+// para que a inclusão seja auditável e não apenas editorial.
+export const derivados = {
+  'matematica::Números e Operações::Números Irracionais e Aproximações': {
+    habilidades: ['H1'],
+    objeto: 'Números reais: representações, dízimas não periódicas e aproximações de π e de raízes irracionais.',
+  },
+  'matematica::Proporcionalidade e Porcentagem::Algarismos Significativos e Arredondamento': {
+    habilidades: ['H13'],
+    objeto: 'Grandezas e medidas: precisão, arredondamento e avaliação da razoabilidade de um resultado.',
+  },
+  'matematica::Estatística e Probabilidade::População, Amostra e Viés de Seleção': {
+    habilidades: ['H28'],
+    objeto: 'Estatística: população, amostra, representatividade e determinação de amostras.',
+  },
+  'matematica::Estatística e Probabilidade::Gráficos Enganosos e Leitura Crítica': {
+    habilidades: ['H26'],
+    objeto: 'Representação e análise de dados: escalas truncadas, eixos suprimidos e comparações distorcidas.',
+  },
+  'matematica::Geometria Plana e Trigonometria::Setor Circular, Coroa e Segmento Circular': {
+    habilidades: ['H8'],
+    objeto: 'Figuras planas: comprimentos, áreas de setores, coroas e segmentos circulares.',
+  },
+  'fisica::Cinemática e Dinâmica::Método Científico, Hipóteses e Variáveis': {
+    habilidades: ['H19'],
+    objeto: 'Métodos e procedimentos das ciências naturais: hipóteses, variáveis, controles e conclusões.',
+  },
+  'fisica::Cinemática e Dinâmica::Unidades, Ordem de Grandeza e Algarismos Significativos': {
+    habilidades: ['H17'],
+    objeto: 'Grandezas, unidades e linguagem simbólica: notação científica, ordem de grandeza e algarismos significativos.',
+  },
+  'fisica::Energia, Potência e Rendimento::Matriz Elétrica e Geração Nuclear': {
+    habilidades: ['H23'],
+    objeto: 'Geração, uso e transformação de energia: composição da matriz elétrica e implicações da geração nuclear.',
+  },
+  'fisica::Física Moderna::Efeitos Biológicos das Radiações e Proteção Radiológica': {
+    habilidades: ['H22'],
+    objeto: 'Interação radiação-matéria: doses, efeitos biológicos e medidas de proteção.',
+  },
+  'quimica::Ligações, Reações e Funções Inorgânicas::Linguagem Química: Fórmulas, Símbolos e Equações': {
+    habilidades: ['H24'],
+    objeto: 'Códigos e nomenclatura da química: fórmulas, símbolos de estado físico e escrita de equações.',
+  },
+  'quimica::Química Ambiental::Tratamento de Água e Efluentes': {
+    habilidades: ['H27'],
+    objeto: 'Intervenção no meio ambiente: etapas de tratamento de água e de efluentes, riscos e benefícios.',
+  },
+  'quimica::Química Ambiental::Química Verde e Processos Industriais': {
+    habilidades: ['H26'],
+    objeto: 'Produção e consumo: princípios da química verde, catálise e redução de resíduos.',
+  },
+  'biologia::Genética e Biotecnologia::Identificação Humana por DNA e Aplicações Forenses': {
+    habilidades: ['H29'],
+    objeto: 'Técnicas que utilizam seres vivos: perfil de DNA, testes de paternidade e implicações éticas.',
+  },
+  'biologia::Ecologia e Meio Ambiente::Adaptações aos Ambientes Brasileiros': {
+    habilidades: ['H28'],
+    objeto: 'Características adaptativas e limites de distribuição em ambientes brasileiros.',
+  },
+  'biologia::Saúde e Patologias::Epidemiologia e Indicadores de Saúde': {
+    habilidades: ['H30'],
+    objeto: 'Saúde coletiva: incidência, prevalência, surtos e indicadores de saúde.',
+  },
+  'historia::Antiguidade e Idade Média::Fontes Históricas, Tempo e Periodização': {
+    habilidades: ['H1'],
+    objeto: 'Fontes documentais, temporalidade e crítica das periodizações tradicionais.',
+  },
+  'historia::Brasil Colonial e Imperial::Patrimônio, Memória e Museus no Brasil': {
+    habilidades: ['H2'],
+    objeto: 'Produção da memória: patrimônio material e imaterial, museus e disputas de memória.',
+  },
+  'historia::Guerra Fria, Globalização e Descolonização::Direitos Humanos e Justiça de Transição': {
+    habilidades: ['H15'],
+    objeto: 'Avaliação crítica de conflitos: ditaduras, reparação, comissões de verdade e direitos humanos.',
+  },
+  'geografia::Economia, Indústria e Globalização::Cadeias Globais de Valor e Deslocalização': {
+    habilidades: ['H17'],
+    objeto: 'Territorialização da produção: cadeias globais de valor, deslocalização industrial e logística.',
+  },
+  'geografia::Natureza, Clima e Meio Ambiente::Eventos Extremos e Desastres Naturais': {
+    habilidades: ['H27'],
+    objeto: 'Interação sociedade-meio físico: riscos, vulnerabilidade e desastres socioambientais.',
+  },
+  'geografia::Energia, Transportes e Geopolítica::Minerais Estratégicos e Disputas por Terras Raras': {
+    habilidades: ['H29'],
+    objeto: 'Recursos naturais na produção do espaço: lítio, terras raras e disputas geoestratégicas.',
+  },
+  'filosofia::Filosofia Moderna::Lógica, Argumentação e Falácias': {
+    habilidades: ['H14'],
+    objeto: 'Análise de argumentos: validade, verdade, falácias formais e informais.',
+  },
+  'filosofia::Filosofia Contemporânea::Ética Aplicada: Bioética e Direitos Humanos': {
+    habilidades: ['H23'],
+    objeto: 'Valores éticos na vida pública: bioética, dignidade e direitos humanos.',
+  },
+  'sociologia::Trabalho, Poder e Cidadania::Movimentos Sociais e Participação no Brasil': {
+    habilidades: ['H10', 'H13'],
+    objeto: 'Movimentos sociais: organização, repertórios de ação e participação política no Brasil.',
+  },
+  'sociologia::Cultura, Socialização e Desigualdade::Identidade, Gênero e Sexualidade': {
+    habilidades: ['H5', 'H25'],
+    objeto: 'Diversidade cultural e identidades: gênero, sexualidade e inclusão social.',
+  },
+  'linguagens::Texto, Gêneros e Coesão::Leitura de Charges, Cartuns e Memes': {
+    habilidades: ['H21'],
+    objeto: 'Recursos verbais e não verbais: humor, ironia e crítica social em gêneros multimodais.',
+  },
+  'linguagens::Texto, Gêneros e Coesão::Argumentação, Falácias e Persuasão': {
+    habilidades: ['H24'],
+    objeto: 'Estratégias argumentativas: tipos de argumento, falácias e persuasão.',
+  },
+  'linguagens::Leitura Crítica, Mídia e Cultura::Intertextualidade, Paródia e Citação': {
+    habilidades: ['H22'],
+    objeto: 'Relações entre textos: intertextualidade, paródia, paráfrase e citação.',
+  },
+  'redacao::Repertório, Revisão e Norma Culta::Competência I: Desvios Frequentes e Reescrita': {
+    habilidades: ['RI'],
+    objeto: 'Norma padrão: desvios recorrentes de concordância, regência e pontuação, com reescrita.',
+  },
+  'redacao::Desenvolvimento e Proposta de Intervenção::Competência V: Elementos da Proposta de Intervenção': {
+    habilidades: ['RV'],
+    objeto: 'Proposta de intervenção: agente, ação, meio, finalidade e detalhamento, com respeito aos direitos humanos.',
+  },
+};

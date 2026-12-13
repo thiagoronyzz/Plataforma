@@ -3,7 +3,7 @@
 // obrigatória tem pelo menos um tema que a desenvolve.
 import assert from 'node:assert/strict';
 import { subjects } from '../data.js';
-import { matriz, redacao, ancoras, areaDaMateria } from '../curriculo.js';
+import { matriz, redacao, ancoras, areaDaMateria, derivados } from '../curriculo.js';
 
 const areas = new Map(matriz.map(area => [area.id, area]));
 const habilidades = new Map();
@@ -57,9 +57,28 @@ for (const competencia of redacao) {
   assert.ok(usados.has(competencia.codigo), `Competência de redação sem tema: ${competencia.codigo}`);
 }
 
+// Subtópicos acrescentados por derivação: a chave precisa existir no catálogo, a
+// habilidade precisa pertencer ao tema em que o subtópico foi colocado e o objeto
+// de conhecimento precisa estar descrito.
+const catalogo = new Set(subjects.flatMap(subject => subject.modules.flatMap(tema =>
+  tema.topics.map(topico => `${subject.id}::${tema.title}::${topico}`))));
+let derivadosValidos = 0;
+for (const [chave, item] of Object.entries(derivados)) {
+  assert.ok(catalogo.has(chave), `Subtópico derivado fora do catálogo: ${chave}`);
+  const [subjectId, temaTitulo] = chave.split('::');
+  const permitidas = ancoras[subjectId][temaTitulo];
+  assert.ok(permitidas, `Subtópico derivado em tema sem ancoragem: ${chave}`);
+  assert.ok(Array.isArray(item.habilidades) && item.habilidades.length > 0, `${chave}: sem habilidade`);
+  for (const codigo of item.habilidades) {
+    assert.ok(permitidas.includes(codigo), `${chave}: habilidade ${codigo} não pertence ao tema`);
+  }
+  assert.ok(item.objeto && item.objeto.length > 20, `${chave}: objeto de conhecimento não descrito`);
+  derivadosValidos += 1;
+}
+
 const porArea = [...areas.values()].map(area => {
   const total = area.competencias.reduce((soma, c) => soma + c.habilidades.length, 0);
   const cobertasArea = [...cobertas].filter(codigo => codigo.startsWith(area.id)).length;
   return `${area.id} ${cobertasArea}/${total}`;
 });
-console.log(`Base curricular: ${habilidades.size} habilidades e ${redacao.length} competências de redação; cobertura ${porArea.join(', ')}; ${subjects.length} matérias ancoradas.`);
+console.log(`Base curricular: ${habilidades.size} habilidades e ${redacao.length} competências de redação; cobertura ${porArea.join(', ')}; ${subjects.length} matérias ancoradas; ${derivadosValidos} subtópicos derivados auditados.`);

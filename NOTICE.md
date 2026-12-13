@@ -13,14 +13,59 @@ Não reproduzem trechos de apostilas, PDFs, videoaulas, cursos ou livros de terc
 
 ## Organização do catálogo
 
-Matérias, temas e subtópicos foram organizados a partir de referências curriculares públicas, em especial:
+### Origem da lista inicial
 
-- a matriz de referência do ENEM, publicada pelo INEP (documento oficial, não protegido por direito autoral — Lei 9.610/1998, art. 8º, IV);
-- documentos curriculares públicos (BNCC e currículos estaduais);
-- provas e gabaritos oficiais de edições anteriores do ENEM.
+A primeira versão da lista de subtópicos foi levantada a partir de um checklist de estudos de terceiro, usado **apenas como
+referência factual** de quais assuntos o exame costuma cobrar. Nada foi copiado desse material: não há texto, aula,
+exercício, imagem, logo ou diagramação de terceiros no repositório, e o arquivo original não é distribuído nem hospedado aqui.
 
-Listas de conteúdo programático são, em grande parte, informação factual sobre o que cada exame cobra. A seleção e a redação
-das descrições, a divisão em aulas e todo o material didático são produções próprias.
+O que foi feito depois, e é o que está no ar:
+
+- os subtópicos foram **reagrupados** em unidades temáticas próprias, com ordem, nomes de temas e descrições reescritos;
+- cada tema foi **ancorado** em competências e habilidades da matriz oficial do Enem (`curriculo.js`);
+- subtópicos acrescentados depois da lista inicial estão registrados em `derivados`, com a habilidade que os exige e o
+  objeto de conhecimento correspondente;
+- as aulas, exercícios e simulados autorais foram escritos para esta aplicação.
+
+Títulos curtos de conteúdo programático ("MMC e MDC", "Lei de Ohm") são informação factual e não expressão protegida; a
+seleção, a divisão, a ordem e a redação das descrições são produções próprias. O catálogo tem hoje 63 temas e 1.022
+subtópicos.
+
+### Referências curriculares
+
+- Matriz de Referência do Enem, publicada pelo INEP (documento oficial, fora da proteção autoral — Lei 9.610/1998, art. 8º, IV,
+  e com reprodução expressamente autorizada pelo próprio documento);
+- campos de conhecimento e habilidades da BNCC do Ensino Médio e currículos estaduais;
+- provas e gabaritos oficiais de edições anteriores do Enem, para os itens de simulado.
+
+## Banco de simulados
+
+O banco (`simulados-data.js`) reúne **1.000 questões de provas oficiais**, mantidas na íntegra e com a fonte em cada item:
+
+| Prova | Questões | Período |
+| --- | --- | --- |
+| ENEM | 830 | 2009–2026 |
+| UEA (Universidade do Estado do Amazonas) | 170 | 2013–2026 |
+
+Cada questão guarda prova, ano, número, área e link para a página oficial de provas e gabaritos. As questões **não** foram
+escritas por este projeto — os enunciados, alternativas, gabaritos e textos de apoio pertencem aos respectivos exames.
+
+Pontos de atenção registrados de forma transparente:
+
+- muitas questões trazem **textos de apoio de terceiros** (trechos de livros, artigos, reportagens, letras, poemas, cartuns),
+  citados pelo próprio exame; a atribuição original é preservada no item;
+- as provas do ENEM são documentos oficiais de uma autarquia federal, e o uso educacional com citação é a prática corrente;
+- a prova da UEA é de uma universidade estadual e **não** tem licença de reuso declarada — é o item de maior atenção do
+  acervo;
+- nenhuma imagem de prova é redistribuída: o banco guarda apenas o texto.
+
+O uso pretendido é educacional e não comercial. Pedidos de titular de direitos são atendidos com prioridade, incluindo a
+remoção do item (ver "Correções, créditos e remoção").
+
+## Imagens e identidade visual
+
+As capas das dez matérias e a marca do projeto foram produzidas para esta aplicação, sem fotos, logotipos ou identidade
+visual de professores, cursos ou editoras. Não há marcas de terceiros nas imagens e nenhum rosto identificável.
 
 ## O que este projeto não faz
 
@@ -48,8 +93,8 @@ larga escala, recomenda-se revisão por advogado especializado em propriedade in
 Em dezembro de 2026 o catálogo foi reorganizado em unidades temáticas derivadas da matriz de referência do ENEM e da BNCC,
 substituindo a divisão anterior. Em seguida, a lista passou a ser ancorada nas competências e habilidades oficiais: cada tema
 declara as habilidades que desenvolve, em `curriculo.js`, e dois temas de Linguagens foram criados para cobrir habilidades
-que o catálogo ainda não atendia (língua estrangeira moderna e linguagem corporal). O catálogo tem hoje 63 temas e 992
-subtópicos — os 978 objetos de conhecimento anteriores preservados, mais 14 subtópicos derivados dessas duas competências.
+que o catálogo ainda não atendia (língua estrangeira moderna e linguagem corporal). O catálogo chegou a 63 temas e 1.022 subtópicos: os 978 objetos de conhecimento da
+lista inicial preservados, mais 14 subtópicos dos dois temas novos e 30 subtópicos derivados registrados em `derivados`.
 
 As competências e habilidades transcritas em `curriculo.js` vêm de INEP. *Matrizes de Referência*. Brasília-DF: Inep/MEC,
 2026, documento que autoriza reprodução total ou parcial desde que citada a fonte. A citação aparece no arquivo e na
