@@ -2,6 +2,14 @@
 
 Aplicativo de estudos para ENEM e vestibulares, com catálogo de 10 matérias, 167 temas e 978 subtópicos. Não requer conta: as marcações e o histórico de simulados ficam no navegador do aparelho.
 
+## Fontes, originalidade e independência
+
+Este é um projeto independente, sem vínculo, patrocínio ou representação de cursos, professores, plataformas ou do INEP. Os textos das aulas são autorais, escritos para esta aplicação, e não reproduzem materiais de terceiros.
+
+A organização do catálogo (matérias, temas e subtópicos) acompanha a matriz de referência do ENEM, documento oficial do INEP, e referências curriculares públicas. Não distribuímos nem hospedamos apostilas, checklists ou PDFs de terceiros.
+
+Marcas e nomes eventualmente citados pertencem aos seus titulares e aparecem apenas em contexto informativo. Pedidos de correção, crédito ou remoção de conteúdo: abra uma issue no repositório. Detalhes em [NOTICE.md](NOTICE.md).
+
 ## Como está organizado
 
 - **Matérias → tema → subtópico**: a página do tema reúne os subtópicos, a disponibilidade das aulas e as marcações de estudo. As aulas podem ser acessadas pela busca e pela página inicial.
