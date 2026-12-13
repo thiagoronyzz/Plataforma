@@ -69,6 +69,14 @@ import { historiaRepublicaVelha } from './lessons-historia-republica-velha.js';
 import { historiaVargas } from './lessons-historia-vargas.js';
 import { historiaDemocratico } from './lessons-historia-democratico.js';
 import { historiaMilitar } from './lessons-historia-militar.js';
+import { historiaImperialismo } from './lessons-historia-imperialismo.js';
+import { historiaPrimeiraGuerra } from './lessons-historia-primeira-guerra.js';
+import { historiaEntreGuerras } from './lessons-historia-entre-guerras.js';
+import { historiaSegundaGuerra } from './lessons-historia-segunda-guerra.js';
+import { historiaNovaRepublica } from './lessons-historia-nova-republica.js';
+import { historiaGuerraFria } from './lessons-historia-guerra-fria.js';
+import { historiaGlobalizacao } from './lessons-historia-globalizacao.js';
+import { historiaAfricaAsia } from './lessons-historia-africa-asia.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -218,5 +226,13 @@ export const lessons = {
   ...historiaRepublicaVelha,
   ...historiaVargas,
   ...historiaDemocratico,
-  ...historiaMilitar
+  ...historiaMilitar,
+  ...historiaImperialismo,
+  ...historiaPrimeiraGuerra,
+  ...historiaEntreGuerras,
+  ...historiaSegundaGuerra,
+  ...historiaNovaRepublica,
+  ...historiaGuerraFria,
+  ...historiaGlobalizacao,
+  ...historiaAfricaAsia
 };
