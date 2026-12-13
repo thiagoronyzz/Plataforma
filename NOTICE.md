@@ -45,9 +45,15 @@ larga escala, recomenda-se revisão por advogado especializado em propriedade in
 
 ## Reorganização do catálogo
 
-Em dezembro de 2026 o catálogo foi reorganizado em 61 unidades temáticas derivadas da matriz de referência do ENEM e da BNCC,
-substituindo a divisão anterior. A lista factual de subtópicos foi preservada (978 objetos de conhecimento), mas o agrupamento,
-a ordem e os nomes dos temas são definidos por este projeto, conforme descrito em [CATALOGO.md](CATALOGO.md).
+Em dezembro de 2026 o catálogo foi reorganizado em unidades temáticas derivadas da matriz de referência do ENEM e da BNCC,
+substituindo a divisão anterior. Em seguida, a lista passou a ser ancorada nas competências e habilidades oficiais: cada tema
+declara as habilidades que desenvolve, em `curriculo.js`, e dois temas de Linguagens foram criados para cobrir habilidades
+que o catálogo ainda não atendia (língua estrangeira moderna e linguagem corporal). O catálogo tem hoje 63 temas e 992
+subtópicos — os 978 objetos de conhecimento anteriores preservados, mais 14 subtópicos derivados dessas duas competências.
+
+As competências e habilidades transcritas em `curriculo.js` vêm de INEP. *Matrizes de Referência*. Brasília-DF: Inep/MEC,
+2026, documento que autoriza reprodução total ou parcial desde que citada a fonte. A citação aparece no arquivo e na
+interface, junto de cada tema, e os textos são reproduzidos sem alteração de sentido.
 
 Links antigos continuam funcionando: `compat-alias.js` mapeia nomes de temas anteriores para os atuais, e o progresso salvo
 é migrado automaticamente no primeiro acesso após a atualização.
