@@ -135,7 +135,25 @@ try {
     '#subtopico/historia/Idade%20Moderna/Independ%C3%AAncia%20dos%20EUA',
     '#subtopico/historia/Idade%20Moderna/Revolu%C3%A7%C3%A3o%20Francesa',
     '#subtopico/historia/Idade%20Moderna/Revolu%C3%A7%C3%B5es%20Liberais%20e%20Nacionalismo%20no%20S%C3%A9culo%20XIX',
-    '#subtopico/historia/Idade%20Moderna/Revolu%C3%A7%C3%A3o%20Industrial'];
+    '#subtopico/historia/Idade%20Moderna/Revolu%C3%A7%C3%A3o%20Industrial',
+    '#subtopico/historia/Expans%C3%A3o%20Mar%C3%ADtima/Contexto%20Europeu',
+    '#subtopico/historia/Expans%C3%A3o%20Mar%C3%ADtima/Povos%20Pr%C3%A9-Colombianos',
+    '#subtopico/historia/Expans%C3%A3o%20Mar%C3%ADtima/Navega%C3%A7%C3%B5es%20Portuguesas',
+    '#subtopico/historia/Expans%C3%A3o%20Mar%C3%ADtima/Navega%C3%A7%C3%B5es%20Espanholas',
+    '#subtopico/historia/Expans%C3%A3o%20Mar%C3%ADtima/Tratado%20de%20Tordesilhas%20e%20Disputas%20Coloniais',
+    '#subtopico/historia/Expans%C3%A3o%20Mar%C3%ADtima/Chegada%20ao%20Brasil%20e%20Primeiros%20Contatos',
+    '#subtopico/historia/Brasil%20Col%C3%B4nia/Per%C3%ADodo%20Pr%C3%A9-Colonial',
+    '#subtopico/historia/Brasil%20Col%C3%B4nia/Administra%C3%A7%C3%A3o%20Colonial',
+    '#subtopico/historia/Brasil%20Col%C3%B4nia/Economia%20A%C3%A7ucareira',
+    '#subtopico/historia/Brasil%20Col%C3%B4nia/Escravid%C3%A3o%2C%20Tr%C3%A1fico%20Negreiro%20e%20Resist%C3%AAncia%20%28quilombos%29',
+    '#subtopico/historia/Brasil%20Col%C3%B4nia/Povos%20Ind%C3%ADgenas',
+    '#subtopico/historia/Brasil%20Col%C3%B4nia/Uni%C3%A3o%20Ib%C3%A9rica%20%281580%E2%80%931640%29',
+    '#subtopico/historia/Brasil%20Col%C3%B4nia/Invas%C3%B5es%20%28francesas%20e%20holandesas%29',
+    '#subtopico/historia/Brasil%20Col%C3%B4nia/Entradas%20e%20Bandeiras',
+    '#subtopico/historia/Brasil%20Col%C3%B4nia/Economia%20Mineradora%20e%20Ciclo%20do%20Ouro',
+    '#subtopico/historia/Brasil%20Col%C3%B4nia/Sociedade%20Colonial',
+    '#subtopico/historia/Brasil%20Col%C3%B4nia/Revoltas%20Coloniais',
+    '#subtopico/historia/Brasil%20Col%C3%B4nia/Reformas%20Pombalinas'];
   for (const route of routes) {
     await page.goto(base+route,{waitUntil:'networkidle0'});
     await page.waitForSelector('h1');
