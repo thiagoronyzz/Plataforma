@@ -77,6 +77,9 @@ import { historiaNovaRepublica } from './lessons-historia-nova-republica.js';
 import { historiaGuerraFria } from './lessons-historia-guerra-fria.js';
 import { historiaGlobalizacao } from './lessons-historia-globalizacao.js';
 import { historiaAfricaAsia } from './lessons-historia-africa-asia.js';
+import { geografiaCapitalismo } from './lessons-geografia-capitalismo.js';
+import { geografiaIndustria } from './lessons-geografia-industria.js';
+import { geografiaGlobalizacao } from './lessons-geografia-globalizacao.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -234,5 +237,8 @@ export const lessons = {
   ...historiaNovaRepublica,
   ...historiaGuerraFria,
   ...historiaGlobalizacao,
-  ...historiaAfricaAsia
+  ...historiaAfricaAsia,
+  ...geografiaCapitalismo,
+  ...geografiaIndustria,
+  ...geografiaGlobalizacao
 };

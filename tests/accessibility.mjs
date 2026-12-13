@@ -225,7 +225,26 @@ try {
     '#subtopico/historia/%C3%81frica%2C%20%C3%81sia%20e%20Oriente%20M%C3%A9dio/Cultura%20Africana%20e%20Influ%C3%AAncia%20no%20Brasil',
     '#subtopico/historia/%C3%81frica%2C%20%C3%81sia%20e%20Oriente%20M%C3%A9dio/Descoloniza%C3%A7%C3%A3o%20Afro-Asi%C3%A1tica',
     '#subtopico/historia/%C3%81frica%2C%20%C3%81sia%20e%20Oriente%20M%C3%A9dio/Conflitos%20no%20Oriente%20M%C3%A9dio',
-    '#subtopico/historia/%C3%81frica%2C%20%C3%81sia%20e%20Oriente%20M%C3%A9dio/Apartheid'];
+    '#subtopico/historia/%C3%81frica%2C%20%C3%81sia%20e%20Oriente%20M%C3%A9dio/Apartheid',
+    '#subtopico/geografia/Capitalismo%20e%20Sistemas%20Econ%C3%B4micos/Modos%20de%20Produ%C3%A7%C3%A3o%20ao%20Longo%20da%20Hist%C3%B3ria',
+    '#subtopico/geografia/Capitalismo%20e%20Sistemas%20Econ%C3%B4micos/Capitalismo%20Comercial%20%28Mercantilismo%29',
+    '#subtopico/geografia/Capitalismo%20e%20Sistemas%20Econ%C3%B4micos/Capitalismo%20Industrial',
+    '#subtopico/geografia/Capitalismo%20e%20Sistemas%20Econ%C3%B4micos/Capitalismo%20Financeiro%20e%20Informacional',
+    '#subtopico/geografia/Capitalismo%20e%20Sistemas%20Econ%C3%B4micos/Socialismo%20e%20Experi%C3%AAncias%20Socialistas',
+    '#subtopico/geografia/Capitalismo%20e%20Sistemas%20Econ%C3%B4micos/Subdesenvolvimento%20e%20Divis%C3%A3o%20Internacional%20do%20Trabalho',
+    '#subtopico/geografia/Ind%C3%BAstria%20e%20Industrializa%C3%A7%C3%A3o/Revolu%C3%A7%C3%A3o%20Industrial%20e%20suas%20Fases',
+    '#subtopico/geografia/Ind%C3%BAstria%20e%20Industrializa%C3%A7%C3%A3o/Fatores%20Locacionais%20da%20Ind%C3%BAstria',
+    '#subtopico/geografia/Ind%C3%BAstria%20e%20Industrializa%C3%A7%C3%A3o/Tipos%20de%20Ind%C3%BAstria',
+    '#subtopico/geografia/Ind%C3%BAstria%20e%20Industrializa%C3%A7%C3%A3o/Industrializa%C3%A7%C3%A3o%20nos%20Pa%C3%ADses%20Desenvolvidos',
+    '#subtopico/geografia/Ind%C3%BAstria%20e%20Industrializa%C3%A7%C3%A3o/Industrializa%C3%A7%C3%A3o%20nos%20Pa%C3%ADses%20Subdesenvolvidos',
+    '#subtopico/geografia/Ind%C3%BAstria%20e%20Industrializa%C3%A7%C3%A3o/Industrializa%C3%A7%C3%A3o%20Brasileira',
+    '#subtopico/geografia/Ind%C3%BAstria%20e%20Industrializa%C3%A7%C3%A3o/Desconcentra%C3%A7%C3%A3o%20Industrial%20e%20Tecnopolos',
+    '#subtopico/geografia/Globaliza%C3%A7%C3%A3o/Conceito%20e%20Fases%20da%20Globaliza%C3%A7%C3%A3o',
+    '#subtopico/geografia/Globaliza%C3%A7%C3%A3o/Organismos%20Internacionais',
+    '#subtopico/geografia/Globaliza%C3%A7%C3%A3o/Blocos%20Econ%C3%B4micos',
+    '#subtopico/geografia/Globaliza%C3%A7%C3%A3o/Com%C3%A9rcio%20Internacional%20e%20Fluxos%20Financeiros',
+    '#subtopico/geografia/Globaliza%C3%A7%C3%A3o/Revolu%C3%A7%C3%A3o%20T%C3%A9cnico-Cient%C3%ADfico-Informacional',
+    '#subtopico/geografia/Globaliza%C3%A7%C3%A3o/Globaliza%C3%A7%C3%A3o%20e%20Desigualdade'];
   for (const route of routes) {
     await page.goto(base+route,{waitUntil:'networkidle0'});
     await page.waitForSelector('h1');
