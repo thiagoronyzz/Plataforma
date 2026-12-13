@@ -171,7 +171,26 @@ try {
     '#subtopico/historia/Rep%C3%BAblica%20Velha/Movimentos%20Sociais',
     '#subtopico/historia/Rep%C3%BAblica%20Velha/Tenentismo',
     '#subtopico/historia/Rep%C3%BAblica%20Velha/Cultura%20e%20Semana%20de%20Arte%20Moderna%20%281922%29',
-    '#subtopico/historia/Rep%C3%BAblica%20Velha/Crise%20da%20Rep%C3%BAblica%20Velha%20e%20Revolu%C3%A7%C3%A3o%20de%201930'];
+    '#subtopico/historia/Rep%C3%BAblica%20Velha/Crise%20da%20Rep%C3%BAblica%20Velha%20e%20Revolu%C3%A7%C3%A3o%20de%201930',
+    '#subtopico/historia/Era%20Vargas/Revolu%C3%A7%C3%A3o%20de%201930%20e%20Governo%20Provis%C3%B3rio',
+    '#subtopico/historia/Era%20Vargas/Revolu%C3%A7%C3%A3o%20Constitucionalista%20de%201932',
+    '#subtopico/historia/Era%20Vargas/Governo%20Constitucional%20%281934%E2%80%931937%29',
+    '#subtopico/historia/Era%20Vargas/Estado%20Novo%20%281937%E2%80%931945%29',
+    '#subtopico/historia/Era%20Vargas/Trabalhismo%2C%20CLT%20e%20Populismo',
+    '#subtopico/historia/Era%20Vargas/Industrializa%C3%A7%C3%A3o%20e%20Nacionalismo%20Econ%C3%B4mico',
+    '#subtopico/historia/Era%20Vargas/Brasil%20na%20Segunda%20Guerra%20Mundial',
+    '#subtopico/historia/Per%C3%ADodo%20Democr%C3%A1tico%20%281945%E2%80%931964%29/Redemocratiza%C3%A7%C3%A3o%20de%201945%20e%20Governo%20Dutra',
+    '#subtopico/historia/Per%C3%ADodo%20Democr%C3%A1tico%20%281945%E2%80%931964%29/Retorno%20e%20Segundo%20Governo%20Vargas%20%281951%E2%80%931954%29',
+    '#subtopico/historia/Per%C3%ADodo%20Democr%C3%A1tico%20%281945%E2%80%931964%29/Governo%20JK%2C%20Plano%20de%20Metas%20e%20Constru%C3%A7%C3%A3o%20de%20Bras%C3%ADlia',
+    '#subtopico/historia/Per%C3%ADodo%20Democr%C3%A1tico%20%281945%E2%80%931964%29/J%C3%A2nio%20Quadros%20e%20Jo%C3%A3o%20Goulart',
+    '#subtopico/historia/Per%C3%ADodo%20Democr%C3%A1tico%20%281945%E2%80%931964%29/Reformas%20de%20Base%20e%20Crise%20Pol%C3%ADtica',
+    '#subtopico/historia/Regime%20Militar/Golpe%20de%201964%20e%20Contexto',
+    '#subtopico/historia/Regime%20Militar/Atos%20Institucionais%20%28AI-1%20ao%20AI-5%29',
+    '#subtopico/historia/Regime%20Militar/Milagre%20Econ%C3%B4mico',
+    '#subtopico/historia/Regime%20Militar/Repress%C3%A3o%2C%20Censura%20e%20Resist%C3%AAncia',
+    '#subtopico/historia/Regime%20Militar/Cultura%20e%20Resist%C3%AAncia%20Art%C3%ADstica',
+    '#subtopico/historia/Regime%20Militar/Crise%20Econ%C3%B4mica%20dos%20Anos%2080',
+    '#subtopico/historia/Regime%20Militar/Abertura%20Pol%C3%ADtica'];
   for (const route of routes) {
     await page.goto(base+route,{waitUntil:'networkidle0'});
     await page.waitForSelector('h1');
