@@ -205,7 +205,27 @@ try {
     '#subtopico/historia/Segunda%20Guerra%20Mundial/Causas%20e%20In%C3%ADcio%20do%20Conflito',
     '#subtopico/historia/Segunda%20Guerra%20Mundial/Principais%20Acontecimentos%20e%20Frentes%20de%20Batalha',
     '#subtopico/historia/Segunda%20Guerra%20Mundial/Holocausto',
-    '#subtopico/historia/Segunda%20Guerra%20Mundial/Fim%20da%20Guerra%20e%20Consequ%C3%AAncias'];
+    '#subtopico/historia/Segunda%20Guerra%20Mundial/Fim%20da%20Guerra%20e%20Consequ%C3%AAncias',
+    '#subtopico/historia/Redemocratiza%C3%A7%C3%A3o%20e%20Nova%20Rep%C3%BAblica/Diretas%20J%C3%A1%20e%20Elei%C3%A7%C3%A3o%20de%20Tancredo%20Neves',
+    '#subtopico/historia/Redemocratiza%C3%A7%C3%A3o%20e%20Nova%20Rep%C3%BAblica/Constitui%C3%A7%C3%A3o%20de%201988',
+    '#subtopico/historia/Redemocratiza%C3%A7%C3%A3o%20e%20Nova%20Rep%C3%BAblica/Governo%20Collor%20e%20Impeachment',
+    '#subtopico/historia/Redemocratiza%C3%A7%C3%A3o%20e%20Nova%20Rep%C3%BAblica/Plano%20Real%20e%20Governo%20FHC',
+    '#subtopico/historia/Redemocratiza%C3%A7%C3%A3o%20e%20Nova%20Rep%C3%BAblica/Governo%20Lula%20e%20Pol%C3%ADticas%20Sociais',
+    '#subtopico/historia/Redemocratiza%C3%A7%C3%A3o%20e%20Nova%20Rep%C3%BAblica/Governos%20Recentes%20e%20Brasil%20Contempor%C3%A2neo',
+    '#subtopico/historia/Guerra%20Fria/Mundo%20Bipolar%20%28EUA%20%C3%97%20URSS%29',
+    '#subtopico/historia/Guerra%20Fria/Corrida%20Armamentista%20e%20Corrida%20Espacial',
+    '#subtopico/historia/Guerra%20Fria/Conflitos%20Indiretos%20e%20Revolu%C3%A7%C3%A3o%20Cubana',
+    '#subtopico/historia/Guerra%20Fria/Revolu%C3%A7%C3%A3o%20Chinesa',
+    '#subtopico/historia/Guerra%20Fria/Queda%20do%20Muro%20de%20Berlim%20e%20Fim%20da%20URSS',
+    '#subtopico/historia/Globaliza%C3%A7%C3%A3o%20e%20Mundo%20Contempor%C3%A2neo/Nova%20Ordem%20Mundial',
+    '#subtopico/historia/Globaliza%C3%A7%C3%A3o%20e%20Mundo%20Contempor%C3%A2neo/Globaliza%C3%A7%C3%A3o',
+    '#subtopico/historia/Globaliza%C3%A7%C3%A3o%20e%20Mundo%20Contempor%C3%A2neo/Terrorismo%20e%20Conflitos%20Contempor%C3%A2neos',
+    '#subtopico/historia/Globaliza%C3%A7%C3%A3o%20e%20Mundo%20Contempor%C3%A2neo/Direitos%20Humanos%20e%20Movimentos%20Sociais%20Globais',
+    '#subtopico/historia/%C3%81frica%2C%20%C3%81sia%20e%20Oriente%20M%C3%A9dio/Civiliza%C3%A7%C3%B5es%20Africanas%20Pr%C3%A9-Coloniais',
+    '#subtopico/historia/%C3%81frica%2C%20%C3%81sia%20e%20Oriente%20M%C3%A9dio/Cultura%20Africana%20e%20Influ%C3%AAncia%20no%20Brasil',
+    '#subtopico/historia/%C3%81frica%2C%20%C3%81sia%20e%20Oriente%20M%C3%A9dio/Descoloniza%C3%A7%C3%A3o%20Afro-Asi%C3%A1tica',
+    '#subtopico/historia/%C3%81frica%2C%20%C3%81sia%20e%20Oriente%20M%C3%A9dio/Conflitos%20no%20Oriente%20M%C3%A9dio',
+    '#subtopico/historia/%C3%81frica%2C%20%C3%81sia%20e%20Oriente%20M%C3%A9dio/Apartheid'];
   for (const route of routes) {
     await page.goto(base+route,{waitUntil:'networkidle0'});
     await page.waitForSelector('h1');
