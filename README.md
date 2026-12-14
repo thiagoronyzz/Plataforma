@@ -13,7 +13,7 @@ Marcas e nomes eventualmente citados pertencem aos seus titulares e aparecem ape
 ## Como está organizado
 
 - **Matérias → tema → subtópico**: a página do tema reúne os subtópicos, a disponibilidade das aulas e as marcações de estudo. As aulas podem ser acessadas pela busca e pela página inicial.
-- **709 aulas publicadas**, cobrindo integralmente Matemática (140 de 140 subtópicos), Física (132 de 132), Química (121 de 121), Biologia (98 de 98) e História (112 de 112); em produção: Geografia (83 de 124), Linguagens (17 de 92), Filosofia (2 de 73), Sociologia (2 de 77) e Redação (2 de 73). Os temas estão organizados em unidades temáticas ancoradas na matriz de referência do ENEM (ver [CATALOGO.md](CATALOGO.md)); os subtópicos sem aula completa aparecem como "em preparação".
+- **750 aulas publicadas**, cobrindo integralmente Matemática (140 de 140 subtópicos), Física (132 de 132), Química (121 de 121), Biologia (98 de 98), História (112 de 112) e Geografia (124 de 124); em produção: Linguagens (17 de 92), Filosofia (2 de 73), Sociologia (2 de 77) e Redação (2 de 73). Os temas estão organizados em unidades temáticas ancoradas na matriz de referência do ENEM (ver [CATALOGO.md](CATALOGO.md)); os subtópicos sem aula completa aparecem como "em preparação".
 
 ## Dados dos simulados
 

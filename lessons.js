@@ -92,6 +92,10 @@ import { geografiaPopulacao } from './lessons-geografia-populacao.js';
 import { geografiaCartografia } from './lessons-geografia-cartografia.js';
 import { geografiaAgrario } from './lessons-geografia-agrario.js';
 import { geografiaEnergia } from './lessons-geografia-energia.js';
+import { geografiaNaturezaGeologia } from './lessons-geografia-natureza-geologia.js';
+import { geografiaNaturezaClima } from './lessons-geografia-natureza-clima.js';
+import { geografiaNaturezaBiomas } from './lessons-geografia-natureza-biomas.js';
+import { geografiaNaturezaGestao } from './lessons-geografia-natureza-gestao.js';
 import { filosofiaSociologiaDerivados } from './lessons-filosofia-sociologia-derivados.js';
 import { linguagensDerivados } from './lessons-linguagens-derivados.js';
 import { redacaoDerivados } from './lessons-redacao-derivados.js';
@@ -260,6 +264,10 @@ export const lessons = {
   ...geografiaCartografia,
   ...geografiaAgrario,
   ...geografiaEnergia,
+  ...geografiaNaturezaGeologia,
+  ...geografiaNaturezaClima,
+  ...geografiaNaturezaBiomas,
+  ...geografiaNaturezaGestao,
   ...linguagensLEM,
   ...linguagensCorpo,
   ...matematicaDerivados,
