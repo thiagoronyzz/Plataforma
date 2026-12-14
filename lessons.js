@@ -90,6 +90,8 @@ import { historiaDerivados } from './lessons-historia-derivados.js';
 import { geografiaDerivados } from './lessons-geografia-derivados.js';
 import { geografiaPopulacao } from './lessons-geografia-populacao.js';
 import { geografiaCartografia } from './lessons-geografia-cartografia.js';
+import { geografiaAgrario } from './lessons-geografia-agrario.js';
+import { geografiaEnergia } from './lessons-geografia-energia.js';
 import { filosofiaSociologiaDerivados } from './lessons-filosofia-sociologia-derivados.js';
 import { linguagensDerivados } from './lessons-linguagens-derivados.js';
 import { redacaoDerivados } from './lessons-redacao-derivados.js';
@@ -256,6 +258,8 @@ export const lessons = {
   ...geografiaGlobalizacao,
   ...geografiaPopulacao,
   ...geografiaCartografia,
+  ...geografiaAgrario,
+  ...geografiaEnergia,
   ...linguagensLEM,
   ...linguagensCorpo,
   ...matematicaDerivados,
