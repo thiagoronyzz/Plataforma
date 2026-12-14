@@ -80,6 +80,17 @@ import { historiaAfricaAsia } from './lessons-historia-africa-asia.js';
 import { geografiaCapitalismo } from './lessons-geografia-capitalismo.js';
 import { geografiaIndustria } from './lessons-geografia-industria.js';
 import { geografiaGlobalizacao } from './lessons-geografia-globalizacao.js';
+import { linguagensLEM } from './lessons-linguagens-lem.js';
+import { linguagensCorpo } from './lessons-linguagens-corpo.js';
+import { matematicaDerivados } from './lessons-matematica-derivados.js';
+import { fisicaDerivados } from './lessons-fisica-derivados.js';
+import { quimicaDerivados } from './lessons-quimica-derivados.js';
+import { biologiaDerivados } from './lessons-biologia-derivados.js';
+import { historiaDerivados } from './lessons-historia-derivados.js';
+import { geografiaDerivados } from './lessons-geografia-derivados.js';
+import { filosofiaSociologiaDerivados } from './lessons-filosofia-sociologia-derivados.js';
+import { linguagensDerivados } from './lessons-linguagens-derivados.js';
+import { redacaoDerivados } from './lessons-redacao-derivados.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
 import { fisicaCinematica1 } from './lessons-fisica-cinematica-1.js';
@@ -240,5 +251,16 @@ export const lessons = {
   ...historiaAfricaAsia,
   ...geografiaCapitalismo,
   ...geografiaIndustria,
-  ...geografiaGlobalizacao
+  ...geografiaGlobalizacao,
+  ...linguagensLEM,
+  ...linguagensCorpo,
+  ...matematicaDerivados,
+  ...fisicaDerivados,
+  ...quimicaDerivados,
+  ...biologiaDerivados,
+  ...historiaDerivados,
+  ...geografiaDerivados,
+  ...filosofiaSociologiaDerivados,
+  ...linguagensDerivados,
+  ...redacaoDerivados
 };

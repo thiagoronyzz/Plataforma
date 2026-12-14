@@ -113,6 +113,12 @@ da estrutura atual e da rastreabilidade de cada item.
 - **Desenvolvimento e Proposta de Intervenção** (26 subtópicos)
 - **Repertório, Revisão e Norma Culta** (16 subtópicos)
 
+## Cobertura de aulas
+
+As 648 aulas publicadas cobrem integralmente os subtópicos de Matemática, Física, Química, Biologia e História. Seguem em
+produção Geografia (22 de 104 subtópicos com aula), Linguagens (17 de 92), Filosofia (2 de 73), Sociologia (2 de 77) e Redação
+(2 de 73). Subtópicos sem aula aparecem na interface como "em preparação".
+
 ## Base curricular: ancoragem na matriz do Enem
 
 A matriz organiza cada área em competências e habilidades e não nomeia conteúdos dentro delas; os objetos de conhecimento
