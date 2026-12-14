@@ -28,7 +28,7 @@ O que foi feito depois, e é o que está no ar:
 - as aulas, exercícios e simulados autorais foram escritos para esta aplicação.
 
 Títulos curtos de conteúdo programático ("MMC e MDC", "Lei de Ohm") são informação factual e não expressão protegida; a
-seleção, a divisão, a ordem e a redação das descrições são produções próprias. O catálogo tem hoje 63 temas e 1.022
+seleção, a divisão, a ordem e a redação das descrições são produções próprias. O catálogo tem hoje 63 temas e 1.042
 subtópicos.
 
 ### Referências curriculares
@@ -93,8 +93,8 @@ larga escala, recomenda-se revisão por advogado especializado em propriedade in
 Em dezembro de 2026 o catálogo foi reorganizado em unidades temáticas derivadas da matriz de referência do ENEM e da BNCC,
 substituindo a divisão anterior. Em seguida, a lista passou a ser ancorada nas competências e habilidades oficiais: cada tema
 declara as habilidades que desenvolve, em `curriculo.js`, e dois temas de Linguagens foram criados para cobrir habilidades
-que o catálogo ainda não atendia (língua estrangeira moderna e linguagem corporal). O catálogo chegou a 63 temas e 1.022 subtópicos: os 978 objetos de conhecimento da
-lista inicial preservados, mais 14 subtópicos dos dois temas novos e 30 subtópicos derivados registrados em `derivados`.
+que o catálogo ainda não atendia (língua estrangeira moderna e linguagem corporal). O catálogo chegou a 63 temas e 1.042 subtópicos: os 978 objetos de conhecimento da
+lista inicial preservados, mais 14 subtópicos dos dois temas novos e 50 subtópicos derivados registrados em `derivados`.
 
 As competências e habilidades transcritas em `curriculo.js` vêm de INEP. *Matrizes de Referência*. Brasília-DF: Inep/MEC,
 2026, documento que autoriza reprodução total ou parcial desde que citada a fonte. A citação aparece no arquivo e na

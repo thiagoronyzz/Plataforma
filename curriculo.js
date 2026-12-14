@@ -289,8 +289,8 @@ export const ancoras = {
   geografia: {
     'Economia, Indústria e Globalização': ['H16', 'H17', 'H18', 'H19'],
     'População, Urbanização e Desenvolvimento': ['H8', 'H19', 'H25'],
-    'Espaço Agrário e Território Brasileiro': ['H18', 'H19', 'H29'],
-    'Energia, Transportes e Geopolítica': ['H7', 'H17', 'H28', 'H29'],
+    'Espaço Agrário e Território Brasileiro': ['H10', 'H18', 'H19', 'H29'],
+    'Energia, Transportes e Geopolítica': ['H7', 'H9', 'H17', 'H28', 'H29'],
     Cartografia: ['H6', 'H26'],
     'Natureza, Clima e Meio Ambiente': ['H27', 'H28', 'H29', 'H30'],
   },
@@ -494,5 +494,85 @@ export const derivados = {
   'redacao::Desenvolvimento e Proposta de Intervenção::Competência V: Elementos da Proposta de Intervenção': {
     habilidades: ['RV'],
     objeto: 'Proposta de intervenção: agente, ação, meio, finalidade e detalhamento, com respeito aos direitos humanos.',
+  },
+  'geografia::População, Urbanização e Desenvolvimento::Envelhecimento Populacional e Bônus Demográfico': {
+    habilidades: ['H8'],
+    objeto: 'Estrutura etária e transição demográfica: envelhecimento, bônus demográfico e pressão previdenciária.',
+  },
+  'geografia::População, Urbanização e Desenvolvimento::Segurança Alimentar e Combate à Fome': {
+    habilidades: ['H25'],
+    objeto: 'Acesso a alimentos: insegurança alimentar, transferência de renda e produção local.',
+  },
+  'geografia::População, Urbanização e Desenvolvimento::Cidades Médias e Desconcentração Urbana': {
+    habilidades: ['H19'],
+    objeto: 'Rede urbana: crescimento de cidades médias e desconcentração relativa das metrópoles.',
+  },
+  'geografia::Espaço Agrário e Território Brasileiro::Agronegócio, Commodities e Balança Comercial': {
+    habilidades: ['H18'],
+    objeto: 'Produção e circulação de riquezas: complexo agroindustrial, commodities e inserção exportadora.',
+  },
+  'geografia::Espaço Agrário e Território Brasileiro::Agricultura Familiar e Agroecologia': {
+    habilidades: ['H19'],
+    objeto: 'Apropriação do espaço rural: agricultura familiar, agroecologia e diversificação produtiva.',
+  },
+  'geografia::Espaço Agrário e Território Brasileiro::Conflitos por Terra e Territórios Indígenas': {
+    habilidades: ['H10'],
+    objeto: 'Movimentos sociais e disputa por terra: ocupações, regularização fundiária e demarcação indígena.',
+  },
+  'geografia::Energia, Transportes e Geopolítica::Transição Energética e Hidrogênio Verde': {
+    habilidades: ['H17'],
+    objeto: 'Novas tecnologias e territorialização da produção de energia: renováveis, hidrogênio verde e cadeias industriais.',
+  },
+  'geografia::Energia, Transportes e Geopolítica::Pré-Sal e Soberania sobre o Atlântico Sul': {
+    habilidades: ['H29'],
+    objeto: 'Recursos naturais e produção do espaço: exploração do pré-sal e disputas no Atlântico Sul.',
+  },
+  'geografia::Energia, Transportes e Geopolítica::BRICS e a Reconfiguração da Ordem Mundial': {
+    habilidades: ['H9'],
+    objeto: 'Organizações políticas e econômicas em escala mundial: BRICS, ampliação e multipolaridade.',
+  },
+  'geografia::Energia, Transportes e Geopolítica::Potencial Solar e Eólico no Território Brasileiro': {
+    habilidades: ['H29'],
+    objeto: 'Recursos naturais na produção do espaço: irradiação solar e regimes de vento como base territorial da geração.',
+  },
+  'geografia::Energia, Transportes e Geopolítica::Geopolítica da Amazônia e Cooperação Internacional': {
+    habilidades: ['H28'],
+    objeto: 'Impactos socioambientais e interesses externos: cooperação amazônica, monitoramento e soberania.',
+  },
+  'geografia::Cartografia::Mapas Mentais e Percepção do Lugar': {
+    habilidades: ['H6'],
+    objeto: 'Representações do espaço: mapas mentais, percepção ambiental e leitura do lugar vivido.',
+  },
+  'geografia::Cartografia::GNSS, GPS e Geolocalização': {
+    habilidades: ['H6'],
+    objeto: 'Representações cartográficas: sistemas globais de navegação, coordenadas e geolocalização.',
+  },
+  'geografia::Cartografia::Cartografia Digital e Webmaps': {
+    habilidades: ['H6'],
+    objeto: 'Representações digitais: camadas, escalas de webmap e produção colaborativa de mapas.',
+  },
+  'geografia::Natureza, Clima e Meio Ambiente::Aquíferos Guarani e Alter do Chão': {
+    habilidades: ['H29'],
+    objeto: 'Recursos naturais: águas subterrâneas, recarga de aquíferos e uso do território.',
+  },
+  'geografia::Natureza, Clima e Meio Ambiente::Desertificação e Arenização no Semiárido': {
+    habilidades: ['H27'],
+    objeto: 'Interação sociedade–meio físico: degradação do solo, desertificação e arenização.',
+  },
+  'geografia::Natureza, Clima e Meio Ambiente::Ilhas de Calor e Clima Urbano': {
+    habilidades: ['H27'],
+    objeto: 'Clima urbano: ilhas de calor, impermeabilização do solo e qualidade do ar.',
+  },
+  'geografia::Natureza, Clima e Meio Ambiente::Recursos Hídricos Transfronteiriços': {
+    habilidades: ['H29'],
+    objeto: 'Águas compartilhadas: bacias transfronteiriças, usos e tensões pela água.',
+  },
+  'geografia::Natureza, Clima e Meio Ambiente::Serviços Ecossistêmicos e Biomas': {
+    habilidades: ['H30'],
+    objeto: 'Preservação e degradação: serviços ecossistêmicos, valoração e conservação de biomas.',
+  },
+  'geografia::Natureza, Clima e Meio Ambiente::Mudanças no Uso da Terra e Cobertura Vegetal': {
+    habilidades: ['H27'],
+    objeto: 'Transformação da paisagem: desmatamento, regeneração e monitoramento da cobertura vegetal.',
   },
 };

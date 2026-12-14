@@ -1,18 +1,18 @@
 # Catálogo: como os temas e os subtópicos foram definidos
 
-O catálogo tem 1.022 subtópicos em 63 temas, distribuídos em 10 matérias. Cada tema declara as
-competências e habilidades da Matriz de Referência do Enem (INEP/MEC, 2026) que desenvolve, e a estrutura segue os campos de
-conhecimento da BNCC do Ensino Médio. A origem da lista inicial está descrita em [NOTICE.md](NOTICE.md); este documento trata
-da estrutura atual e da rastreabilidade de cada item.
+O catálogo tem 1.042 subtópicos em 63 temas, distribuídos em 10 matérias, com 648 aulas
+publicadas. Cada tema declara as competências e habilidades da Matriz de Referência do Enem (INEP/MEC, 2026) que
+desenvolve, e a estrutura segue os campos de conhecimento da BNCC do Ensino Médio. A origem da lista inicial está descrita
+em [NOTICE.md](NOTICE.md); este documento trata da estrutura atual e da rastreabilidade de cada item.
 
 ## Critérios
 
 1. **Derivação da matriz**: cada tema existe porque a matriz exige determinada habilidade. A ancoragem fica em
    `curriculo.js` (competências, habilidades e temas ligados a elas) e é verificada por `tests/validate-curriculo.mjs`.
 2. **Objetos de conhecimento**: dentro de cada tema, os subtópicos nomeiam objetos de conhecimento — os conteúdos que a
-   habilidade mobiliza (números e operações, figuras planas, cinemática, grupos sociais, gêneros textuais etc.).
-3. **Subtópicos derivados registrados**: toda inclusão posterior à lista inicial entra em `derivados`, com a habilidade que a
-   exige e o objeto correspondente, para que a decisão seja auditável.
+   habilidade mobiliza (números e operações, figuras planas, dinâmica populacional, gêneros textuais etc.).
+3. **Subtópicos derivados registrados**: toda inclusão posterior à lista inicial entra em `derivados`, com a habilidade que
+   a exige e o objeto correspondente, para que a decisão seja auditável.
 4. **Agrupamento próprio**: cada tema reúne subtópicos da mesma unidade temática, na ordem de progressão do conteúdo.
 5. **Nomes descritivos**: os títulos dos temas descrevem a unidade temática, sem reproduzir rótulos editoriais de terceiros.
 6. **Textos autorais**: as aulas, exemplos e exercícios foram escritos para esta aplicação.
@@ -22,102 +22,112 @@ da estrutura atual e da rastreabilidade de cada item.
 
 ### Matemática — Matemática e suas tecnologias (10 temas, 140 subtópicos)
 
-- **Números e Operações** (12 subtópicos)
-- **Proporcionalidade e Porcentagem** (15 subtópicos)
-- **Matemática Financeira** (7 subtópicos)
-- **Estatística e Probabilidade** (13 subtópicos)
-- **Contagem e Conjuntos** (11 subtópicos)
-- **Álgebra e Equações** (13 subtópicos)
-- **Funções Elementares** (21 subtópicos)
-- **Funções Exponencial, Logarítmica e Trigonométrica** (12 subtópicos)
-- **Geometria Plana e Trigonometria** (17 subtópicos)
-- **Geometria Espacial e Analítica** (19 subtópicos)
+- **Números e Operações** (12 subtópicos, 12 com aula)
+- **Proporcionalidade e Porcentagem** (15 subtópicos, 15 com aula)
+- **Matemática Financeira** (7 subtópicos, 7 com aula)
+- **Estatística e Probabilidade** (13 subtópicos, 13 com aula)
+- **Contagem e Conjuntos** (11 subtópicos, 11 com aula)
+- **Álgebra e Equações** (13 subtópicos, 13 com aula)
+- **Funções Elementares** (21 subtópicos, 21 com aula)
+- **Funções Exponencial, Logarítmica e Trigonométrica** (12 subtópicos, 12 com aula)
+- **Geometria Plana e Trigonometria** (17 subtópicos, 17 com aula)
+- **Geometria Espacial e Analítica** (19 subtópicos, 19 com aula)
 
 ### Física — Ciências da natureza e suas tecnologias (7 temas, 132 subtópicos)
 
-- **Cinemática e Dinâmica** (36 subtópicos)
-- **Estática, Hidrostática e Gravitação** (19 subtópicos)
-- **Energia, Potência e Rendimento** (12 subtópicos)
-- **Termologia e Termodinâmica** (10 subtópicos)
-- **Ondas e Óptica** (21 subtópicos)
-- **Eletricidade e Magnetismo** (26 subtópicos)
-- **Física Moderna** (8 subtópicos)
+- **Cinemática e Dinâmica** (36 subtópicos, 36 com aula)
+- **Estática, Hidrostática e Gravitação** (19 subtópicos, 19 com aula)
+- **Energia, Potência e Rendimento** (12 subtópicos, 12 com aula)
+- **Termologia e Termodinâmica** (10 subtópicos, 10 com aula)
+- **Ondas e Óptica** (21 subtópicos, 21 com aula)
+- **Eletricidade e Magnetismo** (26 subtópicos, 26 com aula)
+- **Física Moderna** (8 subtópicos, 8 com aula)
 
 ### Química — Ciências da natureza e suas tecnologias (7 temas, 121 subtópicos)
 
-- **Matéria, Misturas e Atomística** (15 subtópicos)
-- **Ligações, Reações e Funções Inorgânicas** (23 subtópicos)
-- **Estequiometria, Gases e Soluções** (25 subtópicos)
-- **Termoquímica, Cinética e Equilíbrio** (20 subtópicos)
-- **Eletroquímica e Radioatividade** (12 subtópicos)
-- **Química Orgânica e Polímeros** (18 subtópicos)
-- **Química Ambiental** (8 subtópicos)
+- **Matéria, Misturas e Atomística** (15 subtópicos, 15 com aula)
+- **Ligações, Reações e Funções Inorgânicas** (23 subtópicos, 23 com aula)
+- **Estequiometria, Gases e Soluções** (25 subtópicos, 25 com aula)
+- **Termoquímica, Cinética e Equilíbrio** (20 subtópicos, 20 com aula)
+- **Eletroquímica e Radioatividade** (12 subtópicos, 12 com aula)
+- **Química Orgânica e Polímeros** (18 subtópicos, 18 com aula)
+- **Química Ambiental** (8 subtópicos, 8 com aula)
 
 ### Biologia — Ciências da natureza e suas tecnologias (7 temas, 98 subtópicos)
 
-- **Citologia, Metabolismo e Biologia Molecular** (23 subtópicos)
-- **Genética e Biotecnologia** (14 subtópicos)
-- **Evolução e Diversidade dos Seres Vivos** (22 subtópicos)
-- **Ecologia e Meio Ambiente** (15 subtópicos)
-- **Fisiologia Humana** (10 subtópicos)
-- **Reprodução e Embriologia** (6 subtópicos)
-- **Saúde e Patologias** (8 subtópicos)
+- **Citologia, Metabolismo e Biologia Molecular** (23 subtópicos, 23 com aula)
+- **Genética e Biotecnologia** (14 subtópicos, 14 com aula)
+- **Evolução e Diversidade dos Seres Vivos** (22 subtópicos, 22 com aula)
+- **Ecologia e Meio Ambiente** (15 subtópicos, 15 com aula)
+- **Fisiologia Humana** (10 subtópicos, 10 com aula)
+- **Reprodução e Embriologia** (6 subtópicos, 6 com aula)
+- **Saúde e Patologias** (8 subtópicos, 8 com aula)
 
 ### História — Ciências humanas e suas tecnologias (7 temas, 112 subtópicos)
 
-- **Antiguidade e Idade Média** (10 subtópicos)
-- **Transição para a Modernidade** (16 subtópicos)
-- **Brasil Colonial e Imperial** (23 subtópicos)
-- **República Velha e Era Vargas** (15 subtópicos)
-- **República Populista, Ditadura e Redemocratização** (18 subtópicos)
-- **Imperialismo e Guerras Mundiais** (15 subtópicos)
-- **Guerra Fria, Globalização e Descolonização** (15 subtópicos)
+- **Antiguidade e Idade Média** (10 subtópicos, 10 com aula)
+- **Transição para a Modernidade** (16 subtópicos, 16 com aula)
+- **Brasil Colonial e Imperial** (23 subtópicos, 23 com aula)
+- **República Velha e Era Vargas** (15 subtópicos, 15 com aula)
+- **República Populista, Ditadura e Redemocratização** (18 subtópicos, 18 com aula)
+- **Imperialismo e Guerras Mundiais** (15 subtópicos, 15 com aula)
+- **Guerra Fria, Globalização e Descolonização** (15 subtópicos, 15 com aula)
 
-### Geografia — Ciências humanas e suas tecnologias (6 temas, 104 subtópicos)
+### Geografia — Ciências humanas e suas tecnologias (6 temas, 124 subtópicos)
 
-- **Economia, Indústria e Globalização** (20 subtópicos)
-- **População, Urbanização e Desenvolvimento** (18 subtópicos)
-- **Espaço Agrário e Território Brasileiro** (10 subtópicos)
-- **Energia, Transportes e Geopolítica** (13 subtópicos)
-- **Cartografia** (7 subtópicos)
-- **Natureza, Clima e Meio Ambiente** (36 subtópicos)
+- **Economia, Indústria e Globalização** (20 subtópicos, 20 com aula)
+- **População, Urbanização e Desenvolvimento** (21 subtópicos, 0 com aula)
+- **Espaço Agrário e Território Brasileiro** (13 subtópicos, 0 com aula)
+- **Energia, Transportes e Geopolítica** (18 subtópicos, 1 com aula)
+- **Cartografia** (10 subtópicos, 0 com aula)
+- **Natureza, Clima e Meio Ambiente** (42 subtópicos, 1 com aula)
 
 ### Filosofia — Ciências humanas e suas tecnologias (5 temas, 73 subtópicos)
 
-- **Filosofia Antiga** (23 subtópicos)
-- **Filosofia Medieval e Renascentista** (6 subtópicos)
-- **Filosofia Moderna** (14 subtópicos)
-- **Século XIX: Hegel, Marx e Nietzsche** (14 subtópicos)
-- **Filosofia Contemporânea** (16 subtópicos)
+- **Filosofia Antiga** (23 subtópicos, 0 com aula)
+- **Filosofia Medieval e Renascentista** (6 subtópicos, 0 com aula)
+- **Filosofia Moderna** (14 subtópicos, 1 com aula)
+- **Século XIX: Hegel, Marx e Nietzsche** (14 subtópicos, 0 com aula)
+- **Filosofia Contemporânea** (16 subtópicos, 1 com aula)
 
 ### Sociologia — Ciências humanas e suas tecnologias (4 temas, 77 subtópicos)
 
-- **Fundamentos e Clássicos da Sociologia** (20 subtópicos)
-- **Cultura, Socialização e Desigualdade** (20 subtópicos)
-- **Trabalho, Poder e Cidadania** (21 subtópicos)
-- **Sociologia Brasileira e Contemporânea** (16 subtópicos)
+- **Fundamentos e Clássicos da Sociologia** (20 subtópicos, 0 com aula)
+- **Cultura, Socialização e Desigualdade** (20 subtópicos, 1 com aula)
+- **Trabalho, Poder e Cidadania** (21 subtópicos, 1 com aula)
+- **Sociologia Brasileira e Contemporânea** (16 subtópicos, 0 com aula)
 
 ### Linguagens — Linguagens, códigos e suas tecnologias (7 temas, 92 subtópicos)
 
-- **Linguagem, Variação e Funções** (17 subtópicos)
-- **Texto, Gêneros e Coesão** (22 subtópicos)
-- **Semântica, Estilo e Poesia** (13 subtópicos)
-- **Leitura Crítica, Mídia e Cultura** (13 subtópicos)
-- **Língua Estrangeira: Leitura e Cultura** (8 subtópicos)
-- **Corpo, Movimento e Linguagem** (6 subtópicos)
-- **Literatura** (13 subtópicos)
+- **Linguagem, Variação e Funções** (17 subtópicos, 0 com aula)
+- **Texto, Gêneros e Coesão** (22 subtópicos, 2 com aula)
+- **Semântica, Estilo e Poesia** (13 subtópicos, 0 com aula)
+- **Leitura Crítica, Mídia e Cultura** (13 subtópicos, 1 com aula)
+- **Língua Estrangeira: Leitura e Cultura** (8 subtópicos, 8 com aula)
+- **Corpo, Movimento e Linguagem** (6 subtópicos, 6 com aula)
+- **Literatura** (13 subtópicos, 0 com aula)
 
 ### Redação — Redação (3 temas, 73 subtópicos)
 
-- **Planejamento e Introdução** (31 subtópicos)
-- **Desenvolvimento e Proposta de Intervenção** (26 subtópicos)
-- **Repertório, Revisão e Norma Culta** (16 subtópicos)
+- **Planejamento e Introdução** (31 subtópicos, 0 com aula)
+- **Desenvolvimento e Proposta de Intervenção** (26 subtópicos, 1 com aula)
+- **Repertório, Revisão e Norma Culta** (16 subtópicos, 1 com aula)
 
 ## Cobertura de aulas
 
-As 648 aulas publicadas cobrem integralmente os subtópicos de Matemática, Física, Química, Biologia e História. Seguem em
-produção Geografia (22 de 104 subtópicos com aula), Linguagens (17 de 92), Filosofia (2 de 73), Sociologia (2 de 77) e Redação
-(2 de 73). Subtópicos sem aula aparecem na interface como "em preparação".
+| Matéria | Aulas | Subtópicos | Situação |
+| --- | --- | --- | --- |
+| Matemática | 140 | 140 | completa |
+| Física | 132 | 132 | completa |
+| Química | 121 | 121 | completa |
+| Biologia | 98 | 98 | completa |
+| História | 112 | 112 | completa |
+| Geografia | 22 | 124 | em produção |
+| Filosofia | 2 | 73 | em produção |
+| Sociologia | 2 | 77 | em produção |
+| Linguagens | 17 | 92 | em produção |
+| Redação | 2 | 73 | em produção |
+| **Total** | **648** | **1.042** | em produção |
 
 ## Base curricular: ancoragem na matriz do Enem
 
@@ -179,8 +189,8 @@ habilidades que desenvolve, e toda habilidade das quatro áreas tem pelo menos u
 | História | Guerra Fria, Globalização e Descolonização | H4, H7, H9, H15, H28 | C1, C2, C3, C6 |
 | Geografia | Economia, Indústria e Globalização | H16, H17, H18, H19 | C4 |
 | Geografia | População, Urbanização e Desenvolvimento | H8, H19, H25 | C2, C4, C5 |
-| Geografia | Espaço Agrário e Território Brasileiro | H18, H19, H29 | C4, C6 |
-| Geografia | Energia, Transportes e Geopolítica | H7, H17, H28, H29 | C2, C4, C6 |
+| Geografia | Espaço Agrário e Território Brasileiro | H10, H18, H19, H29 | C2, C4, C6 |
+| Geografia | Energia, Transportes e Geopolítica | H7, H9, H17, H28, H29 | C2, C4, C6 |
 | Geografia | Cartografia | H6, H26 | C2, C6 |
 | Geografia | Natureza, Clima e Meio Ambiente | H27, H28, H29, H30 | C6 |
 | Filosofia | Filosofia Antiga | H1, H3, H23 | C1, C5 |
@@ -219,9 +229,9 @@ na página de cada tema, em "Base na matriz do ENEM".
 
 ## Subtópicos derivados da matriz
 
-Os itens abaixo foram acrescentados depois da lista inicial, cada um porque uma habilidade da matriz o exige. O registro
-completo está em `derivados`, no `curriculo.js`, e é conferido pelo teste: a chave precisa existir no catálogo e a
-habilidade precisa pertencer ao tema em que o subtópico foi colocado.
+Os 50 itens abaixo foram acrescentados depois da lista inicial, cada um porque uma habilidade da matriz o
+exige. O registro completo está em `derivados`, no `curriculo.js`, e é conferido pelo teste: a chave precisa existir no
+catálogo e a habilidade precisa pertencer ao tema em que o subtópico foi colocado.
 
 | Subtópico | Tema | Habilidade | Objeto de conhecimento |
 | --- | --- | --- | --- |
@@ -255,4 +265,24 @@ habilidade precisa pertencer ao tema em que o subtópico foi colocado.
 | Intertextualidade, Paródia e Citação | Leitura Crítica, Mídia e Cultura | H22 | Relações entre textos: intertextualidade, paródia, paráfrase e citação. |
 | Competência I: Desvios Frequentes e Reescrita | Repertório, Revisão e Norma Culta | RI | Norma padrão: desvios recorrentes de concordância, regência e pontuação, com reescrita. |
 | Competência V: Elementos da Proposta de Intervenção | Desenvolvimento e Proposta de Intervenção | RV | Proposta de intervenção: agente, ação, meio, finalidade e detalhamento, com respeito aos direitos humanos. |
+| Envelhecimento Populacional e Bônus Demográfico | População, Urbanização e Desenvolvimento | H8 | Estrutura etária e transição demográfica: envelhecimento, bônus demográfico e pressão previdenciária. |
+| Segurança Alimentar e Combate à Fome | População, Urbanização e Desenvolvimento | H25 | Acesso a alimentos: insegurança alimentar, transferência de renda e produção local. |
+| Cidades Médias e Desconcentração Urbana | População, Urbanização e Desenvolvimento | H19 | Rede urbana: crescimento de cidades médias e desconcentração relativa das metrópoles. |
+| Agronegócio, Commodities e Balança Comercial | Espaço Agrário e Território Brasileiro | H18 | Produção e circulação de riquezas: complexo agroindustrial, commodities e inserção exportadora. |
+| Agricultura Familiar e Agroecologia | Espaço Agrário e Território Brasileiro | H19 | Apropriação do espaço rural: agricultura familiar, agroecologia e diversificação produtiva. |
+| Conflitos por Terra e Territórios Indígenas | Espaço Agrário e Território Brasileiro | H10 | Movimentos sociais e disputa por terra: ocupações, regularização fundiária e demarcação indígena. |
+| Transição Energética e Hidrogênio Verde | Energia, Transportes e Geopolítica | H17 | Novas tecnologias e territorialização da produção de energia: renováveis, hidrogênio verde e cadeias industriais. |
+| Pré-Sal e Soberania sobre o Atlântico Sul | Energia, Transportes e Geopolítica | H29 | Recursos naturais e produção do espaço: exploração do pré-sal e disputas no Atlântico Sul. |
+| BRICS e a Reconfiguração da Ordem Mundial | Energia, Transportes e Geopolítica | H9 | Organizações políticas e econômicas em escala mundial: BRICS, ampliação e multipolaridade. |
+| Potencial Solar e Eólico no Território Brasileiro | Energia, Transportes e Geopolítica | H29 | Recursos naturais na produção do espaço: irradiação solar e regimes de vento como base territorial da geração. |
+| Geopolítica da Amazônia e Cooperação Internacional | Energia, Transportes e Geopolítica | H28 | Impactos socioambientais e interesses externos: cooperação amazônica, monitoramento e soberania. |
+| Mapas Mentais e Percepção do Lugar | Cartografia | H6 | Representações do espaço: mapas mentais, percepção ambiental e leitura do lugar vivido. |
+| GNSS, GPS e Geolocalização | Cartografia | H6 | Representações cartográficas: sistemas globais de navegação, coordenadas e geolocalização. |
+| Cartografia Digital e Webmaps | Cartografia | H6 | Representações digitais: camadas, escalas de webmap e produção colaborativa de mapas. |
+| Aquíferos Guarani e Alter do Chão | Natureza, Clima e Meio Ambiente | H29 | Recursos naturais: águas subterrâneas, recarga de aquíferos e uso do território. |
+| Desertificação e Arenização no Semiárido | Natureza, Clima e Meio Ambiente | H27 | Interação sociedade–meio físico: degradação do solo, desertificação e arenização. |
+| Ilhas de Calor e Clima Urbano | Natureza, Clima e Meio Ambiente | H27 | Clima urbano: ilhas de calor, impermeabilização do solo e qualidade do ar. |
+| Recursos Hídricos Transfronteiriços | Natureza, Clima e Meio Ambiente | H29 | Águas compartilhadas: bacias transfronteiriças, usos e tensões pela água. |
+| Serviços Ecossistêmicos e Biomas | Natureza, Clima e Meio Ambiente | H30 | Preservação e degradação: serviços ecossistêmicos, valoração e conservação de biomas. |
+| Mudanças no Uso da Terra e Cobertura Vegetal | Natureza, Clima e Meio Ambiente | H27 | Transformação da paisagem: desmatamento, regeneração e monitoramento da cobertura vegetal. |
 
