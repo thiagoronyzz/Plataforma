@@ -36,7 +36,7 @@ try {
   await page.setViewport({width:1440,height:900});
   await page.goto(url,{waitUntil:'networkidle0'});
   assert.match(await text('h1'),/ENEM/);
-  assert.equal(await page.$$eval('.available-list a',items=>items.length),604);
+  assert.equal(await page.$$eval('.available-list a',items=>items.length),Object.keys(lessons).length);
   assert.equal(await page.$eval('.brand img', image=>new URL(image.src).pathname), '/tigre-logo.png');
   const covers = await page.$$eval('.subject-thumbnail', images=>images.map(image=>({src:new URL(image.src).pathname, alt:image.alt})));
   assert.equal(covers.length,10);
@@ -75,19 +75,19 @@ try {
   assert.equal(await page.$$('.topic-row').then(x=>x.length),contarTopicosEsperados());
   assert.match(await text('.assessment-info'),SIMULADO_DO_TEMA);
   await page.click('#startQuiz');await waitView('.quiz-question');
-  const correctAnswers=[2,1,2,2,3,1,1,3,1,3,0];
-  for(let i=0;i<11;i++){
+  const correctAnswers=[2,1,2,2,3,1,1,3,1,3,0,2];
+  for(let i=0;i<correctAnswers.length;i++){
     await page.click(`input[name=quiz-answer][value="${correctAnswers[i]}"]`);
-    if(i<10)await page.click('#quizNext');
+    if(i<correctAnswers.length-1)await page.click('#quizNext');
   }
   await page.click('#quizFinish');await waitView('.result-header');
   assert.match(await text('.result-header'),new RegExp(`${numeros().aulas} de ${numeros().topicos} subtópicos avaliados`));
   assert.match(await text('.result-header h1'),/10,0/);
-  assert.equal(await page.$$('.result-item').then(x=>x.length),11);
+  assert.equal(await page.$$('.result-item').then(x=>x.length),correctAnswers.length);
   await clickLink('.result-header a');await waitView('.history-list');
   assert.match(await text('.history-list'),new RegExp(`${numeros().aulas}\\/${numeros().topicos}`));
-  await page.click('#startQuiz');await waitView('#quizNext');for(let i=0;i<10;i++)await page.click('#quizNext');await page.click('#quizFinish');
-  assert.match(await text('#quizMessage'),/Faltam 11 respostas/);
+  await page.click('#startQuiz');await waitView('#quizNext');for(let i=0;i<correctAnswers.length-1;i++)await page.click('#quizNext');await page.click('#quizFinish');
+  assert.match(await text('#quizMessage'),new RegExp(`Faltam ${correctAnswers.length} respostas`));
   page.once('dialog',dialog=>dialog.accept());await clickLink('.breadcrumbs a:nth-of-type(2)');await waitView('.topic-row');
   await clickLink('a[href="#inicio"]');await page.type('#homeSearchInput','Números Decimais e Operações');await page.click('#homeSearch button');await waitView('.search-results');
   assert.match(await text('.search-results'),/Números Decimais e Operações/);

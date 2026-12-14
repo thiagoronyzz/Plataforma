@@ -1,4 +1,4 @@
-const CACHE_NAME = 'trilha-enem-2027-v58';
+const CACHE_NAME = 'trilha-enem-2027-v59';
 const APP_FILES = [
   '/',
   '/index.html',
@@ -85,6 +85,17 @@ const APP_FILES = [
   '/lessons-geografia-capitalismo.js',
   '/lessons-geografia-industria.js',
   '/lessons-geografia-globalizacao.js',
+  '/lessons-linguagens-lem.js',
+  '/lessons-linguagens-corpo.js',
+  '/lessons-matematica-derivados.js',
+  '/lessons-fisica-derivados.js',
+  '/lessons-quimica-derivados.js',
+  '/lessons-biologia-derivados.js',
+  '/lessons-historia-derivados.js',
+  '/lessons-geografia-derivados.js',
+  '/lessons-filosofia-sociologia-derivados.js',
+  '/lessons-linguagens-derivados.js',
+  '/lessons-redacao-derivados.js',
   '/lessons-fisica-energia.js',
   '/lessons-fisica-termologia-1.js',
   '/lessons-fisica-cinematica-1.js',
