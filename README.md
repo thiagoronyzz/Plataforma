@@ -1,6 +1,6 @@
 # Trilha · Estudos
 
-Aplicativo de estudos para ENEM e vestibulares, com catálogo de 10 matérias, 63 temas e 992 subtópicos. Não requer conta: as marcações e o histórico de simulados ficam no navegador do aparelho.
+Aplicativo de estudos para ENEM e vestibulares, com catálogo de 10 matérias, 63 temas e 1.022 subtópicos. Não requer conta: as marcações e o histórico de simulados ficam no navegador do aparelho.
 
 ## Fontes, originalidade e independência
 
@@ -17,7 +17,7 @@ Marcas e nomes eventualmente citados pertencem aos seus titulares e aparecem ape
 
 ## Dados dos simulados
 
-O arquivo `simulados-data.js` é gerado por `scripts/build-simulados.py` e não deve ser editado à mão. O gerador é determinístico (`SEED=20261209`) e recusa bases incompletas: ele verifica 40 simulados, 25 questões por simulado e 1.000 IDs únicos.
+O arquivo `simulados-data.js` é gerado por `scripts/build-simulados.py` e não deve ser editado à mão. O banco não é autoral: reúne 1.000 questões de provas oficiais do ENEM (830, de 2009 a 2026) e da UEA (170, de 2013 a 2026), mantidas na íntegra e com a fonte em cada item — ver [NOTICE.md](NOTICE.md). O gerador é determinístico (`SEED=20261209`) e recusa bases incompletas: ele verifica 40 simulados, 25 questões por simulado e 1.000 IDs únicos.
 
 As questões vêm de provas oficiais já transcritas, sem criação de itens pela plataforma:
 
@@ -70,4 +70,4 @@ CHROME_PATH=/caminho/para/chromium node tests/accessibility.mjs
 CHROME_PATH=/caminho/para/chromium node tests/upgrade.mjs
 ```
 
-`TEST_URL` pode apontar os testes de navegador para outra URL. Os testes abrangem navegação, progresso legado, exercícios, resultado, busca, larguras de tela, offline e atualização de cache; `tests/simulados.mjs` percorre a lista, os filtros, uma prova completa, o resultado e o histórico dos simulados; o teste de acessibilidade executa verificações automáticas, que não substituem avaliação manual. `tests/validate-curriculo.mjs` confere a base curricular: 120 habilidades e 5 competências de redação, cobertura de 100% das habilidades pelas quatro áreas e nenhum tema sem ancoragem. `tests/validate-simulados.mjs` confere os 40 simulados, as 25 questões por prova, os 1.000 IDs únicos, as cinco alternativas, o gabarito e a fonte de cada item. A validação estrutural não substitui revisão pedagógica ou de gabaritos.
+`TEST_URL` pode apontar os testes de navegador para outra URL. Os testes abrangem navegação, progresso legado, exercícios, resultado, busca, larguras de tela, offline e atualização de cache; `tests/simulados.mjs` percorre a lista, os filtros, uma prova completa, o resultado e o histórico dos simulados; o teste de acessibilidade executa verificações automáticas, que não substituem avaliação manual. `tests/validate-curriculo.mjs` confere a base curricular: 120 habilidades e 5 competências de redação, cobertura de 100% das habilidades pelas quatro áreas, nenhum tema sem ancoragem e cada subtópico derivado ligado a uma habilidade do próprio tema. `tests/validate-simulados.mjs` confere os 40 simulados, as 25 questões por prova, os 1.000 IDs únicos, as cinco alternativas, o gabarito e a fonte de cada item. A validação estrutural não substitui revisão pedagógica ou de gabaritos.
