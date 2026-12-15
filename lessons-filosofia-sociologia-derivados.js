@@ -160,7 +160,8 @@ export const filosofiaSociologiaDerivados = {
       <p><strong>Cooptação</strong>: movimentos incorporados ao Estado perdem autonomia.</p>
       <p><strong>Elitização</strong>: lideranças mais escolarizadas falam em nome de bases com menos voz.</p>
       <p><strong>Fragmentação</strong>: multiplicação de pautas dificulta agenda comum.</p>
-      <p><strong>Avaliação</strong>: falta de dados sobre efetividade da participação.</p></section>
+      <p><strong>Avaliação</strong>: falta de dados sobre efetividade da participação.</p><p>Há crítica de corporativismo: conselhos podem ser capturados por categorias profissionais e sindicatos, que se organizam melhor que os usuários. E a judicialização de pautas permite avançar sem maioria parlamentar — ganho rápido, legitimidade contestada. Nenhum desses pontos elimina a importância da participação; apenas exige prestar contas dela.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: relacionar ciclos de mobilização e conquistas; reconhecer o movimento sanitário; analisar conselhos e conferências.</p>
       <p>Erro comum: tratar participação social como algo recente ou apenas digital.</p>

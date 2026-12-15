@@ -37,7 +37,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Centralidade do trabalho</strong>: ele ainda organiza identidade e renda, ou perdeu peso diante de outras esferas?</p>
       <p><strong>Automação</strong>: máquinas substituem tarefas; a questão é quem fica com o ganho de produtividade.</p>
       <p><strong>Renda básica</strong>: proposta que separa sobrevivência e emprego.</p>
-      <p><strong>Saúde mental</strong>: jornadas, metas e insegurança produzem adoecimento.</p></section>
+      <p><strong>Saúde mental</strong>: jornadas, metas e insegurança produzem adoecimento.</p><p>Também se discute se o trabalho ainda é o eixo central da identidade: autores como Offe e Habermas falam em “fim da sociedade do trabalho”, enquanto outros mostram que a ocupação continua organizando renda, tempo e reconhecimento. O ponto não é escolher um lado, e sim explicitar o critério usado.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: distinguir trabalho e emprego; relacionar trabalho e identidade; reconhecer trabalho não remunerado.</p>
       <p>Erro comum: tratar trabalho como sinônimo de emprego formal.</p>
@@ -95,7 +96,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Determinismo econômico</strong>: a cultura, a política e as instituições também moldam o capitalismo.</p>
       <p><strong>Classe média e serviços</strong>: a estrutura se mostrou mais complexa que o esquema binário.</p>
       <p><strong>Regulação</strong>: direito do trabalho e sindicatos alteraram a distribuição de poder.</p>
-      <p><strong>Alternativas</strong>: economias solidárias, cooperativas e regulação estatal redesenham a relação.</p></section>
+      <p><strong>Alternativas</strong>: economias solidárias, cooperativas e regulação estatal redesenham a relação.</p><p>A tese da pauperização crescente não se confirmou nos países ricos: produtividade e salários subiram juntos ao longo do século XX, e a teoria do valor-trabalho é contestada pela Escola Marginalista, que explica preço por utilidade e escassez. Segue aberto o debate sobre como medir exploração — e sobre o que explica a queda da pobreza extrema global desde 1990.</p>
+      </section>
       <section id="atual"><h2>Atualidade</h2>
       <p>Financeirização, plataformas digitais e cadeias globais atualizam o debate.</p>
       <p>Terceirização e pejotização transferem riscos ao trabalhador.</p>
@@ -163,7 +165,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Desumanização fordista</strong>: tarefa repetitiva e ritmo imposto pelo maquinário.</p>
       <p><strong>Ilusão de autonomia toyotista</strong>: mais participação convive com metas inalcançáveis e autoexploração.</p>
       <p><strong>Desigualdade</strong>: benefícios do modelo japonês concentraram-se no emprego central, deixando periféricas as terceirizadas.</p>
-      <p><strong>Saúde</strong>: ambos os modelos produzem adoecimento — por monotonia ou por pressão.</p></section>
+      <p><strong>Saúde</strong>: ambos os modelos produzem adoecimento — por monotonia ou por pressão.</p><p>Nem tudo no fordismo era perda: jornada de oito horas e salário que permitia consumir o próprio produto foram conquistas que elevaram o padrão de vida. E o toyotismo, para autores como Piore e Sabel, também produziu qualificação real, não só intensificação do ritmo — a divergência é empírica, não apenas ideológica.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: comparar fordismo e toyotismo; relacionar reestruturação produtiva e desemprego; interpretar mudanças no mundo do trabalho.</p>
       <p>Erro comum: achar que o toyotismo "humanizou" o trabalho sem custos.</p>
@@ -226,7 +229,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Romantização do empreendedorismo</strong>: tratar informal como "empresário de si" esconde ausência de direitos.</p>
       <p><strong>Criminalização da pobreza</strong>: fiscalizar ambulantes sem alternativa de renda agrava vulnerabilidade.</p>
       <p><strong>Dados</strong>: informalidade subdeclarada em pesquisas.</p>
-      <p><strong>Falsa oposição</strong>: formalizar não é burocratizar; é garantir proteção.</p></section>
+      <p><strong>Falsa oposição</strong>: formalizar não é burocratizar; é garantir proteção.</p><p>Hernando de Soto sustenta que a informalidade é resposta racional ao custo de formalizar: quando impostos, taxas e burocracia superam o ganho da proteção, sair da lei vira cálculo. Daí a crítica liberal de que reduzir o custo de contratar protegeria mais gente que apenas fiscalizar; a crítica oposta lembra que informalidade sem direitos é precarização disfarçada de escolha.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: distinguir formal e informal; relacionar informalidade e desigualdade; interpretar dados do IBGE.</p>
       <p>Erro comum: dizer que informal é quem "não quer trabalhar".</p>
@@ -285,7 +289,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Falsa autonomia</strong>: escolher horário não significa escolher preço ou condições.</p>
       <p><strong>Saúde</strong>: jornadas longas, trânsito, assédio e ausência de pausa.</p>
       <p><strong>Desigualdade</strong>: mulheres recebem menos e sofrem mais assédio; pessoas negras são mais abordadas pela polícia.</p>
-      <p>Defensores apontam flexibilidade e acesso rápido a renda — pontos legítimos, mas condicionados à ausência de alternativas.</p></section>
+      <p>Defensores apontam flexibilidade e acesso rápido a renda — pontos legítimos, mas condicionados à ausência de alternativas.</p><p>Há um argumento liberal a considerar: para quem está fora do mercado — jovem sem experiência, desempregado de longa duração, morador de periferia — a plataforma é renda imediata, com horário flexível que o emprego formal raramente oferece. O contraponto é que flexibilidade sem piso transfere todo o risco ao trabalhador. Os dois lados descrevem partes do mesmo fenômeno.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: definir precarização e uberização; relacionar tecnologia e relações de trabalho; interpretar dados de renda e jornada.</p>
       <p>Erro comum: tratar uberização como simples avanço tecnológico neutro.</p>
@@ -349,7 +354,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Culpa individual</strong>: "não se qualificou" ignora que as vagas podem não existir.</p>
       <p><strong>Tecnofobia</strong>: atribuir todo desemprego à tecnologia simplifica.</p>
       <p><strong>Tecno-otimismo</strong>: supor que o mercado sempre cria equivalentes é igualmente simplista.</p>
-      <p><strong>Dados frágeis</strong>: medir desemprego exige critério claro (quem procura trabalho).</p></section>
+      <p><strong>Dados frágeis</strong>: medir desemprego exige critério claro (quem procura trabalho).</p><p>Economistas divergem sobre a causa: para uns, encargos e salário mínimo encarecem a contratação de baixa qualificação; para outros, o problema está na demanda e na formação. Também se lembra que a tecnologia já destruiu e criou empregos em ciclos anteriores — a questão é a velocidade da transição e quem absorve seu custo.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: distinguir tipos de desemprego; relacionar automação e trabalho; interpretar taxa de desocupação.</p>
       <p>Erro comum: chamar de estrutural qualquer desemprego de crise.</p>
@@ -408,7 +414,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Conceito</strong>: parte da sociedade resiste ao termo "escravidão" e prefere "trabalho degradante" — a lei já resolveu a disputa ao criar a figura.</p>
       <p><strong>Desapropriação</strong>: emendas constitucionais propõem confiscar terras onde há trabalho escravo; há disputa no Congresso.</p>
       <p><strong>Fiscalização</strong>: depende de orçamento e de equipes de auditoria.</p>
-      <p><strong>Vítimas</strong>: resgate sem política de reinserção pode levar ao retorno à mesma condição.</p></section>
+      <p><strong>Vítimas</strong>: resgate sem política de reinserção pode levar ao retorno à mesma condição.</p><p>Aqui não há “dois lados”: o trabalho análogo à escravidão é crime e não se relativiza. O que se discute são questões jurídicas — a constitucionalidade da “lista suja”, questionada no STF; o uso de um conceito penal aberto; e quem responde na cadeia produtiva: o produtor direto, a marca ou o financiador.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: definir trabalho análogo à escravidão; relacionar com desigualdade e cadeias produtivas; interpretar dados de resgates.</p>
       <p>Erro comum: achar que só existe com prisão física explícita.</p>
@@ -467,7 +474,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Poder como coisa</strong>: tratá-lo como posse ignora que é relação.</p>
       <p><strong>Onipotência</strong>: ver poder em tudo pode diluir a análise.</p>
       <p><strong>Invisibilidade</strong>: as formas simbólicas são as mais difíceis de perceber e contestar.</p>
-      <p><strong>Resistência</strong>: toda relação de poder encontra contestação — o que abre espaço para mudança.</p></section>
+      <p><strong>Resistência</strong>: toda relação de poder encontra contestação — o que abre espaço para mudança.</p><p>Uma crítica frequente a Foucault é que, ao espalhar o poder por toda a sociedade, fica difícil identificar quem responde por quê: sem centro, não há responsável. Já a tradição weberiana é acusada do oposto, por reduzir poder a recurso. Bourdieu, por sua vez, é criticado quando torna a dominação tão internalizada que quase não sobra margem de reação.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: definir poder; comparar Weber, Foucault e Bourdieu; identificar recursos de poder em situações.</p>
       <p>Erro comum: reduzir poder ao Estado ou à violência física.</p>
@@ -528,7 +536,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Estado mínimo</strong>: reduzir impostos e funções, transferindo ao mercado; críticos apontam aumento da desigualdade.</p>
       <p><strong>Estado máximo</strong>: risco de autoritarismo e ineficiência burocrática.</p>
       <p><strong>Seletividade penal</strong>: o Estado pune de modo desigual conforme raça e classe.</p>
-      <p><strong>Captura</strong>: grupos econômicos influenciam decisões em benefício próprio.</p></section>
+      <p><strong>Captura</strong>: grupos econômicos influenciam decisões em benefício próprio.</p><p>A crítica liberal da escolha pública (Buchanan, Niskanen) aponta que burocratas e políticos também perseguem interesses próprios — orçamento, reeleição, poder —, de modo que “mais Estado” não equivale automaticamente a “mais bem público”. A resposta é que mercados também falham (externalidades, monopólios, informação assimétrica): o debate real é sobre qual falha pesa mais em cada caso.</p>
+      </section>
       <section id="brasil"><h2>Estado brasileiro</h2>
       <p>Formação patrimonialista, com confusão entre público e privado; burocracia consolidada no século XX.</p>
       <p>Constituição de 1988 define direitos sociais amplos e descentraliza políticas para municípios.</p>
@@ -591,7 +600,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Democracia formal × real</strong>: garantia de direitos políticos sem efetivação de direitos sociais.</p>
       <p><strong>Elitismo</strong>: modelos minimalistas reduzem democracia a eleição.</p>
       <p><strong>Participação</strong>: sem mecanismos deliberativos, o voto vira delegação em branco.</p>
-      <p><strong>Retrocesso</strong>: a democracia pode ser desmontada por dentro, com leis e instituições — é a "autocracia eleitoral".</p></section>
+      <p><strong>Retrocesso</strong>: a democracia pode ser desmontada por dentro, com leis e instituições — é a "autocracia eleitoral".</p><p>Há críticas internas ao próprio regime: Mill temia a tirania da maioria, e a escolha pública lembra que o eleitor tem incentivo para se informar pouco, já que um voto isolado não decide eleição (Caplan fala em eleitor “racionalmente ignorante”). Isso não desqualifica a democracia — explica por que existem instituições contramajoritárias, imprensa livre e controle judicial.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: definir democracia; distinguir formas; identificar condições e riscos de retrocesso.</p>
       <p>Erro comum: tomar eleição como prova suficiente de democracia.</p>
@@ -650,7 +660,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Uso inflacionado</strong>: chamar qualquer governo de "totalitário" banaliza o conceito.</p>
       <p><strong>Foco no passado</strong>: o conceito precisa ser adaptado a regimes digitais de vigilância.</p>
       <p><strong>Agência</strong>: nem toda população é passiva; houve resistência em todos os regimes.</p>
-      <p><strong>Comparações históricas</strong>: nazismo e stalinismo têm diferenças que não devem ser apagadas.</p></section>
+      <p><strong>Comparações históricas</strong>: nazismo e stalinismo têm diferenças que não devem ser apagadas.</p><p>O conceito de totalitarismo é disputado: historiadores revisionistas argumentam que ele apaga diferenças entre nazismo e stalinismo, e cientistas políticos preferem tipologias mais finas. Também existe uso político do rótulo: chamar o adversário de “autoritário” pode servir para encerrar o debate em vez de descrevê-lo.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: distinguir autoritarismo e totalitarismo; reconhecer mecanismos de controle; relacionar Arendt e direitos humanos.</p>
       <p>Erro comum: tratar os termos como sinônimos.</p>
@@ -709,7 +720,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Participação de fachada</strong>: consultas sem poder de decisão.</p>
       <p><strong>Clientelismo</strong>: troca de favor por voto, que subordina a cidadania.</p>
       <p><strong>Desmobilização</strong>: descrença nas instituições reduz o engajamento.</p>
-      <p><strong>Assédio e violência política</strong>: atingem sobretudo mulheres e pessoas negras eleitas.</p></section>
+      <p><strong>Assédio e violência política</strong>: atingem sobretudo mulheres e pessoas negras eleitas.</p><p>Mancur Olson mostrou o problema do carona: benefício coletivo atrai quem não paga o custo individual da ação, o que favorece grupos pequenos e organizados (produtores) contra grupos difusos (consumidores). Daí a crítica de que a participação tende a ser capturada por quem tem tempo e informação — o que reforça a necessidade de desenho institucional inclusivo.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: distinguir dimensões da cidadania; identificar formas de participação; relacionar participação e efetivação de direitos.</p>
       <p>Erro comum: reduzir participação política ao voto.</p>
@@ -771,7 +783,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Tecnocracia</strong>: decisões tomadas apenas por especialistas, sem debate público.</p>
       <p><strong>Universalismo excludente</strong>: política desenhada para "todos" que, na prática, não alcança os mais vulneráveis.</p>
       <p><strong>Focalização x universalização</strong>: debate sobre mirar os mais pobres ou garantir a todos.</p>
-      <p><strong>Descontinuidade</strong>: trocas de governo interrompem políticas em andamento.</p></section>
+      <p><strong>Descontinuidade</strong>: trocas de governo interrompem políticas em andamento.</p><p>A crítica da escolha pública alerta que a política pode servir à burocracia que a executa; a crítica hayekiana lembra que o conhecimento necessário está disperso na sociedade, e planejamento central erra por falta de informação local. Do outro lado, há falhas de mercado que só o Estado corrige. A saída que os dois campos defendem é parecida: avaliação por evidência.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: identificar etapas e instrumentos; avaliar efeitos; relacionar política pública e direitos.</p>
       <p>Erro comum: propor "criar uma lei" sem indicar agente, financiamento e fiscalização.</p>
@@ -830,7 +843,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Fragmentação</strong>: pautas identitárias podem dificultar articulação ampla.</p>
       <p><strong>Cooptação</strong>: movimentos podem ser incorporados por partidos e perder autonomia.</p>
       <p><strong>Violência</strong>: a repressão estatal e a criminalização dos protestos afetam a ação coletiva.</p>
-      <p><strong>Desigualdade interna</strong>: lideranças tendem a ser mais escolarizadas que a base.</p></section>
+      <p><strong>Desigualdade interna</strong>: lideranças tendem a ser mais escolarizadas que a base.</p><p>Michels formulou a “lei de ferro da oligarquia”: toda organização grande tende a concentrar poder na direção, que se distancia da base. Some-se a profissionalização (ONGs dependentes de editais) e a crítica ao “astroturf”, mobilização fabricada com aparência de espontânea. Isso não invalida movimentos — lembra que organizar também cria interesses próprios.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: definir movimento social; distinguir de outros fenômenos coletivos; identificar repertórios e pautas.</p>
       <p>Erro comum: classificar qualquer protesto como movimento social.</p>
@@ -884,7 +898,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Universalismo</strong>: pautas de mulheres brancas de classe média não representam todas.</p>
       <p><strong>Backlash</strong>: reação conservadora e desinformação sobre "ideologia de gênero".</p>
       <p><strong>Cooptação</strong>: empresas adotam o discurso sem mudar práticas (pinkwashing).</p>
-      <p><strong>Divisões internas</strong>: trans-excludentes, debates sobre prostituição, política de alianças.</p></section>
+      <p><strong>Divisões internas</strong>: trans-excludentes, debates sobre prostituição, política de alianças.</p><p>Críticas liberais internas apontam riscos de moralismo e de restrição à liberdade de expressão dentro do próprio campo, tema de debate aberto em universidades. De fora, vem a acusação de generalizar a experiência de mulheres brancas de classe média. E há divergências legítimas sobre políticas específicas que não se resolvem por rótulo — só por argumento e evidência.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: situar as ondas; relacionar conquistas legais e mobilização; reconhecer interseccionalidade.</p>
       <p>Erro comum: reduzir feminismo a "inversão" de papéis ou a uma única corrente.</p>
@@ -938,7 +953,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Mito da democracia racial</strong>: a ideia de harmonia serviu para negar o racismo — alvo central da crítica do movimento.</p>
       <p><strong>Ações afirmativas</strong>: contestadas judicialmente e debatidas na sociedade; avaliações mostram resultados positivos.</p>
       <p><strong>Genocídio da juventude negra</strong>: expressão usada para descrever a letalidade desproporcional.</p>
-      <p><strong>Tensões internas</strong>: pautas de gênero e sexualidade dentro do movimento.</p></section>
+      <p><strong>Tensões internas</strong>: pautas de gênero e sexualidade dentro do movimento.</p><p>Há divergência real entre intelectuais negros sobre estratégia: universalismo classista versus políticas raciais específicas, e cotas por renda em vez de raça — debate travado na audiência pública do STF em 2010. O tribunal decidiu por unanimidade em 2012 pela constitucionalidade, mas a discussão sobre o desenho (renda, raça ou combinação) continua.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: identificar organizações históricas; relacionar movimento e conquistas legais; discutir racismo estrutural.</p>
       <p>Erro comum: situar o movimento apenas a partir dos anos 1970.</p>
@@ -996,7 +1012,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Pinkwashing</strong>: empresas adotam símbolos sem mudar práticas.</p>
       <p><strong>Disputa cultural</strong>: pautas de gênero são alvo de desinformação em campanhas políticas.</p>
       <p><strong>Internas</strong>: transfobia dentro da própria comunidade; debate sobre prioridades.</p>
-      <p><strong>Judicialização</strong>: conquistas por via judicial são menos estáveis que as legislativas.</p></section>
+      <p><strong>Judicialização</strong>: conquistas por via judicial são menos estáveis que as legislativas.</p><p>Boa parte das conquistas veio por decisão judicial, o que alimenta um debate de legitimidade: para uns, o STF protegeu direitos de minoria diante da omissão do Legislativo; para outros, ocupou competência do Congresso. Existem ainda controvérsias legítimas em políticas específicas — esporte, adolescência, linguagem — que países diferentes resolveram de modos distintos.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: identificar conquistas e marcos legais; relacionar movimento e direitos humanos; analisar dados de violência.</p>
       <p>Erro comum: confundir orientação sexual com identidade de gênero.</p>
@@ -1055,7 +1072,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Produtividade</strong>: críticos alegam que assentamentos produzem pouco; defesores apontam falta de crédito e assistência.</p>
       <p><strong>Legalidade</strong>: ocupações são contestadas juridicamente; jurisprudência varia.</p>
       <p><strong>Violência</strong>: conflitos no campo envolvem ameaças, assassinatos e impunidade (Comissão Pastoral da Terra registra casos anualmente).</p>
-      <p><strong>Modelos</strong>: agricultura familiar e agronegócio disputam recursos públicos.</p></section>
+      <p><strong>Modelos</strong>: agricultura familiar e agronegócio disputam recursos públicos.</p><p>Do lado proprietário, o argumento é segurança jurídica: sem garantia da propriedade não há investimento nem crédito. A resposta dos movimentos é que a propriedade já é condicionada à função social pela Constituição (art. 186). A disputa sobre produtividade também é empírica: assentamentos com crédito e assistência técnica têm desempenho distinto dos que foram abandonados pelo Estado.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: relacionar concentração fundiária e movimentos; identificar repertórios; reconhecer pautas indígenas e quilombolas.</p>
       <p>Erro comum: tratar o MST como único movimento do campo ou ignorar a histórica das ligas camponesas.</p>
@@ -1110,7 +1128,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Negacionismo climático</strong>: desinformação organizada contra evidências científicas.</p>
       <p><strong>Racismo ambiental</strong>: populações negras e indígenas sofrem os maiores impactos.</p>
       <p><strong>Greenwashing</strong>: empresas usam marketing ambiental sem mudar práticas.</p>
-      <p><strong>Custo de vida</strong>: pautas ambientais são acusadas de ignorar emprego e renda — a transição justa responde a isso.</p></section>
+      <p><strong>Custo de vida</strong>: pautas ambientais são acusadas de ignorar emprego e renda — a transição justa responde a isso.</p><p>Existe uma crítica de custo-benefício: Lomborg e outros argumentam que recursos limitados renderiam mais em saneamento e saúde que em certas políticas climáticas de alto custo. Ela é rebatida por evidências de que eventos extremos já geram perdas maiores que a prevenção. Separar consenso científico de escolha política evita tratar divergência sobre meios como negação de fatos.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: relacionar ambiente e desigualdade; identificar correntes; reconhecer atores e conflitos do Brasil.</p>
       <p>Erro comum: tratar ambientalismo como pauta exclusiva de países ricos.</p>
@@ -1164,7 +1183,8 @@ export const sociologiaTrabalhoPoder = {
       <p><strong>Novidade relativa</strong>: movimentos por identidade existiam antes dos anos 1960 (abolicionista, sufragista).</p>
       <p><strong>Fragmentação</strong>: pautas múltiplas podem dificultar alianças amplas.</p>
       <p><strong>Celebridade ativista</strong>: visibilidade individual pode ofuscar organização coletiva.</p>
-      <p><strong>Eficácia</strong>: medir impacto é difícil quando o objetivo é cultural, não legal.</p></section>
+      <p><strong>Eficácia</strong>: medir impacto é difícil quando o objetivo é cultural, não legal.</p><p>Discute-se o “ativismo de sofá”: curtir e compartilhar pode dar sensação de participação sem custo real. Também se debate a cultura do cancelamento — acusada por uns de punir sem devido processo e defendida por outros como responsabilização de quem tem poder. Os dois argumentos circulam em periódicos acadêmicos, não apenas em disputa partidária.</p>
+      </section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: distinguir movimentos tradicionais e novos; identificar características do ativismo digital; analisar limites.</p>
       <p>Erro comum: supor que o digital substitui a organização presencial.</p>
