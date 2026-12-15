@@ -90,6 +90,8 @@ import { linguagensTexto1 } from './lessons-linguagens-texto-1.js';
 import { linguagensTexto2 } from './lessons-linguagens-texto-2.js';
 import { linguagensGeneros1 } from './lessons-linguagens-generos-1.js';
 import { linguagensGeneros2 } from './lessons-linguagens-generos-2.js';
+import { linguagensCoesao1 } from './lessons-linguagens-coesao-1.js';
+import { linguagensCoesao2 } from './lessons-linguagens-coesao-2.js';
 import { matematicaDerivados } from './lessons-matematica-derivados.js';
 import { fisicaDerivados } from './lessons-fisica-derivados.js';
 import { quimicaDerivados } from './lessons-quimica-derivados.js';
@@ -303,6 +305,8 @@ export const lessons = {
   ...linguagensTexto2,
   ...linguagensGeneros1,
   ...linguagensGeneros2,
+  ...linguagensCoesao1,
+  ...linguagensCoesao2,
   ...matematicaDerivados,
   ...fisicaDerivados,
   ...quimicaDerivados,
