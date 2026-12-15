@@ -602,18 +602,55 @@ export const sociologiaCultura = {
     ]
   },
   'sociologia::Cultura, Socialização e Desigualdade::Família como Instituição': {
-    intro: 'A família é instituição central, mas seus modelos variam: patriarcal, nuclear, monoparental, homoafetiva, ampliada.',
+    intro: 'A família parece o espaço mais natural e privado da vida — mas é uma instituição social: tem normas, papéis e formas históricas muito diversas.',
     article: `
-      <section id="modelos"><h2>Modelos</h2>
-      <p>Patriarcal (autoridade masculina e hierarquia), nuclear (casal e filhos), monoparental, ampliada (parentes conviventes), recomposta e homoafetiva.</p>
-      <p>O Censo mostra a queda do modelo nuclear e o aumento de arranjos diversos.</p></section>
-      <section id="funcoes"><h2>Funções</h2>
-      <p>Socialização primária, cuidado, reprodução social e apoio econômico. A maior parte do cuidado é exercida por mulheres, o que gera desigualdade de gênero no trabalho e na renda.</p>
-      <p>Políticas de cuidado e licenças parentais buscam redistribuir essa carga.</p></section>
-      <section id="direitos"><h2>Direitos</h2>
-      <p>Constituição de 1988 igualou direitos entre homens e mulheres; o STF reconheceu uniões homoafetivas em 2011. A "família" jurídica se pluralizou.</p>
-      <p>Debates sobre guarda, pensão e violência doméstica atravessam a instituição.</p></section>`,
-    review: `<h2>Revisão · família</h2><ul><li>Modelos plurais.</li><li>Cuidado recai sobre mulheres.</li><li>CF/1988 e união homoafetiva (2011).</li><li>Políticas de cuidado.</li></ul><p><strong>Teste rápido:</strong> não existe um único modelo "natural" de família.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>"Família" costuma vir à cabeça como pai, mãe e filhos. Mas existem famílias chefiadas por avós, por mães solo, por casais homoafetivos, por irmãos.</p>
+      <p>Se há tantas formas, o modelo único é construção histórica, não natureza.</p>
+      <p>Família é instituição: organiza cuidado, moradia, afeto, transmissão de cultura e herança.</p>
+      <p>Em outras palavras: o afeto é real, mas as regras que o organizam são sociais.</p></section>
+      <section id="historicas"><h2>Formas históricas</h2>
+      <p><strong>Família extensa patriarcal</strong>: várias gerações sob autoridade do homem mais velho; típica da colonização brasileira, ligada à economia rural.</p>
+      <p><strong>Família nuclear</strong>: casal e filhos, modelo industrial urbano do século XX.</p>
+      <p><strong>Famílias contemporâneas</strong>: monoparentais, reconstituídas, homoafetivas, unipessoais.</p>
+      <p>A diversidade não é "novidade": é reconhecimento do que já existia.</p></section>
+      <section id="funcoes"><h2>Funções sociais</h2>
+      <p>Reprodução e cuidado das crianças; socialização primária; transmissão de valores e religião; apoio econômico; cuidado de idosos.</p>
+      <p>Também organiza herança e status social — daí seu papel na reprodução das desigualdades.</p>
+      <p>Essas funções foram historicamente redistribuídas: escola, creche, Estado e mercado assumiram parte delas.</p>
+      <p>Ainda assim, o cuidado continua majoritariamente familiar — e feminino.</p></section>
+      <section id="genero"><h2>Divisão sexual do trabalho</h2>
+      <p>Historicamente, mulheres ficaram com o trabalho doméstico e de cuidado, não remunerado nem contabilizado.</p>
+      <p>Pesquisas mostram que, mesmo quando trabalham fora, mulheres dedicam muito mais horas às tarefas de casa.</p>
+      <p>Isso afeta carreira, renda e autonomia.</p>
+      <p>Daí a expressão "trabalho invisível" e a pauta de licença-paternidade e creches.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma mulher cria três filhos sozinha, trabalha fora e conta com a avó para o cuidado.</p>
+      <p>A família existe e funciona, mas o Estado não a reconhece nos formulários e a política pública supõe um modelo que não é o dela.</p>
+      <p>Reconhecer a diversidade familiar é também desenhar políticas adequadas.</p>
+      <p>É aí que a instituição encontra a política pública.</p></section>
+      <section id="violencia"><h2>Família e violência</h2>
+      <p>A mesma instituição que protege pode ser espaço de violência: doméstica, infantil, patrimonial.</p>
+      <p>A Lei Maria da Penha (2006) e o ECA (1990) marcaram a passagem do problema "privado" para a esfera pública.</p>
+      <p>Isso mostra que instituições não são apenas harmônicas: concentram poder e conflito.</p>
+      <p>Falar de família exige falar de proteção e de risco.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Modelo normativo</strong>: políticas e discursos que tratam a família nuclear como a única legítima excluem outras configurações.</p>
+      <p><strong>Idealização</strong>: supor que a família é sempre lugar de afeto ignora violências reais.</p>
+      <p><strong>Naturalização do cuidado</strong>: atribuir às mulheres o cuidado como "dom" esconde trabalho não pago.</p>
+      <p><strong>Individualização da culpa</strong>: problemas familiares costumam ser lidos como fracasso pessoal, não estrutural.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: reconhecer a família como instituição; identificar mudanças históricas; relacionar família e desigualdade de gênero.</p>
+      <p>Erro comum: tratar a família nuclear como modelo universal e "correto".</p>
+      <p>Na redação, é repertório forte para cuidado, violência doméstica e política social.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se o cuidado familiar é trabalho não remunerado, políticas de creche e licença são política econômica, não favor".</p>
+      <p>Combine com dados de horas dedicadas a tarefas domésticas.</p>
+      <p>Evite moralismo sobre "estrutura familiar": o problema é a ausência de apoio, não a configuração.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Família nuclear</strong>: casal e filhos. <strong>Extensa</strong>: várias gerações. <strong>Monoparental</strong>: um responsável. <strong>Trabalho invisível</strong>: cuidado não remunerado.</p>
+      <p>Síntese: a família organiza cuidado e reprodução social; suas formas variam e nelas se reproduzem desigualdades de gênero.</p></section>`,
+    review: `<h2>Revisão · família como instituição</h2><ul><li>Instituição que organiza cuidado, moradia e transmissão cultural.</li><li>Formas: extensa patriarcal, nuclear, monoparental, homoafetiva, unipessoal.</li><li>Funções: socialização primária, apoio econômico, herança e status.</li><li>Divisão sexual do trabalho: cuidado como trabalho invisível.</li><li>A mesma instituição protege e pode ser espaço de violência.</li><li>Riscos: modelo normativo, idealização, naturalização do cuidado.</li></ul><p><strong>Teste rápido:</strong> há muitas formas de família — o modelo nuclear não é a regra universal.</p>`,
     questions: [
       {question:'A família nuclear é composta por:',options:['avós e netos','casal e filhos','apenas mãe','apenas pai','parentes distantes'],answer:1,explanation:'Modelo conjugal restrito.'},
       {question:'Um traço do modelo patriarcal é:',options:['igualdade plena','autoridade masculina e hierarquia','ausência de normas','matrifocalidade','divórcio livre'],answer:1,explanation:'Poder concentrado no homem.'},
@@ -623,18 +660,60 @@ export const sociologiaCultura = {
     ]
   },
   'sociologia::Cultura, Socialização e Desigualdade::Religião como Instituição Social': {
-    intro: 'A religião não é só crença: é instituição que organiza práticas, comunidades e sentidos, com forte presença pública no Brasil.',
+    intro: 'A religião não é só fé individual: é instituição que organiza rituais, valores, hierarquias, calendários e modos de vida — e que Durkheim leu como expressão da própria sociedade.',
     article: `
-      <section id="definicao"><h2>Definições</h2>
-      <p>Durkheim: sistema de crenças e práticas relativas ao sagrado que une a comunidade (a religião como fato social). Weber: fonte de sentido e de ética econômica. Marx: crítica como consolo e ideologia.</p>
-      <p>Cada leitura ilumina uma dimensão diferente.</p></section>
-      <section id="brasil"><h2>Brasil</h2>
-      <p>País cristão majoritário, com crescimento evangélico e queda relativa do catolicismo, além de religiões de matriz africana, espíritas e sem religião.</p>
-      <p>A laicidade estatal é prevista na Constituição de 1988.</p></section>
-      <section id="debates"><h2>Debates</h2>
-      <p>Intolerância religiosa, ensino religioso nas escolas, bancada religiosa na política e fundamentalismos. Laicidade não significa hostilidade à religião, e sim neutralidade do Estado.</p>
-      <p>Secularização não implica desaparecimento do religioso.</p></section>`,
-    review: `<h2>Revisão · religião</h2><ul><li>Durkheim, Weber, Marx: leituras distintas.</li><li>Crescimento evangélico; laicidade.</li><li>Intolerância religiosa.</li><li>Secularização ≠ fim da religião.</li></ul><p><strong>Teste rápido:</strong> laicidade é neutralidade estatal.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Feriados, casamentos, funerais, nomes próprios, comida de sexta-feira, descanso dominical.</p>
+      <p>Mesmo quem não é religioso vive em uma sociedade moldada por instituições religiosas.</p>
+      <p>Sociologicamente, a religião é um sistema de crenças e práticas relativas ao sagrado, compartilhado por uma comunidade.</p>
+      <p>Em outras palavras: a sociologia não julga se a crença é verdadeira — analisa o que ela faz socialmente.</p></section>
+      <section id="durkheim"><h2>Durkheim: o sagrado e o profano</h2>
+      <p>Em <em>As formas elementares da vida religiosa</em> (1912), Durkheim define religião pela separação entre sagrado e profano e pela comunidade de fiéis (a igreja).</p>
+      <p>Ao cultuar o sagrado, a sociedade cultua a si mesma: os símbolos religiosos expressam a força do coletivo.</p>
+      <p>Por isso a religião é fonte de coesão e de moral.</p>
+      <p>É uma tese polêmica — e um marco da sociologia da religião.</p></section>
+      <section id="weber"><h2>Weber: religião e economia</h2>
+      <p>Weber investiga como éticas religiosas orientam condutas econômicas, sem reduzir religião a interesse.</p>
+      <p>O caso clássico é a ética protestante e o espírito do capitalismo.</p>
+      <p>Em outros textos, compara religiões mundiais e seus efeitos sobre racionalização.</p>
+      <p>A religião, aqui, é força cultural que dá sentido à ação.</p></section>
+      <section id="marx"><h2>Marx: religião e sofrimento</h2>
+      <p>Para Marx, a religião é "o suspiro da criatura oprimida", consolo diante de uma vida sem saída.</p>
+      <p>Daí a frase sobre ser "o ópio do povo": não uma droga que emburrece, mas um alívio que pode adiar a transformação.</p>
+      <p>A crítica é à função social de legitimação, não necessariamente à fé de cada pessoa.</p>
+      <p>Cuidado com a leitura simplista da expressão.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma comunidade de bairro se organiza em torno da igreja local para mutirão de reforma da praça e distribuição de alimentos.</p>
+      <p>Ali há rede de solidariedade, capital social e legitimidade pública.</p>
+      <p>Também pode haver hierarquia de gênero e exclusão de quem não participa.</p>
+      <p>A análise sociológica precisa reconhecer as duas faces.</p></section>
+      <section id="brasil"><h2>Religião no Brasil</h2>
+      <p>País de maioria cristã, com crescimento evangélico nas últimas décadas e presença forte de religiões de matriz africana e do espiritismo.</p>
+      <p>Estado laico desde 1891, mas com bancada religiosa atuante e feriados confessionais.</p>
+      <p>Intolerância religiosa atinge sobretudo terreiros: ataques, depredações e discriminação no trabalho.</p>
+      <p>Debater laicidade é debater igualdade de tratamento.</p></section>
+      <section id="secularizacao"><h2>Secularização</h2>
+      <p>Secularização é a perda de centralidade da religião na organização da vida social: leis, escola e ciência se autonomizam.</p>
+      <p>Isso não significa fim da religião: ela se torna uma esfera entre outras, e movimentos de revitalização são comuns.</p>
+      <p>No Brasil, religião e política se aproximam em eleições e em pautas de costumes.</p>
+      <p>Falar de pós-secularidade é reconhecer essa presença pública.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Funcionalismo</strong>: reduzir religião a coesão ignora conflitos religiosos e violência.</p>
+      <p><strong>Reducionismo econômico</strong>: ler toda fé como interesse empobrece o fenômeno.</p>
+      <p><strong>Laicidade seletiva</strong>: o Estado trata religiões de modo desigual na prática.</p>
+      <p><strong>Uso político</strong>: discursos religiosos podem legitimar ou contestar desigualdades.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: reconhecer religião como instituição; comparar Durkheim, Weber e Marx; discutir laicidade e intolerância.</p>
+      <p>Erro comum: confundir crítica sociológica com juízo sobre a verdade da crença.</p>
+      <p>Na redação, é repertório central para intolerância religiosa e Estado laico.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Laicidade não é silenciar a religião: é garantir que nenhuma crença tenha privilégio legal sobre as outras".</p>
+      <p>Combine com dados de denúncias de intolerância religiosa.</p>
+      <p>Evite generalizar crenças: trate instituições e práticas concretas.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Sagrado/profano</strong>: separação fundante (Durkheim). <strong>Laicidade</strong>: autonomia do Estado em relação às religiões. <strong>Secularização</strong>: perda de centralidade social. <strong>Intolerância religiosa</strong>: discriminação por crença.</p>
+      <p>Síntese: a religião é instituição que produz coesão, sentido e conflito; estudá-la é analisar práticas, não avaliar fé.</p></section>`,
+    review: `<h2>Revisão · religião como instituição</h2><ul><li>Sistema de crenças e práticas relativas ao sagrado (Durkheim).</li><li>Durkheim: sagrado/profano e coesão social.</li><li>Weber: éticas religiosas e conduta econômica.</li><li>Marx: consolo e legitimação ("ópio do povo").</li><li>Brasil: maioria cristã, crescimento evangélico, intolerância contra terreiros.</li><li>Secularização não é fim da religião.</li></ul><p><strong>Teste rápido:</strong> a sociologia analisa a função social da religião, não a verdade da crença.</p>`,
     questions: [
       {question:'Para Durkheim, a religião:',options:['é ilusão','une a comunidade em torno do sagrado','é apenas econômica','não existe','é individual'],answer:1,explanation:'Fato social integrador.'},
       {question:'Para Marx, a religião é:',options:['libertação','"ópio do povo": consolo e ideologia','ciência','economia','arte'],answer:1,explanation:'Expressa sofrimento e legitima a ordem.'},
@@ -644,18 +723,60 @@ export const sociologiaCultura = {
     ]
   },
   'sociologia::Cultura, Socialização e Desigualdade::Escola como Instituição Social': {
-    intro: 'A escola ensina conteúdos e também normas, hierarquias e pertencimentos — por isso é disputada politicamente.',
+    intro: 'A escola ensina mais que conteúdos: ensina a esperar a vez, a cumprir prazos, a ser avaliado. É a instituição que a sociedade moderna criou para formar cidadãos — e que pode reproduzir desigualdades.',
     article: `
-      <section id="funcoes"><h2>Funções</h2>
-      <p>Transmitir conhecimento sistematizado, socializar para a vida pública, certificar e selecionar para o trabalho. Durkheim a vê como agência moral; a teoria crítica, como reprodutora de desigualdades.</p>
-      <p>Funções manifestas e latentes coexistem.</p></section>
-      <section id="desigualdade"><h2>Desigualdade</h2>
-      <p>Bourdieu e Passeron mostram que a escola valoriza o capital cultural das classes dominantes, transformando privilégio em mérito. A reprovação e a evasão atingem mais pobres, negros e meninos.</p>
-      <p>Políticas de cotas, transporte e alimentação buscam reduzir essas barreiras.</p></section>
-      <section id="desafios"><h2>Desafios</h2>
-      <p>Formação docente, infraestrutura, violência, tecnologia e currículo. A BNCC e o Novo Ensino Médio reacenderam o debate sobre o que ensinar.</p>
-      <p>A escola é espaço de conflito e também de emancipação.</p></section>`,
-    review: `<h2>Revisão · escola</h2><ul><li>Conhecimento, socialização e seleção.</li><li>Bourdieu: capital cultural.</li><li>Desigualdades de acesso e permanência.</li><li>Cotas e políticas de permanência.</li></ul><p><strong>Teste rápido:</strong> escola reproduz e pode transformar.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Sinos, filas, chamada, provas, notas, recreio cronometrado.</p>
+      <p>Nada disso é conteúdo de matemática, mas tudo isso é aprendido na escola.</p>
+      <p>A escola é uma instituição social: organiza tempos, espaços, regras e relações com finalidade declarada de educar.</p>
+      <p>Em outras palavras: ela ensina o currículo e também ensina um modo de estar no mundo.</p></section>
+      <section id="historia"><h2>Formação histórica</h2>
+      <p>A escola de massa é invenção dos séculos XIX e XX, ligada à industrialização e à formação do Estado nacional.</p>
+      <p>Era preciso alfabetizar trabalhadores, criar identidade nacional e disciplinar corpos para a fábrica.</p>
+      <p>No Brasil, a escolarização foi tardia e desigual: elite letrada de um lado, analfabetismo massivo do outro.</p>
+      <p>A universalização do ensino fundamental só avançou no fim do século XX.</p></section>
+      <section id="funcoes"><h2>Funções sociais</h2>
+      <p>Transmitir conhecimento sistematizado; socializar para a convivência; preparar para o trabalho; formar para a cidadania; certificar qualificações.</p>
+      <p>Também cumpre funções não declaradas: guarda de crianças, alimentação, detecção de violência, convivência com a diferença.</p>
+      <p>Quanto mais a sociedade se complexifica, mais tarefas se acumulam na escola.</p>
+      <p>Daí a sobrecarga de professores.</p></section>
+      <section id="curriculo"><h2>Currículo é seleção</h2>
+      <p>Nenhum currículo cabe tudo: escolher o que ensinar é decisão política.</p>
+      <p>A BNCC define aprendizagens comuns; currículos estaduais e projetos pedagógicos complementam.</p>
+      <p>Leis 10.639/2003 e 11.645/2008 tornaram obrigatório o ensino de história afro-brasileira e indígena.</p>
+      <p>O que fica de fora do currículo também ensina: silêncios formam visões de mundo.</p></section>
+      <section id="bourdieu"><h2>Reprodução das desigualdades</h2>
+      <p>Bourdieu e Passeron mostram que a escola trata como "dom" o que é capital cultural herdado: vocabulário, acesso a livros, familiaridade com códigos.</p>
+      <p>Quem chega sem esse repertório é lido como "sem capacidade", e o fracasso é atribuído ao estudante.</p>
+      <p>Daí a violência simbólica: a escola impõe uma cultura como legítima e desvaloriza a do aluno.</p>
+      <p>Isso não significa que educação não transforma: significa que ela opera dentro de desigualdades.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Duas escolas na mesma cidade: uma com laboratório, biblioteca e professores com tempo de planejamento; outra com salas superlotadas e merenda atrasada.</p>
+      <p>O mesmo esforço do estudante produz resultados distintos.</p>
+      <p>Comparar apenas notas sem olhar infraestrutura é medir a desigualdade e chamá-la de mérito.</p>
+      <p>Indicadores como o Ideb tentam captar parte disso, mas não tudo.</p></section>
+      <section id="violencia"><h2>Escola e violência</h2>
+      <p>Bullying, racismo, machismo e violência policial atingem a escola.</p>
+      <p>Práticas de mediação de conflitos e educação antirracista buscam transformar a cultura escolar.</p>
+      <p>A escola é também lugar de proteção: denúncias de violência doméstica muitas vezes partem dela.</p>
+      <p>Analisar a instituição exige olhar essas duas faces.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Meritocracia</strong>: a escola promete igualdade de competição em condições desiguais.</p>
+      <p><strong>Padronização</strong>: avaliações em larga escala podem reduzir o ensino ao treino para prova.</p>
+      <p><strong>Desigualdade de oferta</strong>: redes municipal, estadual e privada não são equivalentes.</p>
+      <p><strong>Exclusão silenciosa</strong>: evasão e reprovação concentram-se nos grupos mais vulneráveis.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: reconhecer a escola como instituição; relacionar educação e reprodução social; discutir currículo e desigualdade.</p>
+      <p>Erro comum: explicar evasão apenas por "desinteresse" do aluno.</p>
+      <p>Na redação, é tema recorrente — e este conteúdo dá base sociológica à proposta de intervenção.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a escola avalia com a mesma régua quem parte de condições desiguais, o mérito funciona como ficção compensatória".</p>
+      <p>Combine com dados de infraestrutura, distorção idade-série e evasão.</p>
+      <p>Proposta coerente: formação docente, tempo de planejamento, busca ativa e educação antirracista.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Capital cultural</strong>: repertório herdado e valorizado. <strong>Violência simbólica</strong>: imposição de cultura legítima. <strong>Currículo</strong>: seleção de saberes. <strong>Distorção idade-série</strong>: atraso escolar.</p>
+      <p>Síntese: a escola forma e seleciona; sem política de equidade, ela reproduz o que promete corrigir.</p></section>`,
+    review: `<h2>Revisão · escola como instituição</h2><ul><li>Instituição que organiza tempos, regras e saberes.</li><li>Escola de massa: séculos XIX–XX; no Brasil, tardia e desigual.</li><li>Funções: conhecimento, socialização, certificação, cuidado.</li><li>Currículo é seleção política (BNCC; leis 10.639 e 11.645).</li><li>Bourdieu: capital cultural e violência simbólica.</li><li>Riscos: meritocracia, padronização, desigualdade de oferta.</li></ul><p><strong>Teste rápido:</strong> a escola ensina conteúdos e também disciplina e hierarquias.</p>`,
     questions: [
       {question:'Uma função manifesta da escola é:',options:['socializar informalmente','transmitir conhecimento sistematizado','selecionar trabalhadores','reproduzir desigualdade','formar redes'],answer:1,explanation:'Objetivo declarado da instituição.'},
       {question:'Bourdieu mostra que a escola:',options:['é neutra','valoriza o capital cultural dominante','elimina desigualdades','ignora a cultura','é apenas técnica'],answer:1,explanation:'Converte privilégio em mérito aparente.'},
@@ -665,18 +786,60 @@ export const sociologiaCultura = {
     ]
   },
   'sociologia::Cultura, Socialização e Desigualdade::Formas de Estratificação': {
-    intro: 'Toda sociedade distribui poder, prestígio e recursos de modo desigual — mas as formas variam: castas, estamentos e classes.',
+    intro: 'Toda sociedade organiza hierarquias, mas não do mesmo modo. Escravidão, castas, estamentos e classes são formas históricas de estratificação — e cada uma se legitima de maneira diferente.',
     article: `
-      <section id="tipos"><h2>Tipos</h2>
-      <p>Escravidão (propriedade de pessoas), castas (hereditariedade e endogamia, como na Índia), estamentos (ordens com privilégios jurídicos, no feudalismo) e classes (posição econômica, com mobilidade).</p>
-      <p>Raça, gênero e território cruzam essas formas em todas as sociedades.</p></section>
-      <section id="mobilidade"><h2>Mobilidade</h2>
-      <p>Nas castas e estamentos, a mobilidade é quase nula; nas classes, é possível, mas desigual. Mobilidade vertical, horizontal e intergeracional são analiticamente distintas.</p>
-      <p>Educação é o principal canal, embora não o único.</p></section>
-      <section id="brasil"><h2>Brasil</h2>
-      <p>Formalmente não há estamentos, mas o racismo e a desigualdade de renda limitam a mobilidade. A herança social pesa: o topo se reproduz.</p>
-      <p>Estudos mostram baixa mobilidade intergeracional no país.</p></section>`,
-    review: `<h2>Revisão · estratificação</h2><ul><li>Escravidão, castas, estamentos, classes.</li><li>Mobilidade varia por tipo.</li><li>Brasil: mobilidade limitada.</li><li>Raça e gênero cruzam a estratificação.</li></ul><p><strong>Teste rápido:</strong> casta é hereditária e endogâmica.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Em uma sociedade, o lugar de cada um pode ser definido pelo nascimento, pela linhagem, pela honra ou pelo dinheiro.</p>
+      <p>Estratificação social é a divisão da sociedade em camadas hierarquizadas, com acesso desigual a bens, poder e prestígio.</p>
+      <p>As formas variam historicamente e se combinam.</p>
+      <p>Em outras palavras: toda desigualdade é social, mas nem toda desigualdade funciona do mesmo jeito.</p></section>
+      <section id="escravidao"><h2>Escravidão</h2>
+      <p>Forma extrema: pessoas tratadas como propriedade, sem direitos.</p>
+      <p>No Brasil, durou quase quatro séculos e foi abolida em 1888, sem reparação ou política de inclusão.</p>
+      <p>A marca persiste em desigualdades raciais mensuráveis: renda, escolaridade, encarceramento, violência.</p>
+      <p>É o caso em que a mobilidade é praticamente nula.</p></section>
+      <section id="castas"><h2>Castas</h2>
+      <p>Sistema em que o grupo é definido por nascimento, com endogamia (casamento dentro do grupo) e forte regra de pureza.</p>
+      <p>O exemplo clássico é a Índia tradicional, com os dalits ("intocáveis") na base.</p>
+      <p>A Constituição indiana de 1950 aboliu a intocabilidade e criou cotas, mas práticas persistem.</p>
+      <p>Aqui, mobilidade individual é praticamente impossível por definição.</p></section>
+      <section id="estamentos"><h2>Estamentos</h2>
+      <p>Ordem social baseada em honra e privilégios de nascimento, típica do feudalismo e do Antigo Regime.</p>
+      <p>Nobreza, clero e terceiro estado tinham direitos e deveres distintos definidos por lei.</p>
+      <p>Havia mobilidade limitada — por casamento, serviço militar ou compra de títulos.</p>
+      <p>Weber retoma o termo para falar de prestígio e estilo de vida.</p></section>
+      <section id="classes"><h2>Classes</h2>
+      <p>Forma típica das sociedades industriais: posição definida pela relação com o mercado e a produção, sem barreiras legais de nascimento.</p>
+      <p>Em princípio, há mobilidade — mas ela é desigual e depende de educação, rede e patrimônio.</p>
+      <p>Marx enfatiza a exploração; Weber, a multidimensionalidade (classe, status, partido).</p>
+      <p>A ausência de barreira legal não elimina a reprodução social.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>No Brasil, a estratificação combina classes, racismo estrutural e traços estamentais (prestígio de profissões, sobrenomes, "quem é de família").</p>
+      <p>Uma pessoa negra e pobre enfrenta barreiras que não aparecem na lei, mas operam na prática.</p>
+      <p>Analisar só pela renda perde a dimensão racial e simbólica.</p>
+      <p>As formas históricas se sobrepõem.</p></section>
+      <section id="criterios"><h2>Critérios de estratificação</h2>
+      <p>Renda e patrimônio; ocupação; escolaridade; prestígio; raça; gênero; território.</p>
+      <p>Indicadores usuais: coeficiente de Gini, índice de desenvolvimento humano, mobilidade intergeracional.</p>
+      <p>Nenhum critério isolado explica tudo.</p>
+      <p>A boa análise combina dimensões.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Tipologia rígida</strong>: sociedades reais misturam formas; a escravidão coexiste com classes.</p>
+      <p><strong>Evolucionismo</strong>: sugerir uma escala de castas a classes repete a hierarquia colonial.</p>
+      <p><strong>Invisibilidade de raça e gênero</strong>: modelos clássicos os trataram como secundários.</p>
+      <p><strong>Medida</strong>: indicadores econômicos não captam estigma e violência.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: distinguir as formas; relacionar mobilidade e tipo de estratificação; identificar critérios.</p>
+      <p>Erro comum: achar que sociedades de classes não têm barreiras — elas apenas não são legais.</p>
+      <p>Na redação, permite analisar desigualdade como processo histórico.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a abolição não veio com reparação, a estratificação brasileira manteve marcas de casta sob a aparência legal de classes".</p>
+      <p>Combine com dados de renda por raça.</p>
+      <p>Evite falar de "meritocracia" sem tratar das condições de partida.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Estratificação</strong>: camadas hierarquizadas. <strong>Casta</strong>: posição por nascimento. <strong>Estamento</strong>: honra e privilégio. <strong>Classe</strong>: posição econômica. <strong>Mobilidade</strong>: deslocamento entre camadas.</p>
+      <p>Síntese: as formas de estratificação mudam historicamente e se combinam; a brasileira carrega heranças de escravidão e estamento.</p></section>`,
+    review: `<h2>Revisão · formas de estratificação</h2><ul><li>Estratificação: divisão hierárquica com acesso desigual.</li><li>Escravidão: pessoa como propriedade; marca racial no Brasil.</li><li>Castas: nascimento, endogamia, pureza.</li><li>Estamentos: honra e privilégio legal.</li><li>Classes: posição econômica, mobilidade possível e desigual.</li><li>No Brasil: classes + racismo estrutural + traços estamentais.</li></ul><p><strong>Teste rápido:</strong> ausência de barreira legal não significa ausência de barreira real.</p>`,
     questions: [
       {question:'No sistema de castas, a posição é definida por:',options:['renda','nascimento e hereditariedade','escolha','mérito','eleição'],answer:1,explanation:'Não há mobilidade entre castas.'},
       {question:'Estamentos caracterizam-se por:',options:['igualdade jurídica','ordens com privilégios legais','mobilidade plena','contrato','mercado'],answer:1,explanation:'Sociedade feudal, por exemplo.'},
@@ -686,18 +849,60 @@ export const sociologiaCultura = {
     ]
   },
   'sociologia::Cultura, Socialização e Desigualdade::Desigualdade Social': {
-    intro: 'Desigualdade é a distribuição desigual de recursos, oportunidades e poder entre grupos sociais.',
+    intro: 'Desigualdade não é diferença: é acesso desigual a bens, serviços, poder e reconhecimento. E ela se reproduz por mecanismos que costumam parecer naturais.',
     article: `
-      <section id="dimensoes"><h2>Dimensões</h2>
-      <p>Renda e riqueza, educação, saúde, moradia, acesso digital e segurança. A desigualdade de oportunidades difere da desigualdade de resultados.</p>
-      <p>O Brasil está entre os países mais desiguais do mundo, com Gini em torno de 0,52.</p></section>
-      <section id="medidas"><h2>Como medir</h2>
-      <p>Coeficiente de Gini, razão entre os 10% mais ricos e os 40% mais pobres, Índice de Desenvolvimento Humano e medidas multidimensionais de pobreza.</p>
-      <p>Renda do trabalho explica boa parte, mas patrimônio, herança e discriminação também pesam.</p></section>
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Pessoas diferentes existem em toda sociedade. O problema não é a diferença de gostos ou talentos, mas o acesso desigual a condições de vida.</p>
+      <p>Desigualdade social é a distribuição desigual de renda, patrimônio, educação, saúde, moradia, segurança e prestígio.</p>
+      <p>Ela é estrutural: não depende de má sorte individual, e sim de como a sociedade está organizada.</p>
+      <p>Em outras palavras: diferença é diversidade; desigualdade é hierarquia com privação.</p></section>
+      <section id="tipos"><h2>Tipos de desigualdade</h2>
+      <p><strong>Econômica</strong>: renda e patrimônio. <strong>Social</strong>: educação, saúde, moradia, saneamento.</p>
+      <p><strong>Racial</strong>: acesso desigualmente distribuído por cor/raça. <strong>De gênero</strong>: renda, trabalho, violência.</p>
+      <p><strong>Territorial</strong>: centro e periferia, campo e cidade, regiões do país.</p>
+      <p><strong>Simbólica</strong>: prestígio, reconhecimento, respeito.</p></section>
+      <section id="medidas"><h2>Como se mede</h2>
+      <p><strong>Coeficiente de Gini</strong>: mede concentração de renda de 0 a 1; quanto maior, mais desigual.</p>
+      <p><strong>Razão entre os 10% mais ricos e os 40% mais pobres</strong>: mostra a distância entre extremos.</p>
+      <p><strong>IDH</strong>: combina renda, educação e longevidade.</p>
+      <p>Indicadores têm limites: escondem desigualdades internas e não captam estigma.</p></section>
+      <section id="mecanismos"><h2>Mecanismos de reprodução</h2>
+      <p>Herança material (patrimônio, imóveis) e imaterial (capital cultural, redes).</p>
+      <p>Segregação territorial: onde se mora define escola, transporte, saúde e segurança.</p>
+      <p>Discriminação no mercado de trabalho e acesso desigual a crédito.</p>
+      <p>Tributação e política fiscal: quem paga mais proporcionalmente?</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Duas crianças nascem na mesma cidade. Uma mora a 15 minutos da escola e tem biblioteca em casa; a outra acorda às 5h, pega dois ônibus e divide o quarto com quatro pessoas.</p>
+      <p>Ao fim do ensino médio, o desempenho será comparado como se as condições fossem iguais.</p>
+      <p>É assim que a desigualdade se converte em "mérito".</p>
+      <p>A análise sociológica repõe o que o discurso individualizante apaga.</p></section>
+      <section id="brasil"><h2>Desigualdade no Brasil</h2>
+      <p>O Brasil é um dos países mais desiguais do mundo, com concentração histórica de terra, renda e acesso.</p>
+      <p>Programas de transferência de renda e valorização do salário mínimo reduziram a pobreza em períodos específicos, sem alterar a concentração no topo.</p>
+      <p>A pandemia expôs e ampliou vulnerabilidades.</p>
+      <p>Raça e gênero atravessam todos esses números.</p></section>
       <section id="consequencias"><h2>Consequências</h2>
-      <p>Violência, baixa mobilidade, saúde pior e democracia fragilizada. Políticas redistributivas, educação pública e tributação progressiva são respostas debatidas.</p>
-      <p>Desigualdade não é fatalidade natural.</p></section>`,
-    review: `<h2>Revisão · desigualdade</h2><ul><li>Renda, educação, saúde, moradia.</li><li>Gini ~0,52 no Brasil.</li><li>Oportunidades × resultados.</li><li>Respostas redistributivas.</li></ul><p><strong>Teste rápido:</strong> desigualdade de oportunidade é distinta da de resultado.</p>`,
+      <p>Menor mobilidade, violência, problemas de saúde mental, segregação urbana, fragilidade democrática.</p>
+      <p>Sociedades muito desiguais tendem a ter instituições capturadas por interesses privados.</p>
+      <p>A desigualdade também corrói a confiança: quem pode, isola-se em condomínios e escolas exclusivas.</p>
+      <p>Não é apenas problema dos pobres: é problema de todos.</p></section>
+      <section id="criticas"><h2>Debates e críticas</h2>
+      <p><strong>Mérito</strong>: discurso que legitima resultados como se todos partissem do mesmo ponto.</p>
+      <p><strong>Cultura da pobreza</strong>: tese que culpa os pobres por seus valores, ignorando estrutura.</p>
+      <p><strong>Redução à renda</strong>: medir só dinheiro ignora raça, gênero e território.</p>
+      <p><strong>Naturalização</strong>: tratar desigualdade como inevitável desestimula política pública.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir desigualdade social; interpretar indicadores; relacionar desigualdade e reprodução social.</p>
+      <p>Erro comum: confundir desigualdade com diferença — ou explicar tudo por esforço individual.</p>
+      <p>Na redação, é o tema mais recorrente de Ciências Humanas.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se o ponto de partida é desigual, exigir a mesma linha de chegada não é mérito: é reprodução da hierarquia".</p>
+      <p>Use dados com fonte e ano; combine com um caso concreto.</p>
+      <p>Proposta de intervenção precisa indicar agente, ação, meio e finalidade.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Gini</strong>: medida de concentração. <strong>Mobilidade</strong>: deslocamento entre camadas. <strong>Segregação</strong>: separação territorial. <strong>Desigualdade simbólica</strong>: desrespeito e estigma.</p>
+      <p>Síntese: a desigualdade é estrutural, multidimensional e se reproduz por herança, território, discriminação e discurso do mérito.</p></section>`,
+    review: `<h2>Revisão · desigualdade social</h2><ul><li>Desigualdade ≠ diferença: é acesso desigual a bens e reconhecimento.</li><li>Tipos: econômica, social, racial, de gênero, territorial, simbólica.</li><li>Medidas: Gini, razão de renda, IDH — todas têm limites.</li><li>Reprodução: herança, segregação, discriminação, tributação.</li><li>Brasil: alta concentração histórica; raça e gênero atravessam.</li><li>Riscos: mérito como ficção, cultura da pobreza, naturalização.</li></ul><p><strong>Teste rápido:</strong> diferença é diversidade; desigualdade é privação hierarquizada.</p>`,
     questions: [
       {question:'Desigualdade social refere-se a:',options:['diferenças naturais','distribuição desigual de recursos e oportunidades','sorte individual','clima','população'],answer:1,explanation:'Fenômeno estrutural e histórico.'},
       {question:'O coeficiente de Gini mede:',options:['crescimento','concentração de renda','desemprego','inflação','escolaridade'],answer:1,explanation:'Quanto maior, mais desigual.'},
@@ -707,18 +912,56 @@ export const sociologiaCultura = {
     ]
   },
   'sociologia::Cultura, Socialização e Desigualdade::Mobilidade Social': {
-    intro: 'Mobilidade é o deslocamento de indivíduos ou grupos na hierarquia social — e ela é muito menor do que o discurso do mérito sugere.',
+    intro: 'Mobilidade social é o deslocamento de indivíduos ou grupos entre posições na hierarquia social — para cima, para baixo ou dentro da mesma camada.',
     article: `
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Os pais de alguém eram empregados domésticos; ele se forma em medicina. Os pais de outro eram empresários; ele faliu.</p>
+      <p>Esses deslocamentos na hierarquia social são mobilidade social.</p>
+      <p>Ela pode ser individual ou coletiva, ascendente ou descendente.</p>
+      <p>Em outras palavras: mobilidade mede o quanto a origem determina o destino.</p></section>
       <section id="tipos"><h2>Tipos</h2>
-      <p>Vertical (ascensão ou queda), horizontal (mudança sem alterar posição), intergeracional (entre pais e filhos) e intrageracional (na trajetória individual). Coletiva quando atinge grupos.</p>
-      <p>Mobilidade estrutural decorre de mudanças na economia, não do esforço individual.</p></section>
-      <section id="canais"><h2>Canais</h2>
-      <p>Educação, casamento, migração, empreendedorismo e políticas públicas. Nenhum é neutro: capital cultural e redes favorecem quem já está no topo.</p>
-      <p>"Mérito" funciona melhor como discurso do que como descrição.</p></section>
-      <section id="brasil"><h2>Brasil</h2>
-      <p>Pesquisas indicam baixa mobilidade: filhos tendem a repetir a posição dos pais. A expansão educacional ampliou oportunidades, mas não eliminou o peso da origem.</p>
-      <p>Cotas raciais e sociais alteraram parte desse quadro.</p></section>`,
-    review: `<h2>Revisão · mobilidade</h2><ul><li>Vertical, horizontal, intergeracional.</li><li>Estrutural × individual.</li><li>Canais: educação, casamento, migração.</li><li>Brasil: baixa mobilidade.</li></ul><p><strong>Teste rápido:</strong> mérito é afetado pela origem social.</p>`,
+      <p><strong>Vertical ascendente</strong>: subir de camada. <strong>Vertical descendente</strong>: descer.</p>
+      <p><strong>Horizontal</strong>: mudar de posição sem alterar o nível (de uma empresa a outra, de uma cidade a outra).</p>
+      <p><strong>Intergeracional</strong>: comparação entre gerações (filho em relação ao pai). <strong>Intrageracional</strong>: dentro da mesma vida.</p>
+      <p><strong>Coletiva</strong>: quando um grupo inteiro se desloca — como a ascensão de parte da classe trabalhadora industrial.</p></section>
+      <section id="canais"><h2>Canais de mobilidade</h2>
+      <p><strong>Educação</strong>: principal canal formal, mas com retorno desigual conforme a origem.</p>
+      <p><strong>Trabalho e carreira</strong>: promoções, concursos, migração para regiões mais dinâmicas.</p>
+      <p><strong>Casamento</strong>: historicamente importante, ainda influente.</p>
+      <p><strong>Redes sociais</strong>: contatos abrem portas que a qualificação isolada não abre.</p>
+      <p><strong>Políticas públicas</strong>: cotas, transferência de renda, acesso à saúde.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma estudante de família com renda baixa entra na universidade por cota, conclui o curso e se torna professora.</p>
+      <p>Há mobilidade ascendente — mas ela ainda envia dinheiro para casa e tem patrimônio menor que colegas de origem média.</p>
+      <p>Mobilidade não apaga desigualdade: desloca posições.</p>
+      <p>E frequentemente carrega custos: distância cultural, culpa, endividamento.</p></section>
+      <section id="brasil"><h2>Mobilidade no Brasil</h2>
+      <p>O Brasil tem mobilidade intergeracional baixa: o nível educacional e a renda dos pais explicam muito do resultado dos filhos.</p>
+      <p>Houve mobilidade estrutural no século XX, com urbanização e industrialização, que criou empregos e deslocou famílias.</p>
+      <p>Nas últimas décadas, políticas de renda e cotas ampliaram o acesso ao ensino superior.</p>
+      <p>Ainda assim, o topo permanece muito fechado.</p></section>
+      <section id="estrutural"><h2>Mobilidade estrutural × circulação</h2>
+      <p><strong>Estrutural</strong>: a economia cresce e cria posições novas; muitos sobem sem que ninguém desça.</p>
+      <p><strong>Circulação</strong>: a soma de posições não muda; um sobe porque outro desce.</p>
+      <p>Confundir as duas gera ilusão: o país pode crescer e continuar desigual.</p>
+      <p>É uma distinção que a prova costuma cobrar.</p></section>
+      <section id="criticas"><h2>Críticas e limites</h2>
+      <p><strong>Ilusão meritocrática</strong>: casos de ascensão são usados para negar padrões estruturais.</p>
+      <p><strong>Custo da mobilidade</strong>: exigir do indivíduo que "saia da origem" pode reforçar estigma.</p>
+      <p><strong>Descendente invisível</strong>: a queda social é pouco discutida e socialmente dolorosa.</p>
+      <p><strong>Medida</strong>: comparar gerações exige dados de longo prazo, nem sempre disponíveis.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: distinguir tipos de mobilidade; relacionar educação e mobilidade; interpretar gráficos de mobilidade intergeracional.</p>
+      <p>Erro comum: concluir que, havendo mobilidade, não há desigualdade estrutural.</p>
+      <p>Na redação, é útil para discutir cotas e acesso ao ensino superior.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Políticas de acesso ampliam a mobilidade, mas não substituem políticas de permanência: entrar sem apoio é subir com a mochila cheia".</p>
+      <p>Combine com dados de evasão no ensino superior.</p>
+      <p>Evite histórias exemplares como prova: um caso não demonstra padrão.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Mobilidade vertical</strong>: sobe ou desce. <strong>Horizontal</strong>: muda sem alterar nível. <strong>Intergeracional</strong>: entre gerações. <strong>Estrutural</strong>: novas posições. <strong>Circulação</strong>: troca de posições.</p>
+      <p>Síntese: mobilidade mede oportunidades reais; alta mobilidade não elimina desigualdade, mas indica sociedade mais aberta.</p></section>`,
+    review: `<h2>Revisão · mobilidade social</h2><ul><li>Mobilidade: deslocamento na hierarquia social.</li><li>Tipos: vertical, horizontal, intergeracional, intrageracional, coletiva.</li><li>Canais: educação, trabalho, casamento, redes, políticas públicas.</li><li>Brasil: mobilidade intergeracional baixa; topo fechado.</li><li>Estrutural (novas posições) ≠ circulação (troca).</li><li>Riscos: ilusão meritocrática, custo da ascensão.</li></ul><p><strong>Teste rápido:</strong> mobilidade individual não prova igualdade de oportunidades.</p>`,
     questions: [
       {question:'Mobilidade vertical é:',options:['mudança de cidade','ascensão ou queda na hierarquia','mudança de emprego','migração','casamento'],answer:1,explanation:'Altera a posição social.'},
       {question:'Mobilidade estrutural decorre de:',options:['esforço individual','mudanças na estrutura econômica','sorte','religião','clima'],answer:1,explanation:'Novos empregos e setores criam oportunidades.'},
@@ -728,18 +971,55 @@ export const sociologiaCultura = {
     ]
   },
   'sociologia::Cultura, Socialização e Desigualdade::Desigualdade Racial no Brasil': {
-    intro: 'A desigualdade racial brasileira é estrutural: resulta de escravidão sem reparação e de racismo que opera em renda, violência e acesso.',
+    intro: 'A abolição não veio com terra, escola nem reparação. A desigualdade racial brasileira é resultado direto dessa história — e se reproduz hoje em renda, escolaridade, violência e representação.',
     article: `
-      <section id="dados"><h2>Dados</h2>
-      <p>Pessoas negras têm menor renda média, maior informalidade e são maioria entre desocupados e vítimas de homicídio. Também são sub-representadas em cargos de chefia e no parlamento.</p>
-      <p>O IBGE e o IPEA produzem séries que confirmam esses padrões.</p></section>
-      <section id="mecanismos"><h2>Mecanismos</h2>
-      <p>Racismo estrutural (nas instituições), institucional (em normas e práticas) e individual. A abolição sem terra, escola ou indenização deixou a população negra em desvantagem.</p>
-      <p>A ideia de "democracia racial" funcionou como mito que ocultou o conflito.</p></section>
-      <section id="respostas"><h2>Respostas</h2>
-      <p>Cotas, Lei 10.639/2003, Estatuto da Igualdade Racial (2010) e políticas de saúde específicas. O debate sobre colorismo e reconhecimento de negros e pardos é central.</p>
-      <p>Combater racismo exige medidas estruturais, não apenas discurso.</p></section>`,
-    review: `<h2>Revisão · desigualdade racial</h2><ul><li>Renda, informalidade, violência.</li><li>Racismo estrutural.</li><li>Mito da democracia racial.</li><li>Cotas e Lei 10.639/2003.</li></ul><p><strong>Teste rápido:</strong> abolição sem reparação gerou desigualdade duradoura.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Duas pessoas com o mesmo currículo enviam o mesmo tipo de candidatura. Pesquisas experimentais mostram que candidatos negros recebem menos retorno.</p>
+      <p>Isso não depende da intenção individual de quem contrata: é padrão estatístico.</p>
+      <p>Desigualdade racial é a distribuição desigual de oportunidades e resultados entre grupos raciais.</p>
+      <p>Em outras palavras: não se mede por opinião, mede-se por dados.</p></section>
+      <section id="historia"><h2>Raiz histórica</h2>
+      <p>Quase quatro séculos de escravidão, com o maior contingente de africanos escravizados das Américas.</p>
+      <p>A Lei Áurea (1888) não previu terra, moradia, trabalho ou educação; ao mesmo tempo, políticas de imigração europeia e de "branqueamento" foram incentivadas.</p>
+      <p>Sem reparação, a população negra foi empurrada para as periferias e para os piores empregos.</p>
+      <p>A desigualdade atual tem endereço histórico.</p></section>
+      <section id="dados"><h2>O que os dados mostram</h2>
+      <p>Renda média da população negra é cerca de metade da renda da população branca; desemprego e informalidade são maiores.</p>
+      <p>Analfabetismo e distorção idade-série concentram-se entre negros e pardos.</p>
+      <p>A cada 100 pessoas assassinadas no Brasil, mais de 70 são negras (dados de levantamentos como o Atlas da Violência e o Anuário Brasileiro de Segurança Pública).</p>
+      <p>A população negra também é maioria no sistema prisional.</p></section>
+      <section id="racismo"><h2>Racismo estrutural</h2>
+      <p>Conceito que designa o racismo como elemento da organização social, não como soma de preconceitos individuais.</p>
+      <p>Aparece nas normas, nos critérios de seleção, na distribuição de recursos e no funcionamento das instituições.</p>
+      <p>Silvio Almeida sistematiza a ideia no debate brasileiro; Lélia Gonzalez articula raça e gênero.</p>
+      <p>Daí a necessidade de políticas institucionais, não apenas campanhas de conscientização.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma abordagem policial em que a "suspeição" recai sempre sobre os mesmos corpos.</p>
+      <p>Indicadores de letalidade policial mostram concentração desproporcional em homens negros e jovens.</p>
+      <p>A explicação não é "fulano é racista", mas como o critério de suspeita é socialmente construído.</p>
+      <p>É esse tipo de mecanismo que caracteriza racismo estrutural.</p></section>
+      <section id="politicas"><h2>Políticas de enfrentamento</h2>
+      <p>Lei 7.716/1989 (crimes de racismo), Estatuto da Igualdade Racial (2010), leis 10.639/2003 e 11.645/2008.</p>
+      <p>Cotas raciais em universidades e concursos, após decisão do STF em 2012 (ações afirmativas) e Lei 12.990/2014 (concursos federais).</p>
+      <p>Avaliações mostram que cotistas têm desempenho compatível com o de não cotistas, contrariando expectativas iniciais.</p>
+      <p>Debate público continua, mas o diagnóstico é sustentado por dados.</p></section>
+      <section id="criticas"><h2>Críticas e controvérsias</h2>
+      <p><strong>Democracia racial</strong>: a ideia de convivência harmônica serviu para negar racismo e evitar reparação.</p>
+      <p><strong>Mérito</strong>: "não vejo cor" ignora que a cor opera como critério social, mesmo sem intenção.</p>
+      <p><strong>Racismo reverso</strong>: argumento que confunde preconceito individual com racismo estrutural, que exige analisar poder e história.</p>
+      <p><strong>Fragilidade do debate</strong>: acusações mútuas substituem análise de dados.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: relacionar escravidão e desigualdade atual; definir racismo estrutural; interpretar dados e políticas afirmativas.</p>
+      <p>Erro comum: tratar racismo como problema apenas de atitude individual.</p>
+      <p>Na redação, é tema recorrente e exige dados e proposta concreta.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Sem reparação após a abolição, a igualdade formal de 1888 conviveu com desigualdade material que o Estado nunca enfrentou".</p>
+      <p>Use dados com fonte; evite exemplos anedóticos.</p>
+      <p>Proposta: educação antirracista, metas de diversidade com monitoramento, ouvidorias.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Racismo estrutural</strong>: racismo nas normas e instituições. <strong>Ação afirmativa</strong>: política de compensação. <strong>Democracia racial</strong>: mito de convivência sem racismo. <strong>Letalidade policial</strong>: mortes por ação de agentes do Estado.</p>
+      <p>Síntese: a desigualdade racial tem origem histórica e se reproduz institucionalmente; enfrentá-la exige política, não só discurso.</p></section>`,
+    review: `<h2>Revisão · desigualdade racial</h2><ul><li>Raiz: escravidão sem reparação e políticas de branqueamento.</li><li>Dados: renda menor, maior desemprego, maior letalidade e encarceramento.</li><li>Racismo estrutural: opera em normas e instituições.</li><li>Políticas: Lei 7.716/1989, Estatuto de 2010, leis 10.639/2003 e 11.645/2008, cotas.</li><li>Mitos a desmontar: democracia racial e "não vejo cor".</li></ul><p><strong>Teste rápido:</strong> racismo estrutural não depende da intenção individual de quem discrimina.</p>`,
     questions: [
       {question:'A desigualdade racial brasileira é explicada por:',options:['diferenças biológicas','herança da escravidão e racismo estrutural','clima','migração europeia','educação apenas'],answer:1,explanation:'Fatores históricos e institucionais.'},
       {question:'Racismo estrutural significa:',options:['atitudes individuais apenas','funcionamento das instituições que reproduz desigualdade','ausência de racismo','racismo apenas na fala','fenômeno recente'],answer:1,explanation:'Opera em normas, práticas e resultados.'},
@@ -749,18 +1029,55 @@ export const sociologiaCultura = {
     ]
   },
   'sociologia::Cultura, Socialização e Desigualdade::Desigualdade de Gênero': {
-    intro: 'Gênero é construção social; a desigualdade aparece em renda, trabalho doméstico, violência e representação política.',
+    intro: 'Mesma escolaridade, salário menor; mesma jornada profissional, mais horas de casa. A desigualdade de gênero é mensurável e tem explicações sociais, não biológicas.',
     article: `
-      <section id="conceito"><h2>Gênero e sexo</h2>
-      <p>Sexo refere-se a características biológicas; gênero, a papéis e expectativas sociais atribuídos a homens e mulheres. A distinção permite analisar desigualdades como construídas.</p>
-      <p>Beauvoir: "ninguém nasce mulher, torna-se mulher".</p></section>
-      <section id="dados"><h2>Dados</h2>
-      <p>Mulheres ganham menos em funções equivalentes, fazem mais trabalho doméstico não remunerado e são minoria em cargos de direção e no Congresso. A violência de gênero atinge números elevados.</p>
-      <p>A pandemia agravou a sobrecarga doméstica e a saída de mulheres do mercado.</p></section>
-      <section id="politicas"><h2>Políticas</h2>
-      <p>Lei Maria da Penha (2006), Lei do Feminicídio (2015), licença-maternidade, creches e cotas eleitorais de gênero. O debate sobre igualdade salarial ganhou leis específicas.</p>
-      <p>Desigualdade de gênero cruza raça e classe.</p></section>`,
-    review: `<h2>Revisão · gênero</h2><ul><li>Sexo biológico × gênero social.</li><li>Renda, cuidado, violência e política.</li><li>Maria da Penha (2006); Feminicídio (2015).</li><li>Cruza raça e classe.</li></ul><p><strong>Teste rápido:</strong> gênero é construção social.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Uma mulher e um homem fazem o mesmo trabalho, com a mesma qualificação. Em média, ela recebe menos.</p>
+      <p>Além disso, ela dedica quase o dobro de horas a tarefas domésticas e de cuidado.</p>
+      <p>Isso é desigualdade de gênero: distribuição desigual de renda, tempo, poder e segurança entre mulheres e homens.</p>
+      <p>Em outras palavras: gênero é uma construção social que organiza hierarquias reais.</p></section>
+      <section id="conceito"><h2>Sexo e gênero</h2>
+      <p><strong>Sexo</strong>: características biológicas. <strong>Gênero</strong>: expectativas sociais atribuídas ao feminino e ao masculino.</p>
+      <p>Beauvoir: "não se nasce mulher, torna-se mulher" — a feminilidade é aprendida.</p>
+      <p>Butler radicaliza: gênero é performativo, isto é, produzido pela repetição de normas.</p>
+      <p>A distinção permite separar corpo de destino social.</p></section>
+      <section id="dados"><h2>O que os dados mostram</h2>
+      <p>Mulheres ganham em média cerca de 20% a 25% menos que homens no Brasil, mesmo controlando escolaridade e ocupação.</p>
+      <p>Elas são maioria entre desempregados de longa duração e minoria em cargos de direção.</p>
+      <p>A jornada doméstica não remunerada é muito maior para mulheres, sobretudo negras.</p>
+      <p>A violência doméstica atinge milhares por ano, com subnotificação.</p></section>
+      <section id="divisao"><h2>Divisão sexual do trabalho</h2>
+      <p>Atribuição do cuidado e da casa às mulheres e do provimento e da carreira aos homens.</p>
+      <p>Isso produz o "teto de vidro" (barreira invisível na ascensão) e o "piso pegajoso" (concentração em funções mal remuneradas).</p>
+      <p>A dupla jornada reduz tempo para estudo, descanso e promoção.</p>
+      <p>Creche e licença-paternidade são políticas de gênero, não apenas de infância.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma entrevista de emprego pergunta à candidata se ela pretende ter filhos; ao candidato, não.</p>
+      <p>Nenhuma lei autoriza a pergunta, mas a prática opera como filtro.</p>
+      <p>É a desigualdade invisível: não está no edital, está no costume.</p>
+      <p>Políticas de seleção por competências tentam neutralizar esse viés.</p></section>
+      <section id="violencia"><h2>Violência de gênero</h2>
+      <p>A Lei Maria da Penha (2006) tipifica a violência doméstica e familiar; a Lei do Feminicídio (2015) qualifica o assassinato de mulheres por razões de gênero.</p>
+      <p>O Brasil tem altas taxas de violência sexual e de feminicídio, com vítimas majoritariamente negras.</p>
+      <p>Raça e gênero se combinam: daí a noção de interseccionalidade (Kimberlé Crenshaw).</p>
+      <p>Lélia Gonzalez e Sueli Carneiro articularam esse debate no Brasil.</p></section>
+      <section id="criticas"><h2>Debates e críticas</h2>
+      <p><strong>Essencialismo</strong>: tratar "a mulher" como categoria homogênea apaga diferenças de classe e raça.</p>
+      <p><strong>Biologismo</strong>: explicar desigualdade por "natureza" ignora variação histórica e cultural.</p>
+      <p><strong>Backlash</strong>: reação contrária a pautas de gênero, frequentemente baseada em desinformação.</p>
+      <p><strong>Individualização</strong>: tratar machismo como defeito de homens isolados, e não como estrutura.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: distinguir sexo e gênero; interpretar dados de renda e violência; relacionar gênero, raça e classe.</p>
+      <p>Erro comum: explicar a diferença salarial apenas por "escolha de carreira".</p>
+      <p>Na redação, é tema frequente e exige dados e proposta.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se o cuidado é tratado como vocação feminina, a desigualdade salarial é apenas a face visível de uma divisão de trabalho não remunerada".</p>
+      <p>Combine com dados de jornada doméstica e de rendimento.</p>
+      <p>Proposta coerente: creches de tempo integral, licença parental compartilhada, canais de denúncia com acolhimento.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Gênero</strong>: construção social do feminino/masculino. <strong>Teto de vidro</strong>: barreira invisível na carreira. <strong>Interseccionalidade</strong>: cruzamento de opressões. <strong>Feminicídio</strong>: homicídio por razões de gênero.</p>
+      <p>Síntese: a desigualdade de gênero é mensurável, histórica e atravessada por raça e classe; combatê-la exige política pública e mudança cultural.</p></section>`,
+    review: `<h2>Revisão · desigualdade de gênero</h2><ul><li>Sexo (biológico) ≠ gênero (construção social).</li><li>Dados: diferença salarial, dupla jornada, menor presença em direção.</li><li>Divisão sexual do trabalho: teto de vidro e piso pegajoso.</li><li>Violência: Lei Maria da Penha (2006), Lei do Feminicídio (2015).</li><li>Interseccionalidade: gênero + raça + classe.</li><li>Riscos: essencialismo, biologismo, individualização do machismo.</li></ul><p><strong>Teste rápido:</strong> a diferença salarial não se explica por escolha individual: é estrutural.</p>`,
     questions: [
       {question:'Gênero, nas ciências sociais, refere-se a:',options:['características biológicas','papéis e expectativas socialmente construídos','órgãos reprodutores','orientação sexual','idade'],answer:1,explanation:'Distinção entre sexo e gênero.'},
       {question:'Uma expressão da desigualdade de gênero é:',options:['diferença salarial e sobrecarga doméstica','maior escolaridade feminina','maior presença em chefias','igualdade de renda','menor violência'],answer:0,explanation:'Padrões estruturais persistentes.'},
@@ -770,18 +1087,60 @@ export const sociologiaCultura = {
     ]
   },
   'sociologia::Cultura, Socialização e Desigualdade::Pobreza e Exclusão Social': {
-    intro: 'Pobreza é privação de recursos; exclusão social é o afastamento de vínculos, direitos e participação.',
+    intro: 'Pobreza não é só falta de dinheiro: é privação de condições de vida e de participação. Exclusão social é o processo que afasta grupos dos direitos e dos espaços comuns.',
     article: `
-      <section id="conceitos"><h2>Conceitos</h2>
-      <p>Pobreza absoluta (linha de renda), relativa (comparação com a mediana) e multidimensional (saúde, educação, moradia). Exclusão social enfatiza processos de ruptura de vínculos e de acesso a direitos.</p>
-      <p>Vulnerabilidade é a exposição a riscos que podem levar à pobreza.</p></section>
-      <section id="brasil"><h2>Brasil</h2>
-      <p>Milhões vivem em pobreza e extrema pobreza; a desigualdade concentra a renda no topo. Programa Bolsa Família, Benefício de Prestação Continuada e Cadastro Único integram a proteção social.</p>
-      <p>A pobreza tem cor, gênero e território: atinge mais negros, mulheres e moradores de periferias e áreas rurais.</p></section>
-      <section id="saidas"><h2>Saídas</h2>
-      <p>Transferência de renda, emprego formal, educação, saneamento e política habitacional. A "porta de saída" exige combinação de proteção e oportunidade.</p>
-      <p>Estigma e moralização da pobreza dificultam políticas eficazes.</p></section>`,
-    review: `<h2>Revisão · pobreza</h2><ul><li>Absoluta, relativa, multidimensional.</li><li>Exclusão = ruptura de vínculos e direitos.</li><li>Bolsa Família e BPC.</li><li>Pobreza tem raça, gênero e território.</li></ul><p><strong>Teste rápido:</strong> vulnerabilidade é exposição a riscos.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Uma família tem renda um pouco acima da linha de pobreza, mas vive sem saneamento, com transporte caro e escola precária.</p>
+      <p>Pela renda, não é "pobre"; pelas condições, está privada de direitos básicos.</p>
+      <p>Pobreza é privação; exclusão social é o processo que produz e mantém essa privação.</p>
+      <p>Em outras palavras: pobreza é o estado; exclusão é o mecanismo.</p></section>
+      <section id="medidas"><h2>Como se mede a pobreza</h2>
+      <p><strong>Linha de pobreza</strong>: renda abaixo de um valor por dia (Banco Mundial usa referências como US$ 2,15 e US$ 6,85).</p>
+      <p><strong>Pobreza multidimensional</strong>: considera saúde, educação, moradia, saneamento, trabalho.</p>
+      <p><strong>Insegurança alimentar</strong>: medida direta da falta de comida adequada.</p>
+      <p>Cada critério produz números diferentes — daí a importância de declarar qual se usa.</p></section>
+      <section id="tipos"><h2>Pobreza absoluta e relativa</h2>
+      <p><strong>Absoluta</strong>: privação de mínimos vitais (alimentação, água, abrigo).</p>
+      <p><strong>Relativa</strong>: posição desvantajosa em relação ao padrão da própria sociedade.</p>
+      <p>Quem ganha um salário mínimo no Brasil pode ser "não pobre" em termos absolutos e "pobre" em termos relativos.</p>
+      <p>As duas noções são úteis para problemas diferentes.</p></section>
+      <section id="exclusao"><h2>Exclusão social</h2>
+      <p>Conceito relacional: afastamento de grupos dos circuitos de trabalho, consumo, educação, saúde, moradia e participação política.</p>
+      <p>Acontece por barreiras econômicas, mas também por estigma, racismo, deficiência, território e violência.</p>
+      <p>População em situação de rua é o caso extremo: exclusão de quase todos os sistemas.</p>
+      <p>Falar de exclusão exige falar de quem exclui.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um bairro sem rede de esgoto, com ônibus a cada 40 minutos e sem unidade de saúde.</p>
+      <p>Os moradores trabalham, pagam impostos e, ainda assim, não acessam direitos elementares.</p>
+      <p>Não é falta de esforço individual: é distribuição desigual de infraestrutura.</p>
+      <p>É a dimensão territorial da pobreza.</p></section>
+      <section id="brasil"><h2>Pobreza no Brasil</h2>
+      <p>O país reduziu a pobreza entre 2003 e 2014 com crescimento, salário mínimo valorizado e transferência de renda.</p>
+      <p>Crises posteriores e a pandemia ampliaram a insegurança alimentar; o auxílio emergencial mostrou o papel da renda básica.</p>
+      <p>A pobreza é desproporcionalmente negra, feminina e infantil.</p>
+      <p>O Cadastro Único identifica famílias de baixa renda para políticas sociais.</p></section>
+      <section id="politicas"><h2>Respostas políticas</h2>
+      <p>Transferência de renda com condicionalidades (Bolsa Família), busca ativa, saneamento, habitação, alimentação escolar.</p>
+      <p>Renda básica universal é proposta debatida internacionalmente.</p>
+      <p>Sem infraestrutura e serviços, transferência de renda alivia mas não transforma.</p>
+      <p>A combinação de políticas é o que produz resultado.</p></section>
+      <section id="criticas"><h2>Críticas e armadilhas</h2>
+      <p><strong>Cultura da pobreza</strong>: tese que culpa os pobres por seus valores — desmente-se pela diversidade interna dos grupos.</p>
+      <p><strong>Assistencialismo</strong>: crítica usada para deslegitimar direitos, confundindo benefício com favor.</p>
+      <p><strong>Estigma</strong>: cadastros e filas expõem e humilham quem depende de política pública.</p>
+      <p><strong>Dados</strong>: subnotificação e informalidade escondem parte da pobreza.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: distinguir pobreza absoluta e relativa; relacionar pobreza e exclusão; analisar políticas de enfrentamento.</p>
+      <p>Erro comum: explicar pobreza por características morais dos pobres.</p>
+      <p>Na redação, é tema clássico — combine dado, conceito e proposta.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a pobreza é multidimensional, combatê-la apenas com renda deixa intactas as privações de saneamento, escola e transporte".</p>
+      <p>Use dados de insegurança alimentar e de saneamento.</p>
+      <p>Proposta: integração entre transferência de renda, saneamento e busca ativa escolar.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Pobreza absoluta</strong>: privação de mínimos vitais. <strong>Relativa</strong>: desvantagem frente ao padrão social. <strong>Exclusão</strong>: afastamento de direitos e circuitos. <strong>Insegurança alimentar</strong>: falta de alimentação adequada.</p>
+      <p>Síntese: pobreza é privação mensurável; exclusão é o processo que a mantém — e enfrentá-la exige política integrada.</p></section>`,
+    review: `<h2>Revisão · pobreza e exclusão social</h2><ul><li>Pobreza: privação; exclusão: processo que a produz.</li><li>Medidas: linha de renda, multidimensional, insegurança alimentar.</li><li>Absoluta (mínimos vitais) × relativa (padrão social).</li><li>Exclusão envolve estigma, território, raça e deficiência.</li><li>Brasil: avanços entre 2003–2014, retrocessos em crises; pobreza é negra e feminina.</li><li>Riscos: cultura da pobreza, assistencialismo, estigma.</li></ul><p><strong>Teste rápido:</strong> renda acima da linha não garante acesso a direitos básicos.</p>`,
     questions: [
       {question:'Pobreza multidimensional considera:',options:['só renda','privações em saúde, educação, moradia e saneamento','só consumo','só emprego','só patrimônio'],answer:1,explanation:'Vai além da linha monetária.'},
       {question:'Exclusão social enfatiza:',options:['apenas baixa renda','ruptura de vínculos e negação de direitos','consumo','clima','escolaridade'],answer:1,explanation:'Processo de afastamento social.'},

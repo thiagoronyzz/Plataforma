@@ -144,18 +144,60 @@ export const filosofiaSociologiaDerivados = {
     ]
   },
   'sociologia::Cultura, Socialização e Desigualdade::Identidade, Gênero e Sexualidade': {
-    intro: 'Identidade não é destino biológico: é construída em relações sociais. Gênero e sexualidade são dimensões dessa construção e envolvem poder, normas e reconhecimento.',
+    intro: 'Identidade de gênero, orientação sexual e sexo biológico são dimensões distintas. Confundi-las é a origem de boa parte do preconceito e do debate público mal colocado.',
     article: `
-      <section id="socializacao"><h2>Socialização e identidade</h2>
-      <p>Socialização é o processo pelo qual aprendemos normas, valores e papéis. Família, escola, mídia e grupo de pares transmitem expectativas — inclusive sobre o que “é de menino” ou “de menina”.</p>
-      <p>Identidade se forma na interação: sou reconhecido de determinada maneira e reajo a esse reconhecimento. Por isso identidade é relacional, não essência isolada.</p></section>
-      <section id="genero"><h2>Sexo, gênero e sexualidade</h2>
-      <p><strong>Sexo</strong> refere-se a características biológicas; <strong>gênero</strong>, a normas e significados atribuídos ao masculino e ao feminino; <strong>sexualidade</strong>, à orientação e às práticas afetivas.</p>
-      <p>Tratar os três planos como equivalentes produz preconceito. A divisão sexual do trabalho — mulheres em cuidado e serviços, homens em cargos de decisão — é exemplo de construção social com efeitos materiais em renda e carreira.</p></section>
-      <section id="desigualdade"><h2>Desigualdade e políticas</h2>
-      <p>Dados brasileiros mostram que mulheres ganham menos que homens em funções equivalentes e que a violência atinge sobretudo mulheres negras. A Lei Maria da Penha (2006) e a Lei do Feminicídio (2015) tipificaram e ampliaram a proteção.</p>
-      <p>Políticas de reconhecimento — nome social, casamento civil igualitário reconhecido pelo STF em 2011 e pelo CNJ em 2013 — não eliminam desigualdade, mas alteram o estatuto jurídico e o acesso a direitos.</p></section>`,
-    review: `<h2>Revisão · identidade, gênero e sexualidade</h2><ul><li>Socialização transmite normas e papéis.</li><li>Identidade é relacional, construída na interação.</li><li>Sexo, gênero e sexualidade são planos distintos.</li><li>Leis Maria da Penha (2006) e Feminicídio (2015) ampliaram proteção.</li></ul><p><strong>Teste rápido:</strong> divisão sexual do trabalho é construção social com efeito na renda.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Três perguntas diferentes costumam ser tratadas como uma só: qual é o seu corpo? como você se identifica? por quem você se atrai?</p>
+      <p>As respostas podem não coincidir. E cada dimensão tem nome próprio.</p>
+      <p>Distinguir sexo, gênero e sexualidade é o primeiro passo para entender o tema com rigor.</p>
+      <p>Em outras palavras: são eixos diferentes, e tratá-los como sinônimos gera confusão conceitual e política.</p></section>
+      <section id="tres"><h2>Três dimensões</h2>
+      <p><strong>Sexo biológico</strong>: características cromossômicas, hormonais e anatômicas — e não é binário absoluto (pessoas intersexo existem).</p>
+      <p><strong>Identidade de gênero</strong>: como a pessoa se reconhece — mulher, homem, não binária.</p>
+      <p><strong>Orientação sexual</strong>: por quem a pessoa se atrai afetiva e sexualmente — heterossexual, homossexual, bissexual, assexual.</p>
+      <p>São dimensões independentes: uma pessoa trans pode ser heterossexual, bissexual ou homossexual.</p></section>
+      <section id="construcao"><h2>Gênero como construção social</h2>
+      <p>Beauvoir mostrou que "tornar-se mulher" é aprender um papel, não cumprir um destino biológico.</p>
+      <p>Butler radicaliza: o gênero é performativo, produzido pela repetição de normas e gestos.</p>
+      <p>Isso não significa "escolha voluntária a cada manhã", mas que as normas são sociais e históricas.</p>
+      <p>A sociologia estuda como instituições — família, escola, mídia, trabalho — reforçam essas normas.</p></section>
+      <section id="socializacao"><h2>Socialização de gênero</h2>
+      <p>Brinquedos, cores, elogios e cobranças ensinam expectativas desde cedo: "menino não chora", "menina é cuidadosa".</p>
+      <p>Essas expectativas se convertem em desigualdades: renda, carreira, divisão do trabalho doméstico e violência.</p>
+      <p>Pesquisas mostram que homens trans e mulheres trans enfrentam barreiras específicas no acesso a saúde, escola e emprego.</p>
+      <p>Daí a importância de políticas de acolhimento e de nome social.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma escola faz chamada pelo nome de registro, e um estudante trans pede o nome social.</p>
+      <p>O Decreto 8.727/2016 garante o uso do nome social em órgãos públicos federais, e redes de ensino têm normas próprias.</p>
+      <p>Reconhecer o nome é reconhecer a pessoa — não é favor, é direito.</p>
+      <p>O episódio mostra como a instituição escolar produz (ou nega) reconhecimento.</p></section>
+      <section id="dados"><h2>O que os dados mostram</h2>
+      <p>O Brasil registra altos índices de violência contra pessoas LGBTQIA+, sobretudo pessoas trans, com expectativa de vida muito abaixo da média.</p>
+      <p>Discriminação no trabalho e expulsão de casa na adolescência são causas frequentes de vulnerabilidade.</p>
+      <p>Pesquisas de opinião mostram avanço parcial na aceitação social, com resistência concentrada em grupos religiosos e políticos.</p>
+      <p>Dados são importantes para tirar o debate do campo da impressão.</p></section>
+      <section id="politicas"><h2>Políticas e direitos</h2>
+      <p>STF reconheceu em 2011 a união estável entre pessoas do mesmo sexo; em 2013, o casamento; em 2018, a alteração de nome e sexo no registro sem necessidade de cirurgia; em 2019, criminalizou a homofobia e a transfobia (na forma da Lei do Racismo).</p>
+      <p>Programas de saúde integral para pessoas trans, nome social e enfrentamento à violência.</p>
+      <p>Debates sobre banheiros, esporte e linguagem mostram a tensão cultural em torno das normas de gênero.</p>
+      <p>Direito não encerra o debate, mas define limites.</p></section>
+      <section id="criticas"><h2>Críticas e cuidados analíticos</h2>
+      <p><strong>Essencialismo</strong>: tratar identidade como natureza fixa, em qualquer direção.</p>
+      <p><strong>Estereótipo</strong>: supor que existe um jeito "certo" de ser gay, lésbica ou trans.</p>
+      <p><strong>Uso político</strong>: pautas de gênero são frequentemente distorcidas em campanhas de desinformação.</p>
+      <p><strong>Cuidado com generalizações</strong>: "a sociedade" não pensa de um único modo; há disputa.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: distinguir sexo, gênero e orientação; relacionar socialização de gênero e desigualdade; analisar dados de violência e direitos.</p>
+      <p>Erro comum: confundir identidade de gênero com orientação sexual.</p>
+      <p>Na redação, exige linguagem precisa e proposta concreta.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a escola é o primeiro espaço de reconhecimento fora da família, negar o nome social é produzir exclusão institucional".</p>
+      <p>Combine com dados de evasão escolar de estudantes LGBTQIA+.</p>
+      <p>Proposta: protocolos de acolhimento, formação docente, canais de denúncia.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Cisgênero</strong>: identifica-se com o sexo atribuído. <strong>Transgênero</strong>: não se identifica. <strong>Não binário</strong>: fora da divisão binária. <strong>Orientação</strong>: atração afetivo-sexual. <strong>Nome social</strong>: nome pelo qual a pessoa se identifica.</p>
+      <p>Síntese: sexo, gênero e sexualidade são dimensões distintas; confundi-las gera preconceito e análise equivocada.</p></section>`,
+    review: `<h2>Revisão · identidade, gênero e sexualidade</h2><ul><li>Sexo biológico, identidade de gênero e orientação sexual são dimensões distintas.</li><li>Gênero é construção social (Beauvoir, Butler).</li><li>Socialização de gênero produz desigualdades reais.</li><li>Direitos: união estável (2011), casamento (2013), nome e sexo no registro (2018), criminalização da LGBTfobia (2019).</li><li>Dados: violência alta contra pessoas trans; discriminação no trabalho.</li><li>Cuidado: não confundir identidade com orientação.</li></ul><p><strong>Teste rápido:</strong> identidade de gênero não é o mesmo que orientação sexual.</p>`,
     questions: [
       {question:'Socialização é o processo de:',options:['transmissão genética','aprendizagem de normas, valores e papéis sociais','escolha de profissão apenas','migração','alfabetização escolar exclusivamente'],answer:1,explanation:'A socialização ocorre em família, escola, mídia e grupos de pares.'},
       {question:'A distinção entre sexo e gênero permite afirmar que gênero é:',options:['determinado pelos cromossomos','construção social de significados sobre masculino e feminino','imutável','igual à orientação sexual','questão apenas médica'],answer:1,explanation:'Gênero é categoria social; sexo se refere a características biológicas.'},
