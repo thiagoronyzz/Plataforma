@@ -83,6 +83,13 @@ import { geografiaGlobalizacao } from './lessons-geografia-globalizacao.js';
 import { linguagensLEM } from './lessons-linguagens-lem.js';
 import { linguagensCorpo } from './lessons-linguagens-corpo.js';
 import { linguagensLinguagem } from './lessons-linguagens-linguagem.js';
+import { linguagensVariacao } from './lessons-linguagens-variacao.js';
+import { linguagensVariacao2 } from './lessons-linguagens-variacao-2.js';
+import { linguagensLinguagem2 } from './lessons-linguagens-linguagem-2.js';
+import { linguagensTexto1 } from './lessons-linguagens-texto-1.js';
+import { linguagensTexto2 } from './lessons-linguagens-texto-2.js';
+import { linguagensGeneros1 } from './lessons-linguagens-generos-1.js';
+import { linguagensGeneros2 } from './lessons-linguagens-generos-2.js';
 import { matematicaDerivados } from './lessons-matematica-derivados.js';
 import { fisicaDerivados } from './lessons-fisica-derivados.js';
 import { quimicaDerivados } from './lessons-quimica-derivados.js';
@@ -289,6 +296,13 @@ export const lessons = {
   ...linguagensLEM,
   ...linguagensCorpo,
   ...linguagensLinguagem,
+  ...linguagensVariacao,
+  ...linguagensVariacao2,
+  ...linguagensLinguagem2,
+  ...linguagensTexto1,
+  ...linguagensTexto2,
+  ...linguagensGeneros1,
+  ...linguagensGeneros2,
   ...matematicaDerivados,
   ...fisicaDerivados,
   ...quimicaDerivados,
