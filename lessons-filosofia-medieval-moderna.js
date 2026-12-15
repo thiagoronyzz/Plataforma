@@ -520,18 +520,61 @@ export const filosofiaMedievalModerna = {
     ]
   },
   'filosofia::Filosofia Moderna::Racionalismo × Empirismo': {
-    intro: 'Racionalistas e empiristas concordam que há conhecimento objetivo — discordam sobre sua origem e seu alcance.',
+    intro: 'Duas escolas disputaram de onde vem o conhecimento: da razão ou da experiência. Entender esse duelo é entender por que Kant existe.',
     article: `
-      <section id="origem"><h2>Origem do conhecimento</h2>
-      <p>Racionalistas: a razão, com ideias inatas e método dedutivo, alcança verdades necessárias. Empiristas: os sentidos fornecem o material; a mente associa e generaliza.</p>
-      <p>O debate opõe necessidade e contingência, dedução e indução.</p></section>
-      <section id="ciencia"><h2>Consequências para a ciência</h2>
-      <p>Sem inatismo, como justificar a matemática? Sem experiência, como justificar a física? Newton tentou unir matemática e observação.</p>
-      <p>Kant responde com o criticismo: há formas a priori da sensibilidade e do entendimento que organizam a experiência.</p></section>
-      <section id="sintese"><h2>Síntese</h2>
-      <p>"Pensamentos sem conteúdo são vazios; intuições sem conceitos são cegas." Conhecimento exige ambos.</p>
-      <p>O debate continua na filosofia da mente e da ciência.</p></section>`,
-    review: `<h2>Revisão · racionalismo × empirismo</h2><ul><li>Razão × experiência.</li><li>Dedução × indução.</li><li>Kant: síntese a priori.</li><li>Conhecimento exige conceito e intuição.</li></ul><p><strong>Teste rápido:</strong> Kant busca superar a oposição.</p>`,
+      <section id="disputa"><h2>O que está em jogo</h2>
+      <p>Todo mundo concorda que conhecemos coisas. A pergunta é: <strong>de onde vem</strong> esse conhecimento e <strong>qual é o seu limite</strong>?</p>
+      <p>Racionalistas respondem: de estruturas da própria razão, que não dependem dos sentidos. Empiristas respondem: da experiência — e nada mais.</p>
+      <p>Parece discussão abstrata, mas tem consequência prática: se a razão sozinha alcança a verdade, a filosofia pode provar a existência de Deus, a imortalidade da alma e as leis da natureza. Se só a experiência conta, tudo isso fica fora do alcance do conhecimento.</p>
+      <p>Em outras palavras: é uma disputa sobre o <em>tamanho</em> do conhecimento humano.</p></section>
+      <section id="racionalistas"><h2>O lado racionalista</h2>
+      <p>Descartes, Spinoza e Leibniz defendem três teses conectadas:</p>
+      <p><strong>1. Prioridade da razão</strong>: ela corrige os sentidos, que enganam.</p>
+      <p><strong>2. Ideias inatas</strong>: há noções que não vêm da experiência — infinito, substância, causalidade, princípios matemáticos.</p>
+      <p><strong>3. Método dedutivo</strong>: parte-se de princípios evidentes e se deduz, como na geometria.</p>
+      <p>Exemplo forte: o cogito. Descartes duvida de tudo o que vem dos sentidos e, ainda assim, encontra uma certeza. Se a dúvida universal produz conhecimento, então nem todo conhecimento vem da experiência.</p></section>
+      <section id="empiristas"><h2>O lado empirista</h2>
+      <p>Locke, Berkeley e Hume respondem ponto por ponto:</p>
+      <p><strong>1. A mente nasce vazia</strong>: tábula rasa. Todas as ideias vêm de sensação ou reflexão.</p>
+      <p><strong>2. Não há inatismo</strong>: crianças e povos "selvagens" não mostram as tais ideias inatas; o que chamamos de inato é aprendizado precoce.</p>
+      <p><strong>3. Método indutivo</strong>: observa-se, generaliza-se, testa-se.</p>
+      <p>Exemplo de Hume: mostre a impressão sensorial correspondente à ideia de "substância" ou de "eu". Não há — vemos qualidades e um fluxo de percepções. A ideia é uma construção da imaginação.</p></section>
+      <section id="comparacao"><h2>Comparando em cinco pontos</h2>
+      <p><strong>Origem</strong>: razão × experiência.</p>
+      <p><strong>Ideias inatas</strong>: sim × não.</p>
+      <p><strong>Modelo de ciência</strong>: matemática (dedução) × física (experimento).</p>
+      <p><strong>Limite do conhecimento</strong>: a razão alcança o real × só conhecemos o que experimentamos.</p>
+      <p><strong>Risco típico</strong>: dogmatismo (afirmar além do verificável) × ceticismo (nada se justifica).</p></section>
+      <section id="problema"><h2>Por que os dois têm razão em parte</h2>
+      <p>O empirismo explica bem as ciências naturais: hipótese, observação, teste. Mas tem dificuldade com a matemática: nenhuma experiência mostra que a soma dos ângulos do triângulo é 180 graus <em>necessariamente</em>.</p>
+      <p>O racionalismo explica bem a matemática e a lógica, mas não consegue justificar por que suas conclusões valem para o mundo físico — e, no limite, produz sistemas grandiosos sem verificação.</p>
+      <p>Os dois se acusam mutuamente: "você dogmatiza" × "você não fundamenta nada".</p></section>
+      <section id="kant"><h2>A saída de Kant</h2>
+      <p>Kant propõe uma terceira via: <strong>conhecimento = experiência + estruturas a priori da mente</strong>.</p>
+      <p>Sem experiência, não há conteúdo; sem estruturas (espaço, tempo, causalidade), não há organização. É como um computador: os dados vêm de fora, mas o sistema operacional é interno.</p>
+      <p>Resultado: a matemática é possível a priori, e a física é possível porque a experiência já vem moldada por essas formas. Mas a metafísica tradicional (Deus, alma, mundo como totalidade) fica fora do conhecimento teórico.</p>
+      <p>Kant diz que Hume o despertou do "sono dogmático" — e a <em>Crítica da Razão Pura</em> é a resposta.</p></section>
+      <section id="exemplo"><h2>Um caso concreto: a causalidade</h2>
+      <p>Racionalistas: a relação causa-efeito é uma verdade necessária, conhecida pela razão.</p>
+      <p>Hume: vemos A seguido de B repetidamente; a necessidade é hábito psicológico.</p>
+      <p>Kant: a causalidade é uma categoria a priori — condição para que tenhamos experiência de eventos. Sem ela, não haveria "acontecer" para nós.</p>
+      <p>Três respostas para o mesmo fenômeno: uma dedutiva, uma cética, uma transcendental.</p></section>
+      
+      <section id="exemplo-cotidiano"><h2>Duas cenas para não esquecer</h2>
+      <p><strong>Cena 1.</strong> Uma criança vê um pato e diz "pato" para todo bicho que nada. Ela aprendeu pela experiência? Sim — mas já aplicou uma regra geral. O empirista diria: é indução a partir de casos. O racionalista diria: há uma estrutura de semelhança sendo usada antes de qualquer ensino.</p>
+      <p><strong>Cena 2.</strong> Você calcula quanto cabe numa caixa sem medir, usando Geometria. Nenhuma experiência garante que a caixa real "obedece" ao cálculo — mas funciona. Isso mostra que a razão fornece algo que a experiência não dá.</p>
+      <p>As duas cenas ilustram por que a disputa não se resolve escolhendo um lado: cada abordagem explica melhor um tipo de conhecimento.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "o conhecimento científico não é pura observação nem pura dedução; ele combina hipótese racional e verificação empírica".</p>
+      <p>Argumento de repertório: Hume mostrou que a indução não se justifica racionalmente; Kant respondeu com as formas a priori. Ou seja, a ciência se sustenta em método e revisão, não em certeza absoluta.</p>
+      <p>Tema frequente: negacionismo. O contraste entre "eu vi" (empirismo ingênuo) e "como sabemos que sabemos" (postura crítica) ajuda a explicar por que evidência não é opinião.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Questões costumam pedir a oposição entre inatismo e empirismo, ou a solução kantiana. Cuidado com alternativas que digam que Kant "concordou com Hume" ou que "negou a experiência" — ele integra as duas.</p>
+      <p>Na redação, esse debate serve a temas sobre ciência, métodos de pesquisa e limites do conhecimento.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Inatismo</strong>: ideias independentes da experiência. <strong>Tábula rasa</strong>: mente vazia ao nascer. <strong>Dedução</strong>: do geral ao particular. <strong>Indução</strong>: do particular ao geral. <strong>A priori</strong>: independente da experiência. <strong>A posteriori</strong>: derivado da experiência.</p>
+      <p>Síntese: racionalismo confia na razão e no inatismo; empirismo reduz tudo à experiência; Kant une os dois com as formas a priori, limitando o conhecimento ao fenômeno.</p></section>`,
+    review: `<h2>Revisão · racionalismo × empirismo</h2><ul><li>Disputa: origem e limite do conhecimento.</li><li>Racionalismo: razão, ideias inatas, dedução (Descartes, Spinoza, Leibniz).</li><li>Empirismo: experiência, tábula rasa, indução (Locke, Berkeley, Hume).</li><li>Riscos: dogmatismo × ceticismo.</li><li>Kant: experiência + formas a priori; fenômeno × coisa em si.</li><li>Causalidade: dedução × hábito × categoria a priori.</li></ul><p><strong>Teste rápido:</strong> Kant não escolhe um dos lados — ele reorganiza o problema.</p>`,
     questions: [
       {question:'A principal divergência é sobre:',options:['a existência de Deus','a origem e o alcance do conhecimento','a política','a arte','a moral'],answer:1,explanation:'Razão versus experiência.'},
       {question:'Para os empiristas, a matemática é problemática porque:',options:['é falsa','parece não depender da experiência','é empírica','não existe','é teológica'],answer:1,explanation:'Verdades necessárias não parecem vir dos sentidos.'},
@@ -541,18 +584,56 @@ export const filosofiaMedievalModerna = {
     ]
   },
   'filosofia::Filosofia Moderna::O Contrato Social': {
-    intro: 'Como legitimar o poder sem recorrer a Deus nem à tradição? A resposta moderna é o pacto entre indivíduos livres.',
+    intro: 'Se ninguém nasceu com poder sobre ninguém, de onde vem a autoridade do Estado? A resposta moderna é: de um acordo entre as pessoas.',
     article: `
-      <section id="ideia"><h2>A ideia</h2>
-      <p>Estado de natureza é uma hipótese sobre a vida sem governo. Pelo contrato, os indivíduos transferem ou delegam poder para instituir a sociedade civil e a autoridade legítima.</p>
-      <p>Contrapõe-se ao direito divino dos reis e ao poder patriarcal.</p></section>
-      <section id="variantes"><h2>Variantes</h2>
-      <p>Hobbes: contrato de submissão ao soberano para escapar da guerra de todos. Locke: governo limitado para proteger direitos naturais, com direito de resistência. Rousseau: pacto de associação que constitui a vontade geral e a liberdade civil.</p>
-      <p>Três respostas ao mesmo problema.</p></section>
+      <section id="pergunta"><h2>A pergunta que muda tudo</h2>
+      <p>Na Europa medieval, o poder vinha de Deus e da tradição: o rei reinava por direito divino, e a hierarquia era considerada natural.</p>
+      <p>A partir do século XVI, guerras de religião, expansão marítima e crise de autoridade abalam essa certeza. Surge então uma pergunta nova: <strong>por que alguém deve obedecer ao Estado?</strong></p>
+      <p>A resposta contratualista: porque as pessoas concordaram. O poder legítimo nasce de um <strong>pacto</strong>, não de sangue nem de decreto divino.</p>
+      <p>Em outras palavras: o contrato social é uma hipótese sobre a origem da sociedade — não um documento assinado, mas um modelo para pensar a legitimidade.</p></section>
+      <section id="estado-natureza"><h2>A ideia de "estado de natureza"</h2>
+      <p>Para explicar o pacto, os contratualistas imaginam como seria a vida <strong>sem</strong> Estado. Isso se chama estado de natureza — uma situação hipotética, não histórica.</p>
+      <p>Serve como experimento mental: se eu souber o que falta na vida sem governo, sei para que serve o governo.</p>
+      <p>Cada autor pinta um quadro diferente — e o quadro define o tipo de Estado que defenderá.</p></section>
+      <section id="hobbes"><h2>Hobbes: medo e soberania</h2>
+      <p>Estado de natureza como guerra de todos contra todos; a vida é "solitária, pobre, embrutecida e curta". O medo da morte violenta leva os indivíduos a cederem liberdade em troca de segurança.</p>
+      <p>Resultado: soberano absoluto, mas <em>autorizado</em> pelo pacto. A obediência tem base racional, não divina.</p></section>
+      <section id="locke"><h2>Locke: direitos e resistência</h2>
+      <p>Estado de natureza sociável, com direitos naturais já existentes: vida, liberdade e propriedade. O governo é criado para proteger esses direitos.</p>
+      <p>Se o governo os viola, o povo pode resistir. O poder é fiduciário — exercido em confiança, e revogável.</p></section>
+      <section id="rousseau"><h2>Rousseau: vontade geral</h2>
+      <p>Estado de natureza pacífico, com liberdade natural; a propriedade privada inaugura a desigualdade. O pacto legítimo é aquele em que cada um se submete à <strong>vontade geral</strong>, que expressa o interesse comum.</p>
+      <p>Liberdade civil substitui a natural: obedecemos a uma lei que nós mesmos ajudamos a criar.</p></section>
+      <section id="comparacao"><h2>Comparação em uma tabela mental</h2>
+      <p><strong>Natureza humana</strong>: má e competitiva (Hobbes) × racional e sociável (Locke) × boa, corrompida pela sociedade (Rousseau).</p>
+      <p><strong>Motivo do pacto</strong>: segurança × proteção de direitos × recuperação da liberdade moral.</p>
+      <p><strong>Poder resultante</strong>: absoluto × limitado e revogável × soberania popular.</p>
+      <p><strong>Direito de resistência</strong>: só em caso extremo × claro × implícito na soberania popular.</p></section>
+      <section id="criticas"><h2>Críticas ao contratualismo</h2>
+      <p><strong>Histórica</strong>: nunca houve um momento em que pessoas se reuniram para assinar um pacto. A resposta é que se trata de modelo normativo, não de crônica.</p>
+      <p><strong>Filosófica (Hume)</strong>: a obediência real nasce do costume e da utilidade, não de promessa.</p>
+      <p><strong>Política</strong>: quem participou do pacto? Mulheres, pobres e colonizados ficaram de fora na prática — crítica feita por feministas e por teóricos pós-coloniais.</p>
+      <p><strong>Risco</strong>: a "vontade geral" pode ser invocada para justificar autoritarismo, como argumentam liberais contra Rousseau.</p></section>
       <section id="legado"><h2>Legado</h2>
-      <p>Constituições, declarações de direitos e a ideia de soberania popular derivam desse debate. Críticas apontam o caráter fictício do estado de natureza e a exclusão de mulheres e não proprietários.</p>
-      <p>O contrato social é ficção reguladora, não relato histórico.</p></section>`,
-    review: `<h2>Revisão · contrato social</h2><ul><li>Legitimação imanente do poder.</li><li>Hobbes: submissão.</li><li>Locke: direitos e resistência.</li><li>Rousseau: vontade geral.</li></ul><p><strong>Teste rápido:</strong> estado de natureza é hipótese, não história.</p>`,
+      <p>Declaração de Independência dos EUA (1776), Declaração dos Direitos do Homem (1789) e Constituições modernas falam em povo, consentimento e direitos naturais — vocabulário contratualista.</p>
+      <p>No Brasil, a Constituição de 1988 é expressão disso: "todo poder emana do povo".</p></section>
+      
+      <section id="exemplo-concreto"><h2>Um exemplo concreto: por que pagamos impostos?</h2>
+      <p>Resposta hobbesiana: pagamos porque o Estado garante segurança; sem ele, a vida seria insuportável.</p>
+      <p>Resposta lockeana: pagamos porque o Estado protege direitos que já temos; se usar o dinheiro para violá-los, a confiança se rompe.</p>
+      <p>Resposta rousseauniana: pagamos porque a lei é expressão da vontade geral; o imposto é contribuição de cidadãos, não tributo de súditos.</p>
+      <p>Três justificações para a mesma prática — e três critérios para dizer quando ela é abusiva. É assim que o contratualismo funciona como ferramenta de análise.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Temas de participação política, corrupção e legitimidade institucional pedem esse repertório.</p>
+      <p>Argumento útil: "a autoridade não se justifica por si mesma; ela precisa de consentimento e de limites" — com Hobbes, Locke ou Rousseau como base.</p>
+      <p>Cuidado com simplificações: "o povo manda" não é contratualismo; o ponto é a legitimidade do poder, não a sua simples origem popular.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: estado de natureza de cada autor, tipo de contrato, direito de resistência. Erro frequente: atribuir a Hobbes a defesa da democracia (ele defendia o soberano forte) ou a Locke a ideia de que a propriedade é coletiva.</p>
+      <p>Na redação, o contratualismo fundamenta argumentos sobre legitimidade, participação e direitos.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Estado de natureza</strong>: hipótese sem governo. <strong>Pacto</strong>: acordo que funda a autoridade. <strong>Soberania</strong>: poder supremo. <strong>Direitos naturais</strong>: anteriores ao Estado. <strong>Vontade geral</strong>: interesse comum do povo.</p>
+      <p>Síntese: o contrato social substitui a legitimidade divina pela legitimidade do consentimento — com três versões: segurança (Hobbes), direitos (Locke) e liberdade política (Rousseau).</p></section>`,
+    review: `<h2>Revisão · contrato social</h2><ul><li>Pergunta: de onde vem a legitimidade do poder?</li><li>Estado de natureza: hipótese metodológica, não história.</li><li>Hobbes: guerra de todos contra todos → soberano absoluto por segurança.</li><li>Locke: direitos naturais → governo limitado e revogável.</li><li>Rousseau: propriedade gera desigualdade → vontade geral e soberania popular.</li><li>Críticas: ficção histórica (Hume), exclusões de fato, risco de autoritarismo na vontade geral.</li></ul><p><strong>Teste rápido:</strong> contrato social é modelo de legitimidade, não relato histórico.</p>`,
     questions: [
       {question:'O contrato social busca:',options:['provar a existência de Deus','legitimar o poder político','explicar a natureza','fundar a ciência','regular o comércio'],answer:1,explanation:'Justifica a autoridade a partir dos indivíduos.'},
       {question:'Para Hobbes, o estado de natureza é:',options:['pacífico','guerra de todos contra todos','comunista','inexistente','divino'],answer:1,explanation:'O medo leva à submissão ao soberano.'},
@@ -562,18 +643,59 @@ export const filosofiaMedievalModerna = {
     ]
   },
   'filosofia::Filosofia Moderna::Thomas Hobbes': {
-    intro: '"O homem é o lobo do homem": sem poder comum, o medo domina — por isso Hobbes justifica o Leviatã.',
+    intro: 'Hobbes viveu a guerra civil inglesa e concluiu que, sem um poder temível, a vida social se desfaz. Daí sua defesa do soberano absoluto — por medo, não por devoção.',
     article: `
-      <section id="natureza"><h2>Estado de natureza</h2>
-      <p>Igualdade de capacidades gera igualdade de esperanças e, com recursos escassos, competição. Não há lei, propriedade nem justiça; há guerra de todos contra todos.</p>
-      <p>O medo da morte violenta é a paixão que impulsiona a razão a buscar a paz.</p></section>
-      <section id="leis"><h2>Leis naturais e pacto</h2>
-      <p>Leis naturais mandam buscar a paz e renunciar ao direito a tudo. O pacto institui o soberano (pessoa artificial) que concentra a força: Leviatã.</p>
-      <p>O poder é absoluto, mas o súdito preserva o direito de resistir à ameaça à própria vida.</p></section>
-      <section id="politica"><h2>Política</h2>
-      <p>Defende a unidade do poder contra a divisão civil e a guerra religiosa. A soberania pode ser monárquica ou assemblear, desde que indivisível.</p>
-      <p>É contratualista, mas justifica o absolutismo.</p></section>`,
-    review: `<h2>Revisão · Hobbes</h2><ul><li>Estado de natureza: guerra de todos.</li><li>Medo da morte move a razão.</li><li>Pacto institui soberano absoluto.</li><li>Direito de resistir à morte.</li></ul><p><strong>Teste rápido:</strong> Hobbes é contratualista absolutista.</p>`,
+      <section id="vida"><h2>Quem foi e o que viveu</h2>
+      <p>Thomas Hobbes (1588–1679) nasceu na Inglaterra, estudou em Oxford, trabalhou como tutor de famílias nobres e viajou pela Europa, onde conheceu Galileu e o círculo de Mersenne.</p>
+      <p>Sua vida foi atravessada pela guerra civil inglesa (1642–1651): rei decapitado, famílias divididas, vizinhos se matando por religião. Ele escreveu <em>Leviatã</em> (1651) em parte no exílio, em Paris.</p>
+      <p>Essa experiência explica sua filosofia: para Hobbes, a pergunta central não é "qual é o melhor governo?", mas "o que impede a sociedade de explodir?".</p></section>
+      <section id="materialismo"><h2>Uma antropologia mecânica</h2>
+      <p>Hobbes é materialista: só existem corpos em movimento. Sensações, emoções e pensamentos são movimentos internos.</p>
+      <p>Daí uma antropologia simples e poderosa: buscamos o que nos agrada e evitamos o que nos causa dor. O bem e o mal são relativos ao desejo de cada um.</p>
+      <p>Não há um "sumo bem" comum, como queriam os antigos. Há desejos concorrentes — e, se não houver regra, conflito.</p></section>
+      <section id="estado-natureza"><h2>O estado de natureza</h2>
+      <p>Sem governo, todos têm direito a tudo o que julgam necessário para se conservar. Como os recursos são limitados e os desejos podem ser iguais, surge a competição.</p>
+      <p>Hobbes nota que a igualdade natural é justamente a causa do conflito: ninguém é forte o bastante para não temer os outros.</p>
+      <p>Resultado: "guerra de todos contra todos", em que "o homem é o lobo do homem". A vida é "solitária, pobre, embrutecida e curta".</p>
+      <p>Importante: não é uma tese sobre a maldade inata. É uma tese sobre o que acontece quando não há poder que faça valer acordos.</p></section>
+      <section id="leis"><h2>As leis da natureza e a razão</h2>
+      <p>Mas há uma saída: a razão descobre as <strong>leis da natureza</strong> — regras que conduzem à paz. A primeira: buscar a paz. A segunda: renunciar ao direito a tudo, na medida em que os outros também renunciem.</p>
+      <p>Essa renúncia mútua é o contrato. Ele só funciona se houver um poder capaz de punir quem quebra o acordo — "pactos sem espada são palavras vazias".</p></section>
+      <section id="leviata"><h2>O Leviatã</h2>
+      <p>Para garantir a paz, os indivíduos transferem seus direitos a um soberano — uma pessoa ou assembleia. Esse poder é o <strong>Leviatã</strong>, nome do monstro marinho bíblico: um "deus mortal" que inspira temor.</p>
+      <p>O soberano não está sujeito ao pacto: ele é o resultado dele. Se pudesse ser julgado pelo povo, haveria guerra civil.</p>
+      <p>A soberania é indivisível: separar poderes gera disputas e ruína. Por isso Hobbes rejeita a divisão proposta depois por Locke e Montesquieu.</p></section>
+      <section id="poder"><h2>O que o soberano pode fazer</h2>
+      <p>Ele decide as leis, a guerra e a paz, a censura e a interpretação religiosa. A unidade religiosa é vista como condição de paz — daí a subordinação da Igreja ao Estado.</p>
+      <p>Há limites, porém: o súdito pode desobedecer se for obrigado a se matar ou a se autoacusar, pois o objetivo do pacto é a autoconservação.</p>
+      <p>Perceba o paradoxo: o poder é absoluto em relação à sociedade, mas relativo ao seu fim — a segurança das pessoas.</p></section>
+      <section id="liberdade"><h2>Liberdade em Hobbes</h2>
+      <p>Liberdade é ausência de impedimentos externos. O cidadão é livre nos espaços que a lei não regula: comprar, vender, criar os filhos, escolher profissão.</p>
+      <p>Não há liberdade política contra o soberano. Isso parece autoritário hoje, mas era uma resposta a um contexto de guerra religiosa.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Antropológica</strong>: a imagem do ser humano é excessivamente pessimista; sociedades sem Estado existem e não vivem em guerra perpétua (a antropologia deu exemplos).</p>
+      <p><strong>Política</strong>: um poder ilimitado e irrevogável tende a abusar; não há mecanismo de correção.</p>
+      <p><strong>Lógica</strong>: se o soberano é escolhido para garantir segurança, por que não pode ser deposto quando falha?</p>
+      <p><strong>Histórica</strong>: o modelo justificou tanto a monarquia quanto ditaduras posteriores — leitura que liberais combatem.</p></section>
+      <section id="legado"><h2>Legado</h2>
+      <p>Hobbes é o fundador da teoria do Estado moderno: secular, baseado em consentimento, com soberania definida juridicamente.</p>
+      <p>Também inaugura a ideia de direitos individuais anteriores ao Estado, que Locke desenvolverá em direção liberal.</p></section>
+      
+      <section id="exemplo-concreto"><h2>Um exemplo do argumento</h2>
+      <p>Imagine dois vizinhos sem polícia, sem tribunal e sem contrato. Cada um teme que o outro tome sua casa. Para se proteger, compra armas. O outro, vendo isso, também se arma. Nenhum queria a guerra, mas ambos chegaram a ela.</p>
+      <p>Esse é o mecanismo hobbesiano: a desconfiança recíproca produz conflito mesmo entre pessoas pacíficas. Não é preciso supor maldade — basta supor incerteza.</p>
+      <p>Daí a conclusão: o problema não se resolve com bondade individual, mas com uma instituição que garanta acordos. É a lógica do "pactos sem espada são palavras vazias".</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Temas de segurança pública, justiça com as próprias mãos e descrença nas instituições.</p>
+      <p>Argumento: "a ausência de poder comum não gera liberdade, gera medo" — útil para discutir por que instituições importam, sem confundir isso com defesa de autoritarismo.</p>
+      <p>Contraponto obrigatório: Hobbes subestima os riscos do poder ilimitado; citar Locke ao lado dele mostra maturidade argumentativa.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: estado de natureza, "homem é o lobo do homem", Leviatã, soberania indivisível, contrato por medo. Erro comum: dizer que Hobbes defendia o povo no poder.</p>
+      <p>Na redação, seu argumento ajuda a discutir segurança pública e o papel do Estado.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Leviatã</strong>: Estado soberano. <strong>Estado de natureza</strong>: ausência de poder comum. <strong>Leis da natureza</strong>: regras racionais de paz. <strong>Soberania indivisível</strong>: poder sem partilha.</p>
+      <p>Síntese: do medo da morte violenta nasce o pacto; do pacto nasce o soberano absoluto; o fim do Estado é a segurança — e é isso que limita sua justificação.</p></section>`,
+    review: `<h2>Revisão · Hobbes</h2><ul><li>1588-1679; guerra civil inglesa; Leviatã (1651).</li><li>Materialismo e antropologia dos desejos.</li><li>Estado de natureza: guerra de todos contra todos.</li><li>Leis da natureza: buscar a paz e renunciar ao direito a tudo.</li><li>Pacto transfere direitos a um soberano absoluto e indivisível.</li><li>Objetivo do Estado: segurança; limites: autoconservação.</li><li>Críticas: pessimismo, poder irrevogável, ausência de controle.</li></ul><p><strong>Teste rápido:</strong> em Hobbes, o soberano nasce do pacto e não é parte dele.</p>`,
     questions: [
       {question:'No estado de natureza hobbesiano há:',options:['paz','guerra de todos contra todos','propriedade garantida','justiça','governo'],answer:1,explanation:'Sem poder comum, não há segurança.'},
       {question:'O Leviatã é:',options:['um tratado','o Estado soberano personificado','um partido','uma lei','um contrato'],answer:1,explanation:'Pessoa artificial que concentra o poder.'},
@@ -583,18 +705,60 @@ export const filosofiaMedievalModerna = {
     ]
   },
   'filosofia::Filosofia Moderna::John Locke': {
-    intro: 'Locke funda o liberalismo: governo limitado, propriedade como direito natural e tolerância religiosa.',
+    intro: 'Locke desconfia do poder absoluto: para ele, as pessoas já têm direitos antes do Estado, e o governo existe para protegê-los — se falha, pode ser destituído.',
     article: `
-      <section id="natureza"><h2>Estado de natureza</h2>
-      <p>Sociável, com direitos naturais à vida, liberdade e propriedade. A propriedade nasce do trabalho: quem transforma a natureza com seu esforço adquire direito sobre ela.</p>
-      <p>Faltam juiz imparcial e executor — daí o pacto.</p></section>
-      <section id="governo"><h2>Governo</h2>
-      <p>O poder é fiduciário: existe para proteger direitos. Se o governo viola o pacto, o povo pode resistir. Separa poderes em legislativo, executivo e federativo.</p>
-      <p>Base para Montesquieu e para as revoluções liberais.</p></section>
-      <section id="outros"><h2>Outros temas</h2>
-      <p>Empirista da tábula rasa; defensor da tolerância religiosa, exceto para ateus e católicos em seu contexto. Participou da Constituição da Carolina e de investimentos coloniais — contradição frequentemente apontada.</p>
-      <p>Liberdade e propriedade caminham juntas em sua obra.</p></section>`,
-    review: `<h2>Revisão · Locke</h2><ul><li>Direitos naturais: vida, liberdade, propriedade.</li><li>Propriedade pelo trabalho.</li><li>Governo limitado e resistência.</li><li>Empirismo e tolerância.</li></ul><p><strong>Teste rápido:</strong> para Locke, o poder é fiduciário.</p>`,
+      <section id="quem"><h2>Quem foi</h2>
+      <p>John Locke (1632–1704) estudou medicina e filosofia em Oxford, trabalhou com o conde de Shaftesbury e viveu os conflitos entre rei e parlamento na Inglaterra.</p>
+      <p>Escreveu <em>Ensaio sobre o entendimento humano</em> (1690) — a base do empirismo — e <em>Dois tratados sobre o governo civil</em> (1690), fundadores do liberalismo.</p>
+      <p>Suas ideias influenciaram a Revolução Gloriosa (1688), a Constituição americana e, indiretamente, toda a tradição dos direitos humanos.</p></section>
+      <section id="direitos"><h2>Direitos naturais</h2>
+      <p>Antes de qualquer governo, os seres humanos têm direitos: <strong>vida, liberdade e propriedade</strong>.</p>
+      <p>Esses direitos não são concedidos pelo Estado; são anteriores a ele. O Estado serve para garanti-los.</p>
+      <p>Daí a diferença com Hobbes: para Hobbes, o Estado cria a ordem; para Locke, o Estado protege uma ordem moral que já existe.</p></section>
+      <section id="propriedade"><h2>A teoria do trabalho</h2>
+      <p>Como algo se torna propriedade de alguém? Para Locke, pelo <strong>trabalho</strong>: o que a pessoa transforma com seu esforço passa a ser seu.</p>
+      <p>Exemplo: a maçã colhida, a terra cultivada, o pão assado. O trabalho é uma extensão da pessoa.</p>
+      <p>Limite: deve haver "o suficiente e igualmente bom" para os outros; apropriar-se de tudo e deixar os demais sem recursos viola a lei natural. A invenção do dinheiro amplia a acumulação — tema que Rousseau explorará criticamente.</p></section>
+      <section id="contrato"><h2>O contrato e o governo limitado</h2>
+      <p>As pessoas saem do estado de natureza para proteger seus direitos. Elas confiam o poder a um governo, que é <strong>fiduciário</strong>: exerce uma tarefa em nome de quem o autorizou.</p>
+      <p>Se o governo viola os direitos, quebra a confiança — e o povo pode resistir e destituí-lo. Não é rebelião ilegítima: é direito.</p>
+      <p>Locke é, por isso, o teórico do direito de resistência e da soberania popular limitada.</p></section>
+      <section id="poderes"><h2>Separação de poderes (versão inicial)</h2>
+      <p>Locke distingue poder <strong>legislativo</strong> (faz as leis), <strong>executivo</strong> (aplica) e <strong>federativo</strong> (relações externas).</p>
+      <p>A separação evita concentração e abuso. Montesquieu desenvolverá a ideia em três poderes com freios recíprocos.</p></section>
+      <section id="tolerancia"><h2>Tolerância religiosa</h2>
+      <p>Na <em>Carta sobre a tolerância</em>, defende que o Estado não deve impor crenças: a fé não se força, e a coerção gera hipocrisia.</p>
+      <p>O magistrado cuida do bem civil; a igreja, da salvação. Limite: não se tolera o que ameaça a ordem pública.</p>
+      <p>É uma das primeiras formulações fortes da liberdade de consciência.</p></section>
+      <section id="empirismo"><h2>O outro Locke: o empirista</h2>
+      <p>Na epistemologia, Locke combate as ideias inatas: a mente é tábula rasa, e todo conhecimento vem da sensação e da reflexão.</p>
+      <p>Ele distingue qualidades primárias (extensão, forma, movimento) e secundárias (cor, som, odor), que dependem do observador.</p>
+      <p>Assim, o mesmo autor funda duas tradições: a epistemologia empirista e o liberalismo político.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Propriedade e desigualdade</strong>: a teoria do trabalho justifica a acumulação e, historicamente, a expropriação de terras indígenas e comunais.</p>
+      <p><strong>Contrato</strong>: como em Hume, o pacto é uma ficção; a obediência real vem do costume.</p>
+      <p><strong>Exclusões</strong>: Locke escreveu sobre tolerância, mas participou de administração colonial e da elaboração de constituições que mantinham a escravidão — contradição central apontada pelos críticos.</p>
+      <p><strong>Limites do governo</strong>: sem mecanismos concretos, o direito de resistência pode ser exercido de forma caótica.</p></section>
+      <section id="legado"><h2>Legado</h2>
+      <p>Direitos naturais, governo por consentimento, separação de poderes, tolerância e direito de resistência são a espinha dorsal do constitucionalismo moderno.</p>
+      <p>A Declaração de Independência dos EUA retoma Locke quase literalmente: "direitos inalienáveis: vida, liberdade e busca da felicidade" — note a troca de propriedade por busca da felicidade.</p></section>
+      
+      <section id="exemplo-concreto"><h2>Um exemplo concreto: o terreno cultivado</h2>
+      <p>Uma pessoa cerca um terreno abandonado, planta, colhe. Para Locke, esse trabalho cria propriedade legítima: o esforço transformou a terra.</p>
+      <p>Duas condições: deve sobrar terra igualmente boa para os outros, e não se pode deixar produtos apodrecerem sem uso.</p>
+      <p>O problema aparece na história real: as terras comunais e indígenas foram declaradas "não cultivadas" e, portanto, disponíveis — argumento usado para legitimar expropriação colonial.</p>
+      <p>Estudar Locke exige, então, separar a força normativa da teoria (trabalho gera direito) do uso histórico que dela se fez.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Temas de direitos, tolerância e limites do Estado.</p>
+      <p>Argumento: "direitos não são favores do governo; são anteriores a ele" — base para discutir liberdade de expressão e proteção de minorias.</p>
+      <p>Cuidado: não transforme Locke em paladino da igualdade social. Ele legitima a propriedade e conviveu com a escravidão colonial — contradição que uma boa redação pode explorar criticamente.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: direitos naturais, propriedade pelo trabalho, governo fiduciário, direito de resistência, tolerância. Erro comum: confundir Locke com Hobbes quanto ao poder absoluto.</p>
+      <p>Na redação, Locke serve a temas de direitos, tolerância e limites do Estado.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Direitos naturais</strong>: anteriores ao Estado. <strong>Governo fiduciário</strong>: exercido em confiança. <strong>Direito de resistência</strong>: destituir governo que viola direitos. <strong>Tolerância</strong>: não imposição de crenças. <strong>Tábula rasa</strong>: mente sem ideias inatas.</p>
+      <p>Síntese: o Estado existe para proteger direitos prévios; se falha, perde legitimidade. É o liberalismo político em sua forma clássica.</p></section>`,
+    review: `<h2>Revisão · Locke</h2><ul><li>1632-1704; Ensaio (1690) e Dois tratados (1690).</li><li>Direitos naturais: vida, liberdade, propriedade.</li><li>Propriedade pelo trabalho, com limite do "suficiente e igualmente bom".</li><li>Governo fiduciário; direito de resistência.</li><li>Separação de poderes (legislativo, executivo, federativo).</li><li>Tolerância religiosa; empirismo da tábula rasa.</li><li>Contradições históricas: colonialismo e escravidão.</li></ul><p><strong>Teste rápido:</strong> em Locke, o Estado não cria direitos — ele os protege.</p>`,
     questions: [
       {question:'Os direitos naturais, para Locke, são:',options:['concedidos pelo rei','vida, liberdade e propriedade','só propriedade','criados pela lei','divinos apenas'],answer:1,explanation:'Anteriores ao Estado.'},
       {question:'A propriedade se origina, para Locke, do:',options:['título nobiliárquico','trabalho','pacto','direito divino','comércio'],answer:1,explanation:'O esforço sobre a natureza gera direito.'},
@@ -604,18 +768,61 @@ export const filosofiaMedievalModerna = {
     ]
   },
   'filosofia::Filosofia Moderna::Jean-Jacques Rousseau': {
-    intro: '"O homem nasce livre, e por todo lugar encontra-se sob ferros": para Rousseau, a sociedade corrompe e pode também emancipar.',
+    intro: 'Rousseau virou o contratualismo pelo avesso: não somos maus por natureza — a sociedade nos corrompe. E a liberdade só se recupera com um pacto de todos.',
     article: `
-      <section id="natureza"><h2>Estado de natureza</h2>
-      <p>O homem natural é bom, movido por amor de si e piedade; a desigualdade surge com a propriedade e a comparação social (amour-propre).</p>
-      <p>O "bom selvagem" é hipótese filosófica, não elogio ingênuo.</p></section>
-      <section id="contrato"><h2>Contrato e vontade geral</h2>
-      <p>Cada um se submete à vontade geral, que visa o interesse comum — e assim permanece livre. A liberdade civil substitui a natural, agora regulada pela lei que o próprio cidadão ajuda a fazer.</p>
-      <p>Soberania é inalienável e indivisível; o governo é apenas comissário.</p></section>
-      <section id="educacao"><h2>Educação e legado</h2>
-      <p>Em "Emílio", propõe educação conforme a natureza, respeitando fases do desenvolvimento. Influenciou a pedagogia moderna e a Revolução Francesa.</p>
-      <p>Críticas: a vontade geral pode ser invocada contra dissidentes.</p></section>`,
-    review: `<h2>Revisão · Rousseau</h2><ul><li>Homem naturalmente bom.</li><li>Propriedade gera desigualdade.</li><li>Vontade geral e liberdade civil.</li><li>Emílio: educação natural.</li></ul><p><strong>Teste rápido:</strong> obedecer à lei que se fez é liberdade civil.</p>`,
+      <section id="quem"><h2>Quem foi</h2>
+      <p>Jean-Jacques Rousseau (1712–1778) nasceu em Genebra, teve formação irregular e trabalhou como gravador, preceptor e copista de música.</p>
+      <p>Ficou famoso em 1750 ao vencer um concurso com o <em>Discurso sobre as ciências e as artes</em>, defendendo uma tese escandalosa: o progresso das artes e ciências corrompeu os costumes.</p>
+      <p>Escreveu <em>Discurso sobre a desigualdade</em> (1755), <em>O contrato social</em> (1762), <em>Emílio</em> (1762) e <em>Confissões</em>. Foi perseguido, viveu errante e morreu pobre.</p></section>
+      <section id="natureza"><h2>O estado de natureza</h2>
+      <p>Ao contrário de Hobbes, Rousseau imagina o ser humano primitivo como autossuficiente, pacífico e movido por duas paixões básicas: <strong>amor de si</strong> (conservação) e <strong>piedade</strong> (repugnância em ver sofrer).</p>
+      <p>Não há linguagem, propriedade nem moral — mas também não há guerra de todos contra todos: o conflito surge quando os homens passam a conviver e comparar-se.</p>
+      <p>A liberdade natural inclui a <strong>perfectibilidade</strong>: a capacidade de se transformar, que é nossa grandeza e nossa perdição.</p></section>
+      <section id="desigualdade"><h2>A origem da desigualdade</h2>
+      <p>Rousseau distingue a desigualdade <strong>natural</strong> (força, talento, idade) da <strong>moral ou política</strong> (riqueza, poder, prestígio).</p>
+      <p>Ele conta uma história conjectural: com a vida em sociedade, surgem a comparação, o orgulho (<em>amour-propre</em>), a inveja. Alguém cerca um terreno e diz "isto é meu" — e nasce a propriedade.</p>
+      <p>Segunda etapa: a instituição do Estado pelos ricos, para proteger suas posses. A lei passa a consagrar a desigualdade que nascera da força.</p>
+      <p>Daí sua frase: o homem nasce livre, mas em toda parte se encontra sob ferros.</p></section>
+      <section id="contrato"><h2>O contrato legítimo</h2>
+      <p>Se a sociedade corrompeu, como recuperar a liberdade? Não voltando à floresta, mas criando uma associação em que a liberdade seja preservada.</p>
+      <p>Fórmula: "cada um de nós põe em comum sua pessoa e todo o seu poder sob a direção suprema da <strong>vontade geral</strong>".</p>
+      <p>Vontade geral não é a soma das vontades particulares (vontade de todos), e sim o que é comum ao interesse público. Ela é sempre reta, mas pode ser mal interpretada.</p>
+      <p>Ao obedecer à lei que a vontade geral produziu, o cidadão obedece a si mesmo — é a liberdade civil, superior à natural porque é moral.</p></section>
+      <section id="soberania"><h2>Soberania popular</h2>
+      <p>A soberania pertence ao povo e é <strong>inalienável</strong> e <strong>indivisível</strong>: não se delega a um rei nem se divide em facções.</p>
+      <p>O governo é apenas comissário do povo, um corpo administrativo que pode ser trocado. Leis devem ser gerais e votadas pelo povo.</p>
+      <p>Rousseau admite formas de governo (democracia, aristocracia, monarquia) conforme o tamanho do Estado, mas todas subordinadas à soberania popular.</p></section>
+      <section id="religiao"><h2>Religião civil</h2>
+      <p>No fim do <em>Contrato social</em>, propõe uma "religião civil": poucos dogmas sociais (divindade, imortalidade, santidade do contrato) que garantam coesão.</p>
+      <p>A ideia é polêmica: para uns, fortalece o vínculo cívico; para outros, abre porta ao controle estatal da consciência.</p></section>
+      <section id="educacao"><h2>Educação: o Emílio</h2>
+      <p>No <em>Emílio</em>, propõe educação que respeite as etapas naturais da criança: menos instrução verbal, mais experiência.</p>
+      <p>O preceptor conduz sem impor: o aluno aprende pelas consequências. A famosa "profissão de fé do vigário saboiano" discute religião natural.</p>
+      <p>O livro foi condenado e queimado em Paris e Genebra — e influenciou a pedagogia moderna (Montessori, Dewey).</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Vontade geral</strong>: como saber o que ela quer? Quem a interpreta pode se apresentar como seu porta-voz e instaurar tirania. É a crítica liberal clássica (Constant, Berlin).</p>
+      <p><strong>Romantização</strong>: o "bom selvagem" é uma construção idealizada, não antropologia.</p>
+      <p><strong>Coerência</strong>: obrigar alguém a ser livre ("forçado a ser livre") soa contraditório.</p>
+      <p><strong>Gênero</strong>: a educação de Sofia, no livro V, é profundamente machista — crítica atual frequente.</p></section>
+      <section id="legado"><h2>Legado</h2>
+      <p>Rousseau inspira a Revolução Francesa (sobretudo o jacobinismo), a ideia de soberania popular, a democracia participativa e a pedagogia moderna.</p>
+      <p>Também é referência para críticas à desigualdade e ao luxo, do romantismo à ecologia política.</p></section>
+      
+      <section id="exemplo-concreto"><h2>Um exemplo concreto: a comparação social</h2>
+      <p>Uma pessoa tem uma casa simples e vive bem. Ao ver a casa do vizinho, sente que a sua é insuficiente — mesmo sem nenhuma necessidade material nova.</p>
+      <p>Esse é o <em>amour-propre</em>: não desejo da coisa, mas desejo de ser reconhecido acima dos outros. Para Rousseau, é a mola da desigualdade moderna e das redes sociais avant la lettre.</p>
+      <p>Compare com o amor de si: comer quando se tem fome é conservação; querer o restaurante da moda é comparação.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Temas de desigualdade, consumo, redes sociais e educação.</p>
+      <p>Argumento: "a desigualdade não é só de renda; é também de reconhecimento" — Rousseau antecipa a discussão sobre status e comparação.</p>
+      <p>Cuidado com o clichê "voltar à natureza": o próprio Rousseau rejeita isso. O que ele propõe é uma ordem política que devolva a liberdade pela lei.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: bondade natural, origem da desigualdade, vontade geral, soberania popular, crítica à propriedade. Erro comum: dizer que Rousseau queria voltar ao estado de natureza.</p>
+      <p>Na redação, ele serve a temas de desigualdade, educação e participação política.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Amor de si</strong>: instinto de conservação. <strong>Amor-próprio</strong>: desejo de ser superior aos outros. <strong>Perfectibilidade</strong>: capacidade de se transformar. <strong>Vontade geral</strong>: interesse comum. <strong>Soberania popular</strong>: poder do povo.</p>
+      <p>Síntese: a sociedade corrompe; o pacto legítimo restaura a liberdade pela obediência à lei que o próprio povo cria.</p></section>`,
+    review: `<h2>Revisão · Rousseau</h2><ul><li>1712-1778; Discurso sobre a desigualdade (1755); Contrato social (1762).</li><li>Estado de natureza pacífico; amor de si e piedade; perfectibilidade.</li><li>Propriedade e comparação originam a desigualdade moral.</li><li>Vontade geral ≠ soma das vontades particulares.</li><li>Soberania popular inalienável e indivisível; governo é comissário.</li><li>Emílio: educação conforme a natureza.</li><li>Críticas: risco de tirania da vontade geral, idealização, machismo.</li></ul><p><strong>Teste rápido:</strong> Rousseau não propõe voltar à floresta; propõe um pacto que devolva a liberdade.</p>`,
     questions: [
       {question:'Para Rousseau, a desigualdade surge com:',options:['a natureza','a propriedade e a comparação social','a religião','o clima','a linguagem'],answer:1,explanation:'A vida social corrompe o amor de si.'},
       {question:'Vontade geral é:',options:['soma dos interesses particulares','vontade orientada ao bem comum','opinião da maioria sempre','vontade do rei','consenso impossível'],answer:1,explanation:'Distingue-se da mera soma de vontades.'},
@@ -625,18 +832,59 @@ export const filosofiaMedievalModerna = {
     ]
   },
   'filosofia::Filosofia Moderna::Montesquieu': {
-    intro: 'Montesquieu explicou as leis pelas condições sociais e propôs dividir o poder para limitá-lo.',
+    intro: 'Montesquieu comparou leis, climas e costumes para mostrar que nenhum governo serve para todos os lugares — e que o poder precisa limitar o poder.',
     article: `
-      <section id="metodo"><h2>Método</h2>
-      <p>Em "O Espírito das Leis" (1748), analisa como leis se relacionam com clima, religião, costumes e economia — precursora da sociologia e do direito comparado.</p>
-      <p>Não busca a melhor forma abstrata, mas a adequada a cada povo.</p></section>
-      <section id="poderes"><h2>Separação dos poderes</h2>
-      <p>Legislativo, executivo e judiciário devem ser exercidos por órgãos distintos, com freios recíprocos. "Todo homem que tem poder tende a abusar dele."</p>
-      <p>A liberdade política é segurança contra o arbítrio.</p></section>
+      <section id="quem"><h2>Quem foi</h2>
+      <p>Charles-Louis de Secondat, barão de Montesquieu (1689–1755), nasceu em uma família nobre francesa, foi magistrado e se dedicou às letras.</p>
+      <p>Sua obra maior é <em>O espírito das leis</em> (1748), resultado de vinte anos de leitura e viagens. Também escreveu <em>Cartas persas</em> (1721), sátira em que dois viajantes persas comentam, com estranheza, os costumes franceses.</p>
+      <p>É um dos fundadores da sociologia do direito: não pergunta apenas "qual lei é justa?", mas "por que certas leis surgem em certos lugares?".</p></section>
+      <section id="espirito"><h2>O que é o "espírito" das leis</h2>
+      <p>Leis não são decretos arbitrários: são relações necessárias que derivam da natureza das coisas.</p>
+      <p>Cada povo tem leis adequadas ao seu clima, terreno, população, comércio, religião e costumes. Transplantar leis sem considerar isso gera disfunção.</p>
+      <p>Em outras palavras: há uma ecologia das instituições. Isso relativiza a ideia de um único modelo político universal.</p></section>
+      <section id="governos"><h2>Três tipos de governo</h2>
+      <p><strong>República</strong>: o povo (ou parte dele) governa; princípio: a virtude cívica.</p>
+      <p><strong>Monarquia</strong>: um só governa por leis fixas; princípio: a honra.</p>
+      <p><strong>Despotismo</strong>: um só governa por vontade própria; princípio: o medo.</p>
+      <p>A análise dos "princípios" é original: o governo se sustenta em paixões coletivas, não apenas em instituições. Quando o princípio se corrompe, o regime cai — a república sem virtude vira despotismo.</p></section>
+      <section id="poderes"><h2>A separação dos poderes</h2>
+      <p>Sua tese mais famosa: "é uma experiência eterna que todo homem que tem poder tende a abusar dele; vai até onde encontra limites".</p>
+      <p>Solução: "o poder deve deter o poder" — pela distribuição das funções. Ele distingue <strong>legislativo</strong>, <strong>executivo</strong> e <strong>judiciário</strong>, cada um com titular distinto e capacidade de frear os outros.</p>
+      <p>Ao contrário de Locke, que separava funções, Montesquieu acrescenta o Judiciário como poder autônomo e descreve um sistema de equilíbrio.</p>
+      <p>Esse desenho inspira a Constituição dos EUA (freios e contrapesos) e o artigo 2º da Constituição brasileira.</p></section>
+      <section id="clima"><h2>Clima, costumes e comércio</h2>
+      <p>Ele sustenta que o clima influencia temperamentos e, por isso, instituições: povos de climas quentes seriam mais inclinados à servidão; os frios, à liberdade.</p>
+      <p>Hoje essa tese é considerada determinista e sem base — mas teve papel histórico ao tratar a política como fenômeno condicionado, não como vontade divina.</p>
+      <p>Sobre comércio, defende que ele suaviza costumes ("doce comércio") e que o excesso de regulamentação o sufoca.</p></section>
+      <section id="liberdade"><h2>Liberdade política</h2>
+      <p>Liberdade não é fazer o que se quer: é "poder fazer o que se deve querer" e não ser forçado a fazer o que não se deve querer.</p>
+      <p>Ela depende de leis e de garantias: segurança, habeas corpus, julgamento justo, tributação consentida.</p>
+      <p>Sem separação de poderes, não há liberdade — a concentração transforma lei em capricho.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Determinismo climático</strong>: sem sustentação empírica e com risco de justificar preconceitos.</p>
+      <p><strong>Elitismo</strong>: aceita monarquia e câmaras aristocráticas, desconfiando da participação popular ampla.</p>
+      <p><strong>Descritivismo</strong>: ao explicar as leis pelos costumes, pode legitimar abusos existentes.</p>
+      <p>Ainda assim, sua tipologia e a doutrina dos freios permanecem centrais.</p></section>
       <section id="legado"><h2>Legado</h2>
-      <p>Base das constituições modernas, especialmente a dos EUA e a brasileira. Também escreveu sobre a monarquia e o despotismo, com tipologia influente.</p>
-      <p>Crítica atual: determinismo climático excessivo em algumas passagens.</p></section>`,
-    review: `<h2>Revisão · Montesquieu</h2><ul><li>Leis relacionadas a condições sociais.</li><li>Três poderes com freios.</li><li>Liberdade como segurança.</li><li>Influência constitucional.</li></ul><p><strong>Teste rápido:</strong> freios e contrapesos vêm de Montesquieu.</p>`,
+      <p>Separação de poderes, constitucionalismo, comparação histórica e sociologia do direito. O artigo 16 da Declaração Francesa de 1789 diz que uma sociedade sem separação de poderes não tem constituição.</p>
+      <p>No Brasil, o desenho dos três poderes independentes e harmônicos vem diretamente dele.</p></section>
+      
+      <section id="exemplo-concreto"><h2>Um exemplo concreto: por que separar poderes funciona</h2>
+      <p>Se o mesmo grupo faz a lei, aplica e julga, ele pode criar regras para se beneficiar, aplicá-las a quem quiser e decidir os conflitos a seu favor.</p>
+      <p>Separando: quem faz a lei não a aplica; quem aplica não julga; quem julga não legisla. Cada um vigia os outros, e o abuso fica mais difícil.</p>
+      <p>É o desenho dos "freios e contrapesos": veto, controle de constitucionalidade, aprovação de ministros, orçamento, impeachment.</p>
+      <p>No Brasil: Executivo, Legislativo e Judiciário "independentes e harmônicos entre si" (art. 2º da Constituição).</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Temas de corrupção, judicialização da política e equilíbrio institucional.</p>
+      <p>Argumento: "a virtude pessoal não substitui o desenho institucional" — uma boa citação de Montesquieu evita o discurso moralista vazio.</p>
+      <p>Atenção: separação de poderes não é sinônimo de "poderes inimigos"; o princípio é cooperação com controle recíproco.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: separação dos poderes, tipos de governo e seus princípios, liberdade política. Erro comum: chamar Montesquieu de defensor da democracia direta.</p>
+      <p>Na redação, ele é útil em temas de instituições, corrupção e equilíbrio entre poderes.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Espírito das leis</strong>: relações das leis com clima, costumes e comércio. <strong>Freios e contrapesos</strong>: controle mútuo entre poderes. <strong>Despotismo</strong>: governo pelo medo. <strong>Princípio do governo</strong>: paixão que o sustenta.</p>
+      <p>Síntese: as leis variam conforme as condições de cada povo, e a liberdade exige que o poder limite o poder.</p></section>`,
+    review: `<h2>Revisão · Montesquieu</h2><ul><li>1689-1755; O espírito das leis (1748).</li><li>Leis derivam da natureza das coisas: clima, costumes, comércio.</li><li>Governos: república (virtude), monarquia (honra), despotismo (medo).</li><li>Separação dos três poderes com freios e contrapesos.</li><li>Liberdade política = segurança sob a lei.</li><li>Críticas: determinismo climático e elitismo.</li></ul><p><strong>Teste rápido:</strong> "o poder deve deter o poder" é a fórmula dos freios e contrapesos.</p>`,
     questions: [
       {question:'"O Espírito das Leis" analisa:',options:['apenas a moral','a relação das leis com clima, costumes e economia','a física','a arte','a teologia'],answer:1,explanation:'Compara sistemas jurídicos e suas condições.'},
       {question:'A separação dos poderes visa:',options:['concentrar poder','limitar o poder e garantir liberdade','fortalecer o rei','acelerar leis','agradar a nobreza'],answer:1,explanation:'Divisão evita o arbítrio.'},
@@ -646,18 +894,62 @@ export const filosofiaMedievalModerna = {
     ]
   },
   'filosofia::Filosofia Moderna::Contexto e Projeto Filosófico': {
-    intro: 'Kant quis responder a três perguntas: o que posso saber, o que devo fazer, o que me é permitido esperar.',
+    intro: 'A filosofia moderna nasce de uma aposta: o ser humano, usando a própria razão, pode conhecer o mundo e organizar a vida em comum sem tutores.',
     article: `
-      <section id="criticismo"><h2>Criticismo</h2>
-      <p>Em vez de dogmatismo ou ceticismo, investigar as condições e os limites do conhecimento. "Crítica" é exame do tribunal da razão.</p>
-      <p>Iluminismo: saída da menoridade intelectual, com uso público da razão.</p></section>
-      <section id="revolucao"><h2>Revolução copernicana</h2>
-      <p>Não é o sujeito que se ajusta ao objeto: são as formas a priori do sujeito que tornam a experiência possível. Conhecemos fenômenos, não coisas em si (noumenos).</p>
-      <p>Espaço e tempo são formas da sensibilidade; as categorias, do entendimento.</p></section>
-      <section id="arquitetura"><h2>Arquitetura da obra</h2>
-      <p>Crítica da Razão Pura (conhecimento), Crítica da Razão Prática (moral) e Crítica da Faculdade do Juízo (estética e teleologia).</p>
-      <p>O projeto unifica natureza e liberdade.</p></section>`,
-    review: `<h2>Revisão · projeto kantiano</h2><ul><li>Três perguntas fundamentais.</li><li>Crítica = exame dos limites.</li><li>Revolução copernicana.</li><li>Três Críticas.</li></ul><p><strong>Teste rápido:</strong> conhecemos fenômenos, não coisas em si.</p>`,
+      <section id="recorte"><h2>O que chamamos de filosofia moderna</h2>
+      <p>Filosofia moderna é o período que vai, aproximadamente, do século XVI ao XVIII: de Descartes e Bacon até Kant.</p>
+      <p>Seu eixo não é mais Deus e a salvação, como na Idade Média, nem a pólis grega, como na Antiguidade. O eixo é o <strong>sujeito que conhece</strong>: como sei? quais são meus limites? como devo agir? como o poder se legitima?</p>
+      <p>Em outras palavras: a pergunta muda de "qual é a ordem do mundo?" para "o que eu posso saber e fazer com a minha razão?".</p></section>
+      <section id="condicoes"><h2>As condições históricas</h2>
+      <p><strong>Ciência nova</strong>: Copérnico, Kepler, Galileu e Newton deslocam a Terra do centro e formulam leis matemáticas do movimento. O cosmos deixa de ser hierárquico e passa a ser mecanismo.</p>
+      <p><strong>Reforma e guerras de religião</strong>: a unidade cristã se rompe; a tolerância deixa de ser tema abstrato e vira necessidade política.</p>
+      <p><strong>Estados nacionais e capitalismo comercial</strong>: novas formas de poder e de riqueza exigem novas justificações.</p>
+      <p><strong>Imprensa e esfera pública</strong>: jornais, salões e academias criam um espaço de debate fora da Igreja e da corte.</p></section>
+      <section id="rupturas"><h2>Rupturas com o mundo medieval</h2>
+      <p><strong>Do teocentrismo ao antropocentrismo</strong>: o ser humano se torna o ponto de partida do conhecimento.</p>
+      <p><strong>Da autoridade ao método</strong>: não basta citar Aristóteles ou a Bíblia; é preciso demonstrar.</p>
+      <p><strong>Do cosmos qualitativo ao quantitativo</strong>: a natureza é escrita em números, não em finalidades.</p>
+      <p><strong>Do súdito ao cidadão</strong>: o poder precisa de consentimento.</p>
+      <p>Nenhuma dessas mudanças é instantânea ou total. Elas convivem com permanências religiosas e com resistências — inclusive a censura.</p></section>
+      <section id="programa"><h2>O projeto filosófico</h2>
+      <p><strong>1. Fundamento</strong>: encontrar um ponto de partida seguro para o conhecimento (o cogito, a experiência, as formas a priori).</p>
+      <p><strong>2. Método</strong>: definir regras que evitem o erro (dúvida, análise, indução, experimento).</p>
+      <p><strong>3. Limites</strong>: estabelecer até onde podemos conhecer — e o que fica fora.</p>
+      <p><strong>4. Autonomia</strong>: mostrar que a moral e a política podem se justificar sem apelo à revelação.</p>
+      <p><strong>5. Progresso</strong>: acreditar que o saber acumulado melhora a vida humana.</p></section>
+      <section id="iluminismo"><h2>Iluminismo</h2>
+      <p>No século XVIII, esse programa ganha nome: <em>Aufklärung</em>, Lumières, Ilustração — a luz da razão contra as trevas do preconceito.</p>
+      <p>Kant resume em 1784: "Iluminismo é a saída do homem da menoridade da qual ele próprio é culpado". Menoridade é deixar outros pensarem por você; a saída exige coragem para usar o próprio entendimento.</p>
+      <p>Palavras-chave iluministas: liberdade, tolerância, igualdade perante a lei, educação, progresso, crítica.</p>
+      <p>Os <em>philosophes</em> franceses (Voltaire, Diderot, d'Alembert) organizam a <em>Enciclopédia</em>, difundindo ciência e crítica social.</p></section>
+      <section id="tensoes"><h2>Tensões internas</h2>
+      <p><strong>Razão e sentimento</strong>: contra o racionalismo frio, surge o empirismo e, no fim do século, o romantismo — Rousseau é ponte.</p>
+      <p><strong>Universalismo e eurocentrismo</strong>: os direitos "do homem" convivem com escravidão e colonização.</p>
+      <p><strong>Liberdade e ordem</strong>: alguns iluministas defendem o despotismo esclarecido, confiando que reis ilustrados fariam reformas.</p>
+      <p><strong>Otimismo e catástrofe</strong>: o terremoto de Lisboa (1755) e as guerras abalam a fé no progresso automático.</p></section>
+      <section id="kant-lugar"><h2>Kant como ponto de chegada</h2>
+      <p>Kant (1724–1804) sintetiza o período: responde a Hume na epistemologia, funda a ética autônoma e defende a paz perpétua na política.</p>
+      <p>Depois dele, a filosofia contemporânea nasce em diálogo e em crítica com sua obra: idealismo alemão, positivismo, fenomenologia, filosofia analítica.</p></section>
+      <section id="exemplo"><h2>Um exemplo do espírito da época</h2>
+      <p>Antes: "a Terra é o centro porque a Bíblia e Aristóteles dizem". Depois: "observemos, meçamos, calculemos e publiquemos; se os dados contrariam a tradição, revise-se a tradição".</p>
+      <p>Esse deslocamento — da autoridade para o exame público — é o coração da modernidade filosófica.</p></section>
+      
+      <section id="exemplo-concreto"><h2>Um exemplo concreto do deslocamento</h2>
+      <p>Pergunta medieval: "o que Deus quis dizer com isto?"</p>
+      <p>Pergunta moderna: "como este fenômeno funciona e como posso testar minha explicação?"</p>
+      <p>Não é abandono da religião: é mudança de método. Bacon propõe experimento; Descartes, dúvida e dedução; Locke, observação da mente; Kant, crítica dos limites.</p>
+      <p>O fio comum é a <strong>autonomia</strong>: a razão não pede licença para investigar, mas também reconhece seus próprios limites.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Temas de educação, liberdade de expressão, ciência e cidadania.</p>
+      <p>A frase de Kant sobre a menoridade é repertório coringa: "esclarecimento é a saída do homem da menoridade de que ele próprio é culpado".</p>
+      <p>Use com precisão: menoridade é tutela intelectual, não falta de escolaridade. A ideia é pensar por si, com método e responsabilidade.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: características do Iluminismo, crítica ao Antigo Regime, defesa da razão e da tolerância, o texto de Kant sobre a menoridade. Erro comum: reduzir Iluminismo a "ateísmo" — havia iluministas religiosos.</p>
+      <p>Na redação, o tema aparece em discussões sobre educação, liberdade de expressão e cidadania.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Antropocentrismo</strong>: humano no centro. <strong>Método</strong>: regras para conhecer. <strong>Autonomia</strong>: dar a si mesmo a lei. <strong>Menoridade</strong>: pensar por meio dos outros. <strong>Iluminismo</strong>: movimento da razão crítica.</p>
+      <p>Síntese: a modernidade troca autoridade por método, teocentrismo por sujeito, súdito por cidadão; o Iluminismo dá nome político a esse projeto.</p></section>`,
+    review: `<h2>Revisão · contexto moderno</h2><ul><li>Séculos XVI-XVIII: de Descartes a Kant.</li><li>Condições: ciência nova, Reforma, Estados nacionais, imprensa e esfera pública.</li><li>Rupturas: antropocentrismo, método, quantificação, consentimento.</li><li>Projeto: fundamento, método, limites, autonomia, progresso.</li><li>Iluminismo: saída da menoridade (Kant, 1784).</li><li>Tensões: razão × sentimento, universalismo × eurocentrismo.</li></ul><p><strong>Teste rápido:</strong> menoridade, para Kant, é deixar outros pensarem por você.</p>`,
     questions: [
       {question:'O criticismo kantiano é:',options:['dogmático','exame das condições e limites do conhecimento','cético radical','empirista puro','teológico'],answer:1,explanation:'Investiga o tribunal da razão.'},
       {question:'A "revolução copernicana" de Kant afirma que:',options:['o Sol é o centro','o sujeito estrutura a experiência','os objetos determinam a mente','a ciência é impossível','a razão é passiva'],answer:1,explanation:'Formas a priori tornam a experiência possível.'},
@@ -667,18 +959,58 @@ export const filosofiaMedievalModerna = {
     ]
   },
   'filosofia::Filosofia Moderna::Epistemologia Kantiana': {
-    intro: 'Conhecimento é síntese de conceito e intuição: sem experiência não há conteúdo; sem categorias, não há objeto.',
+    intro: 'Kant fez uma revolução: não é a mente que se ajusta ao mundo, é o mundo que se apresenta às formas da mente. Conhecemos fenômenos, nunca a coisa em si.',
     article: `
-      <section id="juizos"><h2>Juízos</h2>
-      <p>Analíticos (o predicado já está no sujeito, universais mas não ampliam) e sintéticos (ampliam, mas dependem da experiência). A ciência precisa de juízos sintéticos a priori: universais e informativos.</p>
-      <p>Matemática e física pura são exemplos.</p></section>
-      <section id="estrutura"><h2>Estrutura do conhecer</h2>
-      <p>Sensibilidade (espaço/tempo) → entendimento (categorias como causalidade e substância) → razão (ideias de alma, mundo e Deus, que não têm objeto na experiência).</p>
-      <p>A metafísica dogmática é impossível como ciência; resta a crítica.</p></section>
-      <section id="limites"><h2>Limites</h2>
-      <p>"Pensamentos sem conteúdo são vazios; intuições sem conceitos são cegas." O conhecimento exige ambos.</p>
-      <p>Assim Kant responde ao empirismo de Hume sem cair no racionalismo dogmático.</p></section>`,
-    review: `<h2>Revisão · epistemologia kantiana</h2><ul><li>Analítico × sintético.</li><li>Sintético a priori fundamenta a ciência.</li><li>Categorias estruturam a experiência.</li><li>Metafísica dogmática é impossível.</li></ul><p><strong>Teste rápido:</strong> causalidade é categoria do entendimento.</p>`,
+      <section id="problema"><h2>O problema que Kant herdou</h2>
+      <p>Racionalistas afirmavam conhecimentos necessários (matemática, metafísica) sem verificação. Empiristas mostravam que todo saber vem da experiência — e Hume concluiu que a causalidade e a indução não têm justificação racional.</p>
+      <p>Kant quer salvar a ciência (Newton) sem cair no dogmatismo, e responder ao ceticismo sem abandonar a experiência.</p>
+      <p>Sua pergunta: <strong>como são possíveis juízos sintéticos a priori?</strong> Isto é: como podemos ter conhecimento que amplia informação (sintético) e, ao mesmo tempo, é necessário e universal (a priori)?</p></section>
+      <section id="juizos"><h2>Tipos de juízo</h2>
+      <p><strong>Analíticos</strong>: o predicado já está no sujeito. "Todo solteiro é não casado." Verdadeiros a priori, mas não ampliam conhecimento.</p>
+      <p><strong>Sintéticos a posteriori</strong>: ampliam, mas dependem da experiência. "Esta pedra é pesada."</p>
+      <p><strong>Sintéticos a priori</strong>: ampliam e são necessários. "7 + 5 = 12" e "todo evento tem causa". São o alvo de Kant — a matemática e a física os usam.</p></section>
+      <section id="revolucao"><h2>A revolução copernicana</h2>
+      <p>Copérnico mostrou que, para explicar os movimentos, era melhor colocar o Sol no centro em vez da Terra. Kant faz algo análogo: em vez de supor que o conhecimento se ajusta aos objetos, supõe que os objetos <em>enquanto conhecidos</em> se ajustam às formas do sujeito.</p>
+      <p>Não temos acesso às coisas como são em si; temos acesso a elas <strong>como aparecem</strong> para nós, organizadas por espaço, tempo e categorias.</p>
+      <p>Daí a distinção: <strong>fenômeno</strong> (o que aparece, conhecível) e <strong>número</strong> ou coisa em si (inconhecível teoricamente).</p></section>
+      <section id="formas"><h2>As formas a priori</h2>
+      <p><strong>Sensibilidade</strong>: espaço e tempo são formas puras da intuição. Não os descobrimos no mundo; são a condição para que algo apareça para nós.</p>
+      <p><strong>Entendimento</strong>: doze categoridades, entre elas causalidade, substância, unidade, necessidade. São conceitos puros que organizam o múltiplo sensível.</p>
+      <p><strong>Razão</strong>: busca totalidades (alma, mundo, Deus) e, ao tentar conhecê-las, cai em antinomias e paralogismos.</p>
+      <p>Metáfora: a sensibilidade recebe os dados; o entendimento os organiza; a razão quer ir além e precisa ser contida.</p></section>
+      <section id="limites"><h2>Os limites do conhecimento</h2>
+      <p>Conhecer é aplicar categorias a dados da intuição. Sem intuição, conceitos são vazios; sem conceitos, intuições são cegas.</p>
+      <p>Logo, Deus, alma e mundo como totalidade não podem ser conhecidos teoricamente: não há intuição correspondente. Podem ser pensados, não conhecidos.</p>
+      <p>Isso não é ateísmo: é delimitação. Kant abre espaço para a fé racional e para a moral, que tratará na <em>Crítica da Razão Prática</em>.</p></section>
+      <section id="exemplo"><h2>Um exemplo: a causalidade</h2>
+      <p>Vemos a bola branca tocar a vermelha e esta se mover. Hume disse: vemos sucessão, não conexão necessária.</p>
+      <p>Kant responde: para que possamos sequer perceber "um evento causando outro", já aplicamos a categoria de causa. A necessidade não está no objeto, está na condição de nossa experiência.</p>
+      <p>Consequência forte: não conhecemos "a" legalidade do mundo, mas o modo humano de organizá-lo. A ciência é possível porque o mundo fenomênico é estruturado por nossas formas.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Idealismo</strong>: se só conhecemos fenômenos, o mundo em si se torna inacessível — acusação de "idealismo transcendental" que Hegel e os realistas combaterão.</p>
+      <p><strong>Lista de categorias</strong>: por que exatamente essas doze? A dedução é contestada.</p>
+      <p><strong>Ciência posterior</strong>: a física relativista e quântica desafia intuições de espaço, tempo e causalidade.</p>
+      <p>Ainda assim, a pergunta pelos limites do conhecimento permanece atual.</p></section>
+      <section id="legado"><h2>Legado</h2>
+      <p>Kant inaugura o idealismo alemão (Fichte, Schelling, Hegel), influencia a fenomenologia, o neokantismo e a filosofia da ciência.</p>
+      <p>Também estabelece a distinção entre descrever e prescrever, central para a ética e o direito.</p></section>
+      
+      <section id="exemplo-concreto"><h2>Um exemplo concreto: óculos que não se tiram</h2>
+      <p>Imagine nascer de óculos azuis. Tudo o que você vê tem tom azulado. Você não percebe os óculos, porque nunca viu sem eles.</p>
+      <p>Espaço, tempo e causalidade seriam esses óculos: não estão no mundo "lá fora", mas são a condição de tudo o que aparece para nós.</p>
+      <p>Consequência: não podemos comparar a visão com a "realidade sem óculos". A coisa em si permanece inacessível.</p>
+      <p>Isso não é ceticismo: é a explicação de por que a ciência funciona — o mundo fenomênico é regular porque é estruturado por formas universais.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Temas de ciência, verdade e limites do conhecimento.</p>
+      <p>Argumento: "o conhecimento não é espelho da realidade; é construção com base na experiência" — útil para discutir modelos científicos e revisão de teorias.</p>
+      <p>Cuidado: não confunda Kant com relativismo. As formas são universais; o que varia é o conteúdo empírico, não a estrutura do conhecer.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: juízos sintéticos a priori, revolução copernicana, fenômeno × coisa em si, limites da metafísica. Erro comum: dizer que Kant negou a existência do mundo externo.</p>
+      <p>Na redação, serve a temas sobre ciência, limites do conhecimento e uso crítico da razão.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>A priori</strong>: independente da experiência. <strong>Sintético</strong>: amplia o conhecimento. <strong>Fenômeno</strong>: objeto para nós. <strong>Coisa em si</strong>: objeto independente. <strong>Categoria</strong>: conceito puro do entendimento. <strong>Transcendental</strong>: condição de possibilidade.</p>
+      <p>Síntese: conhecer = organizar a experiência por formas a priori; por isso a ciência é possível e a metafísica dogmática não.</p></section>`,
+    review: `<h2>Revisão · epistemologia kantiana</h2><ul><li>Pergunta: como são possíveis juízos sintéticos a priori?</li><li>Analítico × sintético; a priori × a posteriori.</li><li>Revolução copernicana: objetos se ajustam às formas do sujeito.</li><li>Espaço e tempo: formas da sensibilidade; categorias: do entendimento.</li><li>Fenômeno conhecível; coisa em si incognoscível.</li><li>Metafísica tradicional: pensável, não conhecível.</li><li>Críticas: idealismo, lista de categorias, ciência posterior.</li></ul><p><strong>Teste rápido:</strong> Kant não nega o mundo externo — nega que o conheçamos como é em si.</p>`,
     questions: [
       {question:'Juízos sintéticos a priori são:',options:['empíricos e particulares','universais e informativos','analíticos','impossíveis','teológicos'],answer:1,explanation:'Fundamentam a matemática e a física.'},
       {question:'As categorias são:',options:['dados dos sentidos','conceitos puros do entendimento','ideias da razão','ilusões','formas da sensibilidade'],answer:1,explanation:'Como causalidade e substância.'},
@@ -688,18 +1020,65 @@ export const filosofiaMedievalModerna = {
     ]
   },
   'filosofia::Filosofia Moderna::Ética Kantiana': {
-    intro: 'Agir moralmente é agir por dever, segundo uma máxima universalizável — não por inclinação nem por cálculo de consequências.',
+    intro: 'Para Kant, uma ação só tem valor moral se for feita por dever, segundo uma regra que você aceitaria como lei universal. Nada de calcular consequências.',
     article: `
+      <section id="pergunta"><h2>A pergunta da ética</h2>
+      <p>O que torna uma ação boa? Para os gregos, a resposta envolvia a felicidade e o caráter. Para os utilitaristas, as consequências. Para Kant, a <strong>intenção</strong> e o princípio que a orienta.</p>
+      <p>Ele parte de um fato que considera evidente: temos a experiência de dever. Dizemos "eu deveria ter falado", mesmo quando ninguém nos cobraria. Há uma voz que não depende de gosto nem de ameaça.</p>
+      <p>A ética kantiana é uma tentativa de explicar esse "dever" sem recorrer a Deus, à tradição ou ao medo do castigo.</p></section>
+      <section id="boa-vontade"><h2>A boa vontade</h2>
+      <p>Primeira frase da <em>Fundamentação da metafísica dos costumes</em>: "nada no mundo, nem mesmo fora dele, pode ser considerado bom sem restrição, a não ser uma boa vontade".</p>
+      <p>Inteligência, coragem, riqueza e saúde podem servir ao mal. Só a vontade de agir bem é incondicionalmente boa.</p>
+      <p>E o que faz a vontade ser boa? Não o resultado, mas agir <strong>por dever</strong>. Uma ação conforme ao dever por interesse não tem valor moral.</p></section>
+      <section id="dever"><h2>Dever, inclinação e o exemplo do comerciante</h2>
+      <p>Kant distingue ações <strong>conformes ao dever</strong> de ações <strong>por dever</strong>.</p>
+      <p>Imagine um comerciante honesto que nunca engana clientes — mas porque a honestidade traz lucro e boa fama. Ele age corretamente, mas não moralmente.</p>
+      <p>Agora imagine alguém que devolve o troco porque reconhece que enganar seria errado, mesmo perdendo dinheiro. Aí há valor moral.</p>
+      <p>Cuidado com a leitura errada: Kant não diz que sentimentos são maus. Diz que eles não fundamentam a moral, porque são instáveis e parciais.</p></section>
       <section id="imperativo"><h2>Imperativo categórico</h2>
-      <p>"Age apenas segundo a máxima pela qual possas ao mesmo tempo querer que ela se torne lei universal." Outra formulação: tratar a humanidade sempre como fim, nunca apenas como meio.</p>
-      <p>É formal, universal e incondicional, distinto dos imperativos hipotéticos.</p></section>
-      <section id="autonomia"><h2>Autonomia</h2>
-      <p>A vontade boa é a que age por dever, por respeito à lei que ela própria se dá. A liberdade é a capacidade de se determinar pela razão prática.</p>
-      <p>Dignidade é o valor absoluto dos seres racionais.</p></section>
+      <p>Regras práticas podem ser <strong>hipotéticas</strong> ("se quero passar, devo estudar") ou <strong>categóricas</strong> ("devo cumprir promessas", sem condição).</p>
+      <p>Kant formula o imperativo categórico de várias maneiras:</p>
+      <p><strong>Universalização</strong>: "age apenas segundo a máxima que você possa querer que se torne lei universal".</p>
+      <p><strong>Humanidade</strong>: "trata a humanidade, em sua pessoa e na de outrem, sempre também como fim, nunca somente como meio".</p>
+      <p><strong>Autonomia</strong>: "age como se fosses, pela tua vontade, legislador num reino dos fins".</p>
+      <p>As formulações devem concordar entre si — são perspectivas do mesmo princípio.</p></section>
+      <section id="teste"><h2>Como o teste funciona na prática</h2>
+      <p>Exemplo 1 — promessa falsa. Posso querer que "prometer sem intenção de cumprir" vire lei universal? Não: se todos fizessem, ninguém acreditaria em promessas, e a própria prática desapareceria. Contradição → ação imoral.</p>
+      <p>Exemplo 2 — mentir para ajudar. Mesmo com boa intenção, universalizar a mentira destruiria a confiança na linguagem.</p>
+      <p>Exemplo 3 — não ajudar quem sofre. É possível querer um mundo em que ninguém ajuda? Pode-se conceber, mas não querer coerentemente, pois todos precisamos de ajuda. Kant considera dever imperfeito.</p>
+      <p>Note a diferença: o teste não mede consequências, verifica <strong>consistência</strong> da máxima.</p></section>
+      <section id="autonomia"><h2>Autonomia e dignidade</h2>
+      <p>Ser autônomo é dar a si mesmo a lei. Por isso a moral kantiana é chamada de ética da autonomia: não obedecemos a um legislador externo, mas à razão que reconhecemos em nós.</p>
+      <p>Daí a dignidade: pessoas não têm preço, têm valor absoluto. Coisas têm preço (podem ser trocadas); pessoas têm dignidade (não têm equivalente).</p>
+      <p>Essa ideia está na base da Declaração Universal dos Direitos Humanos: "todos os seres humanos nascem livres e iguais em dignidade e direitos".</p></section>
+      <section id="postulados"><h2>Liberdade, imortalidade e Deus</h2>
+      <p>Para agir moralmente, é preciso supor que somos livres — caso contrário, "dever" não faz sentido. Mas a liberdade não é conhecida teoricamente; é postulado prático.</p>
+      <p>Kant também postula a imortalidade da alma (para o progresso infinito na virtude) e Deus (para garantir a união entre virtude e felicidade, o "sumo bem").</p>
+      <p>É uma fé racional, não religiosa no sentido dogmático: aceita por razões práticas, não por provas teóricas.</p></section>
       <section id="criticas"><h2>Críticas</h2>
-      <p>Rigidez diante de conflitos (mentir para salvar alguém), formalismo e dificuldade de lidar com emoções. Mill contrapõe o utilitarismo; autores contemporâneos reformulam o dever.</p>
-      <p>A ética do dever sustenta direitos humanos e a ideia de dignidade.</p></section>`,
-    review: `<h2>Revisão · ética kantiana</h2><ul><li>Agir por dever.</li><li>Imperativo categórico e universalização.</li><li>Humanidade como fim.</li><li>Autonomia e dignidade.</li></ul><p><strong>Teste rápido:</strong> imperativo hipotético é condicional; categórico, não.</p>`,
+      <p><strong>Rigorismo</strong>: proibir mentiras mesmo para salvar vidas (o exemplo do assassino à porta) parece absurdo — e Kant foi criticado por isso já em seu tempo (Constant).</p>
+      <p><strong>Formalismo</strong>: o imperativo categórico identifica ações erradas, mas oferece pouca orientação positiva em dilemas.</p>
+      <p><strong>Psicologia</strong>: é realista exigir ação puramente por dever, sem inclinação? Hume diria que a razão sozinha não motiva.</p>
+      <p><strong>Consequências</strong>: ignorá-las pode gerar resultados desastrosos — crítica utilitarista clássica.</p></section>
+      <section id="legado"><h2>Legado</h2>
+      <p>Direitos humanos, dignidade da pessoa, bioética (consentimento, não instrumentalização), ética do discurso (Habermas, Apel) e teorias da justiça (Rawls) devem algo a Kant.</p>
+      <p>Também é referência obrigatória em discussões sobre inteligência artificial: usar pessoas como dados é tratá-las só como meio.</p></section>
+      
+      <section id="exemplo-concreto"><h2>Um exemplo concreto: o teste da fila</h2>
+      <p>Você está com pressa e pensa em furar a fila. Teste: "posso querer que furar fila seja lei universal?" Se todos furarem, a fila deixa de existir como instituição — o próprio ato destrói a prática que o torna vantajoso.</p>
+      <p>Agora, ajudar alguém: "posso querer que todos ajudem quando possível?" Sim — e esse é um dever imperfeito, que não exige sacrifício total.</p>
+      <p>Perceba: o teste não pergunta "dá certo?", pergunta "é coerente querer isso para todos?".</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Temas de direitos humanos, dignidade, trabalho análogo à escravidão e tecnologia.</p>
+      <p>Argumento: "usar pessoas apenas como meio é violar sua dignidade" — Kant oferece vocabulário sólido para criticar exploração e desumanização.</p>
+      <p>Contraponto: cite a crítica utilitarista ao rigorismo, para mostrar que você conhece os limites do autor.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: boa vontade, dever × inclinação, imperativo categórico, autonomia, dignidade. Erro comum: dizer que Kant avalia as consequências — ele as exclui do critério moral.</p>
+      <p>Na redação, é forte em temas de direitos humanos, ética e dignidade.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Boa vontade</strong>: vontade de agir por dever. <strong>Imperativo categórico</strong>: mandamento incondicional. <strong>Máxima</strong>: regra subjetiva da ação. <strong>Autonomia</strong>: lei que se dá a si mesmo. <strong>Dignidade</strong>: valor absoluto, sem preço.</p>
+      <p>Síntese: moralidade está na intenção de cumprir o dever, testado pela universalização e pelo respeito às pessoas como fins.</p></section>`,
+    review: `<h2>Revisão · ética kantiana</h2><ul><li>Critério: intenção e princípio, não consequência.</li><li>Boa vontade é o único bem incondicional.</li><li>Dever × inclinação: o comerciante honesto por interesse não é exemplo moral.</li><li>Imperativo categórico: universalização e humanidade como fim.</li><li>Autonomia: a razão dá a lei a si mesma.</li><li>Dignidade: pessoas não têm preço.</li><li>Postulados: liberdade, imortalidade, Deus.</li><li>Críticas: rigorismo, formalismo, desprezo das consequências.</li></ul><p><strong>Teste rápido:</strong> para Kant, uma ação conforme ao dever por interesse não tem valor moral.</p>`,
     questions: [
       {question:'Uma ação tem valor moral, para Kant, quando é feita:',options:['por inclinação','por dever','por medo','por interesse','por costume'],answer:1,explanation:'Só o dever dá valor moral à ação.'},
       {question:'O imperativo categórico exige:',options:['calcular consequências','universalizar a máxima','buscar a felicidade','obedecer ao rei','seguir a tradição'],answer:1,explanation:'Teste de universalização.'},
@@ -709,18 +1088,60 @@ export const filosofiaMedievalModerna = {
     ]
   },
   'filosofia::Filosofia Moderna::Utilitarismo (Bentham e Mill)': {
-    intro: 'O utilitarismo julga ações por suas consequências: vale o que produz a maior felicidade para o maior número.',
+    intro: 'O utilitarismo julga ações pelas consequências: é certo o que produz a maior felicidade para o maior número. Simples de enunciar, difícil de aplicar.',
     article: `
-      <section id="bentham"><h2>Bentham</h2>
-      <p>Princípio da utilidade: prazer e dor governam a conduta. O cálculo felicífico mede intensidade, duração, certeza, proximidade, fecundidade e extensão.</p>
-      <p>Defensor de reformas: prisões, código penal e direitos animais embrionários.</p></section>
-      <section id="mill"><h2>Mill</h2>
-      <p>Refina a doutrina: há prazeres superiores (intelectuais) e inferiores; "melhor ser Sócrates insatisfeito do que um tolo satisfeito". Formula o princípio da liberdade (dano a terceiros) e defende a igualdade das mulheres.</p>
-      <p>Distingue utilitarismo do ato e da regra.</p></section>
-      <section id="debate"><h2>Debate</h2>
-      <p>Vantagens: consequências importam e todos contam igualmente. Críticas: pode justificar sacrifícios individuais, é difícil calcular e ignora direitos e intenções.</p>
-      <p>O trolley problem popularizou o dilema.</p></section>`,
-    review: `<h2>Revisão · utilitarismo</h2><ul><li>Maior felicidade para o maior número.</li><li>Bentham: cálculo felicífico.</li><li>Mill: prazeres superiores e liberdade.</li><li>Críticas: direitos e cálculo.</li></ul><p><strong>Teste rápido:</strong> utilitarismo é consequencialista.</p>`,
+      <section id="oque"><h2>O que é utilitarismo</h2>
+      <p>Utilitarismo é uma ética <strong>consequencialista</strong>: o valor moral de uma ação depende de seus resultados, não da intenção nem de regras absolutas.</p>
+      <p>Princípio da utilidade: é correto o que maximiza o bem-estar (ou felicidade) do maior número de pessoas afetadas.</p>
+      <p>Surgiu na Inglaterra dos séculos XVIII-XIX, em contexto de reformas sociais: leis penais cruéis, pobreza industrial, colônias. Era uma ética prática, para decidir políticas.</p></section>
+      <section id="bentham"><h2>Bentham: o cálculo</h2>
+      <p>Jeremy Bentham (1748–1832) propõe medir prazer e dor. Seu "cálculo felicífico" considera intensidade, duração, certeza, proximidade, fecundidade, pureza e extensão.</p>
+      <p>Todos contam igualmente: "cada um vale um, ninguém vale mais que um". Isso era radical numa sociedade hierárquica — e base para defender direitos de animais, reforma prisional e abolição de leis cruéis.</p>
+      <p>Bentham deixou o corpo para a ciência e seu esqueleto segue exposto em Londres — coerência com seu materialismo.</p></section>
+      <section id="mill"><h2>Mill: qualidade e liberdade</h2>
+      <p>John Stuart Mill (1806–1873) aperfeiçoa a doutrina: nem todos os prazeres são iguais. "É melhor ser Sócrates insatisfeito do que um tolo satisfeito."</p>
+      <p>Daí a distinção entre prazeres superiores (intelectuais, estéticos) e inferiores. Quem experimentou ambos é juiz competente.</p>
+      <p>Mill também defende o <strong>princípio do dano</strong>: o único motivo legítimo para interferir na liberdade de alguém é evitar dano a outros. Sobre si mesmo, o indivíduo é soberano.</p>
+      <p>Sua obra <em>Sobre a liberdade</em> é uma das defesas mais influentes da liberdade de expressão.</p></section>
+      <section id="aplicacoes"><h2>Aplicações típicas</h2>
+      <p><strong>Políticas públicas</strong>: distribuir recursos onde geram mais bem-estar.</p>
+      <p><strong>Saúde</strong>: em epidemias, decidir prioridades por impacto agregado.</p>
+      <p><strong>Economia</strong>: análise custo-benefício.</p>
+      <p><strong>Ética animal</strong>: Singer retoma Bentham — se o critério é sofrimento, animais contam.</p>
+      <p><strong>Dilemas clássicos</strong>: o "bonde" e o "transplante" (matar um para salvar cinco) são experimentos para testar intuições utilitaristas.</p></section>
+      <section id="problemas"><h2>Problemas e críticas</h2>
+      <p><strong>Direitos individuais</strong>: se matar um inocente salvasse cinco, seria correto? A maioria dos autores diz não — e o utilitarismo precisa de ajustes (regras, não atos).</p>
+      <p><strong>Medida</strong>: como comparar felicidades? O cálculo é praticável?</p>
+      <p><strong>Distribuição</strong>: maximizar a soma pode justificar desigualdades extremas (o clássico "monstro da utilidade").</p>
+      <p><strong>Previsão</strong>: não conhecemos todas as consequências; julgar pelo resultado real é injusto com o agente.</p>
+      <p><strong>Integridade</strong>: exigir que cada um sacrifique projetos pessoais pelo bem geral destrói a vida moral (crítica de Williams).</p></section>
+      <section id="respostas"><h2>Respostas utilitaristas</h2>
+      <p><strong>Utilitarismo de regras</strong>: não avaliamos cada ato, mas regras gerais (não matar, cumprir promessas) que, seguidas, produzem mais bem-estar.</p>
+      <p><strong>Utilitarismo de preferências</strong>: o que importa é satisfazer preferências informadas, não apenas prazer.</p>
+      <p><strong>Prioritarismo</strong>: dar peso maior a quem está pior, evitando somas injustas.</p></section>
+      <section id="comparacao"><h2>Kant × utilitarismo</h2>
+      <p><strong>Critério</strong>: intenção/dever × consequências.</p>
+      <p><strong>Universalização</strong>: teste de contradição × cálculo de bem-estar.</p>
+      <p><strong>Pessoa</strong>: fim em si × parte da soma de utilidades.</p>
+      <p><strong>Força</strong>: respeito absoluto × flexibilidade e sensibilidade ao contexto.</p>
+      <p><strong>Fraqueza</strong>: rigidez × risco de sacrificar minorias.</p></section>
+      
+      <section id="exemplo-concreto"><h2>Um exemplo concreto: o bonde</h2>
+      <p>Um bonde desgovernado vai matar cinco pessoas. Você pode puxar uma alavanca e desviá-lo para uma via onde matará uma. Puxa?</p>
+      <p>O utilitarista clássico diz sim: 5 vidas valem mais que 1. A maioria das pessoas concorda nesse caso.</p>
+      <p>Variante: empurrar um homem gordo da ponte para parar o bonde. Aqui a maioria recusa — mesmo com o mesmo cálculo. Por quê? Porque usar a pessoa como instrumento parece errado (argumento kantiano).</p>
+      <p>O experimento mostra a força e o limite do utilitarismo: ele explica o primeiro caso, mas não capta nossa repugnância no segundo.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Temas de políticas públicas, saúde, drogas, liberdade de expressão e ética animal.</p>
+      <p>Argumento milliano: "sobre si mesmo, sobre seu corpo e sua mente, o indivíduo é soberano" — base para defender autonomia e liberdade de expressão.</p>
+      <p>Contraponto: o princípio do dano precisa definir o que conta como dano — e é aí que o debate fica interessante.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: princípio da utilidade, cálculo de Bentham, qualidade dos prazeres e princípio do dano em Mill, comparação com Kant. Erro comum: chamar utilitarismo de egoísmo — ele exige considerar todos os afetados.</p>
+      <p>Na redação, serve a temas de políticas públicas, drogas, liberdade de expressão e ética animal.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Consequencialismo</strong>: valor moral pelos resultados. <strong>Utilidade</strong>: bem-estar produzido. <strong>Cálculo felicífico</strong>: medida de prazer e dor. <strong>Princípio do dano</strong>: só se limita a liberdade para evitar dano a terceiros.</p>
+      <p>Síntese: o utilitarismo oferece um critério público e mensurável, mas precisa lidar com direitos, distribuição e previsibilidade.</p></section>`,
+    review: `<h2>Revisão · utilitarismo</h2><ul><li>Consequencialismo: avaliar resultados, não intenções.</li><li>Princípio da utilidade: maior bem-estar para o maior número.</li><li>Bentham: cálculo felicífico, todos contam igualmente.</li><li>Mill: prazeres superiores e inferiores; princípio do dano; liberdade de expressão.</li><li>Aplicações: políticas públicas, saúde, ética animal.</li><li>Críticas: direitos individuais, medida, distribuição, previsão.</li><li>Respostas: utilitarismo de regras, de preferências, prioritarismo.</li></ul><p><strong>Teste rápido:</strong> utilitarismo não é egoísmo: considera todos os afetados.</p>`,
     questions: [
       {question:'O critério utilitarista é:',options:['a intenção','a maior felicidade para o maior número','o dever','a virtude','a tradição'],answer:1,explanation:'Avalia consequências e bem-estar agregado.'},
       {question:'O cálculo felicífico é de:',options:['Mill','Bentham','Kant','Aristóteles','Hume'],answer:1,explanation:'Propõe medir prazeres e dores.'},
@@ -730,18 +1151,61 @@ export const filosofiaMedievalModerna = {
     ]
   },
   'filosofia::Filosofia Moderna::Filosofia Política de Kant': {
-    intro: 'Kant pensa a política a partir da liberdade: o direito deve garantir a coexistência das liberdades externas.',
+    intro: 'Kant aplica à política o mesmo princípio da moral: cada pessoa é fim em si. Daí a defesa da república, da publicidade das leis e da paz entre os povos.',
     article: `
-      <section id="direito"><h2>Direito</h2>
-      <p>O direito é o conjunto das condições sob as quais a liberdade de cada um pode coexistir com a de todos, segundo uma lei universal. A coerção legítima garante essa coexistência.</p>
-      <p>Distingue legalidade (agir conforme a lei) de moralidade (agir por dever).</p></section>
-      <section id="contrato"><h2>Contrato e república</h2>
-      <p>O contrato originário é ideia da razão: a república baseada em liberdade, igualdade e independência dos cidadãos, com separação de poderes e publicidade das leis.</p>
-      <p>A paz perpétua exige federação de Estados, direito cosmopolita e hospitalidade universal.</p></section>
-      <section id="limites"><h2>Limites</h2>
-      <p>Kant nega direito de resistência ao soberano e exclui do voto quem não é independente economicamente — contradições apontadas por críticos.</p>
-      <p>Ainda assim, funda o idealismo político e a ONU em inspiração.</p></section>`,
-    review: `<h2>Revisão · política kantiana</h2><ul><li>Direito: coexistência das liberdades.</li><li>Legalidade ≠ moralidade.</li><li>República e paz perpétua.</li><li>Limites: sem direito de resistência.</li></ul><p><strong>Teste rápido:</strong> paz perpétua exige federação e cosmopolitismo.</p>`,
+      <section id="ponto-partida"><h2>O ponto de partida: liberdade</h2>
+      <p>A política kantiana parte da moral: se cada pessoa tem dignidade e autonomia, o Estado não pode tratá-la como criança ou propriedade.</p>
+      <p>Liberdade, para Kant, é a faculdade de obedecer à lei que a própria razão reconhece — não fazer o que der na telha.</p>
+      <p>Isso cria um problema: como conciliar a liberdade de cada um com a convivência? Resposta: por meio do <strong>direito</strong>, que distribui liberdades segundo uma lei universal.</p></section>
+      <section id="contrato"><h2>O contrato originário</h2>
+      <p>Kant usa a ideia de contrato não como fato histórico, e sim como <strong>ideia da razão</strong>: uma lei é justa se pudesse ser aprovada por todo um povo.</p>
+      <p>Esse teste é um critério de legitimidade. Se a lei não poderia ser querida por todos os afetados, é injusta — mesmo que venha de um soberano legítimo.</p>
+      <p>É a semente da ideia de "teste de universalização" aplicada às instituições, e ecoa no princípio do discurso de Habermas.</p></section>
+      <section id="republica"><h2>República e separação de poderes</h2>
+      <p>Kant defende a <strong>república</strong>: governo representativo, separação entre executivo e legislativo, leis gerais e impessoais.</p>
+      <p>Ele critica o despotismo — inclusive o "esclarecido": um governo que decide pelo povo, ainda que com boas intenções, trata súditos como menores.</p>
+      <p>A constituição republicana é a única compatível com a liberdade, a igualdade perante a lei e a autonomia dos cidadãos.</p></section>
+      <section id="esclarecimento"><h2>Esclarecimento e publicidade</h2>
+      <p>No texto "O que é esclarecimento?" (1784), Kant define a saída da menoridade e exige <strong>liberdade de fazer uso público da razão</strong>.</p>
+      <p>Distinção importante: uso <em>privado</em> (no cargo, cumprindo deveres) pode ser limitado; uso <em>público</em> (como estudioso, diante de todos) deve ser livre.</p>
+      <p>Daí o "princípio transcendental da publicidade": ações que precisam de segredo para funcionar são injustas.</p></section>
+      <section id="paz"><h2>Paz perpétua</h2>
+      <p>Em <em>À paz perpétua</em> (1795), Kant propõe um projeto para eliminar a guerra:</p>
+      <p><strong>1.</strong> Constituições republicanas em todos os Estados (quem decide a guerra deve sofrer suas consequências).</p>
+      <p><strong>2.</strong> Uma federação de Estados livres, com direito internacional — embrião da ideia de liga/ONU.</p>
+      <p><strong>3.</strong> Direito de hospitalidade universal: estrangeiros não podem ser tratados como inimigos.</p>
+      <p>Não é utopia ingênua: é projeto racional, baseado na ideia de que a paz pode ser construída juridicamente.</p></section>
+      <section id="historia"><h2>História e progresso</h2>
+      <p>Kant vê na história um progresso possível, não garantido. A "insociável sociabilidade" — nossa tendência a competir — estimula o desenvolvimento das capacidades.</p>
+      <p>A natureza usa os conflitos para levar os povos à institucionalização. O progresso é tarefa, não destino.</p></section>
+      <section id="direito"><h2>Direito e moral</h2>
+      <p>Kant distingue legalidade (agir conforme a lei) e moralidade (agir por dever). O direito cuida da ação externa; a moral, da intenção.</p>
+      <p>Por isso o Estado pode obrigar ao cumprimento de contratos, mas não pode obrigar a ter boa vontade.</p>
+      <p>Essa separação fundamenta o Estado laico e a liberdade de consciência.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Abstração</strong>: o cidadão kantiano é formal, sem classe, gênero ou história — críticas de Hegel e dos materialistas.</p>
+      <p><strong>Reforma × revolução</strong>: Kant condena revoluções, o que soa conservador diante da Revolução Francesa que ele admirava.</p>
+      <p><strong>Realismo</strong>: a federação de Estados supõe boa vontade dos poderosos; guerras continuam.</p>
+      <p><strong>Exclusões</strong>: como outros modernos, Kant escreveu passagens racistas e sobre a "tutela" de povos — contradição com sua ética da dignidade, hoje amplamente criticada.</p></section>
+      <section id="legado"><h2>Legado</h2>
+      <p>Estado de direito, constitucionalismo, direitos humanos, ONU e a ideia de paz pelo direito remetem a Kant.</p>
+      <p>Também é referência na discussão sobre desobediência civil e esfera pública (Rawls, Habermas).</p></section>
+      
+      <section id="exemplo-concreto"><h2>Um exemplo concreto: a lei secreta</h2>
+      <p>Suponha uma lei que só funciona se o povo não souber dela. Para Kant, isso já é indício de injustiça: uma norma que precisa de sigilo para ser aceita não passaria no teste da publicidade.</p>
+      <p>O critério é exigente: leis devem poder ser conhecidas, debatidas e justificadas publicamente.</p>
+      <p>É a raiz da ideia moderna de transparência como requisito democrático — e da crítica a decretos e acordos invisíveis.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Temas de democracia, transparência, desinformação e direitos humanos.</p>
+      <p>Argumento: "a legitimidade não vem só de eleger governantes, mas de leis que todos poderiam aprovar" — bom contraponto ao majoritarismo simples.</p>
+      <p>Para temas de paz e guerra, cite a federação de Estados como embrião da ONU, mostrando atualidade do autor.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: contrato originário como teste de legitimidade, república, publicidade, paz perpétua, esclarecimento. Erro comum: dizer que Kant defendia o despotismo esclarecido — ele o critica.</p>
+      <p>Na redação, serve a temas de democracia, liberdade de expressão e direitos humanos.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Contrato originário</strong>: ideia reguladora de legitimidade. <strong>República</strong>: governo das leis, representativo. <strong>Publicidade</strong>: transparência como critério de justiça. <strong>Paz perpétua</strong>: projeto jurídico de federação entre Estados.</p>
+      <p>Síntese: a política deve realizar a liberdade pela lei; a república e o direito internacional são as formas racionais dessa realização.</p></section>`,
+    review: `<h2>Revisão · política kantiana</h2><ul><li>Política fundada na moral: pessoa como fim em si.</li><li>Contrato originário: teste de legitimidade das leis.</li><li>República: representação e separação de poderes; crítica ao despotismo esclarecido.</li><li>Esclarecimento: uso público da razão livre.</li><li>Paz perpétua: repúblicas + federação + hospitalidade.</li><li>Legalidade × moralidade: direito cuida da ação externa.</li><li>Críticas: abstração, reformismo, exclusões históricas.</li></ul><p><strong>Teste rápido:</strong> em Kant, a lei é justa se pudesse ser aprovada por todo o povo.</p>`,
     questions: [
       {question:'Para Kant, o direito garante:',options:['a felicidade geral','a coexistência das liberdades','a riqueza','a fé','a tradição'],answer:1,explanation:'Liberdade externa compatível com a de todos.'},
       {question:'Legalidade difere de moralidade porque:',options:['é a mesma coisa','cumprir a lei não implica agir por dever','a lei é imoral','a moral é pública','não há leis'],answer:1,explanation:'O valor moral exige intenção pelo dever.'},

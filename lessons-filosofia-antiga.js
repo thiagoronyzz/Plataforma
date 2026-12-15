@@ -24,6 +24,20 @@ export const filosofiaAntiga = {
       <p>Costuma-se dividir a filosofia em áreas, que se cruzam o tempo todo:</p>
       <ul><li><strong>Metafísica</strong>: o que existe e em que sentido (Deus, alma, substância, causalidade, tempo).</li><li><strong>Epistemologia</strong> (ou teoria do conhecimento): o que é conhecer, o que justifica uma crença, quais são os limites do saber.</li><li><strong>Lógica</strong>: quais raciocínios são válidos e como detectar falácias.</li><li><strong>Ética</strong>: como devemos agir, o que torna uma ação boa ou justa.</li><li><strong>Estética</strong>: o que é o belo, o que é arte e como julgamos obras.</li><li><strong>Filosofia política</strong>: poder, legitimidade, justiça, liberdade, Estado.</li></ul>
       <p>Essa divisão não é rígida. Uma teoria do conhecimento tem consequências éticas (se só conheço o que vejo, como trato quem pensa diferente?), e uma teoria política pressupõe uma visão de ser humano.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Você vê um vídeo que garante que "tal alimento cura tudo". O que você faz? Se responde "parece verdade", você ficou na opinião.</p>
+      <p>Se pergunta "quem provou isso, com que método, e há interesse comercial na divulgação?", você começou a filosofar — e a fazer ciência.</p>
+      <p>A diferença não está em saber mais, mas em exigir razões.</p>
+      <p>Esse gesto simples (pedir fundamento) é o que a aula inteira tenta explicar.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>"Filosofia" não é enfeite de citação: é um modo de argumentar. Na redação, isso aparece como exigência de justificar cada afirmação.</p>
+      <p>Tese possível: "Se a informação circula mais rápido do que a verificação, defender o pensamento crítico é condição para a própria democracia".</p>
+      <p>Depois da tese, mostre o critério: distinguir opinião de conhecimento exige método e disposição para ser corrigido.</p>
+      <p>Evite abrir o texto com definições de dicionário — prefira uma situação concreta e, em seguida, o conceito.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Filosofia serve para quê, na prática?"</strong> Para avaliar argumentos, identificar pressupostos e não confundir convicção com prova — habilidades úteis em qualquer profissão.</p>
+      <p><strong>"Filosofia é opinião pessoal?"</strong> Não. Parte de problemas e exige justificação pública; opinião sem razão é justamente o que ela examina.</p>
+      <p><strong>"Preciso concordar com os filósofos?"</strong> Não. O estudo é de argumentos, não de devoção: você pode rejeitar uma tese desde que apresente objeções.</p></section>
       <section id="enem"><h2>Como isso aparece na prova e na redação</h2>
       <p>No ENEM, a filosofia é cobrada quase sempre por meio de textos curtos de filósofos ou de comentadores, seguidos de uma questão que pede a tese central, a distinção feita ou a consequência do argumento. Duas armadilhas comuns: escolher a alternativa que repete palavras do texto sem responder ao que foi pedido, e confundir "o autor critica X" com "o autor defende X".</p>
       <p>Na redação, a atitude filosófica aparece como exigência de consistência: definir os termos que você usa ("liberdade", "cidadania"), não exagerar generalizações e responder à objeção óbvia ao seu ponto de vista. Um parágrafo que define o problema antes de opinar ganha muito em clareza.</p>
@@ -58,6 +72,20 @@ export const filosofiaAntiga = {
       <section id="exemplo"><h2>Comparando duas explicações</h2>
       <p>Para a chuva, um relato mítico pode dizer: Zeus decide enviar águas. Uma explicação física diz: a umidade evaporada se condensa ao esfriar e cai. A diferença decisiva não é "sobrenatural versus natural" apenas. É que a segunda pode ser testada, comparada com outras hipóteses e corrigida — e a primeira depende de aceitar a existência e a vontade de Zeus.</p>
       <p>Note que o mito pode conter conhecimentos práticos valiosos (quando plantar, como navegar). A questão é o tipo de garantia que ele oferece: tradição e autoridade, em vez de exame crítico.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Duas explicações para uma enchente: "foi castigo divino" e "o solo impermeabilizado aumentou o escoamento".</p>
+      <p>A primeira encerra a pergunta; a segunda a mantém aberta e pode ser testada.</p>
+      <p>Note que a segunda não é automaticamente "verdadeira": ela é discutível, verificável, corrigível.</p>
+      <p>É esse tipo de explicação que o logos inaugura.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Par mito × explicação racional é repertório para temas de ciência, negacionismo e religião na esfera pública.</p>
+      <p>Tese possível: "A passagem do mito ao logos não eliminou as narrativas míticas: elas retornam na propaganda, no boato e nas promessas milagrosas de cura".</p>
+      <p>Cuidado com a hierarquia fácil: o mito não é "coisa de ignorante". Ele organiza sentido e comunidade, e a filosofia nasce dele, não do nada.</p>
+      <p>Um bom parágrafo mostra a diferença de critério (autoridade × verificação), não de inteligência.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Foi uma mudança de um dia para o outro?"</strong> Não: conviveu com mito por séculos. Tales é do séc. VI a.C.; Platão, do séc. IV a.C., ainda usa mitos.</p>
+      <p><strong>"Logos é sinônimo de lógica?"</strong> Não exatamente: significa discurso, razão, proporção, explicação.</p>
+      <p><strong>"Só aconteceu na Grécia?"</strong> Houve racionalizações em outras culturas; a Grécia é o caso que a tradição ocidental documentou e transformou em marco.</p></section>
       <section id="enem"><h2>Como isso aparece na prova</h2>
       <p>Questões costumam trazer um fragmento de pré-socrático ou de Hesíodo e pedir a diferença entre explicação mítica e filosófica, ou o papel do <em>logos</em>. Cuidado com alternativas extremas: "o mito é irracional e foi abandonado" e "a filosofia é apenas mito com outro nome" estão ambas erradas. A transição é gradual, e o critério de distinção é o tipo de justificação.</p>
       <p>Na redação, o par mito/logos ajuda a discutir ciência e desinformação: boatos funcionam como mitos modernos quando se apoiam em repetição e autoridade, não em verificação.</p></section>
@@ -92,6 +120,20 @@ export const filosofiaAntiga = {
       <section id="hoje"><h2>Mito hoje</h2>
       <p>A antropologia mostra que o pensamento mítico não é etapa superada da humanidade. Lévi-Strauss analisou mitos como estruturas lógicas que resolvem contradições sociais. No mundo contemporâneo, falamos de "mitos" no sentido de narrativas coletivas que organizam identidade: o mito do progresso, do herói nacional, da meritocracia.</p>
       <p>Também há paralelos entre mito e desinformação: ambos circulam por repetição e apelo emocional. A diferença é que o mito tradicional é reconhecido como narrativa simbólica, enquanto a desinformação se apresenta como fato.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Uma família explica a morte de um parente dizendo que "Deus quis assim"; outra diz que "foi falha do hospital".</p>
+      <p>As duas respostas convivem, e a primeira muitas vezes oferece consolo que a segunda não dá.</p>
+      <p>Isso mostra por que o mito não desaparece: ele responde a perguntas de sentido, não apenas a perguntas de causa.</p>
+      <p>A filosofia compete com ele em algumas questões e não em outras.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tema recorrente: intolerância religiosa, laicidade do Estado, ensino religioso, fé e ciência.</p>
+      <p>Tese possível: "Reconhecer a legitimidade da fé não dispensa o Estado de manter critérios públicos e científicos nas políticas de saúde".</p>
+      <p>Estrutura útil: distinguir (1) crença pessoal, (2) instituição religiosa, (3) Estado laico — cada uma tem regras próprias.</p>
+      <p>Evite opor "religioso" e "racional" como se uma pessoa não pudesse ser as duas coisas.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Mito é mentira?"</strong> Não no sentido de engano deliberado: é narrativa simbólica que explica origem e sentido.</p>
+      <p><strong>"A religião grega tinha livro sagrado?"</strong> Não como a Bíblia: era transmitida por poetas, rituais e cultos locais.</p>
+      <p><strong>"Filosofia é ateísmo?"</strong> Não. Há filósofos religiosos; o que a filosofia exige é justificação, não ausência de fé.</p></section>
       <section id="enem"><h2>Na prova e na redação</h2>
       <p>A prova costuma pedir a distinção entre mito, religião e filosofia, ou interpretar a crítica de Xenófanes. Evite a alternativa que trate religião como sinônimo de mito ou que conclua que "a filosofia eliminou a religião".</p>
       <p>Na redação, o tema aparece em discussões sobre intolerância religiosa: reconhecer que religiões são sistemas culturais complexos evita reduzir crenças a superstição — e vice-versa, evita tratar crítica argumentativa como ofensa.</p></section>
@@ -129,6 +171,20 @@ export const filosofiaAntiga = {
       <section id="legado"><h2>Por que ainda estudamos</h2>
       <p>Muitas palavras que usamos sem pensar foram forjadas nesse período: democracia, política, ética, lógica, teoria, ideia, matéria, forma, causa. Estudar filosofia antiga é entender o vocabulário com que ainda discutimos liberdade, justiça e verdade.</p>
       <p>Além disso, a filosofia antiga inventou o hábito de examinar argumentos alheios — base de qualquer pesquisa séria até hoje.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Quando alguém diz "as coisas são assim porque sempre foram", está usando um argumento de autoridade da tradição.</p>
+      <p>Os primeiros filósofos fazem o contrário: perguntam por que são assim e se poderiam ser de outro modo.</p>
+      <p>Esse é o gesto que caracteriza o período: buscar a ordem do mundo no próprio mundo.</p>
+      <p>Você reconhece a atitude quando alguém troca "é tradição" por "qual é a razão?".</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>O período pré-socrático serve como marco de origem em textos sobre ciência, método e crítica de preconceitos.</p>
+      <p>Tese possível: "A exigência de explicar sem recorrer ao sobrenatural, inaugurada pelos pré-socráticos, é a mesma que sustenta hoje o debate sobre evidências científicas".</p>
+      <p>Não é preciso citar muitos nomes: um (Tales, Heráclito, Parmênides) bem explicado sustenta o parágrafo.</p>
+      <p>Indique o critério, não apenas o nome: "buscar causas naturais e razões públicas".</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"'Pré-socrático' é quem veio antes de Sócrates?"</strong> Em geral sim, mas o critério é temático: quem investiga a physis sem o recorte ético-político de Sócrates.</p>
+      <p><strong>"Eles eram cientistas?"</strong> Não no sentido moderno: não havia experimentação controlada nem separação entre filosofia e ciência.</p>
+      <p><strong>"Por que só temos fragmentos?"</strong> Suas obras se perderam; o que sabemos vem de citações e resumos posteriores (doxografia).</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>O ENEM costuma apresentar fragmentos curtos e pedir a tese ou a contraposição entre dois autores. Saber situar o autor na fase (cosmológica, clássica, helenística) ajuda a eliminar alternativas anacrônicas — por exemplo, atribuir a um pré-socrático uma teoria sobre consciência moral moderna.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -159,6 +215,20 @@ export const filosofiaAntiga = {
       <section id="exemplo"><h2>Um exemplo de raciocínio</h2>
       <p>Se tudo é água, por que existe fogo? Tales responderia que o fogo depende da umidade e se alimenta dela. Você pode testar a ideia: há coisas que não são água? O ar, a pedra? A resposta gera objeções — e é justamente o surgimento da objeção que caracteriza a filosofia: a tese é examinada, não apenas repetida.</p>
       <p>Com Anaximandro, a objeção é interna ao próprio método: se água gera fogo, o princípio precisa ser neutro. Com Anaxímenes, a objeção é empírica: os estados do ar explicam melhor as diferenças observadas. Cada um responde ao anterior.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Quando você procura "a causa" de um problema — o que está na raiz, o que explica os sintomas — você repete a pergunta pelo arché.</p>
+      <p>Um médico que busca a origem de uma dor em vez de apenas aliviar sintomas faz o mesmo movimento.</p>
+      <p>A diferença é que Tales, Anaximandro e Anaxímenes procuravam um princípio único para o cosmos inteiro.</p>
+      <p>Hoje a ciência não acredita em um único elemento de origem, mas mantém a exigência de explicação natural.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório de abertura histórica para ciência, método e sustentabilidade.</p>
+      <p>Tese possível: "Muito antes da ciência moderna, os jônicos já recusavam explicações sobrenaturais: buscar um princípio comum é o primeiro passo de todo pensamento sistemático".</p>
+      <p>Use a pluralidade a seu favor: Tales (água), Anaximandro (ápeiron), Anaxímenes (ar) mostram que o mesmo problema admite respostas rivais — sinal de debate, não de dogmatismo.</p>
+      <p>Não escreva "os pré-socráticos achavam que tudo era água": são posições diferentes.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Responder 'água' não é uma resposta tola?"</strong> No contexto da época, é um passo enorme: substitui deuses por um elemento natural observável.</p>
+      <p><strong>"Arché é o mesmo que átomo?"</strong> Não: é princípio originário e estruturante, não partícula indivisível.</p>
+      <p><strong>"Por que Mileto?"</strong> Cidade próspera, com comércio e contato com outras culturas, o que favoreceu a circulação de ideias.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Questões costumam pedir o <em>arché</em> de cada autor ou a diferença entre a explicação jônica e a mítica. Atenção: "tudo é água" é uma tese filosófica, não uma metáfora poética; e o apeiron não é "o vazio" nem "o nada".</p>
       <p>Na redação, a escola de Mileto serve para discutir a passagem do senso comum ao conhecimento sistemático: o avanço não está em acertar de primeira, mas em construir hipóteses criticáveis.</p></section>
@@ -197,6 +267,20 @@ export const filosofiaAntiga = {
       <section id="debate"><h2>O impasse que se abre</h2>
       <p>Heráclito: tudo muda; o logos organiza o fluxo. Parmênides: nada muda; o ser é uno e imóvel. Como conciliar a experiência da mudança com a exigência de estabilidade do conhecimento? Platão tentará resolver com dois mundos (sensível e inteligível); Aristóteles, com a distinção entre potência e ato; a ciência moderna, com leis que descrevem mudanças regulares.</p>
       <p>Perceber esse impasse é o objetivo principal do estudo desses autores: não decorar "tudo flui", mas entender por que duas posições opostas podem parecer igualmente bem argumentadas.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Um rio que você atravessa duas vezes parece o mesmo, mas a água já é outra — Heráclito.</p>
+      <p>Um número que você pensa hoje será o mesmo em qualquer época e lugar — o tipo de estabilidade que Parmênides associa ao ser.</p>
+      <p>As duas intuições parecem óbvias e são incompatíveis: é essa tensão que a aula apresenta.</p>
+      <p>Filosofar é perceber que o óbvio também precisa ser justificado.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para temas de mudança, identidade, tradição e transformação social.</p>
+      <p>Tese possível: "Reconhecer que a sociedade muda — como Heráclito ensinou sobre o rio — não significa abandonar valores: exige distinguir o que se transforma do que se quer preservar".</p>
+      <p>Parmênides ajuda a discutir discursos que negam a mudança ("sempre foi assim").</p>
+      <p>Zenão é útil em parágrafos sobre argumentação paradoxal e limites da linguagem comum.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Heráclito dizia que nada existe?"</strong> Não: tudo flui, mas há uma ordem (logos) que governa o devir.</p>
+      <p><strong>"Parmênides era só teimoso?"</strong> Ele argumenta: o que muda deixa de ser o que era, então o puro devir seria contraditório.</p>
+      <p><strong>"Os paradoxos de Zenão foram resolvidos?"</strong> Não no sentido simples: eles motivam discussões sobre infinito e continuidade até hoje (cálculo, física).</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>As questões costumam trazer um fragmento de Heráclito (rio, fogo, logos) e pedir sua tese, ou contrapor Parmênides a Heráclito. Cuidado com "Heráclito negava a existência das coisas": ele afirma o fluxo, não a inexistência. E Parmênides não é irracional — é hiper-racionalista, a ponto de negar os sentidos.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -231,6 +315,20 @@ export const filosofiaAntiga = {
       <section id="avaliacao"><h2>Por que isso importa</h2>
       <p>Os atomistas anteciparam, em escala filosófica, a ideia de que a matéria é composta por unidades mínimas e que a mudança é rearranjo — não criação. Isso não é "ciência moderna antecipada", pois faltavam experimentos e matematização; é uma hipótese metafísica poderosa.</p>
       <p>O vazio como realidade também é uma novidade: Parmênides o negava. Admitir o vazio é condição para o movimento.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Uma receita de bolo: os ingredientes não se transformam em outro elemento, apenas se combinam em proporções diferentes.</p>
+      <p>Empedocles diria que as "raízes" permanecem e apenas se misturam; os atomistas diriam que partículas se arranjam de outro modo.</p>
+      <p>A analogia ajuda a entender por que a mudança não exige que algo surja do nada.</p>
+      <p>Esse é o problema que os pluralistas resolvem depois de Parmênides.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para ciência, matéria, corpo e saúde.</p>
+      <p>Tese possível: "A ideia de que a realidade é composta de elementos que se combinam, formulada por atomistas antigos, é a intuição que a química moderna desenvolverá com outros instrumentos".</p>
+      <p>Demócrito rende bons parágrafos sobre materialismo e ética: "a felicidade depende do equilíbrio da alma", não do acúmulo.</p>
+      <p>Evite dizer que eles "descobriram o átomo": formularam uma hipótese filosófica, não uma teoria experimental.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Átomo antigo é igual ao átomo científico?"</strong> Não: é indivisível por definição, sem estrutura interna conhecida.</p>
+      <p><strong>"Nous de Anaxágoras é Deus?"</strong> É uma inteligência ordenadora; há debate sobre seu estatuto, mas não é o Deus pessoal das religiões.</p>
+      <p><strong>"Por que o vazio importa?"</strong> Sem vazio, nada se moveria: o vazio é condição do movimento.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Costuma-se cobrar a relação entre pluralismo e a resposta a Parmênides, ou a diferença entre atomismo e as teorias dos quatro elementos. Não confunda o "átomo" antigo (indivisível por definição) com o átomo da química moderna (divisível em partículas subatômicas).</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -264,6 +362,20 @@ export const filosofiaAntiga = {
       <p>Historiadores atuais reconhecem contribuições: reflexão sobre linguagem, educação liberal, relativismo cultural, análise da persuasão. Os sofistas foram, em certo sentido, os primeiros intelectuais públicos pagos.</p></section>
       <section id="hoje"><h2>Atualidade</h2>
       <p>A discussão sobre verdade e persuasão é hoje cotidiana: propaganda, debates eleitorais, desinformação. O sofista ensina a construir discurso eficaz; Sócrates, a examinar se ele é verdadeiro. As duas habilidades são necessárias — e é perigoso confundi-las.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Um debate eleitoral em que o candidato mais preparado argumentativamente vence, mesmo tendo propostas frágeis.</p>
+      <p>É a vitória da técnica de persuasão sobre a verdade — o que os sofistas ensinavam, e por que Platão os atacava.</p>
+      <p>Mas há outro lado: em uma democracia, saber falar em público é condição para participar.</p>
+      <p>A sofística é, ao mesmo tempo, democratização da palavra e risco de manipulação.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para fake news, retórica política, publicidade e cultura do debate.</p>
+      <p>Tese possível: "Se a palavra pode convencer sem provar, a educação para o debate é condição da cidadania — dilema já presente na tensão entre sofistas e Sócrates".</p>
+      <p>Protágoras ("o homem é a medida") sustenta discussões sobre relativismo cultural; Górgias, sobre o poder do discurso.</p>
+      <p>Não reduza os sofistas a "charlatães": eram professores itinerantes que cobravam por ensinar habilidades úteis.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Sofista é xingamento?"</strong> Virou, por causa da crítica platônica. Historicamente, designa um grupo de intelectuais.</p>
+      <p><strong>"Eles eram ateus?"</strong> Alguns foram acusados disso (Protágoras, sobre os deuses), mas o grupo não é homogêneo.</p>
+      <p><strong>"O que é nomos?"</strong> Convenção, lei, costume — em oposição a physis, natureza.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Questões pedem a tese de Protágoras, a oposição nomos/physis ou a crítica platônica. Cuidado: relativismo protagórico não é "cada um faz o que quer"; é uma tese sobre medida e critério de verdade.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -298,6 +410,20 @@ export const filosofiaAntiga = {
       <p>No <em>Críton</em>, explica por que não foge: deve obediência às leis da cidade que o formou, mesmo quando injustas — uma defesa do contrato político. No <em>Fédon</em>, discute a imortalidade da alma nas últimas horas.</p></section>
       <section id="fontes"><h2>O problema socrático</h2>
       <p>Como Sócrates não escreveu, dependemos de três retratos: o de Platão (filósofo idealizado, que defende doutrinas próprias), o de Xenofonte (senso comum e moral prática) e o de Aristófanes em <em>As Nuvens</em> (caricatura de sofista). Os estudiosos discutem o que é autenticamente socrático — provavelmente o método e a ênfase ética, não a teoria das Ideias.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Alguém afirma: "sou uma pessoa justa". Você pergunta: "o que é ser justo?" A pessoa dá exemplos. Você pede o critério.</p>
+      <p>Em poucos minutos, a definição inicial desmonta. É exatamente o movimento socrático.</p>
+      <p>O objetivo não é humilhar, mas perceber que usamos palavras importantes sem saber o que significam.</p>
+      <p>Reconhecer a própria ignorância é o primeiro passo — a "douta ignorância".</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para educação, ética, diálogo e combate a extremismos.</p>
+      <p>Tese possível: "Em tempos de respostas prontas, o método socrático lembra que perguntar bem é mais valioso que responder rápido".</p>
+      <p>A morte de Sócrates serve a temas de liberdade de expressão e autoritarismo: foi condenado por suas perguntas.</p>
+      <p>Use "conhece-te a ti mesmo" com cuidado: é inscrição délfica citada por Sócrates, não frase de autoajuda.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Ele escreveu algo?"</strong> Nada. O que sabemos vem de Platão, Xenofonte e Aristófanes — daí o "problema socrático".</p>
+      <p><strong>"Sócrates era contra a democracia?"</strong> Era crítico da democracia ateniense baseada em sorteio e opinião; a leitura política é discutida.</p>
+      <p><strong>"A maiêutica funciona sempre?"</strong> Não: pressupõe interlocutor disposto; com quem só quer vencer o debate, vira discussão estéril.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>O ENEM cobra o método (perguntar, refutar, aporia), a frase "conheça-te a ti mesmo", o intelectualismo ético e a morte como marco. Evite alternativas que apresentem Sócrates como sofista ou como autor de livros.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -333,6 +459,20 @@ export const filosofiaAntiga = {
       <section id="legado"><h2>Legado</h2>
       <p>A teoria das Ideias inaugura o problema dos <strong>universais</strong>, discutido na Idade Média (realismo × nominalismo) e na filosofia analítica contemporânea. Também funda a ideia de que a matemática é o modelo de conhecimento seguro — convicção que sustenta a ciência moderna.</p>
       <p>Do ponto de vista didático, é a chave para entender caverna, epistemologia e política platônicas.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Você nunca viu um triângulo perfeito: qualquer desenho tem imperfeições. Ainda assim, sabe o que é um triângulo e pode corrigir desenhos errados.</p>
+      <p>De onde vem esse modelo? Para Platão, de uma Forma inteligível que o desenho apenas imita.</p>
+      <p>A mesma lógica vale para justiça, beleza e igualdade: vemos casos aproximados, pensamos no padrão.</p>
+      <p>Essa é a intuição que sustenta a teoria.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para debates sobre verdade, aparência, padrões de beleza e ideais políticos.</p>
+      <p>Tese possível: "Se confundimos a imagem com a coisa, como alerta Platão, o padrão de beleza veiculado nas redes deixa de ser representação e passa a ser tomado como realidade".</p>
+      <p>Contraste com Aristóteles: as formas estão nas coisas, não em outro mundo. Um parágrafo de contraste demonstra domínio.</p>
+      <p>Evite "mundo das ideias" como sinônimo de "imaginação": em Platão, é o oposto — é o plano mais real.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"As Formas são pensamentos de Deus?"</strong> Não exatamente; em Platão são realidades inteligíveis eternas, independentes da mente humana.</p>
+      <p><strong>"Existe Forma de coisas ruins?"</strong> O debate é antigo (o Parmênides levanta essa dificuldade); Platão hesita em admitir Formas de objetos vulgares.</p>
+      <p><strong>"Por que 'ideia' não é 'ideia na minha cabeça'?"</strong> Porque em grego eidos indica forma/figura visível ao intelecto, não conteúdo psicológico.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>A cobrança típica: distinguir mundo sensível e inteligível, identificar a reminiscência e a participação. Erro frequente: dizer que as Ideias são "pensamentos" ou "opiniões" — são realidades objetivas.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -364,6 +504,26 @@ export const filosofiaAntiga = {
       <p>Há uma dimensão política forte: quem domina o saber tem responsabilidade de voltar e cuidar da cidade. O filósofo não deve ficar contemplando o Sol eternamente; deve descer. É a justificativa platônica para o governo dos sábios.</p></section>
       <section id="atualidade"><h2>Atualidade</h2>
       <p>A imagem é usada para falar de bolhas informacionais, propaganda e câmeras de eco: comunidades que só veem sombras projetadas por algoritmos. A analogia tem limites — nas redes, a "saída" não é individual, e não há um Sol garantido — mas ajuda a pensar por que sair da opinião dominante é desconfortável e socialmente custoso.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Uma comunidade que só consome notícias de um único perfil repete, como verdade, o que ali circula. Quem traz outra fonte é tratado como inimigo.</p>
+      <p>É o prisioneiro que se irrita com quem volta do exterior da caverna.</p>
+      <p>A alegoria não fala só de conhecimento: fala do custo social de saber mais.</p>
+      <p>Daí a reação hostil — o prisioneiro libertado seria ridicularizado e, no limite, morto.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Um dos repertórios mais versáteis: desinformação, educação, mídia, preconceito, autoconhecimento.</p>
+      <p>Tese possível: "As bolhas digitais realizam uma versão moderna da caverna: não a ausência de informação, mas a certeza confortável de já saber tudo".</p>
+      <p>Estrutura de parágrafo: descreva a cena (sombras), traduza (ilusão), aplique (caso atual), conclua (educação como saída).</p>
+      <p>Não use a alegoria como sinônimo de "as pessoas são ignorantes": o texto trata de dificuldade de virar-se para a luz, não de estupidez.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"A caverna é o mundo físico?"</strong> Sim, no plano do conhecimento: o mundo sensível é o das sombras; o inteligível, o da luz.</p>
+      <p><strong>"Queimaduras nos olhos significam o quê?"</strong> O desconforto de quem sai da opinião e é ofuscado pela verdade.</p>
+      <p><strong>"É uma teoria política também?"</strong> Sim: quem conhece tem dever de voltar e educar, mesmo contra a vontade dos outros.</p></section>
+<section id="conexoes"><h2>Conexões e comparações</h2>
+      <p><strong>Com o mito da linha dividida</strong>: a caverna é a versão narrativa do mesmo esquema — sombras (imaginação), objetos (crença), saída noturna (raciocínio), sol (intelecção).</p>
+      <p><strong>Com a educação</strong>: Platão compara o processo a virar o corpo inteiro, não a colocar conhecimento dentro de alguém. Ensinar é orientar o olhar.</p>
+      <p><strong>Com o cinema</strong>: a sala escura, a tela e a plateia imóvel foram lidas por muitos autores como uma caverna moderna — com a diferença de que ali sabemos que é imagem.</p>
+      <p><strong>Com o Brasil</strong>: analfabetismo funcional e desinformação funcionam como correntes que dificultam a volta à luz; a saída não é individual, mas educacional e coletiva.</p>
+      <p><strong>Erro de leitura comum</strong>: tratar a alegoria como elogio da superioridade intelectual. Platão insiste que o libertado tem obrigação de descer de novo — saber implica responsabilidade.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Questões pedem a correspondência entre elementos e conceitos, ou a concepção de educação. Erros comuns: dizer que a caverna representa "a ignorância dos outros" (é a condição humana comum) e que o prisioneiro libertado é Sócrates (é o filósofo em geral, com referência a Sócrates).</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -396,6 +556,26 @@ export const filosofiaAntiga = {
       <section id="criticas"><h2>Críticas</h2>
       <p>Aristóteles rejeita a separação das Formas e propõe que o conhecimento começa na experiência, por abstração. O empirismo moderno radicalizará essa objeção: todo conteúdo vem dos sentidos. E a reminiscência, como explicação, parece uma hipótese sem verificação.</p>
       <p>Em defesa de Platão: ele antecipa a ideia de que teorias científicas não são cópias do visível, mas construções racionais — algo que a física moderna confirma em parte.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Duas pessoas discutem se uma foto é real. Uma "acha" que é; a outra mede sombras, verifica metadados, compara fontes.</p>
+      <p>A primeira tem opinião (doxa); a segunda busca conhecimento justificado (episteme).</p>
+      <p>Platão radicaliza: para ele, opinião é sobre o mutável; ciência, sobre o estável.</p>
+      <p>Isso explica por que a matemática é seu modelo de saber.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para educação, método científico, checagem de fatos.</p>
+      <p>Tese possível: "Distinguir opinião de conhecimento não é elitismo: é a condição para que o debate público não se reduza a preferências".</p>
+      <p>O paradoxo do Mênon ("como buscar o que não se conhece?") rende um bom parágrafo sobre aprendizagem ativa.</p>
+      <p>Cuidado: "reminiscência" não é memória psicológica de vidas passadas no sentido espírita; é uma tese epistemológica sobre a origem do saber.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"A linha dividida tem quantas partes?"</strong> Quatro: imaginação, crença, raciocínio discursivo e intelecção — duas no sensível, duas no inteligível.</p>
+      <p><strong>"Platão desprezava os sentidos?"</strong> Considerava-os fonte de opinião, não de ciência; servem de estímulo, não de fundamento.</p>
+      <p><strong>"Dialética é discussão?"</strong> É o método de ascensão por perguntas e respostas até os princípios.</p></section>
+<section id="conexoes"><h2>Conexões e comparações</h2>
+      <p><strong>Com Aristóteles</strong>: ele rejeita as Formas separadas e explica o conhecimento pela abstração a partir da experiência. A pergunta "como conhecemos?" permanece, a resposta muda.</p>
+      <p><strong>Com Descartes</strong>: também busca um fundamento seguro, mas pelo caminho da dúvida metódica e do sujeito pensante, não da reminiscência.</p>
+      <p><strong>Com Kant</strong>: a síntese entre empirismo e racionalismo reformula o problema platônico — há estrutura a priori no sujeito, mas sem mundo inteligível separado.</p>
+      <p><strong>Com a ciência atual</strong>: a exigência de justificação pública substitui a intuição das Formas, mas a distinção opinião/conhecimento continua operando em noções como evidência e replicabilidade.</p>
+      <p><strong>Erro de leitura comum</strong>: concluir que Platão despreza a experiência. Ele a considera ponto de partida e estímulo, apenas não fundamento do saber.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: diferença doxa/episteme, os quatro níveis da linha, o paradoxo do Mênon. Não confunda "opinião verdadeira" com ciência: para Platão, falta a esta o vínculo causal explicativo.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -432,6 +612,20 @@ export const filosofiaAntiga = {
       <p>Há também problemas internos: como identificar os aptos sem favorecer a classe dominante? Como impedir que os guardiões se tornem opressores?</p></section>
       <section id="legado"><h2>Legado</h2>
       <p>A ideia de que governar exige conhecimento, de que a justiça é mais que a vontade do mais forte e de que a educação é central para a política permanece atual. O debate sobre competência × participação continua no centro da teoria democrática.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Uma escola em que cada professor cuida do que sabe fazer melhor funciona; uma em que todos decidem tudo sobre tudo, sem competência, tende ao caos.</p>
+      <p>É a analogia que Platão explora ao defender que governem os que conhecem a justiça.</p>
+      <p>Mas há um problema evidente: quem decide quem sabe? A crítica moderna se concentra aí.</p>
+      <p>Discutir esse ponto vale mais do que decorar a proposta.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para democracia, corrupção, meritocracia e gestão pública.</p>
+      <p>Tese possível: "Se a competência técnica importa, ela não basta: como lembra a crítica a Platão, todo saber sobre governar precisa responder a quem é governado".</p>
+      <p>Use a tripartição da alma/cidade para argumentar sobre equilíbrio entre razão, coragem e desejo.</p>
+      <p>Evite apresentar Platão como defensor da democracia: ele era crítico explícito dela.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"A cidade ideal é uma utopia irrealizável?"</strong> O próprio Platão admite dificuldade; em obras tardias, propõe leis como segunda melhor opção.</p>
+      <p><strong>"Ele defendia o comunismo?"</strong> Defendia propriedade coletiva para os guardiões, não para todos, e sem a dimensão econômica moderna.</p>
+      <p><strong>"Por que expulsar os poetas?"</strong> Porque a poesia imita aparências e emociona sem educar, podendo corromper a alma racional.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Peça comum: relacionar alma e cidade, ou explicar a crítica à democracia. Evite dizer que Platão defendia "o povo no poder" ou que sua cidade é democrática.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -464,6 +658,26 @@ export const filosofiaAntiga = {
       <section id="akrasia"><h2>O problema da fraqueza da vontade</h2>
       <p>Se virtude é conhecimento, por que agimos mal sabendo o que é certo? Platão responde com a imagem do cocheiro: a razão pode ser arrastada pelos cavalos do desejo. O conhecimento verdadeiro não é automático; é preciso educação e hábito para que a alma se ordene.</p>
       <p>Aristóteles dará outra resposta, distinguindo saber teórico e disposição prática, mas ambos concordam que a ética exige formação do caráter.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Alguém que, com fome, ainda assim divide o lanche; alguém que sente medo e mesmo assim defende um colega.</p>
+      <p>Em Platão, esses atos mostram a razão orientando o desejo e a coragem.</p>
+      <p>Virtude, aqui, não é obediência a regras: é ordem interna.</p>
+      <p>Ser injusto, então, é adoecer a própria alma antes de prejudicar o outro.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para saúde mental, autocontrole, violência e educação emocional.</p>
+      <p>Tese possível: "A ética platônica sugere que quem age mal não apenas erra: desorganiza a si mesmo — ideia que dialoga com estudos sobre violência e sofrimento psíquico".</p>
+      <p>O eros platônico ajuda a discutir afeto e desejo como forças educáveis, não como impulsos a negar.</p>
+      <p>Não confunda "alma" em Platão com "espírito" religioso: é princípio de vida e de conhecimento.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"A alma tem três partes separadas?"</strong> São funções distintas de uma mesma alma; a unidade é o problema ético a resolver.</p>
+      <p><strong>"Injustiça é só desequilíbrio?"</strong> Para Platão, sim no plano ético; no político, injustiça é desordem entre classes.</p>
+      <p><strong>"Por que a fraqueza da vontade é um problema?"</strong> Porque, se virtude é conhecimento, ninguém deveria agir mal sabendo o bem — a experiência mostra o contrário.</p></section>
+<section id="conexoes"><h2>Conexões e comparações</h2>
+      <p><strong>Com Aristóteles</strong>: a virtude deixa de ser ordem da alma e passa a ser hábito e meio-termo, mas a ideia de que a ética é formação de caráter permanece.</p>
+      <p><strong>Com Freud</strong>: a tripartição platônica (razão, ânimo, apetite) é frequentemente comparada a ego, superego e id — analogia útil, mas anacrônica; Freud trabalha com instâncias inconscientes.</p>
+      <p><strong>Com o estoicismo</strong>: também localiza a felicidade na ordem interna, mas dispensa a metafísica das Formas e enfatiza o cosmopolitismo.</p>
+      <p><strong>Com a educação emocional contemporânea</strong>: a proposta de educar desejos pela razão dialoga com programas socioemocionais, com o risco de reduzir ética a autogestão.</p>
+      <p><strong>Erro de leitura comum</strong>: opor razão e emoção como inimigas. Em Platão, o ânimo e o apetite precisam ser educados, não eliminados.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>As questões costumam cobrar a relação entre virtude, alma e felicidade, ou a diferença entre prazer e vida boa. Cuidado: Platão não condena o prazer em si; condena o prazer desordenado que domina a alma.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -496,6 +710,26 @@ export const filosofiaAntiga = {
       <section id="potencia"><h2>Potência e ato</h2>
       <p>Para explicar a mudança sem cair no paradoxo eleata, Aristóteles distingue <strong>potência</strong> (<em>dynamis</em>, o que pode vir a ser) e <strong>ato</strong> (<em>energeia</em>, o que já é). A semente é árvore em potência; a árvore é ato. Mudar é passar de potência a ato.</p>
       <p>Isso exige um motor já em ato. Para evitar regresso infinito, Aristóteles postula o <strong>Primeiro Motor Imóvel</strong>: pura atualidade, que move sem ser movido, sendo objeto de desejo e pensamento. É o "deus" aristotélico — não criador, não providencial, mas causa final de todo movimento.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Um carro usado é "o mesmo" carro depois de trocar pneus, bateria e para-choque? O que permanece para que seja o mesmo?</p>
+      <p>Aristóteles responderia com matéria e forma: a matéria muda, a forma (o ser carro deste modelo) permanece.</p>
+      <p>Ele perguntaria também: de que é feito (causa material), quem fez (eficiente), para quê (final), e o que é (formal).</p>
+      <p>Quatro perguntas, um único objeto — é o método aristotélico.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para identidade, ciência, causa e finalidade.</p>
+      <p>Tese possível: "Explicar um fenômeno exige mais de uma causa: reduzir a análise a 'de onde vem' ignora a pergunta sobre a finalidade e o sentido da ação".</p>
+      <p>Potência e ato ajudam a discutir mudança social: uma escola pode ser potência de transformação antes de ser ato.</p>
+      <p>Não diga que Aristóteles "inventou a metafísica": ele sistematizou um campo que Platão já praticava.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Substância é matéria?"</strong> Não só: é o composto de matéria e forma, o indivíduo concreto.</p>
+      <p><strong>"A causa final foi abandonada pela ciência?"</strong> Em grande parte, sim; mas permanece em biologia (função) e em ética (propósito).</p>
+      <p><strong>"Deus entra na metafísica?"</strong> Aristóteles fala de um primeiro motor imóvel, não do Deus pessoal das religiões.</p></section>
+<section id="conexoes"><h2>Conexões e comparações</h2>
+      <p><strong>Com Platão</strong>: as Formas estão separadas; para Aristóteles, a forma está na própria coisa. É a diferença entre dois mundos e um mundo com dois aspectos.</p>
+      <p><strong>Com a ciência moderna</strong>: as causas eficientes e materiais foram priorizadas; a causa final foi abandonada na física, mas sobrevive na biologia funcional e na ética.</p>
+      <p><strong>Com Heidegger</strong>: ele critica a metafísica ocidental por esquecer a pergunta pelo ser, o que mostra que o campo continua em disputa.</p>
+      <p><strong>Com o ENEM</strong>: questões costumam pedir a distinção potência/ato ou a teoria das quatro causas aplicada a exemplos simples.</p>
+      <p><strong>Erro de leitura comum</strong>: tratar "metafísica" como especulação vazia. No vocabulário aristotélico, designa o estudo do ser enquanto ser — a base de qualquer ciência particular.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças frequentes: as quatro causas, potência/ato, comparação com Platão. Não confunda "causa final" com "destino": é a razão de ser de um processo.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -529,6 +763,26 @@ export const filosofiaAntiga = {
       <section id="outros"><h2>Outros elementos</h2>
       <p>Aristóteles também formulou os princípios da identidade, da não contradição (nada pode ser e não ser ao mesmo tempo, no mesmo sentido) e do terceiro excluído. Distinguiu <strong>dedução</strong> (do universal ao particular, necessária) e <strong>indução</strong> (do particular ao universal, provável), além de analisar argumentos dialéticos e retóricos.</p>
       <p>Seu sistema dominou por mais de dois mil anos; a lógica moderna ampliou o instrumental, mas as noções de validade, consistência e forma permanecem.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>"Todo desconto anunciado é real. Este anúncio diz 'desconto'. Logo, é real." O raciocínio é válido — e pode ser falso, se a primeira premissa for falsa.</p>
+      <p>É a distinção central: validade é da forma; verdade é do conteúdo.</p>
+      <p>Anúncios e discursos políticos exploram justamente essa confusão.</p>
+      <p>Identificar a forma de um argumento é a habilidade que a lógica treina.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para argumentação, fake news, discurso de ódio e debates públicos.</p>
+      <p>Tese possível: "Ensinar lógica não garante consenso, mas torna visíveis os saltos argumentativos que sustentam a desinformação".</p>
+      <p>Na sua própria redação, cuidado com generalizações ("todos sabem que") e falsas causas ("desde que X, Y aumentou").</p>
+      <p>Um silogismo bem construído pode ser citado no texto como exemplo de raciocínio dedutivo.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Lógica é matemática?"</strong> Tem estrutura formal comum, mas nasce como instrumento do argumento filosófico.</p>
+      <p><strong>"Quantas figuras tem o silogismo?"</strong> Três figuras clássicas na tradição aristotélica (a quarta é posterior).</p>
+      <p><strong>"Premissa verdadeira garante conclusão verdadeira?"</strong> Se a forma é válida, sim; se a forma é inválida, não.</p></section>
+<section id="conexoes"><h2>Conexões e comparações</h2>
+      <p><strong>Com a lógica moderna</strong>: Frege e Russell formalizam o raciocínio com símbolos e quantificadores, superando o silogismo, mas mantendo a distinção entre forma e conteúdo.</p>
+      <p><strong>Com a retórica</strong>: a lógica busca validade; a retórica, persuasão. Aristóteles escreveu sobre as duas e as considerou complementares.</p>
+      <p><strong>Com a computação</strong>: circuitos lógicos e linguagens de programação herdam a noção de regra formal de inferência.</p>
+      <p><strong>Com o dia a dia</strong>: falácias como "apelo à autoridade" e "falso dilema" aparecem em anúncios e debates; nomeá-las é meio caminho para respondê-las.</p>
+      <p><strong>Erro de leitura comum</strong>: achar que lógica garante verdade. Ela garante transmissão de verdade: se as premissas são verdadeiras e a forma válida, a conclusão é verdadeira.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Questões pedem identificar a estrutura do silogismo, distinguir validade de verdade ou apontar falácias. Leia sempre a conclusão: muitos erros vêm de aceitar uma conclusão que extrapola as premissas.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -559,6 +813,26 @@ export const filosofiaAntiga = {
       <section id="amizade"><h2>Amizade e vida política</h2>
       <p>Dedica dois livros à amizade. Há três tipos: por utilidade, por prazer e por virtude — esta última é duradoura, pois ama o outro pelo que ele é. Amigos virtuosos se tornam melhores, e a amizade é condição da vida boa: ninguém escolheria viver sozinho com todos os bens.</p>
       <p>Como o humano é animal político, a ética se completa na política: as leis e instituições formam o caráter dos cidadãos.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Dois estudantes tiram a mesma nota. Um estudou por medo do castigo; o outro, por interesse genuíno. A nota é igual, a disposição não.</p>
+      <p>Aristóteles diria que só o segundo age virtuosamente, porque escolheu o fim e sente prazer nisso.</p>
+      <p>A virtude exige hábito repetido, não ato isolado.</p>
+      <p>Por isso a ética é uma espécie de treino, não de prova.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para educação, trabalho, cidadania e formação de caráter.</p>
+      <p>Tese possível: "Formar cidadãos não é ensinar regras, mas cultivar hábitos: como mostra Aristóteles, a virtude se aprende praticando".</p>
+      <p>O meio-termo é útil contra extremos em políticas públicas: nem abstinência total, nem liberação sem critério.</p>
+      <p>Amizade (philia) rende parágrafos sobre vínculos, redes sociais e comunidade.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Meio-termo é mediocridade?"</strong> Não: é o ponto adequado à situação, definido pela prudência, e pode exigir atos radicais.</p>
+      <p><strong>"Por que a virtude precisa de bens exteriores?"</strong> Porque uma vida boa exige condições mínimas (saúde, recursos, amigos).</p>
+      <p><strong>"Aristóteles é relativista?"</strong> Não: há um bem objetivo (a atividade conforme a virtude), ainda que sua realização varie.</p></section>
+<section id="conexoes"><h2>Conexões e comparações</h2>
+      <p><strong>Com Sócrates e Platão</strong>: a virtude continua ligada ao conhecimento, mas Aristóteles acrescenta o hábito — não basta saber o bem, é preciso treinar a ação.</p>
+      <p><strong>Com Kant</strong>: o dever substitui a eudaimonia como critério. Kant rejeitaria fazer do bem-estar a medida da moral.</p>
+      <p><strong>Com o utilitarismo</strong>: também olha consequências, mas calcula prazer e dor; Aristóteles avalia o caráter de quem age.</p>
+      <p><strong>Com a virtude no debate público</strong>: a ética das virtudes inspira discussões sobre corrupção (que tipo de pessoa se forma em ambientes de impunidade) e educação.</p>
+      <p><strong>Erro de leitura comum</strong>: confundir meio-termo com "ficar em cima do muro". A virtude é excelência; o meio é entre dois vícios, não entre duas opiniões.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Peças comuns: meio-termo, hábito, phronesis, diferença com Sócrates/Platão. Erro frequente: tratar o meio como "moderação em tudo" — em algumas ações (como o adultério), não há meio.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -593,6 +867,26 @@ export const filosofiaAntiga = {
       <p>As revoluções, para ele, nascem da desigualdade percebida e da ambição de grupos que se sentem injustiçados — análise ainda hoje citada.</p></section>
       <section id="comparacao"><h2>Platão × Aristóteles</h2>
       <p>Platão constrói a cidade ideal a partir de um modelo matemático-moral e propõe governantes sem propriedade. Aristóteles é empirista: coleta 158 constituições, classifica e compara, buscando o que é realizável. Um é utópico-normativo; o outro, comparativo-institucional.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Uma associação de moradores que se organiza para resolver um problema de saneamento age politicamente, não por imposição de um chefe.</p>
+      <p>Aristóteles veria ali o animal político em ação: a fala e a deliberação em torno do bem comum.</p>
+      <p>Uma comunidade que só obedece pode ser eficiente, mas não é política no sentido próprio.</p>
+      <p>A pergunta "quem é cidadão?" depende, então, de quem participa da deliberação.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para participação, voto, representação e desigualdade.</p>
+      <p>Tese possível: "Se o ser humano se realiza na pólis, a exclusão política não é apenas injustiça: é impedimento do próprio desenvolvimento humano".</p>
+      <p>A classificação dos regimes ajuda a argumentar sobre tirania e demagogia.</p>
+      <p>Use a crítica à escravidão natural com honestidade: Aristóteles a defendeu; a tarefa é explicar o argumento e apontar seus limites históricos.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Animal político significa que gostamos de política?"</strong> Não: significa que só nos realizamos em comunidade organizada por leis e fala.</p>
+      <p><strong>"Qual o melhor regime para Aristóteles?"</strong> A politeia (governo da classe média), como forma estável e moderada.</p>
+      <p><strong>"Escravidão natural é aceitável?"</strong> É tese histórica e hoje rejeitada; serve para entender como o pensamento é limitado por seu tempo.</p></section>
+<section id="conexoes"><h2>Conexões e comparações</h2>
+      <p><strong>Com Platão</strong>: o governo dos sábios cede lugar ao governo das leis e da classe média; Aristóteles é mais empírico, comparando constituições reais.</p>
+      <p><strong>Com Hobbes e Locke</strong>: o contrato social moderno substitui a pólis por indivíduos que firmam acordo; a pergunta sobre a origem do poder muda.</p>
+      <p><strong>Com Maquiavel</strong>: ambos analisam regimes concretos, mas Aristóteles busca o bem comum, e Maquiavel descreve a conquista do poder.</p>
+      <p><strong>Com o Brasil</strong>: a ideia de que a política forma o humano sustenta a defesa de espaços de participação (conselhos, orçamento participativo).</p>
+      <p><strong>Erro de leitura comum</strong>: reduzir Aristóteles a "defensor da escravidão". A escravidão natural é uma tese dele, hoje rejeitada, e não resume sua teoria política.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: animal político, classificação dos regimes, diferença com Platão. Cuidado com o sentido de "democracia" em Aristóteles, que difere do atual.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -626,6 +920,26 @@ export const filosofiaAntiga = {
       <p>A unidade de ação é essencial: uma história completa, com começo, meio e fim. As "três unidades" (ação, tempo, lugar) são sistematizadas depois, por comentadores.</p></section>
       <section id="retorica"><h2>Retórica</h2>
       <p>A retórica é a arte de encontrar os meios de persuasão disponíveis: <strong>ethos</strong> (caráter do orador), <strong>pathos</strong> (emoções da audiência) e <strong>logos</strong> (argumento). Não é manipulação: é o uso racional da palavra em assembleias e tribunais, indispensável na vida pública.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Você assiste a uma série triste e sai aliviado, como se tivesse resolvido algo. Isso é próximo da catarse aristotélica.</p>
+      <p>E quando um filme "parece real" e você se emociona, está experimentando a mímese como verossimilhança.</p>
+      <p>A estética aristotélica não julga o belo pelo gosto pessoal: analisa como a obra produz efeito.</p>
+      <p>Arte, aqui, é conhecimento por imitação verossímil.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para cultura, entretenimento, arte e ciência.</p>
+      <p>Tese possível: "A arte não é ornamento: ao imitar a ação humana, ela nos permite compreender conflitos que a experiência cotidiana não organiza".</p>
+      <p>A distinção entre saber o quê (experiência) e saber por quê (ciência) é boa base para parágrafos sobre educação.</p>
+      <p>Cuidado com "catarse" usada como sinônimo de "desabafo": no texto aristotélico, é efeito da obra trágica.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Mímese é copiar?"</strong> Não: é imitar a ação de modo verossímil, criando uma estrutura compreensível.</p>
+      <p><strong>"Aristóteles fez experimentos?"</strong> Fez observação sistemática (biologia), mas não experimentos controlados modernos.</p>
+      <p><strong>"Por que a tragédia é superior à história?"</strong> Porque trata do possível e do universal, enquanto a história narra o particular.</p></section>
+<section id="conexoes"><h2>Conexões e comparações</h2>
+      <p><strong>Com Platão</strong>: a arte, que era cópia de cópia e devia ser controlada, ganha estatuto positivo em Aristóteles, que a analisa como forma de conhecimento.</p>
+      <p><strong>Com a ciência moderna</strong>: a observação sistemática de Aristóteles é ancestral do método científico, ainda que lhe faltem experimentos e matematização.</p>
+      <p><strong>Com a teoria literária</strong>: a Poética funda a análise de narrativa — unidade de ação, verossimilhança, reviravolta — usada até em roteiros de cinema.</p>
+      <p><strong>Com o ENEM</strong>: questões costumam pedir a diferença entre experiência, arte e ciência, ou o sentido de catarse.</p>
+      <p><strong>Erro de leitura comum</strong>: traduzir catarse como "purificação moral". O sentido é mais técnico: a obra produz alívio e compreensão das emoções representadas.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Costuma cair a catarse, a mímese, a diferença poesia/história ou a classificação das ciências. Evite definir catarse como "lição moral" ou "diversão".</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -660,6 +974,26 @@ export const filosofiaAntiga = {
       <section id="atualidade"><h2>Atualidade</h2>
       <p>O estoicismo inspirou a terapia cognitivo-comportamental: não são os fatos que nos perturbam, mas as interpretações que fazemos deles. Também circula em versões populares simplificadas, que às vezes trocam a ética pela busca de produtividade individual.</p>
       <p>Crítica pertinente: enfatizar o controle individual pode levar a resignação diante de injustiças coletivas — e os estoicos antigos respondiam com o dever de justiça e o cosmopolitismo.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Você perde o ônibus. Pode passar o dia irritado com o motorista — algo fora do seu controle — ou reorganizar o dia e sair mais cedo amanhã.</p>
+      <p>A dicotomia do controle não promete que nada ruim acontece: promete que a perturbação depende do juízo que fazemos.</p>
+      <p>É por isso que o estoicismo virou linguagem de autoajuda — e por isso precisa ser lido com cuidado.</p>
+      <p>A meta antiga não era produtividade, mas tranquilidade diante do destino.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para saúde mental, frustração, resiliência e consumo.</p>
+      <p>Tese possível: "Se tudo é urgente, o estoicismo oferece um critério: distinguir o que depende de nós do que apenas nos afeta".</p>
+      <p>Contraste produtivo: estoicismo (aceitar o destino) × existencialismo (transformar a situação).</p>
+      <p>Evite o uso individualista: Marco Aurélio era imperador e falava de dever público, não de sucesso pessoal.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Estoico é quem não sente nada?"</strong> Não: é quem não é escravizado pelas paixões; sentimentos permanecem.</p>
+      <p><strong>"É conformismo político?"</strong> Pode virar, mas a tradição tinha forte sentido de dever cívico.</p>
+      <p><strong>"Quem são os principais nomes?"</strong> Zenão de Cítio (fundador), Epicteto, Sêneca e Marco Aurélio.</p></section>
+<section id="conexoes"><h2>Conexões e comparações</h2>
+      <p><strong>Com o epicurismo</strong>: os dois buscam ataraxia, mas o estoico aceita o destino cósmico, enquanto Epicuro afasta o medo dos deuses e da morte.</p>
+      <p><strong>Com o cinismo</strong>: compartilham a autossuficiência e o cosmopolitismo; o estoico, porém, aceita a vida social e o dever público.</p>
+      <p><strong>Com o cristianismo</strong>: a providência estoica facilitou o diálogo com a teologia cristã; Sêneca foi lido por padres da Igreja.</p>
+      <p><strong>Com Descartes</strong>: a máxima "vencer a si mesmo antes de vencer a fortuna" ecoa a dicotomia do controle, mas com outro fundamento metafísico.</p>
+      <p><strong>Erro de leitura comum</strong>: confundir aceitação do destino com passividade política. Epicteto era escravo e insistia na dignidade interior; Marco Aurélio governava um império.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: virtude como único bem, dicotomia do controle, apatheia, cosmopolitismo. Erro frequente: confundir apatia estoica com indiferença afetiva.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -693,6 +1027,26 @@ export const filosofiaAntiga = {
       <section id="mal-entendido"><h2>Mal-entendidos</h2>
       <p>"Epicurista" hoje significa quem busca prazeres refinados e luxo — quase o oposto do que Epicuro ensinava. Ele recomendava água e pão simples, e considerava o luxo uma armadilha que cria dependência.</p>
       <p>Outra confusão: chamar o epicurismo de egoísmo. A amizade e a justiça (um pacto de não prejudicar nem ser prejudicado) são partes centrais da doutrina.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Um jantar simples com amigos próximos, sem pressa nem cobrança, pode render mais prazer duradouro do que uma noite caríssima e vazia.</p>
+      <p>Epicuro chamaria o primeiro de prazer catastemático: repouso, ausência de dor; o segundo, de prazer em movimento, que logo se esgota.</p>
+      <p>A escolha não é entre prazer e dever: é entre prazeres que se sustentam e prazeres que se destroem.</p>
+      <p>Daí a moderação — por cálculo, não por moralismo.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para consumo, ansiedade, felicidade e trabalho.</p>
+      <p>Tese possível: "Se a felicidade é ausência de perturbação, o consumismo promete justamente o contrário: desejo renovado sem descanso".</p>
+      <p>Contraste: epicurismo (evitar a dor) × hedonismo vulgar (maximizar estímulos).</p>
+      <p>Use o "remédio quádruplo" como síntese memorizável no parágrafo de conclusão.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"Epicuro defendia orgias?"</strong> Não: recomendava pão, água e amizade; luxo apenas se não trouxesse perturbação.</p>
+      <p><strong>"'Epicurismo' e 'epicureísmo' são a mesma coisa?"</strong> Sim, variação de tradução do mesmo termo.</p>
+      <p><strong>"Por que negar a política?"</strong> Porque a vida pública gera perturbação; o jardim era refúgio, não programa de governo.</p></section>
+<section id="conexoes"><h2>Conexões e comparações</h2>
+      <p><strong>Com o estoicismo</strong>: ambas são éticas da tranquilidade, mas Epicuro nega providência e destino; o universo é átomos e vazio, e os deuses não interferem.</p>
+      <p><strong>Com o hedonismo moderno</strong>: o consumo ilimitado inverteria a proposta epicurista, que busca reduzir desejos em vez de satisfazê-los.</p>
+      <p><strong>Com Lucrécio</strong>: o poema <em>De rerum natura</em> difundiu o epicurismo em Roma e influenciou a ciência moderna ao propor explicação natural sem intervenção divina.</p>
+      <p><strong>Com a saúde mental</strong>: a ideia de que muitos sofrimentos vêm de opiniões falsas (sobre morte, deuses e futuro) dialoga com terapias cognitivas.</p>
+      <p><strong>Erro de leitura comum</strong>: ler "prazer" como busca de intensidade. Epicuro valoriza o prazer estável, que resulta da ausência de dor e perturbação.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: prazer como ausência de dor, ataraxia, classificação dos desejos, comparação com estoicismo. Atenção: epicurismo é materialista e não é hedonismo de excesso.</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -727,6 +1081,26 @@ export const filosofiaAntiga = {
       <section id="legado"><h2>Influência e limites</h2>
       <p>O estoicismo herdou a autossuficiência e a ideia de viver conforme a natureza, mas rejeitou a provocação e o desprezo pelas convenções úteis. Nietzsche viu nos cínicos uma honestidade radical; Foucault usou a parrhesia para pensar a coragem da verdade.</p>
       <p>Limites: a recusa total das convenções pode ser socialmente inviável; a ênfase individual deixa pouco espaço para reformas coletivas; e a exibição do desprezo pode virar vaidade às avessas.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Um influenciador que ostenta relógios e outro que anda descalço e diz que o relógio não mede nada além da própria vaidade.</p>
+      <p>O segundo gesto tem parentesco com Diógenes, que vivia num barril e respondia com ironia aos poderosos.</p>
+      <p>Mas atenção: o cinismo antigo não é "não acreditar em nada"; é viver conforme a natureza contra as convenções.</p>
+      <p>O cinismo moderno (descrença, egoísmo) é quase o oposto.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para consumismo, hipocrisia social, liberdade de expressão e moralismo.</p>
+      <p>Tese possível: "A provocação cínica lembra que muitas normas sociais são convenções — mas viver sem nenhuma convenção pode ser tão opressivo quanto obedecer a todas".</p>
+      <p>A parrhesia (falar a verdade sem temor) rende parágrafos sobre coragem civil.</p>
+      <p>Distinga sempre cinismo antigo de cinismo moderno, ou o texto fica ambíguo.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"'Cínico' é insulto?"</strong> Hoje, sim; na Antiguidade designava uma escola filosófica.</p>
+      <p><strong>"Eles eram pobres por necessidade?"</strong> Por escolha: a pobreza era exercício de autossuficiência.</p>
+      <p><strong>"Diógenes existiu?"</strong> Sim, séc. IV a.C., mas muitas anedotas são lendárias.</p></section>
+<section id="conexoes"><h2>Conexões e comparações</h2>
+      <p><strong>Com Sócrates</strong>: Diógenes foi chamado de "Sócrates louco"; herda a ironia e o cuidado com a alma, radicalizando a recusa das convenções.</p>
+      <p><strong>Com o estoicismo</strong>: Zenão, fundador do estoicismo, foi aluno de Crates, cínico — daí a continuidade entre autossuficiência e cosmopolitismo.</p>
+      <p><strong>Com Nietzsche</strong>: a crítica da moral vigente e o elogio da vida como experimento têm parentesco com a provocação cínica.</p>
+      <p><strong>Com a arte e a política</strong>: a parrhesia inspira práticas de intervenção urbana e humor crítico.</p>
+      <p><strong>Erro de leitura comum</strong>: associar cinismo antigo ao cinismo atual (descrença e egoísmo). O antigo é uma ética exigente de despojamento.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: autarkeia, physis × nomos, cosmopolitismo, anedotas de Diógenes. Não confunda cinismo antigo (filosofia de vida) com "cinismo" no sentido atual (descrença e descaramento).</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
@@ -761,6 +1135,26 @@ export const filosofiaAntiga = {
       <section id="criticas"><h2>Críticas e defesa</h2>
       <p>A objeção clássica: se nada se pode afirmar, então "nada se pode afirmar" também não pode ser afirmado — o ceticismo se autorrefuta. Sexto responde que a frase é um remédio que se elimina junto com a doença, como uma escada que se abandona depois da subida.</p>
       <p>Outra crítica: a suspensão total é psicologicamente impossível; agimos assumindo riscos e verdades provisórias.</p></section>
+<section id="cotidiano"><h2>Um exemplo concreto do cotidiano</h2>
+      <p>Duas reportagens confiáveis dão versões opostas de um fato. Você investiga e continua sem certeza.</p>
+      <p>O cético antigo sugere: suspenda o juízo e observe o efeito disso na sua tranquilidade.</p>
+      <p>Não é indiferença: é reconhecer que a perturbação vem da pressa em afirmar.</p>
+      <p>A suspensão (epoché) é uma prática, não uma conclusão.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Repertório para fake news, polarização e limites do conhecimento.</p>
+      <p>Tese possível: "Diante da enxurrada de informações contraditórias, suspender o juízo pode ser mais responsável que aderir rapidamente a uma versão".</p>
+      <p>Contraste: ceticismo antigo (busca tranquilidade) × dúvida cartesiana (busca fundamento seguro).</p>
+      <p>Cuidado com o uso de "cético" como sinônimo de "negacionista": o ceticismo antigo suspende todas as afirmações, não apenas as que desagradam.</p></section>
+      <section id="duvidas"><h2>Perguntas que todo iniciante faz</h2>
+      <p><strong>"O cético não vive então?"</strong> Vive seguindo aparências, hábitos e costumes, sem afirmar que são verdadeiros.</p>
+      <p><strong>"Pirro escreveu?"</strong> Nada; conhecemos por Timon e Sexto Empírico.</p>
+      <p><strong>"Ceticismo é niilismo?"</strong> Não: o cético não afirma que nada tem valor; apenas não dogmatiza sobre isso.</p></section>
+<section id="conexoes"><h2>Conexões e comparações</h2>
+      <p><strong>Com Sócrates</strong>: ambos reconhecem a própria ignorância; o cético extrai disso a suspensão, Sócrates, a continuidade da busca.</p>
+      <p><strong>Com Descartes</strong>: a dúvida cartesiana é metódica e visa um fundamento indubitável; a cética é um fim em si, buscando tranquilidade.</p>
+      <p><strong>Com Hume</strong>: o empirismo radical leva a conclusões céticas sobre causalidade, mostrando que a tradição pirrônica atravessa a modernidade.</p>
+      <p><strong>Com a ciência</strong>: o ceticismo organizado (dúvida sistemática, revisão por pares) é diferente do ceticismo absoluto antigo, mas herda sua prudência.</p>
+      <p><strong>Erro de leitura comum</strong>: supor que o cético antigo não age. Ele age conforme as aparências e os costumes, sem afirmar que são verdadeiros.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: epoché, isostheneia, ataraxia, trilema de Agripa, diferença em relação a Descartes. Evite dizer que o cético "não acredita em nada" ou "não age".</p></section>
       <section id="sintese"><h2>Síntese para estudar</h2>
