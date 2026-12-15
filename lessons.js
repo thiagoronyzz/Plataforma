@@ -120,7 +120,8 @@ import { geografiaNaturezaGeologia1 } from './lessons-geografia-natureza-geologi
 import { geografiaNaturezaGeologia2 } from './lessons-geografia-natureza-geologia-2.js';
 import { geografiaNaturezaClima1 } from './lessons-geografia-natureza-clima-1.js';
 import { geografiaNaturezaClima2 } from './lessons-geografia-natureza-clima-2.js';
-import { geografiaNaturezaBiomas } from './lessons-geografia-natureza-biomas.js';
+import { geografiaNaturezaBiomas1 } from './lessons-geografia-natureza-biomas-1.js';
+import { geografiaNaturezaBiomas2 } from './lessons-geografia-natureza-biomas-2.js';
 import { geografiaNaturezaGestao } from './lessons-geografia-natureza-gestao.js';
 import { filosofiaAntiga } from './lessons-filosofia-antiga.js';
 import { filosofiaMedievalModerna } from './lessons-filosofia-medieval-moderna.js';
@@ -304,7 +305,8 @@ export const lessons = {
   ...geografiaNaturezaGeologia2,
   ...geografiaNaturezaClima1,
   ...geografiaNaturezaClima2,
-  ...geografiaNaturezaBiomas,
+  ...geografiaNaturezaBiomas1,
+  ...geografiaNaturezaBiomas2,
   ...geografiaNaturezaGestao,
   ...filosofiaAntiga,
   ...filosofiaMedievalModerna,
