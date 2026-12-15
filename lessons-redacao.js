@@ -2,9 +2,25 @@
 import { redacaoParte1 } from './lessons-redacao-1.js';
 import { redacaoParte2 } from './lessons-redacao-2.js';
 import { redacaoParte3 } from './lessons-redacao-3.js';
+import { redacaoParte4 } from './lessons-redacao-4.js';
+import { redacaoParte5 } from './lessons-redacao-5.js';
+import { redacaoParte6 } from './lessons-redacao-6.js';
+import { redacaoParte7 } from './lessons-redacao-7.js';
+import { redacaoParte8 } from './lessons-redacao-8.js';
+import { redacaoParte9 } from './lessons-redacao-9.js';
+import { redacaoParte10 } from './lessons-redacao-10.js';
+import { redacaoParte11 } from './lessons-redacao-11.js';
 
 export const redacao = {
   ...redacaoParte1,
   ...redacaoParte2,
-  ...redacaoParte3
+  ...redacaoParte3,
+  ...redacaoParte4,
+  ...redacaoParte5,
+  ...redacaoParte6,
+  ...redacaoParte7,
+  ...redacaoParte8,
+  ...redacaoParte9,
+  ...redacaoParte10,
+  ...redacaoParte11
 };
