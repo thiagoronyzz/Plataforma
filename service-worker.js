@@ -1,4 +1,4 @@
-const CACHE_NAME = 'trilha-enem-2027-v65';
+const CACHE_NAME = 'trilha-enem-2027-v66';
 const APP_FILES = [
   '/',
   '/index.html',
@@ -178,8 +178,15 @@ self.addEventListener('fetch', (event) => {
     }).catch(() => caches.match('/index.html')));
     return;
   }
-  event.respondWith(caches.match(event.request).then((cached) => cached || fetch(event.request).then((response) => {
+  if (event.request.destination === 'image') {
+    event.respondWith(caches.match(event.request).then((cached) => cached || fetch(event.request).then((response) => {
+      if (response.ok) caches.open(CACHE_NAME).then((cache) => cache.put(event.request, response.clone()));
+      return response;
+    })));
+    return;
+  }
+  event.respondWith(fetch(event.request).then((response) => {
     if (response.ok) caches.open(CACHE_NAME).then((cache) => cache.put(event.request, response.clone()));
     return response;
-  })));
+  }).catch(() => caches.match(event.request)));
 });
