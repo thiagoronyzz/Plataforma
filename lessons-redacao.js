@@ -16,6 +16,13 @@ import { redacaoParte14 } from './lessons-redacao-14.js';
 import { redacaoParte15 } from './lessons-redacao-15.js';
 import { redacaoParte16 } from './lessons-redacao-16.js';
 import { redacaoParte17 } from './lessons-redacao-17.js';
+import { redacaoParte18 } from './lessons-redacao-18.js';
+import { redacaoParte19 } from './lessons-redacao-19.js';
+import { redacaoParte20 } from './lessons-redacao-20.js';
+import { redacaoParte21 } from './lessons-redacao-21.js';
+import { redacaoParte22 } from './lessons-redacao-22.js';
+import { redacaoParte23 } from './lessons-redacao-23.js';
+import { redacaoParte24 } from './lessons-redacao-24.js';
 
 export const redacao = {
   ...redacaoParte1,
@@ -34,5 +41,12 @@ export const redacao = {
   ...redacaoParte14,
   ...redacaoParte15,
   ...redacaoParte16,
-  ...redacaoParte17
+  ...redacaoParte17,
+  ...redacaoParte18,
+  ...redacaoParte19,
+  ...redacaoParte20,
+  ...redacaoParte21,
+  ...redacaoParte22,
+  ...redacaoParte23,
+  ...redacaoParte24
 };
