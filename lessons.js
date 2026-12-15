@@ -80,8 +80,10 @@ import { historiaAfricaAsia } from './lessons-historia-africa-asia.js';
 import { geografiaCapitalismo } from './lessons-geografia-capitalismo.js';
 import { geografiaIndustria } from './lessons-geografia-industria.js';
 import { geografiaGlobalizacao } from './lessons-geografia-globalizacao.js';
-import { linguagensLEM } from './lessons-linguagens-lem.js';
-import { linguagensCorpo } from './lessons-linguagens-corpo.js';
+import { linguagensLema } from './lessons-linguagens-lem-1.js';
+import { linguagensLemb } from './lessons-linguagens-lem-2.js';
+import { linguagensCorpoA } from './lessons-linguagens-corpo-1.js';
+import { linguagensCorpoB } from './lessons-linguagens-corpo-2.js';
 import { linguagensLinguagem } from './lessons-linguagens-linguagem.js';
 import { linguagensVariacao } from './lessons-linguagens-variacao.js';
 import { linguagensVariacao2 } from './lessons-linguagens-variacao-2.js';
@@ -306,8 +308,10 @@ export const lessons = {
   ...sociologiaCultura,
   ...sociologiaTrabalhoPoder,
   ...sociologiaBrasil,
-  ...linguagensLEM,
-  ...linguagensCorpo,
+  ...linguagensLema,
+  ...linguagensLemb,
+  ...linguagensCorpoA,
+  ...linguagensCorpoB,
   ...linguagensLinguagem,
   ...linguagensVariacao,
   ...linguagensVariacao2,
