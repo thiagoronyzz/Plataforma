@@ -107,6 +107,7 @@ import { sociologiaCultura } from './lessons-sociologia-cultura.js';
 import { sociologiaTrabalhoPoder } from './lessons-sociologia-trabalho-poder.js';
 import { sociologiaBrasil } from './lessons-sociologia-brasil.js';
 import { linguagensDerivados } from './lessons-linguagens-derivados.js';
+import { redacao } from './lessons-redacao.js';
 import { redacaoDerivados } from './lessons-redacao-derivados.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
 import { fisicaTermologia1 } from './lessons-fisica-termologia-1.js';
@@ -296,5 +297,6 @@ export const lessons = {
   ...geografiaDerivados,
   ...filosofiaSociologiaDerivados,
   ...linguagensDerivados,
+  ...redacao,
   ...redacaoDerivados
 };
