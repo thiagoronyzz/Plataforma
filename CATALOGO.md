@@ -1,6 +1,6 @@
 # Catálogo: como os temas e os subtópicos foram definidos
 
-O catálogo tem 1.042 subtópicos em 63 temas, distribuídos em 10 matérias, com 750 aulas
+O catálogo tem 1.042 subtópicos em 63 temas, distribuídos em 10 matérias, com 821 aulas
 publicadas. Cada tema declara as competências e habilidades da Matriz de Referência do Enem (INEP/MEC, 2026) que
 desenvolve, e a estrutura segue os campos de conhecimento da BNCC do Ensino Médio. A origem da lista inicial está descrita
 em [NOTICE.md](NOTICE.md); este documento trata da estrutura atual e da rastreabilidade de cada item.
@@ -84,11 +84,11 @@ em [NOTICE.md](NOTICE.md); este documento trata da estrutura atual e da rastreab
 
 ### Filosofia — Ciências humanas e suas tecnologias (5 temas, 73 subtópicos)
 
-- **Filosofia Antiga** (23 subtópicos, 0 com aula)
-- **Filosofia Medieval e Renascentista** (6 subtópicos, 0 com aula)
-- **Filosofia Moderna** (14 subtópicos, 1 com aula)
-- **Século XIX: Hegel, Marx e Nietzsche** (14 subtópicos, 0 com aula)
-- **Filosofia Contemporânea** (16 subtópicos, 1 com aula)
+- **Filosofia Antiga** (23 subtópicos, 23 com aula)
+- **Filosofia Medieval e Renascentista** (6 subtópicos, 6 com aula)
+- **Filosofia Moderna** (14 subtópicos, 14 com aula)
+- **Século XIX: Hegel, Marx e Nietzsche** (14 subtópicos, 14 com aula)
+- **Filosofia Contemporânea** (16 subtópicos, 16 com aula)
 
 ### Sociologia — Ciências humanas e suas tecnologias (4 temas, 77 subtópicos)
 
@@ -123,11 +123,11 @@ em [NOTICE.md](NOTICE.md); este documento trata da estrutura atual e da rastreab
 | Biologia | 98 | 98 | completa |
 | História | 112 | 112 | completa |
 | Geografia | 124 | 124 | completa |
-| Filosofia | 2 | 73 | em produção |
+| Filosofia | 73 | 73 | completa |
 | Sociologia | 2 | 77 | em produção |
 | Linguagens | 17 | 92 | em produção |
 | Redação | 2 | 73 | em produção |
-| **Total** | **750** | **1.042** | em produção |
+| **Total** | **821** | **1.042** | em produção |
 
 ## Base curricular: ancoragem na matriz do Enem
 

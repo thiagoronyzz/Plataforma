@@ -96,6 +96,10 @@ import { geografiaNaturezaGeologia } from './lessons-geografia-natureza-geologia
 import { geografiaNaturezaClima } from './lessons-geografia-natureza-clima.js';
 import { geografiaNaturezaBiomas } from './lessons-geografia-natureza-biomas.js';
 import { geografiaNaturezaGestao } from './lessons-geografia-natureza-gestao.js';
+import { filosofiaAntiga } from './lessons-filosofia-antiga.js';
+import { filosofiaMedievalModerna } from './lessons-filosofia-medieval-moderna.js';
+import { filosofiaSeculoXix } from './lessons-filosofia-seculo-xix.js';
+import { filosofiaContemporanea } from './lessons-filosofia-contemporanea.js';
 import { filosofiaSociologiaDerivados } from './lessons-filosofia-sociologia-derivados.js';
 import { linguagensDerivados } from './lessons-linguagens-derivados.js';
 import { redacaoDerivados } from './lessons-redacao-derivados.js';
@@ -268,6 +272,10 @@ export const lessons = {
   ...geografiaNaturezaClima,
   ...geografiaNaturezaBiomas,
   ...geografiaNaturezaGestao,
+  ...filosofiaAntiga,
+  ...filosofiaMedievalModerna,
+  ...filosofiaSeculoXix,
+  ...filosofiaContemporanea,
   ...linguagensLEM,
   ...linguagensCorpo,
   ...matematicaDerivados,
