@@ -82,6 +82,7 @@ import { geografiaIndustria } from './lessons-geografia-industria.js';
 import { geografiaGlobalizacao } from './lessons-geografia-globalizacao.js';
 import { linguagensLEM } from './lessons-linguagens-lem.js';
 import { linguagensCorpo } from './lessons-linguagens-corpo.js';
+import { linguagensLinguagem } from './lessons-linguagens-linguagem.js';
 import { matematicaDerivados } from './lessons-matematica-derivados.js';
 import { fisicaDerivados } from './lessons-fisica-derivados.js';
 import { quimicaDerivados } from './lessons-quimica-derivados.js';
@@ -286,6 +287,7 @@ export const lessons = {
   ...sociologiaBrasil,
   ...linguagensLEM,
   ...linguagensCorpo,
+  ...linguagensLinguagem,
   ...matematicaDerivados,
   ...fisicaDerivados,
   ...quimicaDerivados,
