@@ -452,18 +452,56 @@ export const sociologiaBrasil = {
     ]
   },
   'sociologia::Sociologia Brasileira e Contemporânea::Anthony Giddens': {
-    intro: 'Giddens propõe a teoria da estruturação: estrutura e ação se produzem mutuamente, sem determinação de um lado.',
+    intro: 'Giddens (1938–) é o sociólogo da modernidade tardia: para ele, a vida social atual é marcada por desencaixe, reflexividade e risco fabricado — não por "fim da modernidade", mas por sua radicalização.',
     article: `
-      <section id="estruturacao"><h2>Estruturação</h2>
-      <p>Estruturas são regras e recursos que existem nas práticas: ao agir, as pessoas reproduzem e transformam instituições. Dualidade da estrutura, não dualismo.</p>
-      <p>Agência é limitada, mas real — há margem para mudança.</p></section>
-      <section id="modernidade"><h2>Modernidade</h2>
-      <p>Modernidade tardia: desencaixe (relações separadas de tempo e espaço), reflexividade institucional e riscos fabricados, como crise climática.</p>
-      <p>Confiança em sistemas peritos (medicina, aviação) substitui relações face a face.</p></section>
-      <section id="politica"><h2>Política</h2>
-      <p>Terceira via: conciliar mercado e justiça social, com ênfase em investimento e capacitação. Também escreveu sobre sexualidade, intimidade e globalização.</p>
-      <p>É um dos autores mais citados nos currículos escolares.</p></section>`,
-    review: `<h2>Revisão · Giddens</h2><ul><li>Dualidade da estrutura.</li><li>Desencaixe e reflexividade.</li><li>Riscos fabricados.</li><li>Terceira via.</li></ul><p><strong>Teste rápido:</strong> estrutura é regra e recurso nas práticas.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um relacionamento que dura um ano é chamado de "namoro sério"; decisões de carreira mudam três vezes na vida; notícias de risco climático se acumulam.</p>
+      <p>Giddens diria: a modernidade radicalizou a si mesma, tirando a estabilidade que ela própria prometeu.</p>
+      <p>Ele é autor de As consequências da modernidade (1990) e Modernidade e identidade (1991), além da teoria da estruturação.</p>
+      <p>Em outras palavras: não saímos da modernidade — vivemos a fase em que ela se torna reflexiva.</p></section>
+      <section id="estruturacao"><h2>Teoria da estruturação</h2>
+      <p>Crítica ao dualismo estrutura/ação: estrutura e ação se produzem mutuamente.</p>
+      <p>As estruturas são "regras e recursos" que existem apenas na prática: ao agir, as pessoas reproduzem ou transformam.</p>
+      <p>Dualidade da estrutura: a estrutura é, ao mesmo tempo, meio e resultado da ação.</p>
+      <p>Consequência: há margem para mudança, mas dentro de condições herdadas.</p></section>
+      <section id="desencaixe"><h2>Desencaixe e tempo-espaço</h2>
+      <p><strong>Desencaixe</strong>: relações sociais são retiradas de contextos locais e reorganizadas em escalas maiores.</p>
+      <p>Mecanismos: <strong>fichas simbólicas</strong> (dinheiro, que permite troca sem confiança pessoal) e <strong>sistemas peritos</strong> (conhecimento técnico em que confiamos sem conhecer: avião, remédio, elevador).</p>
+      <p>Vida social passa a depender de sistemas especializados, não de relações face a face.</p>
+      <p>A confiança se desloca das pessoas para instituições abstratas.</p></section>
+      <section id="reflexividade"><h2>Reflexividade</h2>
+      <p>A sociedade passa a usar conhecimento sobre si mesma para se transformar: pesquisas, indicadores, políticas, rankings.</p>
+      <p>Isso gera instabilidade: cada novo dado reorienta comportamentos e invalida o próprio dado.</p>
+      <p>Exemplo: previsões econômicas mudam decisões de investimento, alterando o resultado previsto.</p>
+      <p>É a "dupla hermenêutica" entre ciência social e vida social.</p></section>
+      <section id="risco"><h2>Sociedade de risco</h2>
+      <p>Giddens, junto com Ulrich Beck, descreve riscos fabricados: produzidos pela própria modernização (poluição, pandemias, crise climática).</p>
+      <p>Diferem dos riscos naturais tradicionais: são globais, invisíveis e dependem de conhecimento especializado para serem percebidos.</p>
+      <p>Isso cria conflito sobre quem define o risco e quem paga por ele.</p>
+      <p>Confiança em sistemas peritos se torna condição da vida cotidiana.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um aplicativo de transporte: confiamos no motorista sem conhecê-lo porque confiamos no sistema (cadastro, rastreamento, avaliação, seguro).</p>
+      <p>É sistema perito em ação, com ficha simbólica (pagamento) e desencaixe (relação mediada por plataforma).</p>
+      <p>Quando o sistema falha, a confiança se converte em desconfiança generalizada.</p>
+      <p>Por isso regulação e transparência importam.</p></section>
+      <section id="criticas"><h2>Críticas e debates</h2>
+      <p><strong>Ocidentalismo</strong>: o diagnóstico da modernidade tardia é centrado no Norte global.</p>
+      <p><strong>Otimismo</strong>: a ênfase na reflexividade pode subestimar desigualdades de acesso ao conhecimento.</p>
+      <p><strong>Conceito de risco</strong>: críticos apontam que risco fabricado não é novidade histórica absoluta (guerras industriais, fome colonial).</p>
+      <p><strong>Política</strong>: a proposta de "terceira via" foi muito debatida e criticada por ambos os campos.</p>
+      <p>Ainda assim, seus conceitos são vocabulário padrão da sociologia contemporânea.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir desencaixe, sistemas peritos, reflexividade e risco fabricado.</p>
+      <p>Erro comum: dizer que Giddens anuncia o "fim da modernidade" — ele fala em modernidade radicalizada.</p>
+      <p>Na redação, é repertório preciso para tecnologia, risco e confiança.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Vivemos cercados de sistemas peritos: confiamos diariamente em conhecimentos que não dominamos — e isso torna a transparência uma exigência democrática".</p>
+      <p>Combine com dados de confiança institucional.</p>
+      <p>Proposta: regulação de plataformas e educação científica.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Desencaixe</strong>: deslocamento das relações do contexto local. <strong>Sistema perito</strong>: conhecimento técnico impessoal. <strong>Reflexividade</strong>: uso do conhecimento sobre si. <strong>Risco fabricado</strong>: produzido pela modernização.</p>
+      <p>Síntese: para Giddens, a modernidade tardia combina mais liberdade individual com mais dependência de sistemas abstratos e mais risco produzido por nós mesmos.</p></section>`,
+    review: `<h2>Revisão · Anthony Giddens</h2><ul><li>Modernidade tardia: radicalização, não super ação da modernidade.</li><li>Estruturação: estrutura como meio e resultado da ação.</li><li>Desencaixe: fichas simbólicas e sistemas peritos.</li><li>Reflexividade: a sociedade se transforma com o conhecimento sobre si.</li><li>Risco fabricado (com Beck): global, invisível, técnico.</li><li>Críticas: ocidentalismo, otimismo, novidade do risco.</li></ul><p><strong>Teste rápido:</strong> sistema perito é confiar em especialistas que não conhecemos pessoalmente.</p>`,
     questions: [
       {question:'A teoria da estruturação afirma que:',options:['estrutura determina a ação','estrutura e ação se produzem mutuamente','ação é livre de limites','estrutura não existe','só há indivíduos'],answer:1,explanation:'Dualidade entre estrutura e agência.'},
       {question:'Desencaixe significa:',options:['perda de emprego','separação das relações sociais de contextos locais de tempo e espaço','fim da modernidade','isolamento digital','migração'],answer:1,explanation:'Relações mediadas por sistemas abstratos.'},
@@ -473,18 +511,56 @@ export const sociologiaBrasil = {
     ]
   },
   'sociologia::Sociologia Brasileira e Contemporânea::Zygmunt Bauman': {
-    intro: 'Bauman diagnosticou a modernidade líquida: vínculos e instituições que se desfazem antes de se consolidarem.',
+    intro: 'Bauman (1925–2017) descreveu a passagem da modernidade "sólida" para a "líquida": instituições, vínculos e carreiras que antes eram duráveis agora escorrem entre os dedos.',
     article: `
-      <section id="liquidez"><h2>Liquidez</h2>
-      <p>Sólidos derretem: carreira, casamento, comunidade e identidade perdem durabilidade. O indivíduo precisa improvisar projetos curtos e assumir riscos sozinho.</p>
-      <p>Individualização transfere problemas sistêmicos para a esfera privada.</p></section>
-      <section id="consumo"><h2>Consumo e exclusão</h2>
-      <p>Consumir é a forma de pertencer; quem não consome é "vida desperdiçada". Amor líquido descreve relações descartáveis e medo do compromisso.</p>
-      <p>Modernidade e Holocausto mostra como burocracia e distância moral viabilizaram o genocídio.</p></section>
-      <section id="politica"><h2>Política</h2>
-      <p>Poder se globalizou, mas a política ficou local: o Estado perde eficácia. Respostas defensivas incluem muros, nacionalismos e comunidades fechadas.</p>
-      <p>Bauman defendia reconstruir o espaço público e o reconhecimento do outro.</p></section>`,
-    review: `<h2>Revisão · Bauman</h2><ul><li>Modernidade líquida.</li><li>Individualização dos riscos.</li><li>Consumo como pertencimento.</li><li>Poder global × política local.</li></ul><p><strong>Teste rápido:</strong> liquidez é fragilidade dos vínculos.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Emprego de 30 anos numa empresa, casamento duradouro, pertencimento a um bairro por gerações: esse mundo existiu.</p>
+      <p>Hoje: contratos temporários, aplicativos, mudanças constantes de cidade, relações por algoritmo.</p>
+      <p>Bauman chama esse deslocamento de passagem da solidez para a liquidez.</p>
+      <p>Em outras palavras: nada é feito para durar — e isso afeta trabalho, amor e política.</p></section>
+      <section id="liquidez"><h2>Modernidade líquida</h2>
+      <p>Solidez: instituições estáveis, projetos de longo prazo, identidades definidas.</p>
+      <p>Liquidez: formas que não mantêm a forma por muito tempo, fluidez, adaptação permanente.</p>
+      <p>A metáfora não é pessimismo estético: descreve um modo de vida em que a incerteza é estrutural.</p>
+      <p>Resultado: sensação de liberdade e de desamparo ao mesmo tempo.</p></section>
+      <section id="trabalho"><h2>Trabalho e consumo</h2>
+      <p>Do produtor ao consumidor: a identidade se constrói pelo consumo, não pelo ofício.</p>
+      <p>Trabalho flexível: lealdade não é retribuída, carreira não é previsível.</p>
+      <p>Consumo como preenchimento de vazios: objetos são descartáveis, assim como vínculos.</p>
+      <p>Bauman fala em "sociedade de consumidores" e na transformação dos cidadãos em consumidores.</p></section>
+      <section id="amor"><h2>Amor líquido</h2>
+      <p>Relações marcadas pela saída fácil: aplicativos, "ficantes", vínculos reversíveis.</p>
+      <p>Medo de compromisso convive com medo da solidão.</p>
+      <p>Ao mesmo tempo, aumenta a demanda por reconhecimento e afeto.</p>
+      <p>Análise útil para entender redes sociais afetivas, sem convertê-la em julgamento moral.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um entregador de aplicativo que trabalha para três plataformas simultaneamente, sem vínculo nem colega fixo.</p>
+      <p>Tem "liberdade" de horário e nenhuma previsibilidade de renda.</p>
+      <p>Ao adoecer, não tem a quem recorrer — o vínculo era com o algoritmo.</p>
+      <p>É a liquidez no cotidiano do trabalho.</p></section>
+      <section id="politica"><h2>Política e medo</h2>
+      <p>Bauman analisa o deslocamento do poder para fora do Estado nacional (globalização, finanças).</p>
+      <p>Governos perdem capacidade de decidir sobre o próprio território, enquanto cidadãos exigem proteção.</p>
+      <p>Daí a ascensão de políticas de medo e de culpabilização de migrantes e minorias.</p>
+      <p>Ele também escreveu sobre o Holocausto como produto da modernidade, não seu oposto.</p></section>
+      <section id="criticas"><h2>Críticas e debates</h2>
+      <p><strong>Metáfora</strong>: "liquidez" é imagem forte, mas conceito operacionalmente vago — difícil de medir.</p>
+      <p><strong>Generalização</strong>: descreve sobretudo a experiência de classes médias do Norte global.</p>
+      <p><strong>Nostalgia</strong>: a modernidade sólida também era excludente (para mulheres, negros, trabalhadores rurais).</p>
+      <p><strong>Agenda</strong>: diagnósticos sem propostas institucionais claras.</p>
+      <p>A obra, porém, é o retrato mais acessível das ansiedades contemporâneas.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir modernidade líquida; relacionar trabalho, consumo e vínculos; reconhecer crítica ao individualismo.</p>
+      <p>Erro comum: usar "liquidez" como sinônimo de "pós-modernidade" ou de "nada importa".</p>
+      <p>Na redação, serve para discutir precarização, redes e solidão.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "A flexibilidade celebrada no discurso do empreendedorismo é, para muitos, ausência de chão".</p>
+      <p>Combine com dados de rotatividade e de trabalho por aplicativo.</p>
+      <p>Proposta: pisos de proteção portáteis, como contas individuais de poupança trabalhista.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Modernidade sólida</strong>: instituições duráveis. <strong>Liquidez</strong>: instabilidade estrutural. <strong>Amor líquido</strong>: vínculos reversíveis. <strong>Sociedade de consumidores</strong>: identidade pelo consumo.</p>
+      <p>Síntese: Bauman descreve a insegurança produzida pela flexibilização das instituições — sem transformá-la em fatalidade.</p></section>`,
+    review: `<h2>Revisão · Zygmunt Bauman</h2><ul><li>Modernidade sólida → líquida: instabilidade estrutural.</li><li>Trabalho flexível e identidade pelo consumo.</li><li>Amor líquido: vínculos reversíveis, medo de compromisso e de solidão.</li><li>Poder globalizado, política nacional, medo e culpabilização.</li><li>Holocausto como produto da modernidade.</li><li>Críticas: metáfora vaga, generalização, nostalgia.</li></ul><p><strong>Teste rápido:</strong> liquidez descreve incerteza estrutural, não apenas mudança cultural.</p>`,
     questions: [
       {question:'"Modernidade líquida" refere-se a:',options:['avanço dos oceanos','fragilidade e transitoriedade dos vínculos','fim da modernidade','sociedade agrária','estabilidade'],answer:1,explanation:'Formas sociais que não se solidificam.'},
       {question:'Individualização dos riscos significa:',options:['o Estado assume os riscos','problemas sistêmicos são vividos como fracassos pessoais','não há riscos','o mercado protege','há segurança plena'],answer:1,explanation:'Cada um deve resolver sozinho.'},
@@ -494,18 +570,56 @@ export const sociologiaBrasil = {
     ]
   },
   'sociologia::Sociologia Brasileira e Contemporânea::Violência e Segurança Pública': {
-    intro: 'A violência brasileira é seletiva: atinge mais jovens negros das periferias, e a resposta estatal tem sido mais repressiva que preventiva.',
+    intro: 'O Brasil concentra uma das maiores taxas de homicídio do mundo e, ao mesmo tempo, uma das polícias que mais mata. Entender violência exige olhar para dados, território e instituição — não para "natureza humana".',
     article: `
-      <section id="dados"><h2>Dados</h2>
-      <p>O Brasil registra dezenas de milhares de homicídios por ano, com vítimas majoritariamente negras e jovens. O Atlas da Violência e o Anuário de Segurança Pública documentam o quadro.</p>
-      <p>Armas de fogo respondem pela maior parte das mortes.</p></section>
-      <section id="causas"><h2>Causas</h2>
-      <p>Desigualdade, racismo estrutural, mercados ilegais, presença frágil do Estado em territórios e cultura de violência institucional. A "guerra às drogas" concentra encarceramento.</p>
-      <p>O Brasil tem a terceira maior população carcerária do mundo.</p></section>
-      <section id="politicas"><h2>Políticas</h2>
-      <p>Prevenção social, policiamento comunitário, controle de armas, investigação de homicídios e redução do encarceramento por drogas são propostas debatidas.</p>
-      <p>A letalidade policial é tema central de direitos humanos.</p></section>`,
-    review: `<h2>Revisão · violência</h2><ul><li>Vitimas: jovens negros.</li><li>Causas estruturais e racismo.</li><li>Encarceramento em massa.</li><li>Prevenção × repressão.</li></ul><p><strong>Teste rápido:</strong> violência tem cor e território.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>O Brasil registra cerca de 40 mil homicídios por ano (dados do Atlas da Violência), com queda recente, mas patamar alto.</p>
+      <p>A violência não é distribuída igualmente: atinge mais jovens, negros, homens e moradores de periferia.</p>
+      <p>Segurança pública é política pública: envolve prevenção, investigação, justiça, sistema prisional e controle externo da polícia.</p>
+      <p>Em outras palavras: violência é fenômeno social mensurável, não fatalidade.</p></section>
+      <section id="conceitos"><h2>Conceitos</h2>
+      <p><strong>Violência estrutural</strong>: desigualdade e privação que produzem danos sem agressor identificável (fome, falta de saneamento).</p>
+      <p><strong>Violência simbólica</strong>: legitimação da dominação (Bourdieu).</p>
+      <p><strong>Violência institucional</strong>: praticada por agentes do Estado.</p>
+      <p><strong>Violência urbana</strong>: concentrada em territórios com baixa presença estatal e forte presença armada.</p>
+      <p>Somadas, explicam por que a taxa geral esconde geografias muito distintas.</p></section>
+      <section id="dados"><h2>O que os dados mostram</h2>
+      <p>Homicídios caíram de forma significativa entre 2018 e 2022, com reversão em alguns estados depois.</p>
+      <p>A letalidade policial é alta: mais de 6 mil mortes por intervenção policial por ano em anos recentes (Anuário Brasileiro de Segurança Pública).</p>
+      <p>Pretos e pardos são maioria entre vítimas de homicídio e de ação policial.</p>
+      <p>Discussão metodológica importa: sub-registro, classificação de mortes violentas e dados estaduais.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma operação policial em área densamente povoada resulta em mortes e em suspensão de aulas e atendimento de saúde.</p>
+      <p>O debate público divide-se entre "resposta firme" e "violação de direitos".</p>
+      <p>A análise sociológica pergunta: havia investigação prévia? havia mandado? qual a taxa de armas apreendidas versus mortes?</p>
+      <p>Sem indicadores, a discussão vira opinião.</p></section>
+      <section id="policia"><h2>Modelos de polícia</h2>
+      <p><strong>Polícia reativa</strong>: responde a chamados e reprime.</p>
+      <p><strong>Polícia comunitária/proximidade</strong>: vínculo com o território, prevenção, mediação.</p>
+      <p><strong>Polícia investigativa</strong>: foco em inteligência e resolução de crimes — baixa taxa de elucidação de homicídios no Brasil é problema central.</p>
+      <p>Países com bons resultados combinam prevenção, investigação eficaz e controle externo.</p></section>
+      <section id="prisoes"><h2>Encarceramento</h2>
+      <p>O Brasil tem a terceira maior população prisional do mundo, com mais de 800 mil pessoas.</p>
+      <p>Maioria por crimes ligados a drogas e patrimônio; grande parte sem julgamento definitivo.</p>
+      <p>Superlotação, facções e reincidência mostram que a prisão, sozinha, não reduz violência.</p>
+      <p>Alternativas penais e educação no cárcere são debatidas com base em evidências internacionais.</p></section>
+      <section id="criticas"><h2>Debates e críticas</h2>
+      <p><strong>Armas</strong>: defensores do porte argumentam legítima defesa e dissuasão; a literatura criminológica majoritária associa mais armas a mais mortes, mas o debate segue com estudos divergentes.</p>
+      <p><strong>Drogas</strong>: guerra às drogas versus descriminalização — Portugal e Uruguai são casos estudados com resultados ambivalentes.</p>
+      <p><strong>Controle externo</strong>: ouvidorias e câmeras corporais reduzem letalidade em algumas experiências, mas dependem de implementação.</p>
+      <p><strong>Direitos humanos</strong>: crítica à "seletividade penal", que recai sobre pobres e negros.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: interpretar dados de violência; distinguir tipos de violência; avaliar políticas de segurança.</p>
+      <p>Erro comum: tratar violência como questão individual ("bandido") sem analisar territórios e instituições.</p>
+      <p>Na redação, exige proposta concreta: prevenção, investigação e controle.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Segurança pública sem investigação é apenas gestão de cadáveres: prender mais não substitui esclarecer crimes".</p>
+      <p>Combine com taxa de elucidação e letalidade policial.</p>
+      <p>Proposta: prevenção territorial, câmeras corporais, ouvidoria independente e investigação qualificada.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Violência estrutural</strong>: dano produzido pela desigualdade. <strong>Letalidade policial</strong>: mortes por agentes do Estado. <strong>Seletividade penal</strong>: punição concentrada em grupos vulneráveis. <strong>Elucidação</strong>: resolução de crime.</p>
+      <p>Síntese: violência tem geografia e raça; reduzi-la exige dados, prevenção, investigação e controle da polícia — não apenas mais prisão.</p></section>`,
+    review: `<h2>Revisão · violência e segurança pública</h2><ul><li>Brasil: ~40 mil homicídios/ano; vítimas majoritariamente jovens, negros e homens.</li><li>Tipos: estrutural, simbólica, institucional, urbana.</li><li>Letalidade policial alta; maioria negra.</li><li>Investigação fraca: baixa taxa de elucidação.</li><li>Encarceramento massivo não reduz violência por si.</li><li>Debates: armas, drogas, câmeras corporais, controle externo.</li></ul><p><strong>Teste rápido:</strong> segurança pública é política pública: mede-se por indicadores, não por opinião.</p>`,
     questions: [
       {question:'As principais vítimas de homicídio no Brasil são:',options:['idosos brancos','jovens negros das periferias','empresários','turistas','mulheres idosas'],answer:1,explanation:'Padrão de seletividade racial e etária.'},
       {question:'A "guerra às drogas" tem como efeito:',options:['redução do encarceramento','aumento do encarceramento e da letalidade','fim do tráfico','equilíbrio','redução da violência'],answer:1,explanation:'Concentra prisões por tráfico.'},
@@ -515,18 +629,56 @@ export const sociologiaBrasil = {
     ]
   },
   'sociologia::Sociologia Brasileira e Contemporânea::Mídia, Comunicação e Redes Sociais': {
-    intro: 'A mídia não só informa: seleciona, enquadra e produz realidades — hoje com algoritmos no centro da distribuição.',
+    intro: 'A mídia não apenas informa: seleciona, enquadra e hierarquiza o que existe publicamente. Com as redes, esse poder se dispersou — sem desaparecer, e agora mediado por algoritmos.',
     article: `
-      <section id="poder"><h2>Poder da mídia</h2>
-      <p>Agenda-setting (o que é notícia), enquadramento (como é apresentado) e estereótipos. Concentração de propriedade reduz a pluralidade de vozes.</p>
-      <p>A publicidade e o entretenimento também transmitem valores.</p></section>
-      <section id="redes"><h2>Redes sociais</h2>
-      <p>Plataformas ampliam a circulação, mas organizam a visibilidade por engajamento, favorecendo conteúdos polarizadores. Bolhas e câmaras de eco reduzem a exposição ao contraditório.</p>
-      <p>Desinformação circula mais rápido que correção.</p></section>
-      <section id="regulacao"><h2>Regulação e educação</h2>
-      <p>Debates sobre moderação de conteúdo, transparência de algoritmos, checagem e responsabilidade das plataformas. Educação midiática é resposta de longo prazo.</p>
-      <p>Liberdade de expressão não protege fraude ou incitação à violência.</p></section>`,
-    review: `<h2>Revisão · mídia e redes</h2><ul><li>Agenda-setting e enquadramento.</li><li>Concentração e estereótipos.</li><li>Bolhas e desinformação.</li><li>Regulação e educação midiática.</li></ul><p><strong>Teste rápido:</strong> algoritmo otimiza engajamento, não veracidade.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um crime no centro e outro na periferia, no mesmo dia: qual vira manchete?</p>
+      <p>A escolha não é neutra — é enquadramento, e revela hierarquias sociais.</p>
+      <p>A sociologia da comunicação estuda como a mídia produz o que é considerado relevante.</p>
+      <p>Em outras palavras: a mídia não fabrica fatos, mas define quais fatos importam.</p></section>
+      <section id="conceitos"><h2>Conceitos</h2>
+      <p><strong>Agenda-setting</strong>: a mídia pauta sobre o que as pessoas pensam.</p>
+      <p><strong>Enquadramento</strong>: define como entender o tema (crime como caso individual ou como problema estrutural).</p>
+      <p><strong>Gatekeeping</strong>: seleção do que passa e do que não passa.</p>
+      <p><strong>Indústria cultural</strong>: produção padronizada de bens simbólicos (Adorno e Horkheimer).</p>
+      <p>Esses conceitos valem hoje também para plataformas.</p></section>
+      <section id="concentracao"><h2>Concentração e pluralismo</h2>
+      <p>No Brasil, poucos grupos controlam grandes veículos de TV, rádio e internet.</p>
+      <p>Concentração reduz pluralismo e aumenta a dependência de publicidade.</p>
+      <p>Rádios comunitárias e mídia independente ampliam vozes, mas têm menos recursos.</p>
+      <p>Liberdade de imprensa e pluralidade são condições democráticas — não privilégios.</p></section>
+      <section id="redes"><h2>Plataformas e algoritmos</h2>
+      <p>O modelo de negócio é baseado em atenção: o produto é o tempo do usuário.</p>
+      <p>Algoritmos priorizam conteúdo que gera engajamento — e indignação engaja mais.</p>
+      <p>Isso produz bolhas de filtro e câmaras de eco, embora estudos mostrem exposição incidental a outros pontos de vista.</p>
+      <p>Desinformação circula com velocidade maior que correção: é o "efeito da verdade ilusória".</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um boato sobre fraude eleitoral viraliza em horas; a checagem sai dois dias depois, com metade do alcance.</p>
+      <p>Ao ser repetido, o falso ganha familiaridade e passa a parecer verdadeiro.</p>
+      <p>Agências de checagem, jornalismo profissional e educação midiática são respostas possíveis.</p>
+      <p>Nenhuma delas é suficiente sozinha.</p></section>
+      <section id="regulacao"><h2>Regulação em debate</h2>
+      <p>Modelos em discussão: responsabilidade das plataformas, transparência de algoritmos, moderação de conteúdo, dados abertos para pesquisa.</p>
+      <p>A União Europeia aprovou o Digital Services Act (2022), com obrigações de transparência.</p>
+      <p>No Brasil, o PL das Fake News foi debatido e não aprovado; o STF e o TSE têm decidido casos concretos.</p>
+      <p>O conflito central: liberdade de expressão versus danos à informação pública.</p></section>
+      <section id="criticas"><h2>Críticas e debates</h2>
+      <p><strong>Regulação</strong>: críticos liberais alertam para risco de censura e captura estatal; defensores apontam que plataformas são empresas com poder de regular fala em escala global.</p>
+      <p><strong>Viés da mídia</strong>: acusações de viés existem à direita e à esquerda; pesquisa empírica deve medir, não presumir.</p>
+      <p><strong>Alcance do jornalismo</strong>: a crise de financiamento reduz reportagem local — e a cobertura de poder fica mais fraca.</p>
+      <p><strong>Ceticismo</strong>: parte do público desconfia de toda mídia, o que pode favorecer desinformação.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: identificar enquadramento e agenda; analisar algoritmos; discutir liberdade de expressão e regulação.</p>
+      <p>Erro comum: tratar "mídia" como bloco homogêneo.</p>
+      <p>Na redação, é tema central — exige dado e proposta que respeite a liberdade de expressão.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Sem transparência algorítmica, a esfera pública deixa de ser debate e passa a ser curadoria privada".</p>
+      <p>Combine com dados de consumo de notícias por redes.</p>
+      <p>Proposta: educação midiática na escola, transparência de algoritmos e apoio ao jornalismo local.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Agenda-setting</strong>: a mídia define o que importa. <strong>Enquadramento</strong>: modo de interpretar. <strong>Bolha de filtro</strong>: circuito fechado. <strong>DSA</strong>: lei europeia de serviços digitais (2022).</p>
+      <p>Síntese: o poder de pautar migrou da redação para o algoritmo, mas não desapareceu — mudou de dono e de lógica.</p></section>`,
+    review: `<h2>Revisão · mídia e redes</h2><ul><li>Conceitos: agenda-setting, enquadramento, gatekeeping, indústria cultural.</li><li>Concentração reduz pluralismo.</li><li>Plataformas vendem atenção; indignação engaja.</li><li>Bolhas existem, mas há exposição incidental.</li><li>Regulação: DSA (UE, 2022); PL das Fake News não aprovado no Brasil.</li><li>Debate: liberdade de expressão × danos.</li></ul><p><strong>Teste rápido:</strong> o algoritmo não cria o fato, mas decide quem o vê.</p>`,
     questions: [
       {question:'Agenda-setting é a capacidade de:',options:['dizer o que pensar','definir quais temas são notícia','proibir partidos','legislar','ensinar'],answer:1,explanation:'Pauta o que entra no debate público.'},
       {question:'Enquadramento refere-se a:',options:['formato da tela','modo como o tema é apresentado e interpretado','número de jornalistas','tiragem','preço'],answer:1,explanation:'Organiza sentido e ênfase.'},
@@ -536,18 +688,55 @@ export const sociologiaBrasil = {
     ]
   },
   'sociologia::Sociologia Brasileira e Contemporânea::Tecnologia e Sociedade': {
-    intro: 'A tecnologia não é neutra: ela modela trabalho, vigilância, relações e acesso a direitos.',
+    intro: 'A tecnologia não é neutra nem determinante: ela é feita por pessoas, dentro de relações de poder, e depois reorganiza essas mesmas relações. Automação, dados e algoritmos são questões sociológicas.',
     article: `
-      <section id="determinismo"><h2>Determinismo e construção</h2>
-      <p>Nem a tecnologia determina tudo, nem é simples ferramenta neutra: ela é construída socialmente e, ao ser usada, reorganiza práticas.</p>
-      <p>A "sociedade em rede", de Castells, descreve fluxos e centralidade da informação.</p></section>
-      <section id="temas"><h2>Temas</h2>
-      <p>Automação e emprego, plataformas, vigilância e privacidade, exclusão digital, viés algorítmico e desinformação.</p>
-      <p>A pandemia acelerou telemedicina, ensino remoto e entregas — expondo desigualdades de acesso.</p></section>
-      <section id="politica"><h2>Política</h2>
-      <p>LGPD (2018) regula dados pessoais; o Marco Civil da Internet (2014) trata de direitos e responsabilidades on-line. O debate sobre IA envolve transparência e responsabilização.</p>
-      <p>Inclusão digital é política de cidadania, não só de infraestrutura.</p></section>`,
-    review: `<h2>Revisão · tecnologia</h2><ul><li>Nem neutra nem determinante.</li><li>Temas: automação, vigilância, exclusão.</li><li>LGPD (2018) e Marco Civil (2014).</li><li>Inclusão digital é cidadania.</li></ul><p><strong>Teste rápido:</strong> tecnologia é construída socialmente.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um aplicativo de entrega reorganiza o trabalho, o trânsito, o comércio de bairro e a vida de quem entrega.</p>
+      <p>A tecnologia não "caiu do céu": foi projetada por empresas, com objetivos de negócio.</p>
+      <p>A sociologia pergunta quem ganha, quem perde e como o artefato molda o comportamento.</p>
+      <p>Em outras palavras: tecnologia é construção social — e, depois de pronta, age sobre a sociedade.</p></section>
+      <section id="determinismo"><h2>Determinismo tecnológico e suas críticas</h2>
+      <p>Determinismo: a técnica determina a sociedade (a máquina a vapor "criou" o capitalismo industrial).</p>
+      <p>Crítica: a mesma tecnologia produz arranjos diferentes em países distintos.</p>
+      <p>Constructivismo social: grupos sociais negociam o formato do artefato (a bicicleta, o celular, a internet).</p>
+      <p>Posição intermediária: tecnologia condiciona, mas não determina.</p></section>
+      <section id="trabalho"><h2>Automação e trabalho</h2>
+      <p>Automação substitui tarefas, não necessariamente ocupações inteiras.</p>
+      <p>Historicamente, novas tecnologias criaram empregos — mas a velocidade e a distribuição importam.</p>
+      <p>Risco atual: polarização do mercado entre empregos de alta qualificação e de baixa remuneração.</p>
+      <p>Políticas de requalificação e proteção social são respostas debatidas.</p></section>
+      <section id="dados"><h2>Dados, vigilância e poder</h2>
+      <p>Plataformas acumulam dados de comportamento e usam para prever e induzir.</p>
+      <p>Shoshana Zuboff chama isso de "capitalismo de vigilância".</p>
+      <p>A LGPD (Lei 13.709/2018) criou direitos sobre dados pessoais no Brasil, com a ANPD como autoridade.</p>
+      <p>Discriminação algorítmica é risco real: sistemas treinados com dados enviesados reproduzem o viés.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um sistema de triagem de currículos treinado com contratações passadas aprende a preferir o perfil historicamente contratado.</p>
+      <p>Não há intenção discriminatória no código, mas há resultado discriminatório.</p>
+      <p>Auditoria de algoritmos e transparência são formas de resposta.</p>
+      <p>É a versão digital da reprodução social descrita por Bourdieu.</p></section>
+      <section id="inclusao"><h2>Desigualdade digital</h2>
+      <p>Acesso à internet é desigual por renda, território e idade.</p>
+      <p>Segundo a TIC Domicílios, a maioria dos domicílios brasileiros tem internet, mas a qualidade e o uso variam muito.</p>
+      <p>Letramento digital é diferente de ter celular: envolve produzir, avaliar e se proteger.</p>
+      <p>Exclusão digital aprofunda exclusão social.</p></section>
+      <section id="criticas"><h2>Debates e críticas</h2>
+      <p><strong>Otimistas</strong>: tecnologia amplia acesso a conhecimento, saúde e renda.</p>
+      <p><strong>Críticos</strong>: concentra poder em poucas empresas e produz dependência.</p>
+      <p><strong>Regulação</strong>: o Marco Civil da Internet (Lei 12.965/2014) e a LGPD são referências, mas a fiscalização é desafio.</p>
+      <p><strong>Determinismo invertido</strong>: atribuir à tecnologia todos os problemas ignora escolhas políticas e econômicas.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: analisar impactos sociais da tecnologia; identificar desigualdade digital; relacionar dados e direitos.</p>
+      <p>Erro comum: afirmar que "a tecnologia resolve" ou que "a tecnologia destrói" sem mediação social.</p>
+      <p>Na redação, permite propostas concretas e atuais.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Sem letramento digital, o acesso à internet apenas transfere a exclusão para outra linguagem".</p>
+      <p>Combine com dados de conectividade e de uso.</p>
+      <p>Proposta: formação de professores, laboratórios, conectividade rural e auditoria de algoritmos.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Determinismo tecnológico</strong>: técnica determina sociedade. <strong>Constructivismo</strong>: sociedade molda a técnica. <strong>Capitalismo de vigilância</strong>: dados como matéria-prima. <strong>LGPD</strong>: Lei 13.709/2018.</p>
+      <p>Síntese: tecnologia é produto e produtora de relações sociais; seu efeito depende de quem a projeta e de quem tem acesso a ela.</p></section>`,
+    review: `<h2>Revisão · tecnologia e sociedade</h2><ul><li>Tecnologia é construção social, não fatalidade.</li><li>Automação substitui tarefas; risco de polarização do mercado.</li><li>Capitalismo de vigilância (Zuboff).</li><li>LGPD (2018), Marco Civil (2014), ANPD.</li><li>Discriminação algorítmica reproduz viés dos dados.</li><li>Desigualdade digital: acesso ≠ uso qualificado.</li></ul><p><strong>Teste rápido:</strong> algoritmo treinado com dados enviesados reproduz o viés sem intenção.</p>`,
     questions: [
       {question:'Dizer que a tecnologia não é neutra significa:',options:['ela é má','ela incorpora escolhas e relações sociais','ela é inútil','ela é natural','ela é neutra'],answer:1,explanation:'Design e uso refletem interesses e valores.'},
       {question:'A LGPD trata de:',options:['direitos trabalhistas','proteção de dados pessoais','comércio exterior','educação','saúde'],answer:1,explanation:'Lei Geral de Proteção de Dados (2018).'},
@@ -557,18 +746,51 @@ export const sociologiaBrasil = {
     ]
   },
   'sociologia::Sociologia Brasileira e Contemporânea::Questão Racial Contemporânea': {
-    intro: 'O debate racial atual combina dados, políticas de ação afirmativa e novas formas de mobilização.',
+    intro: 'O racismo brasileiro atual não é insulto explícito: aparece em letalidade policial, salário, acesso à universidade e no modo como a mídia enquadra o crime. Combater exige medir, não apenas condenar.',
     article: `
-      <section id="dados"><h2>Dados</h2>
-      <p>Pretos e pardos são maioria da população e minoria nos espaços de poder. Renda, desemprego, violência e acesso à saúde seguem marcados por raça.</p>
-      <p>O Censo de 2022 consolidou o reconhecimento de mais de 60% de negros no país.</p></section>
-      <section id="politicas"><h2>Políticas</h2>
-      <p>Cotas universitárias (2012), cotas no serviço público (2014), Lei 10.639/2003, Estatuto da Igualdade Racial e políticas de saúde quilombola.</p>
-      <p>Debate atual: revisão das cotas, colorismo e heteroidentificação.</p></section>
-      <section id="mobilizacao"><h2>Mobilização</h2>
-      <p>Coletivos, mídia negra, movimentos de juventude e ações no Judiciário. Casos de racismo ganharam visibilidade com câmeras e redes.</p>
-      <p>Racismo recreativo e estrutural seguem presentes no cotidiano.</p></section>`,
-    review: `<h2>Revisão · questão racial</h2><ul><li>Maioria populacional, minoria no poder.</li><li>Cotas 2012 e 2014.</li><li>Colorismo e heteroidentificação.</li><li>Racismo estrutural persiste.</li></ul><p><strong>Teste rápido:</strong> cotas são ações afirmativas de acesso.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Uma pessoa negra e uma branca com a mesma escolaridade não ganham o mesmo salário, não têm a mesma chance de emprego e não são tratadas do mesmo modo pela polícia.</p>
+      <p>Esses padrões são medidos estatisticamente há décadas.</p>
+      <p>Racismo estrutural é aquele embutido em instituições e práticas, sem exigir intenção individual.</p>
+      <p>Em outras palavras: não é só preconceito de alguém — é funcionamento do sistema.</p></section>
+      <section id="dados"><h2>O que os dados dizem</h2>
+      <p>Pessoas negras são maioria entre os 10% mais pobres e minoria entre os 10% mais ricos (IBGE).</p>
+      <p>Rendimento médio de trabalhadores negros é cerca de 60% do de brancos com escolaridade equivalente.</p>
+      <p>A taxa de homicídios entre negros é mais que o dobro da observada entre não negros.</p>
+      <p>Nos presídios, cerca de dois terços da população é negra.</p></section>
+      <section id="formas"><h2>Formas contemporâneas</h2>
+      <p><strong>Racismo institucional</strong>: barreiras em serviços, abordagem policial, saúde.</p>
+      <p><strong>Racismo recreativo</strong>: piadas e "humor" que naturalizam a inferiorização.</p>
+      <p><strong>Racismo religioso</strong>: ataques a terreiros e comunidades de matriz africana.</p>
+      <p><strong>Racismo algorítmico</strong>: sistemas de reconhecimento facial com mais erros em rostos negros.</p>
+      <p><strong>Colorismo</strong>: hierarquia interna por tonalidade da pele.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um programa de reconhecimento facial testado em estações de metrô tem taxa de falso positivo maior para pessoas negras.</p>
+      <p>Se não houver auditoria, o erro vira prisão.</p>
+      <p>Casos assim motivaram ações judiciais e suspensão de sistemas no Brasil.</p>
+      <p>É o racismo estrutural operando por meio de código.</p></section>
+      <section id="politicas"><h2>Políticas e respostas</h2>
+      <p>Lei 7.716/1989 (crime de racismo), Estatuto da Igualdade Racial (2010), Lei 12.990/2014 (cotas no serviço público), Lei 14.759/2023 (Consciência Negra).</p>
+      <p>Educação: Leis 10.639/2003 e 11.645/2008 tornaram obrigatório o ensino de história afro-brasileira e indígena.</p>
+      <p>Políticas de saúde específicas (doença falciforme), titulação quilombola, cotas universitárias.</p>
+      <p>Avaliações de cotas mostram bons resultados acadêmicos e redução de desigualdade de acesso.</p></section>
+      <section id="criticas"><h2>Debates e críticas</h2>
+      <p><strong>Cotas</strong>: críticos defendem critério exclusivamente socioeconômico; defensores apontam que a desigualdade racial persiste mesmo controlando renda.</p>
+      <p><strong>Revisão</strong>: a Lei 12.990/2014 tem prazo e passou por revisão em 2022–2023, com debate no Congresso.</p>
+      <p><strong>Mérito</strong>: a discussão sobre "mérito" deve considerar ponto de partida (Bourdieu).</p>
+      <p><strong>Liberdade de expressão</strong>: a fronteira entre crime de racismo e opinião é objeto de disputa judicial.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: interpretar dados raciais; definir racismo estrutural; avaliar políticas de ação afirmativa.</p>
+      <p>Erro comum: exigir intenção individual para reconhecer racismo.</p>
+      <p>Na redação, é tema recorrente: use dado, autor e proposta.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se o racismo é estrutural, a resposta precisa ser institucional: cotas, formação e fiscalização".</p>
+      <p>Combine com dados de renda e letalidade.</p>
+      <p>Proposta: avaliação periódica de políticas, educação antirracista e controle de algoritmos.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Racismo estrutural</strong>: embutido nas instituições. <strong>Institucional</strong>: praticado por organizações. <strong>Colorismo</strong>: hierarquia por tonalidade. <strong>Ação afirmativa</strong>: política compensatória.</p>
+      <p>Síntese: o racismo contemporâneo é medido em indicadores e reproduzido por instituições; combatê-lo exige política pública avaliada.</p></section>`,
+    review: `<h2>Revisão · questão racial contemporânea</h2><ul><li>Racismo estrutural: não exige intenção individual.</li><li>Dados: renda ~60% da de brancos; letalidade mais que o dobro.</li><li>Formas: institucional, recreativo, religioso, algorítmico, colorismo.</li><li>Marcos legais: 7.716/1989, 10.639/2003, 12.990/2014, 14.759/2023.</li><li>Debate sobre cotas: raça, renda ou combinação.</li><li>Avaliações mostram resultados positivos.</li></ul><p><strong>Teste rápido:</strong> exigir intenção individual é o erro clássico ao analisar racismo estrutural.</p>`,
     questions: [
       {question:'A Lei de Cotas nas universidades federais é de:',options:['2003','2008','2012','2014','2018'],answer:2,explanation:'Lei 12.711/2012.'},
       {question:'Colorismo refere-se a:',options:['preconceito restrito a negros retintos, com maior aceitação de peles claras','ausência de racismo','política de cotas','crime','arte'],answer:0,explanation:'Hierarquiza pela tonalidade da pele.'},
@@ -578,18 +800,55 @@ export const sociologiaBrasil = {
     ]
   },
   'sociologia::Sociologia Brasileira e Contemporânea::Questões de Gênero e Sexualidade na Contemporaneidade': {
-    intro: 'Gênero e sexualidade são hoje pensados como construções e identidades plurais, com disputas políticas intensas.',
+    intro: 'Gênero é organização social das diferenças sexuais; sexualidade é dimensão da vida afetiva e erótica. Nos dois casos, o que parece "natural" varia historicamente — e por isso é objeto de disputa política.',
     article: `
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Rosa para meninas, azul para meninos: convenção recente, não lei da natureza.</p>
+      <p>Divisão do trabalho doméstico, expectativas de comportamento, padrões de beleza: tudo isso é gênero.</p>
+      <p>A sociologia estuda como essas normas se produzem, se impõem e se transformam.</p>
+      <p>Em outras palavras: sexo é biológico (com variações intersexo); gênero é social.</p></section>
       <section id="conceitos"><h2>Conceitos</h2>
-      <p>Sexo (biológico), gênero (social), identidade de gênero (como a pessoa se identifica) e orientação sexual (para quem se sente atração). São dimensões distintas.</p>
-      <p>Expressão de gênero é o modo de se apresentar socialmente.</p></section>
-      <section id="direitos"><h2>Direitos</h2>
-      <p>Nome social, casamento igualitário (2013), adoção, criminalização da homofobia (2019) e decisões sobre retificação de registro para pessoas trans.</p>
-      <p>Direitos conquistados por via judicial, em parte por inércia legislativa.</p></section>
-      <section id="debates"><h2>Debates</h2>
-      <p>Educação sexual, esporte, banheiros, políticas de saúde e violência. A "ideologia de gênero" é expressão polêmica usada contra esses debates, sem correspondência conceitual na pesquisa social.</p>
-      <p>Pesquisas mostram que os jovens são mais abertos à diversidade, com resistências geracionais.</p></section>`,
-    review: `<h2>Revisão · gênero e sexualidade</h2><ul><li>Sexo, gênero, identidade, orientação.</li><li>Direitos por via judicial.</li><li>Debates escolares e esportivos.</li><li>"Ideologia de gênero" é slogan, não conceito.</li></ul><p><strong>Teste rápido:</strong> identidade de gênero ≠ orientação sexual.</p>`,
+      <p><strong>Gênero</strong>: construção social das diferenças. <strong>Sexualidade</strong>: orientação e prática afetiva.</p>
+      <p><strong>Identidade de gênero</strong>: como a pessoa se reconhece. <strong>Expressão de gênero</strong>: como se apresenta.</p>
+      <p>Butler propõe que o gênero é performativo: se constitui pela repetição de atos, não por essência anterior.</p>
+      <p>Críticas existem: parte da tradição feminista defende distinções analíticas mais estáveis.</p></section>
+      <section id="trabalho"><h2>Divisão sexual do trabalho</h2>
+      <p>Mulheres dedicam cerca de duas vezes mais horas a tarefas domésticas e de cuidado que homens (IBGE).</p>
+      <p>Isso afeta carreira, renda e aposentadoria.</p>
+      <p>A "dupla jornada" é estrutural, não escolha individual.</p>
+      <p>Políticas de creche, licença parental e cuidado são respostas.</p></section>
+      <section id="violencia"><h2>Violência de gênero</h2>
+      <p>Lei Maria da Penha (11.340/2006) e Lei do Feminicídio (13.104/2015).</p>
+      <p>O Brasil registra mais de mil feminicídios por ano, segundo o Anuário de Segurança Pública.</p>
+      <p>A Lei 14.132/2021 tipificou o stalking; a 13.641/2018 criminalizou o descumprimento de medidas protetivas.</p>
+      <p>Dados e serviços de acolhimento são condição para efetividade da lei.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma empresa oferece licença parental igual para todos os gêneros e creche no local.</p>
+      <p>O efeito é reduzir a penalidade que recai sobre mulheres no mercado de trabalho.</p>
+      <p>Sem isso, a "escolha" de quem cuida não é livre.</p>
+      <p>Política de gênero também é política econômica.</p></section>
+      <section id="debates"><h2>Debates contemporâneos</h2>
+      <p><strong>Linguagem neutra</strong>: defende-se inclusão; critica-se dificuldade de compreensão e imposição.</p>
+      <p><strong>Esporte</strong>: regras sobre elegibilidade de atletas trans são definidas por federações, com critérios variados e contestados.</p>
+      <p><strong>Educação</strong>: debate sobre "ideologia de gênero" — termo usado politicamente, sem correspondência acadêmica consolidada.</p>
+      <p><strong>Saúde</strong>: acesso a cuidados, violência obstétrica, saúde de pessoas trans.</p></section>
+      <section id="criticas"><h2>Críticas e tensões</h2>
+      <p><strong>Universalismo</strong>: pautas de mulheres brancas de classe média não representam todas (interseccionalidade).</p>
+      <p><strong>Liberdade de expressão</strong>: há tensão entre proteção contra discurso de ódio e liberdade de debate, inclusive dentro do campo feminista.</p>
+      <p><strong>Judicialização</strong>: avanços por decisão judicial geram contestação sobre legitimidade.</p>
+      <p><strong>Evidência</strong>: políticas devem ser avaliadas por resultados, não por adesão simbólica.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: distinguir sexo, gênero e sexualidade; relacionar divisão do trabalho e desigualdade; citar marcos legais.</p>
+      <p>Erro comum: tratar gênero como sinônimo de "mulher" ou de sexualidade.</p>
+      <p>Na redação, é tema frequente com exigência de proposta concreta.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Enquanto o cuidado for tratado como tarefa feminina, a igualdade no mercado de trabalho será formal".</p>
+      <p>Combine com dados de horas de trabalho doméstico e de renda.</p>
+      <p>Proposta: licença parental, creches e rede de enfrentamento à violência.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Gênero</strong>: construção social. <strong>Performatividade</strong>: gênero como repetição (Butler). <strong>Divisão sexual do trabalho</strong>: atribuição por gênero. <strong>Interseccionalidade</strong>: cruzamento de opressões.</p>
+      <p>Síntese: gênero e sexualidade são dimensões socialmente organizadas; a desigualdade se mede em tempo, renda e violência — e se enfrenta com política pública.</p></section>`,
+    review: `<h2>Revisão · gênero e sexualidade</h2><ul><li>Sexo biológico ≠ gênero (social) ≠ sexualidade.</li><li>Dupla jornada: mulheres dedicam ~2x mais horas ao cuidado.</li><li>Leis: Maria da Penha (2006), Feminicídio (2015), stalking (2021).</li><li>Butler: performatividade; há críticas internas ao conceito.</li><li>Debates: linguagem neutra, esporte, educação, saúde.</li><li>Política avaliada por resultado, não por símbolo.</li></ul><p><strong>Teste rápido:</strong> gênero não é sinônimo de sexualidade nem de "mulher".</p>`,
     questions: [
       {question:'Identidade de gênero refere-se a:',options:['atração sexual','como a pessoa se identifica em relação ao gênero','sexo biológico','idade','classe'],answer:1,explanation:'Dimensão distinta da orientação sexual.'},
       {question:'O casamento igualitário foi viabilizado no Brasil em:',options:['2011','2013','2015','2019','2022'],answer:1,explanation:'Resolução do CNJ em 2013.'},
@@ -599,19 +858,55 @@ export const sociologiaBrasil = {
     ]
   },
   'sociologia::Sociologia Brasileira e Contemporânea::Meio Ambiente e Sociedade': {
-    intro: 'A questão ambiental é social: quem polui, quem sofre os impactos e quem decide são distribuídos de forma desigual.',
+    intro: 'A crise ambiental é sociológica: quem emite mais, quem sofre primeiro e quem decide o quê são questões de poder. O Brasil é caso central — maior floresta tropical, maior rebanho, matriz energética relativamente limpa e desmatamento persistente.',
     article: `
-      <section id="justica"><h2>Justiça ambiental</h2>
-      <p>Populações pobres, negras e indígenas sofrem mais com enchentes, poluição e desastres. A distribuição desigual de risco é o objeto da justiça ambiental.</p>
-      <p>Desastres são socialmente construídos: onde se constrói e quem é avisado importa.</p>
-      </section>
-      <section id="brasil"><h2>Brasil</h2>
-      <p>Desmatamento, mineração, agrotóxicos e crise hídrica afetam comunidades. Conflitos por água e território envolvem povos indígenas e ribeirinhos.</p>
-      <p>O país é central nas negociações climáticas e na transição energética.</p></section>
-      <section id="respostas"><h2>Respostas</h2>
-      <p>Educação ambiental, licenciamento, unidades de conservação, pagamento por serviços ambientais e transição justa. Consumo e descarte também são pauta.</p>
-      <p>Mudança social e mudança ambiental são processos articulados.</p></section>`,
-    review: `<h2>Revisão · ambiente e sociedade</h2><ul><li>Justiça ambiental.</li><li>Desastres socialmente construídos.</li><li>Conflitos por água e território.</li><li>Transição justa.</li></ul><p><strong>Teste rápido:</strong> risco ambiental é distribuído desigualmente.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um país rico emite historicamente mais; um país pobre sofre mais com secas e enchentes.</p>
+      <p>Dentro de cada país, a periferia sofre mais que o centro.</p>
+      <p>Isso mostra que o problema ambiental é distributivo antes de ser técnico.</p>
+      <p>Em outras palavras: não é só "salvar o planeta" — é decidir quem paga a conta.</p></section>
+      <section id="conceitos"><h2>Conceitos</h2>
+      <p><strong>Desenvolvimento sustentável</strong>: atender necessidades presentes sem comprometer as futuras (Relatório Brundtland, 1987).</p>
+      <p><strong>Antropoceno</strong>: era geológica marcada pela ação humana.</p>
+      <p><strong>Pegada ecológica</strong>: área necessária para sustentar um padrão de consumo.</p>
+      <p><strong>Justiça climática</strong>: distribuição equitativa de responsabilidades e impactos.</p></section>
+      <section id="brasil"><h2>O Brasil no cenário</h2>
+      <p>A matriz elétrica é majoritariamente renovável (hidrelétrica, eólica, solar), diferentemente da média mundial.</p>
+      <p>As maiores emissões vêm do uso da terra: desmatamento e queimadas, sobretudo na Amazônia e no Cerrado.</p>
+      <p>O agronegócio é central na economia e no debate: responde por parcela grande das exportações e por pressão sobre territórios.</p>
+      <p>Política climática oscila com governos — exemplo de descontinuidade.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma cidade periférica sem drenagem sofre alagamento a cada chuva forte, enquanto bairros centrais têm parques e piscinões.</p>
+      <p>O risco é o mesmo evento climático, mas a vulnerabilidade é socialmente distribuída.</p>
+      <p>Adaptação climática é, portanto, política de redução de desigualdade.</p>
+      <p>Sem isso, o desastre "natural" é produzido socialmente.</p></section>
+      <section id="governanca"><h2>Governança global</h2>
+      <p>Acordo de Paris (2015): meta de limitar o aquecimento bem abaixo de 2 °C, buscando 1,5 °C.</p>
+      <p>Conferências das Partes (COPs) negociam compromissos, com controle frágil.</p>
+      <p>Responsabilidades comuns, porém diferenciadas: princípio que reconhece histórico de emissões.</p>
+      <p>Financiamento climático e transferência de tecnologia são pontos de conflito.</p></section>
+      <section id="economia"><h2>Economia e transição</h2>
+      <p>Transição energética cria empregos e destrói outros: daí a ideia de "transição justa".</p>
+      <p>Precificação de carbono é defendida por economistas de campos distintos; críticos apontam impacto regressivo sobre pobres.</p>
+      <p>Economia circular e agricultura de baixo carbono são alternativas em curso.</p>
+      <p>O debate real é sobre ritmo, custo e distribuição.</p></section>
+      <section id="criticas"><h2>Debates e críticas</h2>
+      <p><strong>Custo</strong>: argumenta-se que políticas ambientais encarecem energia e alimento; a resposta é que a inação custa mais, e que o desenho pode proteger os mais pobres.</p>
+      <p><strong>Negacionismo</strong>: organizado, com financiamento identificado em pesquisas sobre desinformação climática.</p>
+      <p><strong>Greenwashing</strong>: empresas e países com metas simbólicas e prática inalterada.</p>
+      <p><strong>Soberania</strong>: países em desenvolvimento resistem a restrições impostas por quem já desmatou.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: relacionar ambiente e desigualdade; analisar dados de emissão e desmatamento; discutir governança global.</p>
+      <p>Erro comum: tratar o tema como "natureza" sem sujeitos sociais.</p>
+      <p>Na redação, exige dado atual e proposta viável.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "A crise climática é democrática na causa e aristocrática no impacto: quem menos emite é quem mais sofre".</p>
+      <p>Combine com dados do PRODES/INPE e de vulnerabilidade urbana.</p>
+      <p>Proposta: adaptação em periferias, fiscalização do desmatamento e transição justa.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Desenvolvimento sustentável</strong>: Brundtland (1987). <strong>Antropoceno</strong>: era humana. <strong>Justiça climática</strong>: distribuição de impactos. <strong>Transição justa</strong>: mudança com proteção social.</p>
+      <p>Síntese: o Brasil tem matriz energética limpa e problema grave de uso da terra; a solução é política, distributiva e verificável por dados.</p></section>`,
+    review: `<h2>Revisão · meio ambiente e sociedade</h2><ul><li>Problema ambiental é também distributivo.</li><li>Brasil: matriz elétrica renovável; emissões concentradas no uso da terra.</li><li>Acordo de Paris (2015): 1,5–2 °C.</li><li>Responsabilidades comuns, porém diferenciadas.</li><li>Transição justa e adaptação nas periferias.</li><li>Críticas: custo, negacionismo, greenwashing, soberania.</li></ul><p><strong>Teste rápido:</strong> desmatamento, não a eletricidade, é o maior problema de emissões do Brasil.</p>`,
     questions: [
       {question:'Justiça ambiental trata de:',options:['apenas conservação','distribuição desigual de riscos e danos ambientais','só clima','só leis','só economia'],answer:1,explanation:'Articula ambiente e desigualdade.'},
       {question:'Dizer que desastres são socialmente construídos significa:',options:['não existem','decisões de ocupação e prevenção definem quem sofre','são naturais','são divinos','são inevitáveis'],answer:1,explanation:'Vulnerabilidade é produzida socialmente.'},
