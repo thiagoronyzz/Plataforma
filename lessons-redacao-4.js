@@ -149,7 +149,9 @@ export const redacaoParte4 = {
       <p>Usar dado do motivador que contradiz sua tese sem explicar.</p>
       <p>Repetir o mesmo dado em dois parágrafos.</p>
       <p>Ignorar a charge, que muitas vezes indica o recorte exato esperado.</p>
-      <p>Tratar motivador como gabarito de opinião: ele indica o problema, não a solução.</p></section>
+      <p>Tratar motivador como gabarito de opinião: ele indica o problema, não a solução.</p><p>Outra armadilha é escolher o dado mais impressionante em vez do mais útil: 30 milhões de litros de água desperdiçados pode ser forte e não responder ao recorte sobre acesso domiciliar.</p>
+      <p>Pergunte sempre: este número ajuda a explicar a falha institucional do tema ou apenas adorna?</p>
+      </section>
       <section id="erros"><h2>Erros frequentes</h2>
       <p>Escrever a introdução parafraseando o primeiro motivador.</p>
       <p>Começar com "Segundo o texto 1…".</p>

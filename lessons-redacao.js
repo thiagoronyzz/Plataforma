@@ -4,11 +4,15 @@ import { redacaoParte2 } from './lessons-redacao-2.js';
 import { redacaoParte3 } from './lessons-redacao-3.js';
 import { redacaoParte4 } from './lessons-redacao-4.js';
 import { redacaoParte5 } from './lessons-redacao-5.js';
+import { redacaoParte6 } from './lessons-redacao-6.js';
+import { redacaoParte7 } from './lessons-redacao-7.js';
 
 export const redacao = {
   ...redacaoParte1,
   ...redacaoParte2,
   ...redacaoParte3,
   ...redacaoParte4,
-  ...redacaoParte5
+  ...redacaoParte5,
+  ...redacaoParte6,
+  ...redacaoParte7
 };

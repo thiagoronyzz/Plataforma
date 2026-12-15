@@ -87,7 +87,9 @@ export const redacaoParte5 = {
       <p>Pergunta retórica vazia: "afinal, quem nunca se sentiu ansioso?"</p>
       <p>Alarme sem dado: "vivemos uma epidemia silenciosa" sem fonte.</p>
       <p>Juízo moral: "os jovens de hoje são frágeis".</p>
-      <p>Problematização que já contém a proposta inteira: ocupa espaço da tese.</p></section>
+      <p>Problematização que já contém a proposta inteira: ocupa espaço da tese.</p><p>Também evite a problematização que depende de juízo sobre a vítima: dizer que a população não procura seus direitos sem analisar distância, custo e informação transfere a culpa do Estado para quem sofre a falha.</p>
+      <p>A boa tensão aponta o mecanismo, não o comportamento individual.</p>
+      </section>
       <section id="treino"><h2>Treino de problematização</h2>
       <p>Para cada tema, escreva uma frase no formato "Apesar de…, … persiste".</p>
       <p>Depois, classifique o problema (institucional, cultural, econômico, territorial).</p>
