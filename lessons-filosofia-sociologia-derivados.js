@@ -123,18 +123,56 @@ export const filosofiaSociologiaDerivados = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Movimentos Sociais e Participação no Brasil': {
-    intro: 'Do sindicato à ocupação urbana, movimentos sociais organizam demandas coletivas e pressionam o Estado. Entender seus repertórios explica conquistas e conflitos.',
+    intro: 'O Brasil tem uma das sociedades civis mais mobilizadas do mundo — e também uma das mais desiguais. Entender os movimentos brasileiros é entender como direitos foram conquistados apesar do Estado.',
     article: `
-      <section id="conceito"><h2>O que é um movimento social</h2>
-      <p>Movimento social é ação coletiva organizada, com identidade e demanda comuns, que busca transformar ou preservar condições sociais. Diferencia-se de multidão (sem organização) e de partido (que disputa eleições).</p>
-      <p>Repertórios incluem marchas, greves, ocupações, abaixo-assinados, litígio e atuação em conselhos. A escolha depende do contexto político e dos recursos do grupo.</p></section>
-      <section id="casos"><h2>Casos brasileiros</h2>
-      <p>O MST (1984) organiza ocupações de terra e cobra reforma agrária. O MTST (1997) atua em ocupações urbanas por moradia. O movimento negro denunciou o mito da democracia racial e conquistou cotas raciais em universidades.</p>
-      <p>O movimento feminista e o movimento LGBTQIA+ ampliaram pautas de violência, trabalho e direitos civis. As Jornadas de Junho de 2013 levaram milhões às ruas e mostraram tanto a força quanto a dispersão das pautas.</p></section>
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Diretas Já, Constituinte, MST, movimento negro, feminista, LGBTQIA+, MAB, movimentos por moradia e por saúde.</p>
+      <p>Todos são parte da história da participação social no Brasil.</p>
+      <p>Movimentos sociais brasileiros se organizaram em ciclos, cada um ampliando repertórios e direitos.</p>
+      <p>Em outras palavras: a democracia brasileira não foi só desenhada no Congresso — foi pressionada nas ruas.</p></section>
+      <section id="ciclos"><h2>Ciclos históricos</h2>
+      <p><strong>Anos 1950–60</strong>: ligas camponesas, movimento sindical, movimento estudantil, movimento negro (TEN).</p>
+      <p><strong>1964–1985</strong>: repressão, mas também resistência — sindicatos do ABC, movimento de saúde, comunidades eclesiais de base.</p>
+      <p><strong>1980s</strong>: Diretas Já, constituinte, MST (1984), MNU (1978), CUT (1983).</p>
+      <p><strong>1990–2000</strong>: institucionalização, ONGs, conselhos, conferências, orçamento participativo.</p>
+      <p><strong>2013 em diante</strong>: jornadas de junho, manifestações polarizadas, ativismo digital e pautas climáticas.</p></section>
+      <section id="saude"><h2>O caso da saúde</h2>
+      <p>O movimento sanitário, com profissionais, pesquisadores e usuários, formulou a proposta do SUS.</p>
+      <p>A 8ª Conferência Nacional de Saúde (1986) definiu saúde como direito e propôs o sistema universal.</p>
+      <p>A Constituição de 1988 incorporou o princípio; a Lei 8.080/1990 organizou o sistema.</p>
+      <p>É o exemplo mais claro de movimento social que produziu política pública de escala nacional.</p></section>
       <section id="participacao"><h2>Participação institucional</h2>
-      <p>Além do protesto, há participação em conselhos de saúde, educação e assistência, conferências e audiências públicas. Orçamento participativo e consultas populares ampliam o acesso à decisão.</p>
-      <p>Limites existem: conselhos com poder apenas consultivo não decidem; movimentos com pouca representação institucional dependem do conflito. Analisar exige ver o desenho institucional, não apenas o discurso.</p></section>`,
-    review: `<h2>Revisão · movimentos sociais</h2><ul><li>Movimento social: ação coletiva organizada com demanda comum.</li><li>Repertórios: marcha, greve, ocupação, litígio, conselho.</li><li>MST (1984) e MTST (1997): terra e moradia.</li><li>Participação institucional complementa o protesto, mas depende de poder deliberativo.</li></ul><p><strong>Teste rápido:</strong> ocupação é repertório de ação coletiva, não desordem sem pauta.</p>`,
+      <p>Conselhos de saúde, educação, assistência social, meio ambiente; conferências nacionais; orçamento participativo (Porto Alegre, 1989).</p>
+      <p>O desenho participativo brasileiro é referência internacional.</p>
+      <p>Problemas: composição desigual, falta de recursos, decisões ignoradas.</p>
+      <p>A qualidade da participação depende do poder real atribuído ao conselho.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um conselho local de saúde detecta falta de médico em uma unidade e solicita audiência com a secretaria.</p>
+      <p>Com dados em mãos e apoio do conselho municipal, obtém remanejamento de profissionais.</p>
+      <p>A conquista é pequena e concreta — e mostra como participação institucional funciona quando há informação e articulação.</p>
+      <p>Sem essas condições, vira reunião mensal sem efeito.</p></section>
+      <section id="desafios"><h2>Desafios atuais</h2>
+      <p>Desigualdade de acesso à participação; violência contra lideranças (rural, indígena, LGBTQIA+); desinformação; descrença nas instituições.</p>
+      <p>Financeirização das ONGs pode criar dependência de editais.</p>
+      <p>A criminalização de protestos afeta repertórios contenciosos.</p>
+      <p>Ainda assim, pesquisas mostram participação relevante em conselhos e coletivos.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Cooptação</strong>: movimentos incorporados ao Estado perdem autonomia.</p>
+      <p><strong>Elitização</strong>: lideranças mais escolarizadas falam em nome de bases com menos voz.</p>
+      <p><strong>Fragmentação</strong>: multiplicação de pautas dificulta agenda comum.</p>
+      <p><strong>Avaliação</strong>: falta de dados sobre efetividade da participação.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: relacionar ciclos de mobilização e conquistas; reconhecer o movimento sanitário; analisar conselhos e conferências.</p>
+      <p>Erro comum: tratar participação social como algo recente ou apenas digital.</p>
+      <p>Na redação, é repertório forte para saúde, educação e controle social.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "O SUS não nasceu de decreto: nasceu de um movimento social que transformou uma demanda em direito constitucional".</p>
+      <p>Combine com um conselho setorial concreto.</p>
+      <p>Proposta: fortalecer conselhos com recursos, formação e publicidade das decisões.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Diretas Já</strong>: campanha de 1984. <strong>Constituinte</strong>: processo de 1987–88. <strong>Movimento sanitário</strong>: base do SUS. <strong>Orçamento participativo</strong>: decisão local sobre investimentos.</p>
+      <p>Síntese: os movimentos brasileiros conquistaram direitos e criaram instituições participativas; sua efetividade depende de poder real e de recursos.</p></section>`,
+    review: `<h2>Revisão · movimentos e participação no Brasil</h2><ul><li>Ciclos: anos 1950–60, resistência à ditadura, redemocratização, institucionalização, 2013+.</li><li>Movimento sanitário → 8ª Conferência (1986) → SUS (CF/1988, Lei 8.080/1990).</li><li>Participação: conselhos, conferências, orçamento participativo (1989).</li><li>Desafios: desigualdade de acesso, violência contra lideranças, desinformação.</li><li>Riscos: cooptação, elitização, fragmentação.</li></ul><p><strong>Teste rápido:</strong> participação sem poder de decisão e sem verba é ritual, não controle social.</p>`,
     questions: [
       {question:'Um movimento social se caracteriza por:',options:['ação individual','ação coletiva organizada com identidade e demanda comuns','disputa eleitoral partidária','reunião sem pauta','atuação apenas no parlamento'],answer:1,explanation:'Organização, identidade e demanda compartilhada distinguem o movimento.'},
       {question:'O MST foi criado em:',options:['1964','1979','1984','1997','2003'],answer:2,explanation:'O Movimento dos Trabalhadores Rurais Sem Terra surgiu em 1984.'},

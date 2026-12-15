@@ -555,18 +555,55 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Democracia': {
-    intro: 'Democracia não é só eleição: é regime com direitos, alternância, controle e debate público.',
+    intro: 'Democracia não é só votar: é um regime em que o poder é exercido com participação, contestação pública e respeito a direitos — inclusive o direito de perder a eleição.',
     article: `
-      <section id="tipos"><h2>Tipos</h2>
-      <p>Direta (participação nas decisões), representativa (eleição de representantes) e participativa (orçamento participativo, conselhos, plebiscito). A democracia moderna combina representação e mecanismos de participação.</p>
-      <p>Constitucionalismo limita o poder da maioria.</p></section>
-      <section id="requisitos"><h2>Requisitos</h2>
-      <p>Eleições livres e periódicas, liberdade de expressão e associação, imprensa independente, respeito a minorias, Estado de direito e transparência.</p>
-      <p>Sem esses elementos, há eleições sem democracia (regimes híbridos).</p></section>
-      <section id="desafios"><h2>Desafios</h2>
-      <p>Desigualdade, desinformação, polarização e captura do Estado por interesses privados. A "democracia de baixa intensidade" garante voto, mas não participação efetiva.</p>
-      <p>Educação política e instituições fortes são antídotos.</p></section>`,
-    review: `<h2>Revisão · democracia</h2><ul><li>Direta, representativa e participativa.</li><li>Direitos e alternância.</li><li>Estado de direito e minorias.</li><li>Desafios: desinformação e desigualdade.</li></ul><p><strong>Teste rápido:</strong> eleição periódica não basta para democracia.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um país tem eleições periódicas, mas o governante persegue opositores, controla a imprensa e desrespeita o resultado.</p>
+      <p>Ainda assim, tem urnas. Isso é democracia?</p>
+      <p>Para a ciência política, não: eleição é condição necessária, mas não suficiente.</p>
+      <p>Em outras palavras: democracia exige mecanismos de perda de poder — quem ganha pode ser derrotado depois.</p></section>
+      <section id="definicao"><h2>Definições</h2>
+      <p>Schumpeter enfatiza o método: competição por votos entre elites.</p>
+      <p>Dahl propõe a "poliarquia": eleições livres, liberdade de expressão e associação, fontes alternativas de informação.</p>
+      <p>Bobbio sintetiza em regras do jogo: quem decide é maioria, mas com garantia de que a minoria pode se tornar maioria.</p>
+      <p>Elementos comuns: sufrágio universal, eleições competitivas, Estado de direito, liberdades civis, prestação de contas.</p></section>
+      <section id="tipos"><h2>Direta, representativa e participativa</h2>
+      <p><strong>Direta</strong>: cidadãos decidem diretamente (plebiscito, referendo, orçamento participativo).</p>
+      <p><strong>Representativa</strong>: elegem representantes que decidem.</p>
+      <p><strong>Participativa</strong>: combina instituições representativas com conselhos, audiências e iniciativas populares.</p>
+      <p>A Constituição de 1988 adota a forma mista, com forte apelo à participação social.</p></section>
+      <section id="condicoes"><h2>Condições de funcionamento</h2>
+      <p>Liberdade de imprensa e pluralidade de fontes; justiça independente; sistema partidário minimamente organizado; informação acessível.</p>
+      <p>Desigualdade econômica extrema corrói a democracia: quem tem mais recursos influencia mais.</p>
+      <p>Cultura política importa: tolerância à diferença e reconhecimento da legitimidade do adversário.</p>
+      <p>Sem esses elementos, as urnas funcionam como fachada.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um conselho municipal de saúde se reúne para decidir prioridades de investimento, com usuários, trabalhadores e gestores.</p>
+      <p>É democracia participativa em escala local, com efeitos concretos sobre a política pública.</p>
+      <p>Se as decisões do conselho são ignoradas pela gestão, a participação se torna ritual.</p>
+      <p>A qualidade democrática se mede pelo poder real de influir.</p></section>
+      <section id="desafios"><h2>Desafios contemporâneos</h2>
+      <p><strong>Desinformação</strong>: circulação de conteúdo falso compromete a formação de opinião.</p>
+      <p><strong>Polarização</strong>: tratar adversários como inimigos inviabiliza a alternância.</p>
+      <p><strong>Desigualdade digital</strong>: algoritmos concentram visibilidade.</p>
+      <p><strong>Desinteresse institucional</strong>: queda de confiança em partidos e no Congresso.</p></section>
+      <section id="criticas"><h2>Críticas e debates</h2>
+      <p><strong>Democracia formal × real</strong>: garantia de direitos políticos sem efetivação de direitos sociais.</p>
+      <p><strong>Elitismo</strong>: modelos minimalistas reduzem democracia a eleição.</p>
+      <p><strong>Participação</strong>: sem mecanismos deliberativos, o voto vira delegação em branco.</p>
+      <p><strong>Retrocesso</strong>: a democracia pode ser desmontada por dentro, com leis e instituições — é a "autocracia eleitoral".</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir democracia; distinguir formas; identificar condições e riscos de retrocesso.</p>
+      <p>Erro comum: tomar eleição como prova suficiente de democracia.</p>
+      <p>Na redação, é conceito-base para participação, desinformação e instituições.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Sem informação plural, a eleição deixa de ser escolha informada e passa a ser disputa de narrativas".</p>
+      <p>Combine com dados de confiança nas instituições e de consumo de notícias.</p>
+      <p>Proposta: educação midiática, transparência e fortalecimento de conselhos.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Poliarquia</strong>: democracia com pluralismo efetivo (Dahl). <strong>Sufrágio universal</strong>: voto para todos. <strong>Accountability</strong>: prestação de contas. <strong>Autocracia eleitoral</strong>: eleições sem competição real.</p>
+      <p>Síntese: democracia é um regime com regras de competição, liberdades e accountability; urnas sem liberdades são fachada.</p></section>`,
+    review: `<h2>Revisão · democracia</h2><ul><li>Eleição é necessária, não suficiente.</li><li>Elementos: sufrágio universal, competição, Estado de direito, liberdades, prestação de contas.</li><li>Formas: direta, representativa, participativa (CF/1988).</li><li>Condições: imprensa plural, justiça independente, informação.</li><li>Desafios: desinformação, polarização, desigualdade, descrédito.</li><li>Risco: retrocesso dentro das regras (autocracia eleitoral).</li></ul><p><strong>Teste rápido:</strong> democracia exige a possibilidade real de alternância no poder.</p>`,
     questions: [
       {question:'Democracia representativa baseia-se em:',options:['voto direto em leis','eleição de representantes','sorteio','hereditariedade','indicação'],answer:1,explanation:'Mandatos eletivos com prestação de contas.'},
       {question:'Um requisito democrático é:',options:['censura','liberdade de expressão e associação','partido único','controle da imprensa','sigilo das leis'],answer:1,explanation:'Sem liberdades civis, não há democracia.'},
@@ -576,18 +613,56 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Autoritarismo e Totalitarismo': {
-    intro: 'Autoritarismo limita direitos e concentra poder; totalitarismo busca controlar toda a vida social por ideologia e terror.',
+    intro: 'Autoritarismo e totalitarismo não são a mesma coisa: o primeiro limita liberdades e mantém instituições; o segundo quer transformar a vida inteira e abolir a fronteira entre Estado e sociedade.',
     article: `
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Em um regime autoritário, há eleições de fachada, censura e presos políticos, mas a família, a religião e a economia seguem com alguma autonomia.</p>
+      <p>Em um regime totalitário, a ideologia penetra cada esfera: escola, arte, ciência, vida privada.</p>
+      <p>A diferença é de grau e de ambição, não apenas de violência.</p>
+      <p>Em outras palavras: todo totalitarismo é autoritário, mas nem todo autoritarismo é totalitário.</p></section>
       <section id="autoritarismo"><h2>Autoritarismo</h2>
-      <p>Poder concentrado, sem eleições competitivas ou com eleições restritas, censura e repressão a opositores. Pode manter instituições formais e certa pluralidade limitada — como a ditadura militar brasileira (1964-1985).</p>
-      <p>Golpes, estados de exceção e suspensão de garantias são mecanismos típicos.</p></section>
+      <p>Concentração do poder no Executivo, restrição de liberdades políticas, pouca ou nenhuma competição eleitoral real.</p>
+      <p>Pode manter eleições, parlamento e tribunais, desde que não ameacem o poder.</p>
+      <p>Exemplos históricos: ditaduras militares latino-americanas, regimes de partido único com pluralismo limitado.</p>
+      <p>No Brasil, a ditadura de 1964–1985 combinou atos institucionais, censura, tortura e eleições indiretas.</p></section>
       <section id="totalitarismo"><h2>Totalitarismo</h2>
-      <p>Segundo Arendt: ideologia totalizante, partido único, terror, propaganda e campos. Busca eliminar a esfera privada e a espontaneidade, mobilizando as massas.</p>
-      <p>Nazismo e stalinismo são os casos paradigmáticos.</p></section>
-      <section id="memoria"><h2>Memória</h2>
-      <p>Comissões da verdade, reparação e educação são instrumentos para evitar a repetição. No Brasil, a CNV (2011-2014) documentou violações.</p>
-      <p>Negacionismo é obstáculo à memória democrática.</p></section>`,
-    review: `<h2>Revisão · autoritarismo</h2><ul><li>Autoritarismo: poder concentrado, censura.</li><li>Totalitarismo: ideologia, terror, partido único.</li><li>Arendt: massas e superfluidade.</li><li>Memória e comissões da verdade.</li></ul><p><strong>Teste rápido:</strong> totalitarismo busca controlar toda a vida.</p>`,
+      <p>Conceito desenvolvido por Arendt a partir do nazismo e do stalinismo.</p>
+      <p>Elementos: ideologia total que explica tudo, partido único, terror, propaganda, polícia política, campos de concentração, atomização social.</p>
+      <p>O objetivo é eliminar a espontaneidade e a pluralidade: transformar a própria natureza humana.</p>
+      <p>Não é "ditadura mais forte": é um tipo novo de regime.</p></section>
+      <section id="mecanismos"><h2>Mecanismos de manutenção</h2>
+      <p><strong>Culto ao líder</strong>: personalização do poder.</p>
+      <p><strong>Propaganda</strong>: repetição de narrativas e criação de inimigos internos.</p>
+      <p><strong>Controle da informação</strong>: censura, vigilância, delação.</p>
+      <p><strong>Legalidade instrumental</strong>: leis usadas para perseguir adversários.</p>
+      <p><strong>Atomização</strong>: destruição de laços sociais que poderiam gerar resistência.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um governo eleito aprova leis que restringem a atuação de organizações da sociedade civil, captura o tribunal eleitoral e pressiona veículos de imprensa.</p>
+      <p>Ainda há eleições, mas a competição deixa de ser justa.</p>
+      <p>A ciência política chama isso de "autocratização" ou "democracia em erosão".</p>
+      <p>É o caminho gradual, distinto do golpe clássico.</p></section>
+      <section id="comparacao"><h2>Comparando</h2>
+      <p><strong>Autoritarismo</strong>: pluralismo limitado, ideologia vaga, mobilização baixa, limites imprecisos ao poder.</p>
+      <p><strong>Totalitarismo</strong>: ideologia elaborada, partido único de massa, terror policial, controle da economia e da cultura.</p>
+      <p>Ambos restringem liberdades, mas a ambição totalitária é transformar a sociedade inteira.</p>
+      <p>Na prova, essa distinção é cobrada com frequência.</p></section>
+      <section id="criticas"><h2>Críticas e cuidados</h2>
+      <p><strong>Uso inflacionado</strong>: chamar qualquer governo de "totalitário" banaliza o conceito.</p>
+      <p><strong>Foco no passado</strong>: o conceito precisa ser adaptado a regimes digitais de vigilância.</p>
+      <p><strong>Agência</strong>: nem toda população é passiva; houve resistência em todos os regimes.</p>
+      <p><strong>Comparações históricas</strong>: nazismo e stalinismo têm diferenças que não devem ser apagadas.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: distinguir autoritarismo e totalitarismo; reconhecer mecanismos de controle; relacionar Arendt e direitos humanos.</p>
+      <p>Erro comum: tratar os termos como sinônimos.</p>
+      <p>Na redação, permite analisar erosão democrática e censura com precisão.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "A erosão democrática não começa com tanques: começa com leis que parecem técnicas e restringem a competição".</p>
+      <p>Use exemplos concretos de captura institucional.</p>
+      <p>Evite comparações históricas levianas: precise o que está sendo comparado.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Autoritarismo</strong>: poder concentrado com pluralismo limitado. <strong>Totalitarismo</strong>: ideologia, terror e controle total. <strong>Atomização</strong>: destruição de laços sociais. <strong>Autocratização</strong>: erosão gradual da democracia.</p>
+      <p>Síntese: regimes se distinguem pela ambição de controle e pelo grau de pluralismo permitido.</p></section>`,
+    review: `<h2>Revisão · autoritarismo e totalitarismo</h2><ul><li>Autoritarismo: poder concentrado, pluralismo limitado, instituições mantidas.</li><li>Totalitarismo (Arendt): ideologia, terror, partido único, atomização, campos.</li><li>Mecanismos: culto ao líder, propaganda, controle da informação, legalidade instrumental.</li><li>Autocratização: erosão democrática por dentro.</li><li>Cuidado: não usar os termos como sinônimos nem de modo inflacionado.</li></ul><p><strong>Teste rápido:</strong> totalitarismo é um tipo novo de regime, não apenas uma ditadura mais violenta.</p>`,
     questions: [
       {question:'Autoritarismo caracteriza-se por:',options:['pluralismo pleno','concentração de poder e repressão','eleições livres','imprensa independente','direitos amplos'],answer:1,explanation:'Limitação de liberdades e da competição política.'},
       {question:'Um elemento do totalitarismo é:',options:['pluralidade partidária','ideologia oficial e terror','autonomia judicial','liberdade religiosa','sindicatos livres'],answer:1,explanation:'Controle total da vida social.'},
@@ -597,18 +672,56 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Participação Política e Cidadania': {
-    intro: 'Cidadania é o conjunto de direitos e deveres que permite participar da vida pública — e ela se conquista, não se recebe.',
+    intro: 'Cidadania não é só ter documento: é ter direitos e poder de influir nas decisões. Participação política é o que transforma o direito formal em voz efetiva.',
     article: `
-      <section id="marshall"><h2>Marshall</h2>
-      <p>Cidadania se amplia em três dimensões históricas: civil (século XVIII), política (XIX) e social (XX). Cada conquista exigiu lutas sociais.</p>
-      <p>Direitos não são lineares nem universais na prática.</p></section>
-      <section id="formas"><h2>Participação</h2>
-      <p>Voto, filiação partidária, participação em conselhos, protestos, petições, boicotes e ativismo digital. Formas institucionais e não institucionais se combinam.</p>
-      <p>Abstenção e desconfiança indicam crise de representação.</p></section>
-      <section id="brasil"><h2>Brasil</h2>
-      <p>Voto obrigatório para maiores de 18 e facultativo a partir de 16 e após 70. Conselhos de saúde, educação e assistência são canais de participação.</p>
-      <p>Cidadania ativa exige informação e acesso a direitos efetivos.</p></section>`,
-    review: `<h2>Revisão · cidadania</h2><ul><li>Direitos civis, políticos e sociais.</li><li>Participação institucional e não institucional.</li><li>Conselhos gestores.</li><li>Crise de representação.</li></ul><p><strong>Teste rápido:</strong> direitos sociais são conquista do século XX.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Votar, participar de conselho, assinar abaixo-assinado, integrar sindicato, militar em partido, protestar, criar associação de bairro.</p>
+      <p>Todas são formas de participação política.</p>
+      <p>Cidadania é o conjunto de direitos e deveres que faz de alguém membro pleno de uma comunidade política.</p>
+      <p>Em outras palavras: cidadania dá o direito de ter voz; participação é o exercício dessa voz.</p></section>
+      <section id="marshall"><h2>As dimensões da cidadania (Marshall)</h2>
+      <p><strong>Civil</strong>: liberdades individuais, propriedade, justiça.</p>
+      <p><strong>Política</strong>: votar e ser votado, organizar-se.</p>
+      <p><strong>Social</strong>: educação, saúde, previdência, assistência.</p>
+      <p>Marshall descreve a conquista histórica dessas camadas na Inglaterra — e mostra que direitos sociais vieram por último, após lutas operárias.</p></section>
+      <section id="brasil"><h2>Cidadania no Brasil</h2>
+      <p>Historicamente, direitos foram concedidos "de cima para baixo", com forte controle estatal (a tese de José Murilo de Carvalho).</p>
+      <p>A Constituição de 1988 marca a virada: direitos sociais amplos, participação popular e controle social de políticas.</p>
+      <p>Conselhos de saúde, educação e assistência são instrumentos dessa cidadania participativa.</p>
+      <p>Mas a efetivação é desigual: quem mora longe, quem é pobre, quem é negro acessa menos.</p></section>
+      <section id="formas"><h2>Formas de participação</h2>
+      <p><strong>Eleitoral</strong>: voto, candidatura, filiação partidária.</p>
+      <p><strong>Institucional</strong>: conselhos, audiências públicas, orçamento participativo, conferências.</p>
+      <p><strong>Contenciosa</strong>: protestos, greves, ocupações, abaixo-assinados.</p>
+      <p><strong>Digital</strong>: petições online, mobilização em redes, transparência via dados abertos.</p>
+      <p><strong>Cívica cotidiana</strong>: associação de moradores, coletivos, voluntariado.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um bairro sem creche organiza abaixo-assinado, leva o caso ao conselho municipal de educação e ocupa a tribuna da Câmara.</p>
+      <p>As três ações combinam instrumentos institucionais e contenciosos.</p>
+      <p>O resultado depende também de articulação com o orçamento — participação sem recurso vira pedido.</p>
+      <p>É a tradução prática de cidadania ativa.</p></section>
+      <section id="desigualdade"><h2>Desigualdade na participação</h2>
+      <p>Quem tem mais escolaridade, renda e tempo participa mais.</p>
+      <p>Mulheres dedicam mais horas ao trabalho doméstico e têm menos tempo para militância.</p>
+      <p>Periferias enfrentam distância, custo de transporte e falta de informação.</p>
+      <p>Daí a necessidade de desenho institucional inclusivo — horários, locais, linguagem acessível.</p></section>
+      <section id="criticas"><h2>Críticas e riscos</h2>
+      <p><strong>Participação de fachada</strong>: consultas sem poder de decisão.</p>
+      <p><strong>Clientelismo</strong>: troca de favor por voto, que subordina a cidadania.</p>
+      <p><strong>Desmobilização</strong>: descrença nas instituições reduz o engajamento.</p>
+      <p><strong>Assédio e violência política</strong>: atingem sobretudo mulheres e pessoas negras eleitas.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: distinguir dimensões da cidadania; identificar formas de participação; relacionar participação e efetivação de direitos.</p>
+      <p>Erro comum: reduzir participação política ao voto.</p>
+      <p>Na redação, é base para propostas de gestão participativa.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Criar conselho sem orçamento e sem poder de decisão é simular participação".</p>
+      <p>Combine com dados de participação por escolaridade e renda.</p>
+      <p>Proposta: conselhos com composição paritária, verba vinculada e prestação de contas.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Cidadania</strong>: direitos e deveres de membro da comunidade. <strong>Civil/política/social</strong>: dimensões (Marshall). <strong>Participação contenciosa</strong>: protesto e confronto. <strong>Clientelismo</strong>: troca de favor por apoio.</p>
+      <p>Síntese: cidadania é conquista histórica; participação é o que a torna efetiva, e exige condições materiais para não ser privilégio de quem tem tempo.</p></section>`,
+    review: `<h2>Revisão · participação e cidadania</h2><ul><li>Cidadania: direitos civis, políticos e sociais (Marshall).</li><li>Brasil: direitos concedidos de cima para baixo; virada em 1988.</li><li>Formas: eleitoral, institucional, contenciosa, digital, cotidiana.</li><li>Desigualdade de participação: escolaridade, renda, tempo, território.</li><li>Riscos: participação de fachada, clientelismo, violência política.</li><li>Participação não se reduz ao voto.</li></ul><p><strong>Teste rápido:</strong> cidadania sem condições de participação é direito no papel.</p>`,
     questions: [
       {question:'As três dimensões de cidadania de Marshall são:',options:['civil, política e social','econômica, cultural e digital','individual, coletiva e global','formal, informal e real','local, nacional e global'],answer:0,explanation:'Ampliação histórica de direitos.'},
       {question:'Participação não institucional é:',options:['voto','protesto e petição','filiação partidária','cargo público','conselho'],answer:1,explanation:'Ação coletiva fora dos canais formais.'},
@@ -618,18 +731,59 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Políticas Públicas': {
-    intro: 'Política pública é a ação do Estado diante de um problema coletivo: da agenda à avaliação.',
+    intro: 'Política pública é a resposta do Estado a um problema público: define prioridades, distribui recursos e produz efeitos concretos na vida das pessoas.',
     article: `
-      <section id="ciclo"><h2>Ciclo</h2>
-      <p>Formação da agenda, formulação, implementação e avaliação. Atores incluem governo, burocracia, legislativo, movimentos, empresas e especialistas.</p>
-      <p>Nem todo problema entra na agenda: o poder define o que se torna prioridade.</p></section>
-      <section id="tipos"><h2>Tipos</h2>
-      <p>Distributivas (benefícios difusos), redistributivas (transferem renda), regulatórias (normas) e constitutivas (estruturam instituições).</p>
-      <p>Políticas universais (SUS, educação) e focalizadas (Bolsa Família, cotas) se complementam.</p></section>
-      <section id="avaliacao"><h2>Avaliação</h2>
-      <p>Indicadores de eficiência, eficácia e efetividade. Transparência e participação fortalecem a política; captura e descontinuidade, por outro lado, a enfraquecem.</p>
-      <p>Orçamento é a tradução concreta das prioridades.</p></section>`,
-    review: `<h2>Revisão · políticas públicas</h2><ul><li>Ciclo: agenda, formulação, implementação, avaliação.</li><li>Distributivas, redistributivas, regulatórias.</li><li>Universais × focalizadas.</li><li>Orçamento expressa prioridades.</li></ul><p><strong>Teste rápido:</strong> agenda é disputa política.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Uma cidade tem enchentes todos os anos. O poder público pode construir piscinões, reflorestar margens, remover moradias ou não fazer nada.</p>
+      <p>Cada escolha é uma política pública — com custos, beneficiários e conflitos.</p>
+      <p>Política pública é o conjunto de decisões e ações do Estado voltadas a um problema coletivo.</p>
+      <p>Em outras palavras: não é "o governo fazer coisas", é escolher prioridades com orçamento limitado.</p></section>
+      <section id="ciclo"><h2>O ciclo da política pública</h2>
+      <p><strong>Formação da agenda</strong>: o problema entra na lista de prioridades.</p>
+      <p><strong>Formulação</strong>: definem-se objetivos, alternativas e instrumentos.</p>
+      <p><strong>Decisão</strong>: escolhe-se a alternativa (com negociação política).</p>
+      <p><strong>Implementação</strong>: execução por órgãos e servidores.</p>
+      <p><strong>Avaliação</strong>: mede-se resultado e corrigem-se rumos.</p>
+      <p><strong>Extinção ou continuidade</strong>: a política é mantida, ajustada ou encerrada.</p></section>
+      <section id="instrumentos"><h2>Instrumentos</h2>
+      <p><strong>Regulação</strong>: leis, normas, licenças.</p>
+      <p><strong>Provisão direta</strong>: escolas, hospitais, obras.</p>
+      <p><strong>Transferência de renda</strong>: benefícios monetários.</p>
+      <p><strong>Incentivos</strong>: subsídios, isenções fiscais.</p>
+      <p><strong>Informação</strong>: campanhas, rótulos, dados abertos.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>O SUS nasce de um princípio: saúde é direito de todos e dever do Estado (CF/1988, art. 196).</p>
+      <p>Isso se traduz em atenção básica, hospitais, vigilância sanitária, financiamento tripartite e controle social por conselhos.</p>
+      <p>A implementação envolve municípios, estados e União — e é onde surgem as maiores dificuldades.</p>
+      <p>É uma política pública de alta complexidade, universal e descentralizada.</p></section>
+      <section id="desafios"><h2>Desafios</h2>
+      <p><strong>Universalização com recursos limitados</strong>: escolher prioridades gera conflito.</p>
+      <p><strong>Desigualdade territorial</strong>: municípios pobres têm menos capacidade técnica.</p>
+      <p><strong>Fragmentação</strong>: políticas desconectadas produzem desperdício.</p>
+      <p><strong>Avaliação frágil</strong>: sem dados, não se corrige rumo.</p>
+      <p><strong>Captura</strong>: grupos de interesse podem orientar a política em benefício próprio.</p></section>
+      <section id="participacao"><h2>Participação e controle social</h2>
+      <p>Conselhos, conferências, ouvidorias e audiências públicas aproximam a população da decisão.</p>
+      <p>Transparência e dados abertos permitem fiscalização por jornalistas e organizações.</p>
+      <p>Sem controle social, políticas tendem a se distanciar das necessidades reais.</p>
+      <p>Participação, porém, exige informação compreensível.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Tecnocracia</strong>: decisões tomadas apenas por especialistas, sem debate público.</p>
+      <p><strong>Universalismo excludente</strong>: política desenhada para "todos" que, na prática, não alcança os mais vulneráveis.</p>
+      <p><strong>Focalização x universalização</strong>: debate sobre mirar os mais pobres ou garantir a todos.</p>
+      <p><strong>Descontinuidade</strong>: trocas de governo interrompem políticas em andamento.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: identificar etapas e instrumentos; avaliar efeitos; relacionar política pública e direitos.</p>
+      <p>Erro comum: propor "criar uma lei" sem indicar agente, financiamento e fiscalização.</p>
+      <p>Na redação, a proposta de intervenção é uma política pública em miniatura: exige esses elementos.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Política pública sem avaliação é gasto: sem dados, não há como corrigir o rumo nem responsabilizar gestores".</p>
+      <p>Combine com indicadores concretos do setor.</p>
+      <p>Estrutura da proposta: agente + ação + meio + finalidade + detalhamento.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Agenda</strong>: prioridades. <strong>Implementação</strong>: execução. <strong>Controle social</strong>: fiscalização pela sociedade. <strong>Focalização</strong>: mirar grupo específico. <strong>Universalização</strong>: atender todos.</p>
+      <p>Síntese: política pública é escolha informada sobre problemas coletivos; sua qualidade depende de desenho, execução, avaliação e controle social.</p></section>`,
+    review: `<h2>Revisão · políticas públicas</h2><ul><li>Resposta do Estado a problema público, com prioridades e orçamento.</li><li>Ciclo: agenda, formulação, decisão, implementação, avaliação, continuidade.</li><li>Instrumentos: regulação, provisão, transferência, incentivo, informação.</li><li>SUS como exemplo universal e descentralizado (CF/1988).</li><li>Desafios: recursos, território, fragmentação, avaliação, captura.</li><li>Controle social exige informação acessível.</li></ul><p><strong>Teste rápido:</strong> proposta de intervenção é política pública: precisa de agente, meio, finalidade e detalhamento.</p>`,
     questions: [
       {question:'O ciclo de políticas públicas começa com:',options:['avaliação','formação da agenda','implementação','orçamento','eleição'],answer:1,explanation:'Definição do problema como prioridade.'},
       {question:'Política redistributiva busca:',options:['regular condutas','transferir renda e reduzir desigualdade','distribuir benefícios difusos','criar instituições','privatizar'],answer:1,explanation:'Altera a distribuição de recursos.'},
@@ -639,18 +793,56 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Conceito de Movimento Social': {
-    intro: 'Movimento social é ação coletiva organizada que disputa valores, direitos e mudanças na sociedade.',
+    intro: 'Movimento social não é multidão nem rebelião: é ação coletiva organizada e duradoura que disputa valores, direitos e modos de vida na esfera pública.',
     article: `
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Uma passeata isolada, um tumulto, uma torcida organizada e um movimento por moradia não são a mesma coisa.</p>
+      <p>Movimento social tem organização, continuidade, identidade coletiva e pauta pública.</p>
+      <p>É uma forma de participação política que age fora dos canais eleitorais.</p>
+      <p>Em outras palavras: movimento social transforma insatisfação difusa em ação coletiva com projeto.</p></section>
       <section id="definicao"><h2>Definição</h2>
-      <p>Rede de grupos e indivíduos com identidade comum, demandas e repertório de ação (protestos, marchas, boicotes, ações judiciais). Difere de partido (busca poder estatal) e de ONG (prestação de serviços).</p>
-      <p>Têm ciclo de vida: emergência, expansão, institucionalização e declínio ou transformação.</p></section>
-      <section id="teorias"><h2>Teorias</h2>
-      <p>Mobilização de recursos, oportunidades políticas e novos movimentos sociais (identidade e cultura). Melucci fala de redes submersas que precedem a ação visível.</p>
-      <p>A internet reduziu custos de organização, mas não substitui presença e vínculos.</p></section>
-      <section id="efeitos"><h2>Efeitos</h2>
-      <p>Mudanças legislativas, reconhecimento cultural e novas políticas públicas. Também podem sofrer repressão, criminalização e desgaste interno.</p>
-      <p>Movimentos são parte da vida democrática, não sua negação.</p></section>`,
-    review: `<h2>Revisão · movimentos sociais</h2><ul><li>Identidade, demandas e repertório.</li><li>Diferem de partidos e ONGs.</li><li>Oportunidades políticas e redes.</li><li>Efeitos legais e culturais.</li></ul><p><strong>Teste rápido:</strong> movimento social não busca necessariamente o poder estatal.</p>`,
+      <p>Segundo a tradição sociológica, movimento social é uma ação coletiva sustentada, com certa organização, que reivindica mudanças (ou resistência a mudanças) por meios não institucionais ou combinados com os institucionais.</p>
+      <p>Elementos: identidade (quem somos), adversário (contra o quê), projeto (o que queremos), repertório (como agir).</p>
+      <p>Esses elementos podem ser observados em qualquer movimento concreto.</p>
+      <p>Sem projeto, é revolta; sem organização, é evento.</p></section>
+      <section id="repertorios"><h2>Repertórios de ação</h2>
+      <p><strong>Protesto</strong>: marchas, atos, ocupações.</p>
+      <p><strong>Pressão institucional</strong>: lobby, audiências, ações judiciais, projetos de lei.</p>
+      <p><strong>Educação e cultura</strong>: formações, publicações, intervenções artísticas.</p>
+      <p><strong>Mútua ajuda</strong>: redes de apoio, cozinhas solidárias, coletivos de cuidado.</p>
+      <p><strong>Digital</strong>: campanhas, hashtags, vazamento de dados de interesse público.</p></section>
+      <section id="teorias"><h2>Como a sociologia explica</h2>
+      <p><strong>Privação relativa</strong>: a mobilização nasce da distância entre expectativa e realidade, não da miséria absoluta.</p>
+      <p><strong>Mobilização de recursos</strong>: importam organização, dinheiro, redes e mídia.</p>
+      <p><strong>Novos movimentos sociais</strong>: pautas culturais e identitárias ganham centralidade a partir dos anos 1960–70.</p>
+      <p><strong>Oportunidades políticas</strong>: o contexto institucional abre ou fecha espaço para a ação.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um movimento por creches em uma periferia: começa com mães que se reúnem, fazem abaixo-assinado, ocupam a tribuna da Câmara e negociam com a secretaria de educação.</p>
+      <p>Há identidade (mães trabalhadoras), adversário (poder público), projeto (creche pública) e repertório variado.</p>
+      <p>Se conseguem a creche e o grupo se dissolve, o movimento cumpriu sua função.</p>
+      <p>Se a creche abre sem vagas suficientes, o movimento continua.</p></section>
+      <section id="ciclos"><h2>Ciclos de protesto</h2>
+      <p>Movimentos tendem a ocorrer em ondas: 1968, redemocratização brasileira, 2013, mobilizações climáticas.</p>
+      <p>Nesses ciclos, repertórios se difundem entre grupos e países.</p>
+      <p>Depois do pico, parte das demandas é absorvida por instituições e parte se dissipa.</p>
+      <p>Analisar ciclos evita explicar cada mobilização como fato isolado.</p></section>
+      <section id="criticas"><h2>Debates e críticas</h2>
+      <p><strong>Fragmentação</strong>: pautas identitárias podem dificultar articulação ampla.</p>
+      <p><strong>Cooptação</strong>: movimentos podem ser incorporados por partidos e perder autonomia.</p>
+      <p><strong>Violência</strong>: a repressão estatal e a criminalização dos protestos afetam a ação coletiva.</p>
+      <p><strong>Desigualdade interna</strong>: lideranças tendem a ser mais escolarizadas que a base.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir movimento social; distinguir de outros fenômenos coletivos; identificar repertórios e pautas.</p>
+      <p>Erro comum: classificar qualquer protesto como movimento social.</p>
+      <p>Na redação, é repertório central para direitos e participação.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Quando os canais institucionais não respondem, a ação coletiva organizada se torna a forma disponível de exercer cidadania".</p>
+      <p>Combine com um movimento concreto e seu resultado.</p>
+      <p>Evite tratar protesto como desordem: analise pauta e repertório.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Movimento social</strong>: ação coletiva organizada e duradoura. <strong>Repertório</strong>: formas de ação. <strong>Identidade coletiva</strong>: pertencimento. <strong>Ciclo de protesto</strong>: onda de mobilizações.</p>
+      <p>Síntese: movimento social articula identidade, adversário, projeto e repertório para disputar mudanças na esfera pública.</p></section>`,
+    review: `<h2>Revisão · movimento social</h2><ul><li>Ação coletiva organizada, duradoura e com pauta pública.</li><li>Elementos: identidade, adversário, projeto, repertório.</li><li>Repertórios: protesto, pressão institucional, cultura, mútua ajuda, digital.</li><li>Teorias: privação relativa, recursos, novos movimentos, oportunidades políticas.</li><li>Ciclos de protesto difundem repertórios.</li><li>Riscos: cooptação, fragmentação, repressão.</li></ul><p><strong>Teste rápido:</strong> sem organização e projeto, há revolta — não movimento social.</p>`,
     questions: [
       {question:'Movimento social distingue-se de partido porque:',options:['não tem organização','não visa necessariamente ocupar o Estado','não faz protestos','é ilegal','não tem demandas'],answer:1,explanation:'Atua na sociedade civil.'},
       {question:'Repertório de ação inclui:',options:['protestos, marchas e boicotes','apenas voto','apenas greve','apenas processos','apenas lobby'],answer:0,explanation:'Formas de pressão coletiva.'},
@@ -660,18 +852,51 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Movimento Feminista': {
-    intro: 'O feminismo é movimento social e tradição teórica: luta contra a desigualdade de gênero e pela autonomia das mulheres.',
+    intro: 'O feminismo é um movimento social e uma tradição de pensamento que disputa a igualdade entre gêneros. Suas "ondas" organizam conquistas e redefinições de pauta.',
     article: `
-      <section id="ondas"><h2>Ondas</h2>
-      <p>Primeira: sufrágio e direitos civis (séculos XIX-XX). Segunda: anos 1960-70, "o pessoal é político", corpo, trabalho e sexualidade. Terceira: diferenças e interseccionalidade. Quarta: redes digitais e violência de gênero.</p>
-      <p>A metáfora das ondas é didática e criticada por simplificar trajetórias não lineares.</p></section>
-      <section id="pautas"><h2>Pautas</h2>
-      <p>Igualdade salarial, combate à violência, creches, representação política, direitos reprodutivos e reconhecimento do trabalho doméstico.</p>
-      <p>Interseccionalidade articula gênero, raça e classe.</p></section>
-      <section id="conquistas"><h2>Conquistas no Brasil</h2>
-      <p>Voto feminino (1932), Lei Maria da Penha (2006), Lei do Feminicídio (2015), cotas eleitorais e creches. Desafios permanecem na aplicação.</p>
-      <p>O movimento é plural: feminismos liberais, socialistas, negros, indígenas e queer.</p></section>`,
-    review: `<h2>Revisão · feminismo</h2><ul><li>Ondas: sufrágio, corpo, diferença, redes.</li><li>"O pessoal é político".</li><li>Interseccionalidade.</li><li>Brasil: 1932, 2006, 2015.</li></ul><p><strong>Teste rápido:</strong> feminismo é plural, não doutrina única.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Direito ao voto, acesso à universidade, lei contra violência doméstica, licença-maternidade, creche, igualdade salarial.</p>
+      <p>Nada disso existia por geração espontânea: são conquistas de mobilização feminista.</p>
+      <p>Feminismo é o conjunto de teorias e práticas que buscam eliminar a hierarquia de gênero.</p>
+      <p>Em outras palavras: não é "inverter" a dominação, é desmontar a lógica que a produz.</p></section>
+      <section id="ondas"><h2>As ondas</h2>
+      <p><strong>Primeira</strong> (séc. XIX–início do XX): sufrágio, direitos civis e acesso à educação. No Brasil, Bertha Lutz e a Federação Brasileira pelo Progresso Feminino.</p>
+      <p><strong>Segunda</strong> (1960–80): "o pessoal é político"; corpo, sexualidade, trabalho doméstico, violência. Beauvoir e Friedan; no Brasil, o movimento se articula na redemocratização.</p>
+      <p><strong>Terceira</strong> (1990+): diferenças internas — raça, classe, sexualidade; crítica ao sujeito "mulher" universal.</p>
+      <p><strong>Quarta</strong> (2010+): redes digitais, interseccionalidade, mobilizações como #MeToo e #EleNão.</p></section>
+      <section id="correntes"><h2>Correntes</h2>
+      <p><strong>Liberal</strong>: igualdade de oportunidades e reformas legais.</p>
+      <p><strong>Socialista/marxista</strong>: opressão ligada à exploração econômica e ao trabalho doméstico.</p>
+      <p><strong>Radical</strong>: patriarcado como sistema autônomo de poder.</p>
+      <p><strong>Negro</strong>: raça e gênero indissociáveis (Lélia Gonzalez, Sueli Carneiro, Angela Davis).</p>
+      <p><strong>Interseccional</strong>: opressões se cruzam e produzem experiências distintas (Crenshaw).</p></section>
+      <section id="pautas"><h2>Pautas contemporâneas</h2>
+      <p>Enfrentamento à violência (Lei Maria da Penha, 2006; Lei do Feminicídio, 2015), igualdade salarial, creches, licença parental, representação política, saúde da mulher.</p>
+      <p>Crítica à divisão sexual do trabalho e ao trabalho doméstico não remunerado.</p>
+      <p>Pauta também cultural: linguagem, publicidade, educação não sexista.</p>
+      <p>Debates internos sobre prostituição, transexualidade e aborto mostram pluralidade.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma campanha contra assédio no transporte público combina abaixo-assinado, ação no legislativo municipal e formação de motoristas.</p>
+      <p>É feminismo em ação institucional, com pauta concreta e resultado mensurável.</p>
+      <p>Também mostra a articulação entre movimento social e política pública.</p>
+      <p>Conquistas costumam exigir as duas frentes.</p></section>
+      <section id="criticas"><h2>Críticas e tensões</h2>
+      <p><strong>Universalismo</strong>: pautas de mulheres brancas de classe média não representam todas.</p>
+      <p><strong>Backlash</strong>: reação conservadora e desinformação sobre "ideologia de gênero".</p>
+      <p><strong>Cooptação</strong>: empresas adotam o discurso sem mudar práticas (pinkwashing).</p>
+      <p><strong>Divisões internas</strong>: trans-excludentes, debates sobre prostituição, política de alianças.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: situar as ondas; relacionar conquistas legais e mobilização; reconhecer interseccionalidade.</p>
+      <p>Erro comum: reduzir feminismo a "inversão" de papéis ou a uma única corrente.</p>
+      <p>Na redação, é repertório central para violência de gênero e mercado de trabalho.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a violência doméstica é estrutural, a resposta precisa combinar lei, serviço de acolhimento e mudança cultural".</p>
+      <p>Combine com dados de feminicídio e de casas de acolhimento.</p>
+      <p>Evite tratar o movimento como bloco homogêneo.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Ondas</strong>: fases do movimento. <strong>Patriarcado</strong>: sistema de poder masculino. <strong>Interseccionalidade</strong>: cruzamento de opressões. <strong>Pinkwashing</strong>: uso comercial do discurso feminista.</p>
+      <p>Síntese: o feminismo é plural; suas conquistas foram obtidas por mobilização e disputa institucional, com pautas que se ampliaram com raça e classe.</p></section>`,
+    review: `<h2>Revisão · movimento feminista</h2><ul><li>Feminismo: teorias e práticas contra a hierarquia de gênero.</li><li>Ondas: sufrágio, "pessoal é político", diferenças, redes digitais.</li><li>Correntes: liberal, socialista, radical, negro, interseccional.</li><li>Conquistas: Maria da Penha (2006), Feminicídio (2015), creches, cotas.</li><li>Críticas: universalismo, backlash, cooptação, divisões internas.</li></ul><p><strong>Teste rápido:</strong> o feminismo não é um bloco único: raça e classe reorganizam suas pautas.</p>`,
     questions: [
       {question:'A primeira onda feminista concentrou-se em:',options:['direitos reprodutivos','sufrágio e direitos civis','redes sociais','violência doméstica','cotas'],answer:1,explanation:'Luta pelo voto e capacidade civil.'},
       {question:'"O pessoal é político" significa:',options:['tudo é eleição','experiências privadas são atravessadas por relações de poder','a política é privada','não há política','só o público importa'],answer:1,explanation:'Questiona a separação entre público e privado.'},
@@ -681,18 +906,51 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Movimento Negro': {
-    intro: 'O movimento negro brasileiro luta contra o racismo e por reconhecimento, com organização que antecede a abolição.',
+    intro: 'Do quilombo à lei de cotas, o movimento negro brasileiro disputa reconhecimento, memória e redistribuição. Sua história é anterior à abolição e continua no presente.',
     article: `
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Quilombos, irmandades negras, imprensa negra, Frente Negra Brasileira, Teatro Experimental do Negro, Movimento Negro Unificado, Marcha das Mulheres Negras.</p>
+      <p>Todas são expressões de organização negra no Brasil.</p>
+      <p>Movimento negro é o conjunto de organizações e ações coletivas que combatem o racismo e reivindicam direitos.</p>
+      <p>Em outras palavras: não começa nos anos 1970 — é uma trajetória longa, com continuidades e rupturas.</p></section>
       <section id="historia"><h2>História</h2>
-      <p>Imprensa negra, Frente Negra Brasileira (1931), Teatro Experimental do Negro e, nos anos 1970, o Movimento Negro Unificado (1978). A Constituição de 1988 reconheceu quilombolas e criminalizou o racismo.</p>
-      <p>Abdias Nascimento foi figura central na política e na cultura.</p></section>
+      <p><strong>Período colonial e imperial</strong>: quilombos, irmandades religiosas, revoltas e abolicionismo negro (Luís Gama, André Rebouças, José do Patrocínio).</p>
+      <p><strong>Imprensa negra</strong> (início do séc. XX): jornais como O Clarim d'Alvorada denunciam racismo e valorizam a cultura negra.</p>
+      <p><strong>Frente Negra Brasileira</strong> (1931): organização política de massa, fechada pela ditadura do Estado Novo.</p>
+      <p><strong>TEN</strong> (1944): Teatro Experimental do Negro, com Abdias do Nascimento, articulando arte e política.</p>
+      <p><strong>MNU</strong> (1978): Movimento Negro Unificado, no contexto de redemocratização.</p></section>
       <section id="pautas"><h2>Pautas</h2>
-      <p>Educação (Lei 10.639/2003), cotas raciais, titulação de quilombos, segurança pública, saúde da população negra e combate à intolerância religiosa.</p>
-      <p>A agenda articula cultura, política e reparação histórica.</p></section>
-      <section id="conquistas"><h2>Conquistas e limites</h2>
-      <p>Estatuto da Igualdade Racial (2010), cotas no serviço público (2014) e decisões judiciais sobre racismo. A violência policial e a desigualdade persistem.</p>
-      <p>O movimento é plural: institucional, comunitário e cultural.</p></section>`,
-    review: `<h2>Revisão · movimento negro</h2><ul><li>Frente Negra (1931); MNU (1978).</li><li>Pautas: educação, cotas, quilombos.</li><li>Lei 10.639/2003; Estatuto 2010.</li><li>Desigualdade persiste.</li></ul><p><strong>Teste rápido:</strong> racismo é crime desde a CF/1988.</p>`,
+      <p>Combate ao racismo e à violência policial; educação (leis 10.639/2003 e 11.645/2008); políticas de ação afirmativa; quilombolas e titulação de terras.</p>
+      <p>Saúde da população negra (anemia falciforme, mortalidade materna); cultura e memória; representação política.</p>
+      <p>Pauta também econômica: renda, crédito, emprego.</p>
+      <p>E pauta simbólica: combate ao racismo recreativo e à invisibilidade.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>A Marcha das Mulheres Negras (2015) reuniu dezenas de milhares em Brasília contra o racismo e a violência de gênero.</p>
+      <p>Articulou pauta racial, de gênero e econômica, com repertório de ocupação do espaço público.</p>
+      <p>Mostra a interseccionalidade como prática, não só conceito.</p>
+      <p>Lélia Gonzalez e Sueli Carneiro são referências teóricas dessa articulação.</p></section>
+      <section id="conquistas"><h2>Conquistas</h2>
+      <p>Criminalização do racismo (Lei 7.716/1989), Constituição de 1988 (racismo como crime inafiançável), Estatuto da Igualdade Racial (2010).</p>
+      <p>Cotas raciais: universidades (2000s) e serviço público federal (Lei 12.990/2014), com revisão prevista em 2022–2023.</p>
+      <p>Reconhecimento de comunidades quilombolas e de bens culturais afro-brasileiros.</p>
+      <p>Feriado nacional da Consciência Negra (Lei 14.759/2023).</p></section>
+      <section id="criticas"><h2>Debates e críticas</h2>
+      <p><strong>Mito da democracia racial</strong>: a ideia de harmonia serviu para negar o racismo — alvo central da crítica do movimento.</p>
+      <p><strong>Ações afirmativas</strong>: contestadas judicialmente e debatidas na sociedade; avaliações mostram resultados positivos.</p>
+      <p><strong>Genocídio da juventude negra</strong>: expressão usada para descrever a letalidade desproporcional.</p>
+      <p><strong>Tensões internas</strong>: pautas de gênero e sexualidade dentro do movimento.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: identificar organizações históricas; relacionar movimento e conquistas legais; discutir racismo estrutural.</p>
+      <p>Erro comum: situar o movimento apenas a partir dos anos 1970.</p>
+      <p>Na redação, é repertório central para racismo e políticas afirmativas.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a abolição não veio com reparação, as ações afirmativas são resposta a uma dívida que o Estado nunca quitou".</p>
+      <p>Combine com dados de renda, letalidade e acesso ao ensino superior.</p>
+      <p>Evite tratar cotas como favor: são política de compensação com avaliação empírica.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Quilombo</strong>: comunidade de resistência. <strong>Imprensa negra</strong>: jornais do início do séc. XX. <strong>MNU</strong>: Movimento Negro Unificado (1978). <strong>Ação afirmativa</strong>: política compensatória.</p>
+      <p>Síntese: o movimento negro tem longa trajetória; suas conquistas legais respondem a desigualdades historicamente produzidas.</p></section>`,
+    review: `<h2>Revisão · movimento negro</h2><ul><li>Trajetória: quilombos, irmandades, imprensa negra, Frente Negra (1931), TEN (1944), MNU (1978).</li><li>Pautas: racismo, educação, terras quilombolas, saúde, representação.</li><li>Conquistas: Lei 7.716/1989, Estatuto de 2010, cotas, Consciência Negra (2023).</li><li>Crítica ao mito da democracia racial.</li><li>Interseccionalidade: Lélia Gonzalez, Sueli Carneiro.</li></ul><p><strong>Teste rápido:</strong> o movimento negro brasileiro é anterior à abolição e segue ativo.</p>`,
     questions: [
       {question:'O Movimento Negro Unificado surgiu em:',options:['1931','1945','1978','1988','2003'],answer:2,explanation:'Em São Paulo, contra a discriminação racial.'},
       {question:'A Constituição de 1988:',options:['legalizou o racismo','criminalizou o racismo e reconheceu quilombolas','criou cotas','extinguiu o MNU','proibiu a imprensa negra'],answer:1,explanation:'Racismo passa a ser crime inafiançável.'},
@@ -702,18 +960,55 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Movimento LGBTQIA+': {
-    intro: 'O movimento LGBTQIA+ luta por reconhecimento, segurança e igualdade de direitos, com marcos desde os anos 1970.',
+    intro: 'Do "somos todos iguais" ao orgulho como política, o movimento LGBTQIA+ transformou a forma de falar de diversidade sexual e de gênero — e conquistou direitos no Judiciário e no Legislativo.',
     article: `
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Parada do Orgulho, casamento entre pessoas do mesmo sexo, nome social, criminalização da LGBTfobia.</p>
+      <p>São resultados de um movimento que começou com grupos pequenos e clandestinos.</p>
+      <p>O movimento LGBTQIA+ reúne organizações que lutam contra a discriminação por orientação sexual e identidade de gênero.</p>
+      <p>Em outras palavras: a sigla é o resultado de uma história de inclusão de letras e de sujeitos.</p></section>
+      <section id="sigla"><h2>A sigla</h2>
+      <p><strong>L</strong> lésbicas, <strong>G</strong> gays, <strong>B</strong> bissexuais, <strong>T</strong> transgênero/travestis, <strong>Q</strong> queer, <strong>I</strong> intersexo, <strong>A</strong> assexuais, <strong>+</strong> outras identidades.</p>
+      <p>Cada letra representa demandas específicas — e há tensões internas sobre prioridades.</p>
+      <p>Pessoas trans enfrentam vulnerabilidades distintas das de lésbicas e gays cisgênero.</p>
+      <p>Por isso a análise precisa evitar tratar o grupo como homogêneo.</p></section>
       <section id="historia"><h2>História</h2>
-      <p>Stonewall (1969) é referência internacional. No Brasil, o Grupo Somos (1978) e o jornal "Lampião da Esquina" marcaram a organização, sob forte repressão.</p>
-      <p>A epidemia de HIV/aids nos anos 1980 reorganizou o ativismo em torno de saúde e direitos.</p></section>
-      <section id="conquistas"><h2>Conquistas jurídicas</h2>
-      <p>STF reconheceu uniões estáveis (2011) e equiparou a homofobia ao crime de racismo (2019). Resoluções garantem uso do nome social e atendimento no SUS.</p>
-      <p>O casamento igualitário foi viabilizado por decisão judicial em 2013.</p></section>
-      <section id="desafios"><h2>Desafios</h2>
-      <p>Brasil registra altos índices de violência contra pessoas trans; o país lidera rankings de assassinatos de travestis e transgêneros. Falta de dados oficiais e de políticas específicas é obstáculo.</p>
-      <p>Debate sobre criminalização e sobre educação sexual nas escolas é constante.</p></section>`,
-    review: `<h2>Revisão · movimento LGBTQIA+</h2><ul><li>Stonewall (1969); Somos (1978).</li><li>Uniões (2011), casamento (2013), homofobia (2019).</li><li>Violência contra pessoas trans.</li><li>Nome social e SUS.</li></ul><p><strong>Teste rápido:</strong> homofobia equiparada a racismo pelo STF em 2019.</p>`,
+      <p>Movimentos homófilos do início do século XX; rebelião de Stonewall (1969) marca a virada militante.</p>
+      <p>No Brasil, o jornal <em>O Lampião da Esquina</em> (1978) e o Grupo Somos (1978) inauguram a imprensa e a organização.</p>
+      <p>Os anos 1980 foram marcados pela epidemia de HIV/Aids e pela resposta comunitária (GAPA, ABIA).</p>
+      <p>Nos anos 1990–2000, o movimento se institucionaliza em ONGs e paradas.</p></section>
+      <section id="conquistas"><h2>Conquistas no Brasil</h2>
+      <p>STF: união estável (2011), casamento (2013), alteração de nome e sexo no registro sem cirurgia (2018), criminalização da LGBTfobia e transfobia (2019, na forma da Lei do Racismo).</p>
+      <p>Conselho Nacional de Combate à Discriminação; nome social em órgãos públicos (Decreto 8.727/2016); saúde integral para pessoas trans.</p>
+      <p>Paradas que reúnem milhões em São Paulo.</p>
+      <p>Muitas conquistas vieram por decisão judicial, não por lei aprovada no Congresso.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um estudante trans consegue retificar o nome no registro em cartório, com base na decisão de 2018, e usa nome social na escola.</p>
+      <p>Isso afeta frequência, evasão e autoestima — dimensões mensuráveis da política pública.</p>
+      <p>Sem reconhecimento institucional, a exclusão escolar se aprofunda.</p>
+      <p>Direito, aqui, opera na vida cotidiana.</p></section>
+      <section id="violencia"><h2>Violência e vulnerabilidade</h2>
+      <p>O Brasil é um dos países com mais assassinatos de pessoas trans no mundo, segundo levantamentos de organizações de direitos humanos.</p>
+      <p>Expulsão de casa na adolescência, discriminação no trabalho e prostituição forçada aparecem como causas de vulnerabilidade.</p>
+      <p>Dados de violência muitas vezes dependem de subnotificação.</p>
+      <p>Políticas de acolhimento e de emprego são centrais.</p></section>
+      <section id="criticas"><h2>Debates e tensões</h2>
+      <p><strong>Pinkwashing</strong>: empresas adotam símbolos sem mudar práticas.</p>
+      <p><strong>Disputa cultural</strong>: pautas de gênero são alvo de desinformação em campanhas políticas.</p>
+      <p><strong>Internas</strong>: transfobia dentro da própria comunidade; debate sobre prioridades.</p>
+      <p><strong>Judicialização</strong>: conquistas por via judicial são menos estáveis que as legislativas.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: identificar conquistas e marcos legais; relacionar movimento e direitos humanos; analisar dados de violência.</p>
+      <p>Erro comum: confundir orientação sexual com identidade de gênero.</p>
+      <p>Na redação, é repertório atual com lastro normativo.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Quando direitos dependem do Judiciário porque o Legislativo se omite, a proteção fica exposta a reviravoltas".</p>
+      <p>Combine com dados de violência e evasão escolar.</p>
+      <p>Proposta: protocolos de acolhimento escolar, formação e canais de denúncia.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Cisgênero</strong>: identifica-se com sexo atribuído. <strong>Transgênero</strong>: não se identifica. <strong>Intersexo</strong>: variação biológica. <strong>Pinkwashing</strong>: uso comercial do discurso.</p>
+      <p>Síntese: o movimento LGBTQIA+ transformou reivindicações em direitos e visibilidade; o avanço combina pressão social e decisões judiciais, com vulnerabilidades persistentes.</p></section>`,
+    review: `<h2>Revisão · movimento LGBTQIA+</h2><ul><li>Sigla: lésbicas, gays, bissexuais, trans, queer, intersexo, assexuais.</li><li>Stonewall (1969); no Brasil, O Lampião (1978) e Grupo Somos.</li><li>Conquistas no STF: 2011, 2013, 2018, 2019.</li><li>Violência alta contra pessoas trans; subnotificação.</li><li>Riscos: pinkwashing, desinformação, transfobia interna.</li></ul><p><strong>Teste rápido:</strong> orientação sexual e identidade de gênero são dimensões distintas.</p>`,
     questions: [
       {question:'Stonewall é referência de:',options:['uma lei','um episódio de resistência em 1969','um partido','uma ONG','um jornal'],answer:1,explanation:'Marco internacional do movimento.'},
       {question:'Em 2011, o STF reconheceu:',options:['casamento igualitário','uniões estáveis homoafetivas','cotas','adoção','nome social'],answer:1,explanation:'Decisão sobre entidade familiar.'},
@@ -723,18 +1018,56 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Movimentos no Campo': {
-    intro: 'No campo brasileiro, movimentos disputam terra, água, território e modelos de agricultura.',
+    intro: 'No campo brasileiro, a disputa por terra, água e modo de vida produziu movimentos duradouros: ligas camponesas, MST, movimentos de mulheres camponesas e lutas indígenas.',
     article: `
-      <section id="organizacoes"><h2>Organizações</h2>
-      <p>MST (1984), Contag, CPT, MPA e movimentos de mulheres camponesas. Pautas: reforma agrária, crédito, assistência técnica e permanência no campo.</p>
-      <p>Também atuam povos indígenas, quilombolas, ribeirinhos e quebradeiras de coco.</p></section>
-      <section id="repertorio"><h2>Repertório</h2>
-      <p>Ocupações, acampamentos, marchas, feiras e escolas do campo. A educação é parte do projeto político (Pedagogia do Movimento).</p>
-      <p>A repressão e a criminalização são riscos constantes.</p></section>
-      <section id="debate"><h2>Debate</h2>
-      <p>Reforma agrária, agronegócio e agricultura familiar disputam modelo de desenvolvimento. Conflitos por água e territórios tradicionais crescem.</p>
-      <p>A produção familiar responde por parte relevante dos alimentos consumidos no país.</p></section>`,
-    review: `<h2>Revisão · movimentos do campo</h2><ul><li>MST (1984), Contag, CPT.</li><li>Ocupações, marchas, escolas do campo.</li><li>Reforma agrária e agricultura familiar.</li><li>Conflitos por água e território.</li></ul><p><strong>Teste rápido:</strong> o MST nasceu no Sul nos anos 1980.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>O Brasil tem uma das estruturas fundiárias mais concentradas do mundo: poucos proprietários, muita terra improdutiva, milhões de trabalhadores sem acesso à terra.</p>
+      <p>Dessa desigualdade nasceram organizações de trabalhadores rurais.</p>
+      <p>Movimentos no campo reivindicam terra, crédito, infraestrutura, direitos trabalhistas e reconhecimento de territórios.</p>
+      <p>Em outras palavras: a questão agrária é social, econômica e política ao mesmo tempo.</p></section>
+      <section id="historia"><h2>História</h2>
+      <p><strong>Ligas camponesas</strong> (anos 1950–60): organização de foreiros e parceiros em Pernambuco, com Francisco Julião.</p>
+      <p><strong>Golpe de 1964</strong>: as ligas são reprimidas; o Estatuto da Terra (1964) prevê reforma agrária, mas a implementação é limitada.</p>
+      <p><strong>MST</strong> (1984): Movimento dos Trabalhadores Rurais Sem Terra, com ocupações e pressão por assentamentos.</p>
+      <p><strong>CONTAG</strong> (1963) e movimentos de mulheres camponesas (Marcha das Margaridas) ampliam a pauta.</p></section>
+      <section id="formas"><h2>Formas de luta</h2>
+      <p><strong>Ocupação de terras</strong>: reivindicação de função social da propriedade (CF, art. 186).</p>
+      <p><strong>Acampamentos e assentamentos</strong>: organização produtiva e pressão por crédito.</p>
+      <p><strong>Marchas e bloqueios</strong>: visibilidade pública.</p>
+      <p><strong>Ações judiciais e articulação institucional</strong>: disputa por políticas.</p>
+      <p><strong>Cooperativas</strong>: produção e comercialização coletivas.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um assentamento organiza produção agroecológica, escola do campo e cooperativa de hortaliças para merenda escolar.</p>
+      <p>A conquista da terra gera necessidade de crédito, assistência técnica e infraestrutura.</p>
+      <p>Sem essas condições, a reforma agrária não se consolida.</p>
+      <p>É a diferença entre acesso à terra e permanência nela.</p></section>
+      <section id="indigenas"><h2>Povos indígenas e quilombolas</h2>
+      <p>Movimentos indígenas lutam pela demarcação de terras, consulta prévia (Convenção 169 da OIT) e proteção de territórios.</p>
+      <p>Comunidades quilombolas reivindicam titulação (art. 68 do ADCT) e políticas específicas.</p>
+      <p>A disputa envolve garimpo, agronegócio, infraestrutura e desmatamento.</p>
+      <p>São pautas distintas, mas articuladas na luta por território.</p></section>
+      <section id="agronegocio"><h2>Outro lado: o agronegócio</h2>
+      <p>O agronegócio tem representação organizada (bancada ruralista, entidades setoriais) e influência política forte.</p>
+      <p>Defende segurança jurídica, infraestrutura e menos regulação ambiental.</p>
+      <p>O conflito no campo não é apenas "movimento social versus governo": é disputa entre modelos de uso da terra.</p>
+      <p>Analisar os dois lados é condição para entender o debate.</p></section>
+      <section id="criticas"><h2>Debates e críticas</h2>
+      <p><strong>Produtividade</strong>: críticos alegam que assentamentos produzem pouco; defesores apontam falta de crédito e assistência.</p>
+      <p><strong>Legalidade</strong>: ocupações são contestadas juridicamente; jurisprudência varia.</p>
+      <p><strong>Violência</strong>: conflitos no campo envolvem ameaças, assassinatos e impunidade (Comissão Pastoral da Terra registra casos anualmente).</p>
+      <p><strong>Modelos</strong>: agricultura familiar e agronegócio disputam recursos públicos.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: relacionar concentração fundiária e movimentos; identificar repertórios; reconhecer pautas indígenas e quilombolas.</p>
+      <p>Erro comum: tratar o MST como único movimento do campo ou ignorar a histórica das ligas camponesas.</p>
+      <p>Na redação, é repertório para questão agrária, meio ambiente e direitos.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a Constituição condiciona a propriedade à função social, a concentração de terras improdutivas é também um problema jurídico".</p>
+      <p>Combine com dados de Gini da terra e de conflitos.</p>
+      <p>Proposta: crédito, assistência técnica e regularização fundiária.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Função social da propriedade</strong>: condição constitucional. <strong>Assentamento</strong>: área destinada à reforma agrária. <strong>Ligas camponesas</strong>: organização dos anos 1950–60. <strong>Demarcação</strong>: reconhecimento de território indígena.</p>
+      <p>Síntese: os movimentos do campo respondem à concentração fundiária histórica e disputam modelos de uso da terra.</p></section>`,
+    review: `<h2>Revisão · movimentos no campo</h2><ul><li>Base: concentração fundiária e exclusão de trabalhadores rurais.</li><li>História: ligas camponesas (1950–60), CONTAG (1963), MST (1984).</li><li>Repertórios: ocupação, acampamento, marcha, ação judicial, cooperativa.</li><li>Pautas: terra, crédito, infraestrutura, territórios indígenas e quilombolas.</li><li>Conflito: agricultura familiar × agronegócio.</li><li>Função social da propriedade (CF, art. 186).</li></ul><p><strong>Teste rápido:</strong> acesso à terra sem crédito e assistência não consolida reforma agrária.</p>`,
     questions: [
       {question:'O MST foi criado em:',options:['1964','1978','1984','1990','2003'],answer:2,explanation:'No Rio Grande do Sul.'},
       {question:'Uma pauta histórica dos movimentos do campo é:',options:['reforma agrária','privatização de terras','fim da agricultura familiar','exportação','urbanização'],answer:0,explanation:'Redistribuição de terras improdutivas.'},
@@ -744,18 +1077,52 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Movimentos Ambientalistas': {
-    intro: 'O ambientalismo nasceu de denúncias locais e se tornou rede global, combinando ciência, direito e ação direta.',
+    intro: 'O ambientalismo transformou a natureza em questão política: passou de preservação de paisagens à disputa por justiça ambiental e por um modelo de desenvolvimento.',
     article: `
-      <section id="origens"><h2>Origens</h2>
-      <p>Movimentos de conservação, denúncias de poluição industrial e o relatório "Primavera Silenciosa" (1962), de Rachel Carson, sobre agrotóxicos.</p>
-      <p>Estocolmo (1972) marca a entrada do tema na agenda internacional.</p></section>
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Uma barragem vai alagar uma comunidade. Um rio recebe esgoto industrial. Um bairro pobre não tem árvores nem drenagem.</p>
+      <p>Esses três casos são ambientais — e todos são sociais.</p>
+      <p>Movimentos ambientalistas reivindicam proteção do meio ambiente e distribuição justa dos riscos e benefícios.</p>
+      <p>Em outras palavras: não é só "salvar a natureza", é decidir quem paga o custo da degradação.</p></section>
+      <section id="historia"><h2>História</h2>
+      <p><strong>Conservacionismo</strong> (séc. XIX–XX): criação de parques e reservas, com viés preservacionista.</p>
+      <p><strong>Ambientalismo moderno</strong> (1960–70): livros como <em>Primavera silenciosa</em> (Rachel Carson, 1962) denunciam agrotóxicos; a Conferência de Estocolmo (1972) coloca o tema na agenda global.</p>
+      <p><strong>Eco-92</strong> no Rio consolida o conceito de desenvolvimento sustentável.</p>
+      <p><strong>Justiça ambiental</strong> (1980+): movimento que liga degradação e desigualdade social.</p></section>
       <section id="correntes"><h2>Correntes</h2>
-      <p>Conservacionismo, preservacionismo, ecologia política, justiça ambiental e ecologismo popular. O Brasil tem forte atuação de povos indígenas, seringueiros e ribeirinhos.</p>
-      <p>Chico Mendes e o Conselho Nacional dos Seringueiros simbolizam a aliança entre ambiente e trabalho.</p></section>
-      <section id="repertorio"><h2>Repertório e desafios</h2>
-      <p>Campanhas, litígios, monitoramento cidadão, boicotes e ações diretas. Desafios: negacionismo, desmatamento, garimpo ilegal e criminalização de defensores.</p>
-      <p>O Brasil é um dos países com mais mortes de ativistas ambientais.</p></section>`,
-    review: `<h2>Revisão · ambientalismo</h2><ul><li>Carson (1962); Estocolmo (1972).</li><li>Justiça ambiental e ecologismo popular.</li><li>Chico Mendes e seringueiros.</li><li>Risco a defensores.</li></ul><p><strong>Teste rápido:</strong> justiça ambiental liga ambiente e desigualdade.</p>`,
+      <p><strong>Preservacionismo</strong>: proteger a natureza sem uso humano.</p>
+      <p><strong>Conservacionismo</strong>: uso sustentável com manejo.</p>
+      <p><strong>Ecologia profunda</strong> (Naess): valor intrínseco da natureza.</p>
+      <p><strong>Justiça ambiental</strong>: raça, classe e território na distribuição dos riscos.</p>
+      <p><strong>Ecomarxismo e decolonial</strong>: capitalismo e colonialismo como causas da crise.</p></section>
+      <section id="brasil"><h2>No Brasil</h2>
+      <p>Chico Mendes e os seringueiros criaram o conceito de reserva extrativista, unindo conservação e trabalho.</p>
+      <p>O Movimento dos Atingidos por Barragens (MAB) luta por indenização e direitos em obras como Belo Monte.</p>
+      <p>A Articulação dos Povos Indígenas do Brasil (APIB) articula clima e território.</p>
+      <p>Desastres como Mariana (2015) e Brumadinho (2019) expuseram a relação entre mineração, omissão estatal e sofrimento social.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Após o rompimento da barragem em Brumadinho, atingidos organizaram associações, ações judiciais e negociação de reparação.</p>
+      <p>A luta não é apenas por indenização: é por reconhecimento de modos de vida destruídos.</p>
+      <p>Mostra a articulação entre desastre ambiental e direitos humanos.</p>
+      <p>E a demora das reparações mostra a desigualdade de poder entre empresas e comunidades.</p></section>
+      <section id="criticas"><h2>Debates e críticas</h2>
+      <p><strong>Desenvolvimento × preservação</strong>: falsa oposição? O debate real é sobre que desenvolvimento e para quem.</p>
+      <p><strong>Negacionismo climático</strong>: desinformação organizada contra evidências científicas.</p>
+      <p><strong>Racismo ambiental</strong>: populações negras e indígenas sofrem os maiores impactos.</p>
+      <p><strong>Greenwashing</strong>: empresas usam marketing ambiental sem mudar práticas.</p>
+      <p><strong>Custo de vida</strong>: pautas ambientais são acusadas de ignorar emprego e renda — a transição justa responde a isso.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: relacionar ambiente e desigualdade; identificar correntes; reconhecer atores e conflitos do Brasil.</p>
+      <p>Erro comum: tratar ambientalismo como pauta exclusiva de países ricos.</p>
+      <p>Na redação, é tema frequente: exige dado, conceito de justiça ambiental e proposta.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "A crise climática não atinge a todos igualmente: quem tem menos recursos ocupa as áreas de maior risco".</p>
+      <p>Combine com dados de desastres, saneamento e cobertura vegetal urbana.</p>
+      <p>Proposta: adaptação climática nas periferias, transição justa e participação das comunidades.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Justiça ambiental</strong>: distribuição equitativa de riscos. <strong>Racismo ambiental</strong>: impacto desproporcional por raça. <strong>Greenwashing</strong>: marketing sem prática. <strong>Transição justa</strong>: mudança com proteção social.</p>
+      <p>Síntese: o ambientalismo é disputa política sobre riscos, recursos e modelos de desenvolvimento.</p></section>`,
+    review: `<h2>Revisão · movimentos ambientalistas</h2><ul><li>Do conservacionismo à justiça ambiental.</li><li>Marcos: Primavera silenciosa (1962), Estocolmo (1972), Eco-92.</li><li>Correntes: preservacionismo, conservacionismo, ecologia profunda, justiça ambiental.</li><li>Brasil: Chico Mendes, MAB, APIB, Mariana e Brumadinho.</li><li>Críticas: negacionismo, racismo ambiental, greenwashing.</li><li>Transição justa responde ao argumento do emprego.</li></ul><p><strong>Teste rápido:</strong> justiça ambiental liga degradação e desigualdade social.</p>`,
     questions: [
       {question:'"Primavera Silenciosa" (1962) denunciou:',options:['o desmatamento','os efeitos dos agrotóxicos','a energia nuclear','o aquecimento global','a mineração'],answer:1,explanation:'Obra de Rachel Carson.'},
       {question:'Justiça ambiental relaciona:',options:['ambiente e desigualdade social','apenas fauna','apenas clima','apenas leis','apenas mercado'],answer:0,explanation:'Grupos vulneráveis sofrem mais danos ambientais.'},
@@ -765,18 +1132,51 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Novos Movimentos Sociais e Ativismo Digital': {
-    intro: 'Redes digitais mudaram o repertório dos movimentos: mobilização rápida, mas também fragmentação e vigilância.',
+    intro: 'Desde os anos 1960, os movimentos deixaram de se organizar só em torno de classe e passaram a disputar cultura, identidade e modos de vida. As redes digitais radicalizaram esse formato.',
     article: `
-      <section id="novos"><h2>Novos movimentos</h2>
-      <p>A partir dos anos 1960, pautas de identidade, direitos e estilos de vida ganham centralidade, além da classe. Melucci destaca redes e identidades coletivas.</p>
-      <p>Movimentos atuam em rede, com organização fluida e horizontalidade.</p></section>
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Sindicatos tradicionais organizavam operários em torno de salário e jornada.</p>
+      <p>Movimentos feministas, negros, ambientais e LGBTQIA+ trazem outras pautas: reconhecimento, corpo, território, estilo de vida.</p>
+      <p>A expressão "novos movimentos sociais" designa essa mudança de foco, a partir dos anos 1960.</p>
+      <p>Em outras palavras: não é que a economia desapareceu — é que outras dimensões da opressão se tornaram explícitas.</p></section>
+      <section id="caracteristicas"><h2>Características</h2>
+      <p>Identidade coletiva como eixo; organização horizontal e em rede; repertórios culturais e simbólicos; recusa de delegação a grandes burocracias.</p>
+      <p>Autores: Melucci (identidade e ação), Touraine (movimentos como sujeitos), Habermas (esfera pública).</p>
+      <p>No Brasil, a redemocratização e a Constituição de 1988 abriram espaço para conselhos e participação.</p>
+      <p>Muitos desses movimentos se institucionalizaram em ONGs e em políticas públicas.</p></section>
       <section id="digital"><h2>Ativismo digital</h2>
-      <p>Hashtags, petições on-line, vazamentos e crowdfunding reduzem custos. As jornadas de junho de 2013, no Brasil, mostraram o poder e a dispersão das mobilizações em rede.</p>
-      <p>Algoritmos podem amplificar discursos de ódio e desinformação.</p></section>
-      <section id="debate"><h2>Debate</h2>
-      <p>Clique não substitui organização: movimentos duradouros combinam ação on-line e presencial, com estruturas de decisão.</p>
-      <p>Vigilância estatal e privada e plataformas como intermediárias de poder são novos desafios.</p></section>`,
-    review: `<h2>Revisão · ativismo digital</h2><ul><li>Pautas de identidade e direitos.</li><li>Redes reduzem custos e dispersam.</li><li>Junho de 2013 no Brasil.</li><li>Clique não substitui organização.</li></ul><p><strong>Teste rápido:</strong> horizontalidade tem custos de coordenação.</p>`,
+      <p>Redes permitem convocação rápida, custo baixo e alcance amplo: protestos de 2013 no Brasil começaram com mobilizações por transporte.</p>
+      <p>Memes, hashtags e vídeos denunciam abusos e pressionam empresas.</p>
+      <p>Plataformas também oferecem ferramentas de transparência: dados abertos, vazamentos de interesse público, monitoramento de votações.</p>
+      <p>É a chamada "ação conectiva" (Bennett e Segerberg): organização sem liderança central.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma campanha por creche em rede reúne mães, sindicato, coletivo feminista e moradores em um grupo de mensagens.</p>
+      <p>A convocação circula rápido; a reunião presencial decide o documento; a entrega é feita na Câmara e registrada em vídeo.</p>
+      <p>Digital e presencial se combinam — não se substituem.</p>
+      <p>Movimentos duradouros exigem estrutura, memória e negociação.</p></section>
+      <section id="limites"><h2>Limites do digital</h2>
+      <p><strong>Volatilidade</strong>: mobilização massiva pode não gerar organização permanente.</p>
+      <p><strong>Bolhas</strong>: algoritmos amplificam o que já se pensa, dificultando diálogo com outros grupos.</p>
+      <p><strong>Desinformação</strong>: a mesma velocidade serve a campanhas falsas.</p>
+      <p><strong>Vigilância</strong>: dados de ativistas podem ser monitorados por empresas e Estados.</p>
+      <p><strong>Desigualdade de acesso</strong>: conectividade e tempo livre não são distribuídos igualmente.</p></section>
+      <section id="criticas"><h2>Críticas ao conceito</h2>
+      <p><strong>Novidade relativa</strong>: movimentos por identidade existiam antes dos anos 1960 (abolicionista, sufragista).</p>
+      <p><strong>Fragmentação</strong>: pautas múltiplas podem dificultar alianças amplas.</p>
+      <p><strong>Celebridade ativista</strong>: visibilidade individual pode ofuscar organização coletiva.</p>
+      <p><strong>Eficácia</strong>: medir impacto é difícil quando o objetivo é cultural, não legal.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: distinguir movimentos tradicionais e novos; identificar características do ativismo digital; analisar limites.</p>
+      <p>Erro comum: supor que o digital substitui a organização presencial.</p>
+      <p>Na redação, ajuda a discutir redes, participação e desinformação.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a rede permite convocar em minutos, ela também dispersa em minutos: sem organização, a mobilização não se converte em conquista".</p>
+      <p>Combine com exemplos de campanhas com resultado concreto.</p>
+      <p>Proposta: educação midiática e apoio a formas coletivas de organização.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Novos movimentos sociais</strong>: pautas identitárias e culturais. <strong>Ação conectiva</strong>: organização em rede. <strong>Hashtag ativista</strong>: convocação digital. <strong>Bolha</strong>: circuito fechado de informação.</p>
+      <p>Síntese: os novos movimentos ampliaram pautas e repertórios; o digital acelera a convocação, mas não substitui organização e negociação.</p></section>`,
+    review: `<h2>Revisão · novos movimentos e ativismo digital</h2><ul><li>Desde os anos 1960: identidade, cultura, território, corpo.</li><li>Horizontalidade, redes, repertórios simbólicos.</li><li>Digital: convocação rápida, transparência, memes, hashtags.</li><li>Limites: volatilidade, bolhas, desinformação, vigilância, acesso.</li><li>Digital não substitui o presencial.</li><li>Crítica: "novidade" é relativa.</li></ul><p><strong>Teste rápido:</strong> mobilização em rede sem organização tende a se dispersar sem conquista.</p>`,
     questions: [
       {question:'Novos movimentos sociais destacam:',options:['apenas classe','identidade, direitos e cultura','apenas economia','apenas partido','apenas Estado'],answer:1,explanation:'Pautas para além da redistribuição.'},
       {question:'Uma vantagem do ativismo digital é:',options:['mobilização rápida e baixo custo','ausência de conflitos','fim da repressão','garantia de resultados','fim da desinformação'],answer:0,explanation:'Coordenação em rede.'},
