@@ -14,6 +14,8 @@ import { redacaoParte12 } from './lessons-redacao-12.js';
 import { redacaoParte13 } from './lessons-redacao-13.js';
 import { redacaoParte14 } from './lessons-redacao-14.js';
 import { redacaoParte15 } from './lessons-redacao-15.js';
+import { redacaoParte16 } from './lessons-redacao-16.js';
+import { redacaoParte17 } from './lessons-redacao-17.js';
 
 export const redacao = {
   ...redacaoParte1,
@@ -30,5 +32,7 @@ export const redacao = {
   ...redacaoParte12,
   ...redacaoParte13,
   ...redacaoParte14,
-  ...redacaoParte15
+  ...redacaoParte15,
+  ...redacaoParte16,
+  ...redacaoParte17
 };
