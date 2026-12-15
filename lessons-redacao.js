@@ -10,6 +10,12 @@ import { redacaoParte8 } from './lessons-redacao-8.js';
 import { redacaoParte9 } from './lessons-redacao-9.js';
 import { redacaoParte10 } from './lessons-redacao-10.js';
 import { redacaoParte11 } from './lessons-redacao-11.js';
+import { redacaoParte12 } from './lessons-redacao-12.js';
+import { redacaoParte13 } from './lessons-redacao-13.js';
+import { redacaoParte14 } from './lessons-redacao-14.js';
+import { redacaoParte15 } from './lessons-redacao-15.js';
+import { redacaoParte16 } from './lessons-redacao-16.js';
+import { redacaoParte17 } from './lessons-redacao-17.js';
 
 export const redacao = {
   ...redacaoParte1,
@@ -22,5 +28,11 @@ export const redacao = {
   ...redacaoParte8,
   ...redacaoParte9,
   ...redacaoParte10,
-  ...redacaoParte11
+  ...redacaoParte11,
+  ...redacaoParte12,
+  ...redacaoParte13,
+  ...redacaoParte14,
+  ...redacaoParte15,
+  ...redacaoParte16,
+  ...redacaoParte17
 };
