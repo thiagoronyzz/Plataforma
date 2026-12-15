@@ -1,18 +1,55 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const sociologiaTrabalhoPoder = {
   'sociologia::Trabalho, Poder e Cidadania::Conceito Sociológico de Trabalho': {
-    intro: 'Trabalho não é só emprego: é toda atividade pela qual os seres humanos transformam a natureza e a si mesmos.',
+    intro: 'Trabalho não é castigo nem mercadoria qualquer: é a atividade pela qual transformamos a natureza, produzimos o mundo em que vivemos e nos tornamos quem somos.',
     article: `
-      <section id="conceito"><h2>Conceito</h2>
-      <p>Atividade intencional de transformação, que produz bens, serviços e sentido. Diferente de emprego (relação formal) e de ocupação (atividade exercida).</p>
-      <p>É categoria central da sociologia porque organiza identidade, renda e tempo social.</p></section>
-      <section id="historicidade"><h2>Historicidade</h2>
-      <p>Escravidão, servidão, corporações de ofício, assalariamento e plataformas digitais são formas históricas distintas. Cada uma define quem trabalha, como e para quem.</p>
-      <p>A separação entre casa e trabalho é recente, ligada à industrialização.</p></section>
-      <section id="dimensoes"><h2>Dimensões</h2>
-      <p>Econômica (subsistência), social (identidade e vínculos), política (organização coletiva) e subjetiva (sentido e sofrimento).</p>
-      <p>Trabalho invisível — doméstico, de cuidado — é trabalho ainda que não remunerado.</p></section>`,
-    review: `<h2>Revisão · trabalho</h2><ul><li>Transformação intencional da natureza.</li><li>Trabalho ≠ emprego.</li><li>Formas históricas variadas.</li><li>Trabalho doméstico é trabalho.</li></ul><p><strong>Teste rápido:</strong> trabalho não remunerado também é trabalho.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um agricultor planta, uma professora explica, um programador escreve código, uma cuidadora dá banho em um idoso.</p>
+      <p>Todas são atividades de trabalho: transformam algo e produzem valor de uso para outras pessoas.</p>
+      <p>Sociologicamente, trabalho é a atividade consciente e socialmente organizada de transformação da natureza e da vida coletiva.</p>
+      <p>Em outras palavras: o trabalho é a forma pela qual a sociedade produz a si mesma — e não apenas um emprego.</p></section>
+      <section id="conceito"><h2>O conceito</h2>
+      <p>Três elementos: <strong>atividade</strong> (esforço orientado a um fim), <strong>transformação</strong> (muda a matéria ou a situação) e <strong>socialidade</strong> (organiza-se em relações com outros).</p>
+      <p>Difere de emprego: emprego é vínculo formal e remunerado; trabalho inclui o informal, o doméstico e o voluntário.</p>
+      <p>Difere de lazer: ainda que prazeroso, o trabalho se define pela produção de algo para outros.</p>
+      <p>Essa distinção evita dois erros: reduzir trabalho a carteira assinada ou considerar que só é trabalho o que se paga.</p></section>
+      <section id="historia"><h2>Transformações históricas</h2>
+      <p>Nas sociedades pré-industriais, trabalho e vida se misturavam: oficina e casa no mesmo espaço, ritmo marcado pela luz do dia.</p>
+      <p>Com a industrialização, o trabalho se separa da casa e passa a ser medido pelo relógio: jornada, turno, produtividade.</p>
+      <p>O século XX consolidou o assalariamento e o direito do trabalho; o XXI traz plataformas, automação e informalidade.</p>
+      <p>Cada mudança reorganiza a vida social inteira — moradia, família, tempo livre.</p></section>
+      <section id="autores"><h2>Como os clássicos tratam</h2>
+      <p><strong>Marx</strong>: trabalho é a essência humana, mas no capitalismo se torna mercadoria e produz alienação e mais-valia.</p>
+      <p><strong>Durkheim</strong>: a divisão do trabalho integra a sociedade moderna (solidariedade orgânica).</p>
+      <p><strong>Weber</strong>: o trabalho racionalizado e burocrático é marca da modernidade, com perda de sentido.</p>
+      <p>Três leituras diferentes do mesmo fenômeno: exploração, integração e racionalização.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma diarista trabalha oito horas por dia, mas não tem carteira assinada, férias nem FGTS.</p>
+      <p>Pelo critério do emprego, ela estaria "fora do mercado"; pelo critério do trabalho, está plenamente inserida — e produz riqueza.</p>
+      <p>Essa diferença é essencial para analisar informalidade e políticas públicas.</p>
+      <p>Também explica por que o trabalho doméstico só foi regulamentado em 2013, com a PEC das Domésticas.</p></section>
+      <section id="invisivel"><h2>Trabalho invisível</h2>
+      <p>Cuidar de crianças, idosos e da casa é trabalho — ainda que não remunerado nem contabilizado no PIB.</p>
+      <p>É realizado majoritariamente por mulheres, o que agrava a desigualdade de gênero.</p>
+      <p>Economistas feministas propõem medir e redistribuir esse trabalho.</p>
+      <p>Reconhecê-lo é condição para políticas de cuidado.</p></section>
+      <section id="criticas"><h2>Debates contemporâneos</h2>
+      <p><strong>Centralidade do trabalho</strong>: ele ainda organiza identidade e renda, ou perdeu peso diante de outras esferas?</p>
+      <p><strong>Automação</strong>: máquinas substituem tarefas; a questão é quem fica com o ganho de produtividade.</p>
+      <p><strong>Renda básica</strong>: proposta que separa sobrevivência e emprego.</p>
+      <p><strong>Saúde mental</strong>: jornadas, metas e insegurança produzem adoecimento.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: distinguir trabalho e emprego; relacionar trabalho e identidade; reconhecer trabalho não remunerado.</p>
+      <p>Erro comum: tratar trabalho como sinônimo de emprego formal.</p>
+      <p>Na redação, é conceito-base para temas de emprego, renda e cuidado.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se o cuidado é trabalho, não contabilizá-lo é esconder uma parte da economia e da desigualdade".</p>
+      <p>Combine com dados de informalidade e de horas de trabalho doméstico.</p>
+      <p>Evite usar "trabalhador" apenas para quem tem carteira assinada.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Trabalho</strong>: atividade de transformação socialmente organizada. <strong>Emprego</strong>: vínculo formal remunerado. <strong>Trabalho invisível</strong>: não remunerado nem medido. <strong>Valor de uso</strong>: utilidade do que se produz.</p>
+      <p>Síntese: trabalho é a atividade que produz o mundo social; emprego é apenas uma de suas formas.</p></section>`,
+    review: `<h2>Revisão · conceito de trabalho</h2><ul><li>Trabalho: atividade consciente de transformação, socialmente organizada.</li><li>Trabalho ≠ emprego: inclui informal, doméstico e voluntário.</li><li>Industrialização separou trabalho e casa; relógio e jornada.</li><li>Marx (exploração), Durkheim (integração), Weber (racionalização).</li><li>Trabalho invisível: cuidado não remunerado, sobretudo feminino.</li><li>Debates: automação, renda básica, saúde mental.</li></ul><p><strong>Teste rápido:</strong> quem não tem carteira assinada trabalha — só não tem emprego formal.</p>`,
     questions: [
       {question:'Trabalho, em sentido sociológico, é:',options:['apenas emprego formal','atividade de transformação com sentido social','qualquer esforço físico','apenas atividade remunerada','lazer produtivo'],answer:1,explanation:'Inclui formas não assalariadas.'},
       {question:'Emprego difere de trabalho porque:',options:['é sinônimo','implica relação formal e remunerada','é mais antigo','não gera renda','é ilegal'],answer:1,explanation:'Emprego é uma forma específica de trabalho.'},
@@ -22,18 +59,60 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Trabalho no Capitalismo': {
-    intro: 'No capitalismo, a força de trabalho se torna mercadoria e o processo produtivo é organizado para gerar mais-valia.',
+    intro: 'No capitalismo, a força de trabalho se torna mercadoria: quem não tem os meios de produção vende sua capacidade de trabalhar. Dessa relação nascem lucro, exploração e conflito.',
     article: `
-      <section id="assalariamento"><h2>Assalariamento</h2>
-      <p>Trabalhadores livres e sem meios de produção vendem força de trabalho; capitalistas organizam a produção visando lucro. A separação entre proprietários e não proprietários é estrutural.</p>
-      <p>A jornada e o salário tornam-se objeto de conflito permanente.</p></section>
-      <section id="gerencia"><h2>Gerência</h2>
-      <p>Taylorismo separa concepção e execução, cronometrando tarefas. A gerência científica busca controle sobre o processo — e produz resistências (sabotagem, sindicalização).</p>
-      <p>Braverman analisa a desqualificação do trabalho no século XX.</p></section>
-      <section id="hoje"><h2>Hoje</h2>
-      <p>Financeirização, terceirização e plataformas reconfiguram o assalariamento. Cresce o trabalho "autônomo" dependente, sem proteção social.</p>
-      <p>O debate sobre regulação do trabalho por aplicativo é central.</p></section>`,
-    review: `<h2>Revisão · trabalho no capitalismo</h2><ul><li>Força de trabalho como mercadoria.</li><li>Taylorismo: separar concepção e execução.</li><li>Resistências e sindicatos.</li><li>Plataformas e terceirização.</li></ul><p><strong>Teste rápido:</strong> taylorismo cronometra e fragmenta tarefas.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Para produzir qualquer coisa, são necessários meios: terra, máquinas, matéria-prima, instalações.</p>
+      <p>Quem tem esses meios pode contratar; quem não tem precisa vender sua capacidade de trabalhar.</p>
+      <p>Essa separação é o que define o capitalismo para Marx.</p>
+      <p>Em outras palavras: não é o dinheiro em si que caracteriza o capitalismo, mas a relação social entre quem é dono e quem trabalha.</p></section>
+      <section id="mercantilizacao"><h2>A força de trabalho como mercadoria</h2>
+      <p>O salário é o preço da força de trabalho — não do trabalho realizado.</p>
+      <p>Seu valor, para Marx, corresponde ao custo de reproduzir o trabalhador: alimentação, moradia, transporte, formação.</p>
+      <p>Mas ao ser usada, a força de trabalho produz mais valor do que custa.</p>
+      <p>É essa diferença (mais-valia) que sustenta o lucro.</p></section>
+      <section id="processo"><h2>O processo de trabalho</h2>
+      <p>O trabalhador não decide o que produzir, como, em que ritmo nem para quem.</p>
+      <p>A cooperação é organizada pelo capital: divisão de tarefas, supervisão, controle do tempo.</p>
+      <p>A mecanização intensifica esse controle: a máquina dita o ritmo.</p>
+      <p>Daí a alienação: o processo deixa de pertencer a quem trabalha.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Em um centro de distribuição, o aplicativo define a ordem das coletas e cronometra cada etapa. O trabalhador segue instruções de um algoritmo.</p>
+      <p>Ele recebe por tarefa, não tem vínculo e concorre com outros pela mesma fila de pedidos.</p>
+      <p>A relação capitalista permanece: dono dos meios (a plataforma) e quem vende a força de trabalho.</p>
+      <p>Muda a forma, não a estrutura.</p></section>
+      <section id="formas"><h2>Formas de extração de mais-valia</h2>
+      <p><strong>Absoluta</strong>: prolongar jornada ou intensificar o ritmo.</p>
+      <p><strong>Relativa</strong>: aumentar a produtividade com tecnologia e organização.</p>
+      <p><strong>Extraordinária</strong>: inovar antes dos concorrentes e obter vantagem temporária.</p>
+      <p>A história do capitalismo alterna essas estratégias — da fábrica têxtil ao algoritmo.</p></section>
+      <section id="contradicoes"><h2>Contradições apontadas</h2>
+      <p><strong>Tendência à concentração</strong>: grandes empresas absorvem pequenas.</p>
+      <p><strong>Crises de superprodução</strong>: produz-se mais do que se consegue vender.</p>
+      <p><strong>Desigualdade crescente</strong>: a riqueza se acumula em um polo e a insegurança no outro.</p>
+      <p>Para Marx, essas contradições são estruturais, não acidentais.</p></section>
+      <section id="criticas"><h2>Críticas e revisões</h2>
+      <p><strong>Determinismo econômico</strong>: a cultura, a política e as instituições também moldam o capitalismo.</p>
+      <p><strong>Classe média e serviços</strong>: a estrutura se mostrou mais complexa que o esquema binário.</p>
+      <p><strong>Regulação</strong>: direito do trabalho e sindicatos alteraram a distribuição de poder.</p>
+      <p><strong>Alternativas</strong>: economias solidárias, cooperativas e regulação estatal redesenham a relação.</p></section>
+      <section id="atual"><h2>Atualidade</h2>
+      <p>Financeirização, plataformas digitais e cadeias globais atualizam o debate.</p>
+      <p>Terceirização e pejotização transferem riscos ao trabalhador.</p>
+      <p>Debates sobre salário mínimo, jornada de 4 dias e tributação de lucros são herdeiros dessa discussão.</p>
+      <p>Ler o capitalismo exige observar contrato, jornada e distribuição do valor produzido.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir mais-valia; relacionar trabalho e capital; interpretar dados de jornada e renda.</p>
+      <p>Erro comum: tratar lucro como "roubo" moral — o conceito é estrutural, não moral.</p>
+      <p>Na redação, permite analisar jornada, produtividade e desigualdade.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a produtividade cresce e a jornada não diminui, o ganho fica com quem é dono dos meios de produção".</p>
+      <p>Combine com dados de produtividade × renda média.</p>
+      <p>Evite vocabulário panfletário: nomeie mecanismos.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Meios de produção</strong>: terra, máquinas, instalações. <strong>Força de trabalho</strong>: capacidade de trabalhar. <strong>Mais-valia</strong>: trabalho não pago. <strong>Alienação</strong>: perda de controle do processo.</p>
+      <p>Síntese: no capitalismo, a força de trabalho vira mercadoria; a diferença entre valor produzido e salário sustenta o lucro.</p></section>`,
+    review: `<h2>Revisão · trabalho no capitalismo</h2><ul><li>Capitalismo: separação entre donos dos meios e vendedores da força de trabalho.</li><li>Salário = preço da força de trabalho, não do trabalho realizado.</li><li>Mais-valia: absoluta, relativa, extraordinária.</li><li>Alienação: trabalhador não controla produto nem processo.</li><li>Contradições: concentração, crises, desigualdade.</li><li>Atualidade: plataformas, pejotização, financeirização.</li></ul><p><strong>Teste rápido:</strong> o lucro, para Marx, nasce do trabalho não pago — não da venda mais cara.</p>`,
     questions: [
       {question:'No capitalismo, a força de trabalho é:',options:['propriedade do Estado','mercadoria vendida por salário','gratuita','hereditária','ilegal'],answer:1,explanation:'Relação social central do modo de produção.'},
       {question:'O taylorismo caracteriza-se por:',options:['autogestão','separação entre concepção e execução','trabalho artesanal','cooperativismo','flexibilidade total'],answer:1,explanation:'Gestão científica e controle do tempo.'},
@@ -43,19 +122,60 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Fordismo e Toyotismo': {
-    intro: 'Fordismo organizou a produção em massa do século XX; o toyotismo apostou na flexibilidade e na produção enxuta.',
+    intro: 'Duas formas de organizar a produção marcaram o século XX: a linha de montagem fordista, que padronizou o consumo, e o toyotismo, que flexibilizou a produção e o emprego.',
     article: `
-      <section id="ford"><h2>Fordismo</h2>
-      <p>Linha de montagem, produção em massa, salários que permitiam consumo e integração vertical. Gramsci chamou de "americanismo". Estado de bem-estar sustentou demanda e regulação.</p>
-      <p>Crise nos anos 1970 com choques do petróleo e queda de produtividade.</p></section>
-      <section id="toyota"><h2>Toyotismo</h2>
-      <p>Produção enxuta, just-in-time, kanban, qualidade total, multifuncionalidade e subcontratação. Menos estoque, mais flexibilidade — e mais pressão sobre o trabalhador.</p>
-      <p>O "trabalhador polivalente" acumula tarefas e responsabilidades.</p>
-      </section>
-      <section id="efeitos"><h2>Efeitos</h2>
-      <p>Precarização, terceirização, intensificação e novas doenças ocupacionais (LER, burnout). Ao mesmo tempo, surgem modelos alternativos como cooperativas e autogestão.</p>
-      <p>No Brasil, fordismo e toyotismo coexistem regionalmente.</p></section>`,
-    review: `<h2>Revisão · fordismo e toyotismo</h2><ul><li>Ford: linha de montagem e consumo de massa.</li><li>Toyota: just-in-time e produção enxuta.</li><li>Efeitos: precarização e intensificação.</li><li>Coexistem no Brasil.</li></ul><p><strong>Teste rápido:</strong> toyotismo exige polivalência.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um carro preto igual para todo mundo, produzido em série numa esteira, e um carro sob medida, montado em pequenos lotes com peças que chegam na hora certa.</p>
+      <p>Esses dois modelos resumem fordismo e toyotismo.</p>
+      <p>São formas de organizar trabalho, tecnologia e consumo — e cada uma produz um tipo de sociedade.</p>
+      <p>Em outras palavras: não é só um detalhe de fábrica; é um modo de vida.</p></section>
+      <section id="fordismo"><h2>Fordismo</h2>
+      <p>Formulado por Henry Ford no início do século XX: linha de montagem, produção em massa, peças padronizadas, tempos cronometrados.</p>
+      <p>O trabalhador executa uma tarefa repetitiva; o controle é rígido e hierárquico.</p>
+      <p>Ford também defendeu salários maiores para que os operários pudessem consumir os próprios produtos — o "consumo de massa".</p>
+      <p>O modelo se difundiu com o keynesianismo e o Estado de bem-estar social no pós-guerra.</p></section>
+      <section id="taylorismo"><h2>Antes dele: taylorismo</h2>
+      <p>Frederick Taylor propôs a "administração científica": estudar movimentos, eliminar desperdício, separar quem planeja de quem executa.</p>
+      <p>A base é o controle detalhado do tempo e do gesto.</p>
+      <p>Ford aplicou esses princípios na esteira.</p>
+      <p>Daí a expressão "fordismo-taylorismo", frequentemente usada junta.</p></section>
+      <section id="crise"><h2>A crise do fordismo</h2>
+      <p>Nos anos 1970, crises do petróleo, saturação de mercados e concorrência japonesa expuseram limites: produção rígida, estoques grandes, pouca variedade.</p>
+      <p>Trabalhadores organizados e custos crescentes tornaram o modelo pesado.</p>
+      <p>A resposta veio com reestruturação produtiva: automação, terceirização e novas formas de gestão.</p>
+      <p>É nesse contexto que o toyotismo se difunde.</p></section>
+      <section id="toyotismo"><h2>Toyotismo</h2>
+      <p>Modelo japonês da Toyota: produção puxada pela demanda, estoques mínimos (just in time), controle de qualidade total, células de trabalho.</p>
+      <p>O operário passa a ter mais iniciativa e responsabilidade — e trabalha em equipe com metas.</p>
+      <p>Produz-se a variedade demandada, em lotes pequenos.</p>
+      <p>Isso reduz custos de estoque e aumenta a flexibilidade — mas também a pressão.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um fast-food funciona em ritmo fordista: tarefas fixas, tempos cronometrados, produto padronizado.</p>
+      <p>Uma loja que repõe peças conforme a venda, com entregas diárias, funciona de modo toyotista.</p>
+      <p>Nos serviços digitais, a lógica se radicaliza: a demanda é prevista por algoritmo e o trabalhador é acionado sob demanda.</p>
+      <p>É o just in time aplicado a pessoas.</p></section>
+      <section id="consequencias"><h2>Consequências para o trabalho</h2>
+      <p><strong>Fordismo</strong>: emprego estável, jornada definida, sindicato forte, salário ligado ao cargo.</p>
+      <p><strong>Toyotismo</strong>: polivalência, metas, flexibilidade, terceirização, insegurança.</p>
+      <p>A "flexibilidade" é ambígua: pode significar autonomia para o trabalhador ou disponibilidade permanente para a empresa.</p>
+      <p>Daí a noção de precarização.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Desumanização fordista</strong>: tarefa repetitiva e ritmo imposto pelo maquinário.</p>
+      <p><strong>Ilusão de autonomia toyotista</strong>: mais participação convive com metas inalcançáveis e autoexploração.</p>
+      <p><strong>Desigualdade</strong>: benefícios do modelo japonês concentraram-se no emprego central, deixando periféricas as terceirizadas.</p>
+      <p><strong>Saúde</strong>: ambos os modelos produzem adoecimento — por monotonia ou por pressão.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: comparar fordismo e toyotismo; relacionar reestruturação produtiva e desemprego; interpretar mudanças no mundo do trabalho.</p>
+      <p>Erro comum: achar que o toyotismo "humanizou" o trabalho sem custos.</p>
+      <p>Na redação, é repertório central para emprego, automação e saúde mental.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a produção se tornou flexível, o emprego também se flexibilizou — transferindo ao trabalhador o risco do negócio".</p>
+      <p>Combine com dados de terceirização e rotatividade.</p>
+      <p>Evite nostalgia do fordismo: o modelo também era excludente.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Fordismo</strong>: produção em massa padronizada. <strong>Taylorismo</strong>: administração científica do trabalho. <strong>Toyotismo</strong>: produção flexível e just in time. <strong>Reestruturação produtiva</strong>: reorganização tecnológica e gerencial.</p>
+      <p>Síntese: do rígido ao flexível, muda a organização da produção — e muda o emprego, a renda e a saúde de quem trabalha.</p></section>`,
+    review: `<h2>Revisão · fordismo e toyotismo</h2><ul><li>Taylorismo: controle do tempo e do gesto; separação planejar/executar.</li><li>Fordismo: linha de montagem, padronização, consumo de massa.</li><li>Crise nos anos 1970 abriu a reestruturação produtiva.</li><li>Toyotismo: just in time, qualidade total, polivalência, flexibilidade.</li><li>Flexibilidade pode ser autonomia ou precarização.</li><li>Ambos produzem adoecimento, por monotonia ou pressão.</li></ul><p><strong>Teste rápido:</strong> toyotismo não é sinônimo de trabalho melhor: é outra forma de controle.</p>`,
     questions: [
       {question:'O fordismo caracteriza-se por:',options:['produção flexível','linha de montagem e produção em massa','artesanato','just-in-time','autogestão'],answer:1,explanation:'Padronização e escala.'},
       {question:'O toyotismo introduziu:',options:['grandes estoques','just-in-time e produção enxuta','linha rígida','sindicato único','salário fixo'],answer:1,explanation:'Redução de desperdícios e flexibilidade.'},
@@ -65,18 +185,60 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Trabalho Formal e Informal': {
-    intro: 'Trabalho formal tem carteira e proteção; o informal garre renda sem direitos — e é quase metade da ocupação brasileira em algumas medições.',
+    intro: 'Carteira assinada ou "por fora"? A diferença entre trabalho formal e informal define direitos, renda e proteção — e no Brasil a informalidade nunca deixou de ser estrutural.',
     article: `
-      <section id="formal"><h2>Formal</h2>
-      <p>Vínculo registrado, direitos previdenciários e trabalhistas, jornada definida. No Brasil, a CLT estrutura o emprego privado, ao lado do regime estatutário.</p>
-      <p>A formalização não garante boas condições: há subemprego e terceirização dentro da lei.</p></section>
-      <section id="informal"><h2>Informal</h2>
-      <p>Trabalho sem registro: camelôs, diaristas, motoboys, pequenos reparos. Inclui conta própria sem CNPJ e trabalho familiar não remunerado.</p>
-      <p>A informalidade atinge mais mulheres, negros e jovens, e concentra renda baixa e instabilidade.</p></section>
-      <section id="politicas"><h2>Políticas</h2>
-      <p>MEI, Simples Nacional e programas de formalização ampliaram o registro, mas parte da informalidade é estrutural e ligada à baixa escolaridade e à ausência de fiscalização.</p>
-      <p>Debate atual: aplicativos e a categoria de "trabalhador autônomo dependente".</p></section>`,
-    review: `<h2>Revisão · formal e informal</h2><ul><li>Formal: registro e direitos.</li><li>Informal: renda sem proteção.</li><li>Concentração em mulheres, negros e jovens.</li><li>MEI e Simples ampliaram registro.</li></ul><p><strong>Teste rápido:</strong> informalidade é estrutural, não escolha livre.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Dois trabalhadores fazem a mesma função em lojas iguais, na mesma rua.</p>
+      <p>Um tem registro em carteira, férias, 13º, FGTS e INSS. O outro recebe por dia, sem garantia nenhuma.</p>
+      <p>Essa diferença é o que separa trabalho formal de informal.</p>
+      <p>Em outras palavras: a informalidade não é ausência de trabalho — é ausência de proteção.</p></section>
+      <section id="definicao"><h2>Definições</h2>
+      <p><strong>Formal</strong>: vínculo registrado, com direitos previstos na CLT ou em estatutos próprios.</p>
+      <p><strong>Informal</strong>: atividade remunerada sem registro — conta própria, sem CNPJ, sem contribuição previdenciária.</p>
+      <p>Há ainda o <strong>emprego público</strong> (regime estatutário) e o <strong>trabalho intermitente</strong>, criado em 2017, que combina registro com jornada variável.</p>
+      <p>As categorias se misturam: um microempreendedor individual (MEI) é formal para o fisco e frequentemente precário na prática.</p></section>
+      <section id="brasil"><h2>Informalidade no Brasil</h2>
+      <p>Historicamente alta: perto de 40% da população ocupada está na informalidade, segundo o IBGE.</p>
+      <p>Concentra-se em comércio ambulante, serviços domésticos, construção, transporte e plataformas.</p>
+      <p>É maior entre mulheres, pessoas negras e jovens com menor escolaridade.</p>
+      <p>Não é resquício do passado: reaparece e se moderniza com aplicativos.</p></section>
+      <section id="consequencias"><h2>Consequências</h2>
+      <p>Sem registro: sem FGTS, seguro-desemprego, licença-maternidade, aposentadoria por tempo de contribuição.</p>
+      <p>Renda mais instável e maior exposição a acidentes sem cobertura.</p>
+      <p>Para o Estado: menos arrecadação e mais pressão sobre saúde e assistência.</p>
+      <p>Para a economia: menos crédito e menos produtividade, pela baixa escala e pela instabilidade.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um entregador de aplicativo trabalha 10 horas por dia, paga manutenção da moto, combustível e seguro do próprio bolso.</p>
+      <p>O valor da "diária" parece alto, mas desconta custos e não inclui férias nem previdência.</p>
+      <p>Se adoecer, perde renda imediatamente.</p>
+      <p>É a informalidade contemporânea: formal por fora (MEI), precário por dentro.</p></section>
+      <section id="causas"><h2>Por que persiste</h2>
+      <p>Custos de contratação e burocracia; baixa fiscalização; desemprego e necessidade imediata de renda; exclusão educacional.</p>
+      <p>Reestruturação produtiva e terceirização transferem atividades para fora do vínculo formal.</p>
+      <p>Há também escolha: alguns preferem autonomia, mesmo sem proteção.</p>
+      <p>Política eficaz precisa combinar simplificação, fiscalização e proteção social.</p></section>
+      <section id="politicas"><h2>Respostas possíveis</h2>
+      <p>Simplificação tributária para pequenos negócios (Simples, MEI); formalização com direitos; fiscalização com foco em cadeias produtivas.</p>
+      <p>Ampliação da proteção social desvinculada do emprego — como previdência contributiva facilitada e pisos de assistência.</p>
+      <p>Regulação específica de plataformas é o debate atual.</p>
+      <p>Sem proteção, a "flexibilidade" é risco individualizado.</p></section>
+      <section id="criticas"><h2>Críticas e armadilhas</h2>
+      <p><strong>Romantização do empreendedorismo</strong>: tratar informal como "empresário de si" esconde ausência de direitos.</p>
+      <p><strong>Criminalização da pobreza</strong>: fiscalizar ambulantes sem alternativa de renda agrava vulnerabilidade.</p>
+      <p><strong>Dados</strong>: informalidade subdeclarada em pesquisas.</p>
+      <p><strong>Falsa oposição</strong>: formalizar não é burocratizar; é garantir proteção.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: distinguir formal e informal; relacionar informalidade e desigualdade; interpretar dados do IBGE.</p>
+      <p>Erro comum: dizer que informal é quem "não quer trabalhar".</p>
+      <p>Na redação, é repertório forte para emprego, renda e proteção social.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Sem proteção social desvinculada do emprego, a informalidade transforma cada acidente ou doença em ruína financeira".</p>
+      <p>Combine com dados de informalidade por raça e gênero.</p>
+      <p>Proposta: regulação de plataformas com piso de proteção e simplificação para pequenos negócios.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Formal</strong>: com vínculo e direitos. <strong>Informal</strong>: sem registro. <strong>MEI</strong>: microempreendedor individual. <strong>Trabalho intermitente</strong>: jornada variável com registro.</p>
+      <p>Síntese: informalidade é ausência de proteção, não de trabalho; combatê-la exige política integrada, não discurso moral.</p></section>`,
+    review: `<h2>Revisão · trabalho formal e informal</h2><ul><li>Formal: vínculo registrado e direitos; informal: sem registro.</li><li>Brasil: cerca de 40% da população ocupada na informalidade.</li><li>Concentração: mulheres, pessoas negras, jovens, plataformas.</li><li>Efeitos: sem FGTS, férias, previdência; renda instável.</li><li>Causas: custos, fiscalização, desemprego, terceirização.</li><li>Riscos: romantizar empreendedorismo, criminalizar pobreza.</li></ul><p><strong>Teste rápido:</strong> informal é quem trabalha sem proteção — não quem não trabalha.</p>`,
     questions: [
       {question:'Trabalho formal caracteriza-se por:',options:['ausência de contrato','vínculo registrado e direitos','renda variável','trabalho familiar','diárias'],answer:1,explanation:'Proteção legal e previdenciária.'},
       {question:'Informalidade é maior entre:',options:['homens brancos adultos','mulheres, negros e jovens','servidores públicos','empresários','aposentados'],answer:1,explanation:'Marcadores sociais de vulnerabilidade.'},
@@ -86,18 +248,56 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Precarização do Trabalho e Uberização': {
-    intro: 'Precarização é a perda de direitos e estabilidade; a uberização leva a lógica de aplicativo ao conjunto do trabalho.',
+    intro: 'Precarização é a perda de direitos, estabilidade e sentido no trabalho. A uberização é sua forma contemporânea: o trabalhador é "parceiro", mas recebe ordens de um algoritmo.',
     article: `
-      <section id="conceito"><h2>Conceito</h2>
-      <p>Precarização combina informalidade, terceirização, jornadas instáveis, renda variável e ausência de proteção. É processo, não acidente.</p>
-      <p>A reforma trabalhista de 2017 ampliou modalidades flexíveis (intermitente, terceirização ampla).</p></section>
-      <section id="uber"><h2>Uberização</h2>
-      <p>Trabalho mediado por plataformas: o trabalhador arca com custos (veículo, manutenção, celular) e riscos, enquanto a empresa controla preços e distribuição de tarefas por algoritmo.</p>
-      <p>Ilusão de autonomia: há subordinação algorítmica e avaliações que punem quem recusa.</p></section>
-      <section id="debate"><h2>Debate</h2>
-      <p>Projetos de lei discutem vínculo, piso por hora e proteção social. Sindicatos e associações disputam representação.</p>
-      <p>Saúde mental, jornadas longas e acidentes são preocupações crescentes.</p></section>`,
-    review: `<h2>Revisão · precarização</h2><ul><li>Processo de perda de direitos.</li><li>Reforma de 2017 flexibilizou.</li><li>Uberização: controle algorítmico.</li><li>Debate: vínculo e piso.</li></ul><p><strong>Teste rápido:</strong> autonomia por aplicativo é parcial.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um trabalhador abre o aplicativo, fica disponível por dez horas, paga combustível, manutenção e seguro, e recebe por corrida.</p>
+      <p>Não tem chefe visível, mas tem avaliação, metas e bloqueio. Não tem salário, mas tem meta.</p>
+      <p>Isso é uberização: gestão algorítmica de trabalho sem vínculo.</p>
+      <p>Em outras palavras: a empresa controla o trabalho sem assumir o trabalhador.</p></section>
+      <section id="precarizacao"><h2>O que é precarização</h2>
+      <p>Conjunto de processos que retiram do trabalho garantias construídas ao longo do século XX: estabilidade, jornada definida, proteção social, saúde ocupacional.</p>
+      <p>Manifesta-se em terceirização, contratos temporários, pejotização, trabalho intermitente e plataformas.</p>
+      <p>Não é só piora salarial: é perda de previsibilidade e de capacidade de planejar a vida.</p>
+      <p>Por isso a literatura fala de "precariedade subjetiva": insegurança que afeta a saúde mental.</p></section>
+      <section id="uberizacao"><h2>Uberização</h2>
+      <p>Termo derivado da empresa Uber, usado para descrever um modelo de gestão: plataforma intermedeia a demanda, distribui tarefas por algoritmo e remunera por entrega.</p>
+      <p>Elementos: autonomia aparente, controle por dados, remuneração variável, ausência de vínculo e transferência de custos.</p>
+      <p>O trabalhador arca com veículo, combustível, manutenção, internet e riscos.</p>
+      <p>Não é exclusivo de transporte: alcança entregas, limpeza, cuidados, ensino, música.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma entregadora calcula que, descontando custos, recebe menos da metade do valor bruto das corridas.</p>
+      <p>Se recusar muitos pedidos, perde prioridade; se adoecer, perde renda.</p>
+      <p>Ela não sabe quanto vai ganhar no mês — e não tem como reclamar a um setor de recursos humanos.</p>
+      <p>É a combinação de autonomia formal com dependência real.</p></section>
+      <section id="controle"><h2>Controle sem chefe</h2>
+      <p>O algoritmo define preço, rota, distribuição de tarefas e critérios de desligamento.</p>
+      <p>A avaliação por estrelas transfere ao cliente parte do controle disciplinar.</p>
+      <p>Não há espaço físico de negociação, o que dificulta organização coletiva.</p>
+      <p>É gestão sem gestor visível — e por isso mais difícil de contestar juridicamente.</p></section>
+      <section id="juridico"><h2>O debate jurídico</h2>
+      <p>O Brasil discute se há vínculo de emprego entre plataformas e trabalhadores; decisões judiciais variam.</p>
+      <p>Projetos de lei propõem regulação com direitos mínimos, sem necessariamente caracterizar emprego clássico.</p>
+      <p>Em outros países, há modelos intermediários: proteção social sem vínculo pleno.</p>
+      <p>O impasse conceitual é real: a CLT foi desenhada para a fábrica, não para o algoritmo.</p></section>
+      <section id="criticas"><h2>Críticas ao modelo</h2>
+      <p><strong>Transferência de risco</strong>: custos e acidentes ficam com o trabalhador.</p>
+      <p><strong>Falsa autonomia</strong>: escolher horário não significa escolher preço ou condições.</p>
+      <p><strong>Saúde</strong>: jornadas longas, trânsito, assédio e ausência de pausa.</p>
+      <p><strong>Desigualdade</strong>: mulheres recebem menos e sofrem mais assédio; pessoas negras são mais abordadas pela polícia.</p>
+      <p>Defensores apontam flexibilidade e acesso rápido a renda — pontos legítimos, mas condicionados à ausência de alternativas.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir precarização e uberização; relacionar tecnologia e relações de trabalho; interpretar dados de renda e jornada.</p>
+      <p>Erro comum: tratar uberização como simples avanço tecnológico neutro.</p>
+      <p>Na redação, é tema muito atual e rende proposta de intervenção concreta.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Chamar de parceria uma relação em que a plataforma define preço e tarefa é renomear a subordinação".</p>
+      <p>Combine com dados de acidentes e de renda por hora.</p>
+      <p>Proposta: piso de proteção social, transparência do algoritmo e representação coletiva.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Precarização</strong>: perda de garantias. <strong>Uberização</strong>: gestão algorítmica sem vínculo. <strong>Pejotização</strong>: contratação como PJ. <strong>Gestão algorítmica</strong>: controle por dados e métricas.</p>
+      <p>Síntese: a uberização combina autonomia formal e subordinação real; regular é definir proteção sem ignorar a nova forma de organizar o trabalho.</p></section>`,
+    review: `<h2>Revisão · precarização e uberização</h2><ul><li>Precarização: perda de estabilidade, direitos e previsibilidade.</li><li>Uberização: plataforma intermedeia, algoritmo controla, sem vínculo.</li><li>Trabalhador arca com custos e riscos.</li><li>Controle por preço, rota, avaliação e bloqueio.</li><li>Debate jurídico: vínculo? proteção intermediária?</li><li>Efeitos: saúde mental, acidentes, desigualdades de raça e gênero.</li></ul><p><strong>Teste rápido:</strong> autonomia de horário não é autonomia de condições.</p>`,
     questions: [
       {question:'Precarização significa:',options:['melhoria das condições','perda de direitos e estabilidade','aumento salarial','redução da jornada','formalização'],answer:1,explanation:'Processo de fragilização do trabalho.'},
       {question:'Na uberização, os custos do trabalho são:',options:['pagos pela empresa','transferidos ao trabalhador','públicos','inexistentes','compartilhados'],answer:1,explanation:'Veículo, manutenção e riscos recaem sobre quem trabalha.'},
@@ -107,18 +307,61 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Desemprego Estrutural e Tecnológico': {
-    intro: 'Há desemprego por crise, por sazonalidade e por mudança na estrutura produtiva — este último é o mais duradouro.',
+    intro: 'Desemprego não é escolha individual: é resultado de como a economia se organiza. Distinguir seus tipos é essencial para não culpar quem procura trabalho.',
     article: `
-      <section id="tipos"><h2>Tipos</h2>
-      <p>Friccional (transição entre empregos), conjuntural (crise), sazonal (colheita, fim de ano) e estrutural (mudança tecnológica ou setorial que extingue postos).</p>
-      <p>O estrutural exige requalificação, não apenas retomada do crescimento.</p></section>
-      <section id="tecnologia"><h2>Tecnologia</h2>
-      <p>Automação e inteligência artificial substituem tarefas repetitivas e criam outras funções. Historicamente, o saldo foi de criação líquida — mas com distribuição desigual e custos de transição.</p>
-      <p>Risco maior para ocupações rotineiras e de baixa qualificação.</p></section>
-      <section id="politicas"><h2>Políticas</h2>
-      <p>Qualificação, seguro-desemprego, intermediação de mão de obra e renda básica em debate. A informalidade funciona como amortecedor precário.</p>
-      <p>Desemprego de longa duração degrada renda, saúde e vínculos sociais.</p></section>`,
-    review: `<h2>Revisão · desemprego</h2><ul><li>Friccional, conjuntural, sazonal, estrutural.</li><li>Estrutural exige requalificação.</li><li>Tecnologia cria e destrói postos.</li><li>Políticas ativas de emprego.</li></ul><p><strong>Teste rápido:</strong> desemprego estrutural não se resolve só com crescimento.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Uma fábrica automatiza a linha de montagem e demite 200 pessoas. Os empregos não voltam, mesmo quando a economia melhora.</p>
+      <p>Isso é desemprego estrutural: a transformação da economia elimina postos de forma duradoura.</p>
+      <p>Diferente do desemprego conjuntural, ligado a crises temporárias.</p>
+      <p>Em outras palavras: um passa quando a economia reage; o outro exige requalificação e política pública.</p></section>
+      <section id="tipos"><h2>Tipos de desemprego</h2>
+      <p><strong>Conjuntural (cíclico)</strong>: cai a demanda, sobram trabalhadores; tende a recuar com a retomada.</p>
+      <p><strong>Estrutural</strong>: mudança tecnológica ou de setor reduz postos permanentemente.</p>
+      <p><strong>Friccional</strong>: tempo entre sair de um emprego e encontrar outro; é natural e até saudável.</p>
+      <p><strong>Sazonal</strong>: ligado a períodos do ano (colheita, turismo, comércio no fim do ano).</p>
+      <p><strong>Disfarçado</strong>: pessoa ocupada em atividade abaixo de sua qualificação ou renda.</p></section>
+      <section id="tecnologico"><h2>Desemprego tecnológico</h2>
+      <p>Automação, robótica e inteligência artificial substituem tarefas — primeiro as repetitivas, hoje também as cognitivas.</p>
+      <p>A história mostra que novas tecnologias criam outras ocupações, mas não necessariamente para as mesmas pessoas e lugares.</p>
+      <p>Quem perde o posto raramente é quem ocupa o novo.</p>
+      <p>Daí a importância de requalificação e proteção durante a transição.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Caixas de banco: a digitalização reduziu postos em agências ao longo de décadas, enquanto cresceram funções de tecnologia e atendimento remoto.</p>
+      <p>Os novos empregos exigem qualificação diferente e frequentemente pagam menos no início.</p>
+      <p>A transição não é automática nem indolor.</p>
+      <p>Política de qualificação e seguro-desemprego fazem diferença nesse intervalo.</p></section>
+      <section id="brasil"><h2>Desemprego no Brasil</h2>
+      <p>Taxa de desocupação medida pelo IBGE (PNAD Contínua), com variações regionais e por grupos.</p>
+      <p>Jovens, mulheres e pessoas negras têm taxas maiores; a informalidade funciona como amortecedor perverso.</p>
+      <p>O desalento (desistir de procurar) esconde parte do problema nas estatísticas.</p>
+      <p>Por isso se fala em "subutilização da força de trabalho".</p></section>
+      <section id="efeitos"><h2>Efeitos sociais</h2>
+      <p>Perda de renda, endividamento, piora da saúde mental, aumento da violência e da evasão escolar.</p>
+      <p>Desemprego prolongado reduz a empregabilidade futura: o currículo ganha lacunas.</p>
+      <p>Comunidades inteiras dependem de uma única atividade econômica — e sofrem com seu declínio.</p>
+      <p>É um problema coletivo, não uma falha moral.</p></section>
+      <section id="politicas"><h2>Respostas</h2>
+      <p>Seguro-desemprego, qualificação profissional, intermediação de mão de obra, obras públicas em crises.</p>
+      <p>Renda básica e programas de transição justa ganham espaço no debate sobre automação.</p>
+      <p>Educação continuada e formação técnica alinhada à demanda local.</p>
+      <p>Nenhuma política resolve sozinha: o desenho depende do tipo de desemprego.</p></section>
+      <section id="criticas"><h2>Armadilhas do debate</h2>
+      <p><strong>Culpa individual</strong>: "não se qualificou" ignora que as vagas podem não existir.</p>
+      <p><strong>Tecnofobia</strong>: atribuir todo desemprego à tecnologia simplifica.</p>
+      <p><strong>Tecno-otimismo</strong>: supor que o mercado sempre cria equivalentes é igualmente simplista.</p>
+      <p><strong>Dados frágeis</strong>: medir desemprego exige critério claro (quem procura trabalho).</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: distinguir tipos de desemprego; relacionar automação e trabalho; interpretar taxa de desocupação.</p>
+      <p>Erro comum: chamar de estrutural qualquer desemprego de crise.</p>
+      <p>Na redação, permite propor qualificação e proteção com fundamento.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a automação elimina postos de forma duradoura, exigir qualificação sem política de transição é transferir o custo ao trabalhador".</p>
+      <p>Combine com dados de desocupação por faixa etária.</p>
+      <p>Proposta: formação continuada com bolsa, seguro-desemprego ampliado e renda básica em discussão.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Conjuntural</strong>: ligado à crise. <strong>Estrutural</strong>: mudança duradoura. <strong>Friccional</strong>: transição. <strong>Sazonal</strong>: período do ano. <strong>Desalento</strong>: desistência de procurar.</p>
+      <p>Síntese: desemprego tem tipos e causas distintas; tratá-lo como falha individual impede política adequada.</p></section>`,
+    review: `<h2>Revisão · desemprego</h2><ul><li>Tipos: conjuntural, estrutural, friccional, sazonal, disfarçado.</li><li>Tecnológico: substitui tarefas; nem sempre cria equivalentes para os mesmos.</li><li>Brasil: jovens, mulheres e população negra mais afetados; desalento esconde dados.</li><li>Efeitos: renda, saúde mental, violência, evasão.</li><li>Respostas: seguro, qualificação, renda básica, transição justa.</li><li>Armadilhas: culpa individual, tecnofobia, tecnofobia reversa.</li></ul><p><strong>Teste rápido:</strong> desemprego estrutural não desaparece com a retomada da economia.</p>`,
     questions: [
       {question:'Desemprego estrutural decorre de:',options:['sazonalidade','mudanças na estrutura produtiva','férias','greve','clima'],answer:1,explanation:'Transformações tecnológicas ou setoriais.'},
       {question:'Desemprego friccional é:',options:['de longa duração','transitório entre empregos','causado por crise','sazonal','inexistente'],answer:1,explanation:'Tempo de busca e transição.'},
@@ -128,18 +371,56 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Trabalho Escravo Contemporâneo': {
-    intro: 'A escravidão não acabou em 1888: trabalho forçado, jornada exaustiva e dívida ainda aprisionam trabalhadores no Brasil.',
+    intro: 'A escravidão foi abolida em 1888, mas o trabalho análogo à escravidão persiste: jornada exaustiva, dívida impagável, cerceamento de liberdade e ausência de direitos.',
     article: `
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um trabalhador é recrutado no interior para uma obra em outro estado. Chega sem contrato, descobre que deve hospedagem, comida e ferramentas.</p>
+      <p>A dívida cresce; documentos são retidos; ele não pode ir embora.</p>
+      <p>Isso é trabalho análogo à escravidão — figura prevista no artigo 149 do Código Penal.</p>
+      <p>Em outras palavras: não é preciso corrente para haver cárcere; basta dívida, vigilância e ameaça.</p></section>
       <section id="definicao"><h2>Definição legal</h2>
-      <p>O artigo 149 do Código Penal tipifica trabalho em condições análogas à escravidão: trabalho forçado, jornada exaustiva, condições degradantes e restrição de locomoção por dívida.</p>
-      <p>Não exige cárcere ou corrente: basta a negação da liberdade e da dignidade.</p></section>
-      <section id="ocorrencia"><h2>Onde ocorre</h2>
-      <p>Pecuária, carvão vegetal, café, cana, construção civil, confecção e trabalho doméstico. Migrantes internos e internacionais são especialmente vulneráveis.</p>
-      <p>A "lista suja" do Ministério do Trabalho expõe empregadores flagrados.</p></section>
-      <section id="combate"><h2>Combate</h2>
-      <p>Fiscalização móvel, denúncia, resgate e políticas de reinserção. A denúncia pode ser feita ao Ministério Público do Trabalho e ao Disque 100.</p>
-      <p>Debate atual: atualização da lei e responsabilização de empresas na cadeia produtiva.</p></section>`,
-    review: `<h2>Revisão · trabalho escravo</h2><ul><li>Art. 149 do Código Penal.</li><li>Quatro elementos: forçado, exaustivo, degradante, dívida.</li><li>Setores: pecuária, café, confecção.</li><li>Lista suja e fiscalização móvel.</li></ul><p><strong>Teste rápido:</strong> não é preciso haver corrente para haver escravidão.</p>`,
+      <p>O artigo 149 tipifica como crime reduzir alguém a condição análoga à de escravo, por: trabalho forçado, jornada exaustiva, condições degradantes ou restrição de locomoção por dívida.</p>
+      <p>Basta uma dessas condições — não é necessário haver todas.</p>
+      <p>A pena foi ampliada em 2003 e a competência para julgar passou a incluir a Justiça Federal quando há violação de direitos humanos em escala.</p>
+      <p>Lista suja do Ministério do Trabalho (cadastro de empregadores) funciona como sanção reputacional.</p></section>
+      <section id="formas"><h2>Formas contemporâneas</h2>
+      <p><strong>Servidão por dívida</strong>: adiantamentos e descontos que tornam a saída impossível.</p>
+      <p><strong>Jornada exaustiva</strong>: mais de 12 horas diárias por longos períodos.</p>
+      <p><strong>Condições degradantes</strong>: alojamentos sem água, comida insuficiente, ausência de sanitários.</p>
+      <p><strong>Vigilância e ameaça</strong>: capatazes, segurança armada, retenção de documentos.</p>
+      <p>Há também o trabalho infantil em cadeias produtivas.</p></section>
+      <section id="onde"><h2>Onde acontece</h2>
+      <p>Setores: pecuária, café, cana, carvão, construção civil, confecção (inclusive em grandes centros), trabalho doméstico e garimpo.</p>
+      <p>Vítimas: migrantes internos, trabalhadores rurais sem terra, imigrantes estrangeiros, pessoas negras.</p>
+      <p>Fiscalizações resgatam milhares de pessoas por ano no Brasil.</p>
+      <p>Não é fenômeno residual: é parte de cadeias produtivas que chegam ao mercado.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Em uma confecção terceirizada de São Paulo, bolivianos costuram 14 horas por dia, dormem no local e recebem por peça.</p>
+      <p>A marca contratante diz não saber; a cadeia de subcontratação dilui responsabilidade.</p>
+      <p>Fiscalização e responsabilização da contratante são centrais para romper o ciclo.</p>
+      <p>É a chamada "escravidão moderna" em rede.</p></section>
+      <section id="causas"><h2>Causas estruturais</h2>
+      <p>Desigualdade de terra e renda, desemprego, falta de fiscalização e impunidade.</p>
+      <p>Cadeias produtivas longas escondem condições de trabalho.</p>
+      <p>Preconceito racial e étnico torna algumas vidas mais descartáveis aos olhos do mercado.</p>
+      <p>Sem política agrária e proteção social, o aliciamento encontra gente sem alternativa.</p></section>
+      <section id="criticas"><h2>Debates</h2>
+      <p><strong>Conceito</strong>: parte da sociedade resiste ao termo "escravidão" e prefere "trabalho degradante" — a lei já resolveu a disputa ao criar a figura.</p>
+      <p><strong>Desapropriação</strong>: emendas constitucionais propõem confiscar terras onde há trabalho escravo; há disputa no Congresso.</p>
+      <p><strong>Fiscalização</strong>: depende de orçamento e de equipes de auditoria.</p>
+      <p><strong>Vítimas</strong>: resgate sem política de reinserção pode levar ao retorno à mesma condição.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir trabalho análogo à escravidão; relacionar com desigualdade e cadeias produtivas; interpretar dados de resgates.</p>
+      <p>Erro comum: achar que só existe com prisão física explícita.</p>
+      <p>Na redação, é tema de direitos humanos com forte apelo a dados.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a cadeia produtiva é terceirizada, a responsabilidade não desaparece: ela é transferida a quem tem menos poder".</p>
+      <p>Combine com dados de resgates e setores.</p>
+      <p>Proposta: due diligence nas contratações, fiscalização com orçamento e reinserção das vítimas.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Artigo 149</strong>: tipifica o trabalho análogo à escravidão. <strong>Servidão por dívida</strong>: cerceamento por débito. <strong>Lista suja</strong>: cadastro de empregadores autuados. <strong>Cadeia produtiva</strong>: rede de fornecedores.</p>
+      <p>Síntese: a escravidão contemporânea é resultado de desigualdade e impunidade, e se combate com fiscalização, responsabilização e política social.</p></section>`,
+    review: `<h2>Revisão · trabalho escravo contemporâneo</h2><ul><li>Artigo 149 do Código Penal: jornada exaustiva, condições degradantes, servidão por dívida, trabalho forçado.</li><li>Basta uma condição; não exige prisão física explícita.</li><li>Setores: pecuária, café, cana, carvão, construção, confecção, doméstico.</li><li>Vítimas: migrantes, trabalhadores rurais, imigrantes, pessoas negras.</li><li>Causas: desigualdade, impunidade, cadeias longas.</li><li>Enfrentamento: fiscalização, lista suja, responsabilização, reinserção.</li></ul><p><strong>Teste rápido:</strong> dívida impagável e vigilância já configuram redução à condição análoga à de escravo.</p>`,
     questions: [
       {question:'Trabalho análogo à escravidão é definido pelo:',options:['artigo 149 do Código Penal','artigo 5º da Constituição','CLT','Código Civil','Estatuto da Cidade'],answer:0,explanation:'Tipifica condições degradantes e trabalho forçado.'},
       {question:'Um elemento característico é:',options:['jornada reduzida','restrição de locomoção por dívida','salário alto','contrato escrito','férias'],answer:1,explanation:'A dívida aprisiona o trabalhador.'},
@@ -149,18 +430,56 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Conceito de Poder': {
-    intro: 'Poder é a capacidade de influir na conduta de outros — pode ser coercitivo, econômico ou simbólico.',
+    intro: 'Poder não é só mandar: é a capacidade de produzir efeitos na conduta dos outros. Pode vir da força, da riqueza, do prestígio, da informação ou da posição institucional.',
     article: `
-      <section id="weber"><h2>Weber</h2>
-      <p>Poder é a chance de impor a própria vontade numa relação social, mesmo contra resistência. Dominação é poder legítimo e estável, exercido por obediência aceita.</p>
-      <p>Força, prestígio e lei sustentam formas distintas de mando.</p></section>
-      <section id="outras"><h2>Outras leituras</h2>
-      <p>Marx: poder ligado à propriedade e ao Estado de classe. Foucault: poder difuso, produtivo, presente em instituições e discursos. Arendt: poder como ação conjunta, distinto de violência.</p>
-      <p>Bourdieu: poder simbólico, que faz ver e crer, legitimando hierarquias.</p></section>
-      <section id="formas"><h2>Formas</h2>
-      <p>Coerção, persuasão, autoridade, influência e manipulação. Poder também se exerce pela agenda: decidir o que não será discutido.</p>
-      <p>Contrapoderes — sindicatos, imprensa, movimentos — equilibram relações.</p></section>`,
-    review: `<h2>Revisão · poder</h2><ul><li>Weber: imposição da vontade.</li><li>Foucault: difuso e produtivo.</li><li>Arendt: ação conjunta.</li><li>Bourdieu: poder simbólico.</li></ul><p><strong>Teste rápido:</strong> dominação é poder legitimado.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um professor influencia a turma; um chefe decide a escala; um influenciador muda hábitos de consumo; um banco define quem recebe crédito.</p>
+      <p>Todos exercem poder, de formas diferentes.</p>
+      <p>Poder, em sociologia, é a capacidade de influenciar decisões, condutas e visões de mundo.</p>
+      <p>Em outras palavras: poder não é apenas coerção — é também a capacidade de definir o que é razoável.</p></section>
+      <section id="weber"><h2>Weber: poder e dominação</h2>
+      <p>Poder (Macht): impor a própria vontade mesmo contra resistência.</p>
+      <p>Domingação (Herrschaft): poder estável, com probabilidade de obediência e algum grau de legitimidade.</p>
+      <p>Tipos de dominação: tradicional, carismática e racional-legal.</p>
+      <p>A análise weberiana mostra que a obediência duradoura precisa de justificativa.</p></section>
+      <section id="foucault"><h2>Foucault: poder difuso</h2>
+      <p>O poder não está só no Estado: circula em redes, nas instituições, nos saberes.</p>
+      <p>É relacional e produtivo: produz sujeitos, normas e corpos.</p>
+      <p>Onde há poder, há resistência.</p>
+      <p>Isso amplia o olhar para escolas, hospitais, prisões e famílias.</p></section>
+      <section id="bordieu"><h2>Bourdieu: violência simbólica</h2>
+      <p>Poder também se exerce pela imposição de categorias de percepção: o dominado passa a ver o mundo com os critérios do dominante.</p>
+      <p>É a violência simbólica: consentimento produzido sem coerção explícita.</p>
+      <p>Exemplo: ideias de "bom gosto", "boa família", "sotaque correto".</p>
+      <p>Reconhecer isso exige desnaturalizar o que parece evidente.</p></section>
+      <section id="recursos"><h2>Recursos de poder</h2>
+      <p><strong>Econômico</strong>: dinheiro, patrimônio, controle de investimentos.</p>
+      <p><strong>Político</strong>: cargos, votos, capacidade de decisão.</p>
+      <p><strong>Coercitivo</strong>: armas, polícia, sistema penal.</p>
+      <p><strong>Simbólico</strong>: prestígio, reputação, acesso à mídia.</p>
+      <p><strong>Informacional</strong>: dados, algoritmos, controle de plataformas.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um condomínio decide instalar câmeras com reconhecimento facial. Quem foi consultado? Quem é vigiado?</p>
+      <p>Há poder econômico (quem paga), institucional (síndico) e informacional (empresa que fornece o sistema).</p>
+      <p>Moradores e funcionários têm menos capacidade de influenciar a decisão.</p>
+      <p>O caso mostra que poder é múltiplo e se exerce também na rotina.</p></section>
+      <section id="criticas"><h2>Debates</h2>
+      <p><strong>Poder como coisa</strong>: tratá-lo como posse ignora que é relação.</p>
+      <p><strong>Onipotência</strong>: ver poder em tudo pode diluir a análise.</p>
+      <p><strong>Invisibilidade</strong>: as formas simbólicas são as mais difíceis de perceber e contestar.</p>
+      <p><strong>Resistência</strong>: toda relação de poder encontra contestação — o que abre espaço para mudança.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir poder; comparar Weber, Foucault e Bourdieu; identificar recursos de poder em situações.</p>
+      <p>Erro comum: reduzir poder ao Estado ou à violência física.</p>
+      <p>Na redação, permite analisar mídia, algoritmos e instituições.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Quem define os critérios de avaliação exerce poder mesmo sem emitir ordens".</p>
+      <p>Combine com exemplos de escola, trabalho e plataformas.</p>
+      <p>Evite usar "poder" como sinônimo de "governo".</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Poder</strong>: capacidade de influenciar. <strong>Dominação</strong>: obediência legitimada. <strong>Violência simbólica</strong>: imposição de critérios. <strong>Recursos de poder</strong>: bases materiais e simbólicas.</p>
+      <p>Síntese: poder é relacional e múltiplo; analisá-lo exige ver quem decide, quem legitima e quem é excluído da decisão.</p></section>`,
+    review: `<h2>Revisão · conceito de poder</h2><ul><li>Poder: capacidade de influenciar condutas e decisões.</li><li>Weber: poder × dominação (legitimidade).</li><li>Foucault: poder difuso, relacional e produtivo.</li><li>Bourdieu: violência simbólica.</li><li>Recursos: econômico, político, coercitivo, simbólico, informacional.</li><li>Poder é relação, não propriedade.</li></ul><p><strong>Teste rápido:</strong> quem define os critérios já exerce poder — mesmo sem dar ordens.</p>`,
     questions: [
       {question:'Para Weber, poder é:',options:['apenas violência','chance de impor a vontade em uma relação social','riqueza','lei','costume'],answer:1,explanation:'Independe de consentimento, mas a dominação o pressupõe.'},
       {question:'Poder simbólico é conceito de:',options:['Bourdieu','Foucault','Marx','Arendt','Durkheim'],answer:0,explanation:'Capacidade de impor classificações legítimas.'},
@@ -170,18 +489,63 @@ export const sociologiaTrabalhoPoder = {
     ]
   },
   'sociologia::Trabalho, Poder e Cidadania::Estado Moderno e suas Funções': {
-    intro: 'O Estado moderno concentra território, lei e força legítima — e, desde o século XX, também políticas sociais.',
+    intro: 'O Estado moderno concentra território, leis e força legítima. Entender suas funções é entender por que ele é ao mesmo tempo garantidor de direitos e fonte de opressão.',
     article: `
-      <section id="definicao"><h2>Definição</h2>
-      <p>Ordem jurídica e política soberana sobre um território, com monopólio legítimo da força (Weber). Surge com a centralização monárquica e se consolida após a Paz de Westfália (1648).</p>
-      <p>Distingue-se de governo (que passa) e de nação (identidade coletiva).</p></section>
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Existem fronteiras, documentos, impostos, leis, polícia, escolas públicas, SUS, INSS.</p>
+      <p>Tudo isso é Estado: uma organização que reivindica o monopólio da violência legítima em um território e a autoridade para produzir normas obrigatórias.</p>
+      <p>Estado moderno não existiu sempre: consolidou-se entre os séculos XVI e XIX.</p>
+      <p>Em outras palavras: o Estado é uma construção histórica, não uma realidade natural.</p></section>
+      <section id="weber"><h2>A definição de Weber</h2>
+      <p>Weber: o Estado é a comunidade humana que, dentro de um território, reivindica com êxito o monopólio da violência física legítima.</p>
+      <p>"Legítima" é a palavra-chave: a força é aceita como direito, não como arbítrio.</p>
+      <p>Isso não significa que o Estado use violência sempre, mas que só ele pode autorizá-la legalmente.</p>
+      <p>Daí a burocracia e o direito racional como seus instrumentos.</p></section>
+      <section id="formacao"><h2>Formação histórica</h2>
+      <p>Centralização monárquica, tratados de paz (Westfália, 1648), formação de exércitos permanentes, cobrança de impostos e censos.</p>
+      <p>A Revolução Francesa acrescenta a nação como fonte de legitimidade; a industrialização exige regulação e infraestrutura.</p>
+      <p>No século XX, o Estado amplia funções sociais com o welfare state.</p>
+      <p>Nos anos 1980–90, reformas neoliberais reduzem seu papel econômico direto.</p></section>
       <section id="funcoes"><h2>Funções</h2>
-      <p>Garantir ordem e direitos, arrecadar tributos, regular a economia, prover serviços e representar o país. O Estado de bem-estar ampliou saúde, educação e previdência.</p>
-      <p>Modelos: liberal (mínimo), social-democrata, desenvolvimentista e neoliberal (mínimo regulador).</p></section>
-      <section id="brasil"><h2>Brasil</h2>
-      <p>Estado federativo com três poderes e três entes. Constituição de 1988 definiu direitos sociais amplos e descentralizou políticas.</p>
-      <p>Debates: tamanho do Estado, reforma administrativa e eficiência.</p></section>`,
-    review: `<h2>Revisão · Estado moderno</h2><ul><li>Soberania, território, monopólio da força.</li><li>Westfália (1648).</li><li>Funções: ordem, tributos, serviços.</li><li>Brasil: federação e CF/1988.</li></ul><p><strong>Teste rápido:</strong> Estado ≠ governo ≠ nação.</p>`,
+      <p><strong>Legislar e julgar</strong>: produzir e aplicar normas.</p>
+      <p><strong>Garantir ordem e segurança</strong>: polícia, justiça, defesa.</p>
+      <p><strong>Arrecadar</strong>: impostos e tributos que financiam políticas.</p>
+      <p><strong>Prover serviços</strong>: educação, saúde, saneamento, transporte.</p>
+      <p><strong>Regular a economia</strong>: concorrência, trabalho, meio ambiente.</p>
+      <p><strong>Redistribuir</strong>: transferências, previdência, assistência.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma vacina chega ao braço de alguém por uma cadeia que envolve financiamento federal, compra pública, distribuição estadual, aplicação municipal e vigilância sanitária.</p>
+      <p>Nenhum ator privado isolado faria isso em escala nacional.</p>
+      <p>É a função de coordenação e provisão do Estado em ação.</p>
+      <p>Quando falha, o custo social é imediato.</p></section>
+      <section id="tipos"><h2>Tipos de Estado</h2>
+      <p><strong>Liberal</strong>: intervenção mínima na economia, forte na garantia de contratos.</p>
+      <p><strong>Social-democrata</strong>: provisão ampla de serviços e proteção social.</p>
+      <p><strong>Autoritário</strong>: concentração de poder, restrição de liberdades.</p>
+      <p><strong>Totalitário</strong>: controle da vida social em profundidade (Arendt).</p>
+      <p><strong>Neoliberal</strong>: privatização e redução de serviços, com manutenção da coerção.</p></section>
+      <section id="criticas"><h2>Debates e críticas</h2>
+      <p><strong>Estado mínimo</strong>: reduzir impostos e funções, transferindo ao mercado; críticos apontam aumento da desigualdade.</p>
+      <p><strong>Estado máximo</strong>: risco de autoritarismo e ineficiência burocrática.</p>
+      <p><strong>Seletividade penal</strong>: o Estado pune de modo desigual conforme raça e classe.</p>
+      <p><strong>Captura</strong>: grupos econômicos influenciam decisões em benefício próprio.</p></section>
+      <section id="brasil"><h2>Estado brasileiro</h2>
+      <p>Formação patrimonialista, com confusão entre público e privado; burocracia consolidada no século XX.</p>
+      <p>Constituição de 1988 define direitos sociais amplos e descentraliza políticas para municípios.</p>
+      <p>Federalismo, controle externo (TCU, tribunais de contas) e Ministério Público têm papel central.</p>
+      <p>Debates atuais: Reforma Administrativa, teto de gastos, qualidade do gasto público.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir Estado moderno; identificar funções; distinguir tipos de Estado e de políticas.</p>
+      <p>Erro comum: confundir Estado com governo — o governo passa, o Estado permanece.</p>
+      <p>Na redação, permite propor políticas com agente e atribuição corretas.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se o Estado é o único capaz de coordenar políticas em escala nacional, reduzi-lo a regulador de contratos deixa desamparados justamente os que dependem de serviço público".</p>
+      <p>Combine com dados de cobertura de serviços.</p>
+      <p>Evite "o governo deveria": especifique esfera (federal, estadual, municipal) e instrumento.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Estado</strong>: organização com monopólio da violência legítima. <strong>Governo</strong>: grupo que dirige o Estado. <strong>Welfare state</strong>: Estado de bem-estar. <strong>Patrimonialismo</strong>: confusão público/privado.</p>
+      <p>Síntese: o Estado moderno concentra normas, força e provisão de serviços; sua extensão é objeto de disputa política permanente.</p></section>`,
+    review: `<h2>Revisão · Estado moderno</h2><ul><li>Weber: monopólio da violência física legítima em um território.</li><li>Formação: centralização, Westfália, exércitos, impostos; welfare no séc. XX.</li><li>Funções: legislar, segurança, arrecadar, prover, regular, redistribuir.</li><li>Tipos: liberal, social-democrata, autoritário, totalitário, neoliberal.</li><li>Brasil: patrimonialismo, Constituição de 1988, federalismo.</li><li>Estado ≠ governo.</li></ul><p><strong>Teste rápido:</strong> "legítima" é a palavra decisiva na definição weberiana de Estado.</p>`,
     questions: [
       {question:'O monopólio legítimo da força é definição de:',options:['Estado','nação','governo','partido','movimento'],answer:0,explanation:'Formulação weberiana.'},
       {question:'O Estado moderno consolidou-se com:',options:['a Paz de Westfália','a Revolução Industrial','a ONU','o Mercosul','a internet'],answer:0,explanation:'1648, com soberania territorial.'},
