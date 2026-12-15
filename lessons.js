@@ -96,6 +96,8 @@ import { linguagensLiteratura1 } from './lessons-linguagens-literatura-1.js';
 import { linguagensLiteratura2 } from './lessons-linguagens-literatura-2.js';
 import { linguagensLiteratura3 } from './lessons-linguagens-literatura-3.js';
 import { linguagensLiteratura4 } from './lessons-linguagens-literatura-4.js';
+import { linguagensSemantica1 } from './lessons-linguagens-semantica-1.js';
+import { linguagensSemantica2 } from './lessons-linguagens-semantica-2.js';
 import { matematicaDerivados } from './lessons-matematica-derivados.js';
 import { fisicaDerivados } from './lessons-fisica-derivados.js';
 import { quimicaDerivados } from './lessons-quimica-derivados.js';
@@ -315,6 +317,8 @@ export const lessons = {
   ...linguagensLiteratura2,
   ...linguagensLiteratura3,
   ...linguagensLiteratura4,
+  ...linguagensSemantica1,
+  ...linguagensSemantica2,
   ...matematicaDerivados,
   ...fisicaDerivados,
   ...quimicaDerivados,
