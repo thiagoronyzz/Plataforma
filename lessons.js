@@ -101,6 +101,10 @@ import { filosofiaMedievalModerna } from './lessons-filosofia-medieval-moderna.j
 import { filosofiaSeculoXix } from './lessons-filosofia-seculo-xix.js';
 import { filosofiaContemporanea } from './lessons-filosofia-contemporanea.js';
 import { filosofiaSociologiaDerivados } from './lessons-filosofia-sociologia-derivados.js';
+import { sociologiaClassicos } from './lessons-sociologia-classicos.js';
+import { sociologiaCultura } from './lessons-sociologia-cultura.js';
+import { sociologiaTrabalhoPoder } from './lessons-sociologia-trabalho-poder.js';
+import { sociologiaBrasil } from './lessons-sociologia-brasil.js';
 import { linguagensDerivados } from './lessons-linguagens-derivados.js';
 import { redacaoDerivados } from './lessons-redacao-derivados.js';
 import { fisicaEnergia } from './lessons-fisica-energia.js';
@@ -276,6 +280,10 @@ export const lessons = {
   ...filosofiaMedievalModerna,
   ...filosofiaSeculoXix,
   ...filosofiaContemporanea,
+  ...sociologiaClassicos,
+  ...sociologiaCultura,
+  ...sociologiaTrabalhoPoder,
+  ...sociologiaBrasil,
   ...linguagensLEM,
   ...linguagensCorpo,
   ...matematicaDerivados,
