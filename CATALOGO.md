@@ -99,7 +99,7 @@ em [NOTICE.md](NOTICE.md); este documento trata da estrutura atual e da rastreab
 
 ### Linguagens — Linguagens, códigos e suas tecnologias (7 temas, 92 subtópicos)
 
-- **Linguagem, Variação e Funções** (17 subtópicos, 0 com aula)
+- **Linguagem, Variação e Funções** (17 subtópicos, 7 com aula)
 - **Texto, Gêneros e Coesão** (22 subtópicos, 2 com aula)
 - **Semântica, Estilo e Poesia** (13 subtópicos, 0 com aula)
 - **Leitura Crítica, Mídia e Cultura** (13 subtópicos, 1 com aula)
@@ -125,9 +125,9 @@ em [NOTICE.md](NOTICE.md); este documento trata da estrutura atual e da rastreab
 | Geografia | 124 | 124 | completa |
 | Filosofia | 73 | 73 | completa |
 | Sociologia | 77 | 77 | completa |
-| Linguagens | 17 | 92 | em produção |
+| Linguagens | 24 | 92 | em produção |
 | Redação | 2 | 73 | em produção |
-| **Total** | **896** | **1.042** | em produção |
+| **Total** | **903** | **1.042** | em produção |
 
 ## Base curricular: ancoragem na matriz do Enem
 
