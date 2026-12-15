@@ -601,18 +601,56 @@ export const sociologiaClassicos = {
     ]
   },
   'sociologia::Fundamentos e Clássicos da Sociologia::Ação Social': {
-    intro: 'Weber desloca o foco para o sentido que o ator dá à própria conduta: a Sociologia é compreensiva.',
+    intro: 'Weber desloca a pergunta sociológica: em vez de "qual é a estrutura?", pergunta "que sentido o agente dá ao que faz?". Ação social é a conduta que se orienta pelo comportamento de outros.',
     article: `
-      <section id="conceito"><h2>Conceito</h2>
-      <p>Ação social é conduta dotada de sentido, orientada pela ação de outros. Não é qualquer comportamento: exige significado e referência mútua.</p>
-      <p>A Sociologia compreensiva busca interpretar esse sentido para explicar o curso e os efeitos da ação.</p></section>
-      <section id="tipos"><h2>Quatro tipos</h2>
-      <p>Racional com relação a fins (meios eficazes), racional com relação a valores (fidelidade a um valor), afetiva (emoções) e tradicional (hábitos).</p>
-      <p>São tipos ideais: na prática, as ações combinam elementos.</p></section>
-      <section id="contraste"><h2>Contraste com Durkheim</h2>
-      <p>Durkheim explica por fatos sociais externos; Weber parte do sentido subjetivo. Ambos recusam explicações puramente psicológicas.</p>
-      <p>Weber também é conhecido pela análise da dominação e da ética protestante.</p></section>`,
-    review: `<h2>Revisão · ação social</h2><ul><li>Conduta com sentido orientada a outros.</li><li>Sociologia compreensiva.</li><li>Quatro tipos ideais.</li><li>Contraste com Durkheim.</li></ul><p><strong>Teste rápido:</strong> ação tradicional é guiada por hábito.</p>`,
+      <section id="quem"><h2>Quem foi Weber</h2>
+      <p>Max Weber (1864–1920) nasceu em Erfurt, na Alemanha, em família protestante de classe média alta.</p>
+      <p>Estudou direito, história e economia; teve depressão grave e afastamento acadêmico, retornando depois como professor e intelectual público.</p>
+      <p>Obras: <em>A ética protestante e o espírito do capitalismo</em> (1905), <em>Estudos sobre a sociologia da religião</em>, <em>Economia e sociedade</em> (póstumo, 1922), <em>Ciência como vocação</em> e <em>Política como vocação</em> (1919).</p>
+      <p>É um dos fundadores da sociologia compreensiva.</p></section>
+      <section id="definicao"><h2>O conceito</h2>
+      <p>Ação social é a conduta humana dotada de <strong>sentido</strong> para o próprio agente e <strong>orientada</strong> pela conduta de outros.</p>
+      <p>Dois elementos, portanto: sentido (não é reflexo automático) e orientação para o outro (não é conduta isolada).</p>
+      <p>Correr para pegar o ônibus é conduta; correr porque todos estão correndo, para não ficar para trás, é ação social.</p>
+      <p>Em outras palavras: Weber quer compreender (verstehen) a intenção do agente, não apenas registrar seu comportamento.</p></section>
+      <section id="tipos"><h2>Os quatro tipos de ação</h2>
+      <p><strong>Racional com relação a fins</strong>: cálculo de meios para atingir objetivos (planejar um curso técnico para conseguir emprego).</p>
+      <p><strong>Racional com relação a valores</strong>: age por convicção, independentemente do sucesso (recusar suborno por princípio).</p>
+      <p><strong>Afetiva</strong>: movida por emoção (abraçar alguém com raiva ou alegria).</p>
+      <p><strong>Tradicional</strong>: guiada por hábito (rezar como sempre se rezou).</p>
+      <p>Os tipos são ideais: a ação real mistura elementos, com predominância de um.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Duas pessoas vão à igreja no domingo.</p>
+      <p>A primeira vai porque sempre foi — ação tradicional. A segunda vai porque acredita que deve cumprir um dever moral, mesmo com sono — racional com relação a valores.</p>
+      <p>Um terceiro vai para conseguir contatos profissionais — racional com relação a fins.</p>
+      <p>O comportamento observável é igual; o sentido é diferente. É exatamente o tipo de análise que Weber propõe.</p></section>
+      <section id="compreensao"><h2>Compreender e explicar</h2>
+      <p>A sociologia compreensiva busca captar o sentido, e não apenas correlacionar variáveis.</p>
+      <p>Isso não dispensa dados: Weber usa estatística e comparação histórica constantemente.</p>
+      <p>Mas a explicação sociológica precisa indicar por que, para os agentes, aquela conduta fazia sentido.</p>
+      <p>Daí a ideia de que a sociologia é ciência da cultura: estuda fenômenos carregados de valor.</p></section>
+      <section id="criticas"><h2>Críticas e limites</h2>
+      <p><strong>Individualismo metodológico</strong>: partir da ação individual pode subestimar estruturas e relações de classe.</p>
+      <p><strong>Sentido declarado nem sempre é o real</strong>: agentes podem não saber por que agem assim.</p>
+      <p><strong>Pouca ligação com o inconsciente</strong>: a tradição psicanalítica e a estruturalista criticam essa centralidade da consciência.</p>
+      <p>Ainda assim, o conceito evita dois extremos: o determinismo das estruturas e a pura psicologia individual.</p></section>
+      <section id="atual"><h2>Atualidade</h2>
+      <p>Ação racional com relação a fins descreve bem o "empreendedor de si": calcular riscos, otimizar portfólio, investir em si.</p>
+      <p>A ação afetiva reaparece nas redes, onde a circulação é movida por indignação e entusiasmo.</p>
+      <p>A tradicional explica por que práticas familiares persistem mesmo sem utilidade clara.</p>
+      <p>Usar a tipologia ajuda a interpretar comportamentos sem cair em julgamento moral.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir ação social; classificar tipos; comparar Weber e Durkheim (compreensão × explicação por fatos sociais).</p>
+      <p>Erro comum: achar que qualquer ato é ação social. Precisa haver sentido e orientação para outro.</p>
+      <p>Na redação, a tipologia permite analisar motivações de grupos em políticas públicas.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Campanhas de saúde baseadas apenas em cálculo custo-benefício falham quando o comportamento é guiado por tradição e afeto".</p>
+      <p>Exemplo: recusa vacinal pode combinar desconfiança (racional), pertencimento de grupo (afetiva) e hábito (tradicional).</p>
+      <p>Evite reduzir motivação a interesse econômico: Weber mostra que valores também orientam ação.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Sentido</strong>: significado para o agente. <strong>Verstehen</strong>: compreensão. <strong>Fim × valor</strong>: cálculo × convicção. <strong>Individualismo metodológico</strong>: partir da ação.</p>
+      <p>Síntese: ação social é conduta com sentido orientada por outros; seus quatro tipos organizam a análise das motivações.</p></section>`,
+    review: `<h2>Revisão · ação social</h2><ul><li>Weber (1864–1920); sociologia compreensiva.</li><li>Ação social: sentido + orientação para o outro.</li><li>Tipos: racional a fins, racional a valores, afetiva, tradicional.</li><li>Compreender (verstehen) sem dispensar dados.</li><li>Críticas: individualismo metodológico, sentido não consciente.</li></ul><p><strong>Teste rápido:</strong> mesmo comportamento pode ser ação de tipos diferentes, conforme o sentido.</p>`,
     questions: [
       {question:'Ação social, segundo Weber, é:',options:['qualquer comportamento','conduta com sentido orientada por outros','fato externo coercitivo','instinto','reflexo'],answer:1,explanation:'Exige significado e orientação recíproca.'},
       {question:'A Sociologia de Weber é chamada de:',options:['positivista','compreensiva','organicista','evolucionista','estruturalista'],answer:1,explanation:'Interpreta o sentido da ação.'},
@@ -622,18 +660,60 @@ export const sociologiaClassicos = {
     ]
   },
   'sociologia::Fundamentos e Clássicos da Sociologia::Tipos de Dominação': {
-    intro: 'Por que as pessoas obedecem? Weber responde com três tipos de dominação legítima: tradicional, carismática e racional-legal.',
+    intro: 'Por que as pessoas obedecem? Weber responde que não é apenas pela força: há três fundamentos legítimos da dominação — tradição, carisma e racionalidade legal.',
     article: `
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um chefe manda; o funcionário obedece. Um sacerdote orienta; o fiel segue. Um líder de multidão convoca; as pessoas vão.</p>
+      <p>Em todos os casos há dominação: probabilidade de encontrar obediência a um mandado.</p>
+      <p>O ponto de Weber é que a obediência duradoura não se sustenta só pela coerção: precisa ser considerada legítima.</p>
+      <p>Em outras palavras: quem manda precisa de uma justificativa aceita por quem obedece.</p></section>
       <section id="poder"><h2>Poder e dominação</h2>
-      <p>Poder é a chance de impor a própria vontade; dominação é poder exercido com obediência habitualmente aceita. A legitimidade é o que sustenta a obediência.</p>
-      <p>Não há dominação duradoura apenas pela força.</p></section>
-      <section id="tipos"><h2>Três tipos</h2>
-      <p>Tradicional: baseada em costumes e no "sempre foi assim" (patriarcal, patrimonial). Carismática: devoção a uma pessoa e suas qualidades extraordinárias — instável e sujeita à rotinização. Racional-legal: leis impessoais e burocracia, típica do Estado moderno.</p>
-      <p>Cada tipo tem estrutura administrativa correspondente.</p></section>
-      <section id="aplicacao"><h2>Aplicação</h2>
-      <p>Líderes religiosos, caciques e populistas ilustram o carisma; monarquias, a tradição; Estados modernos, o tipo legal.</p>
-      <p>A burocracia é a forma típica da dominação racional-legal.</p></section>`,
-    review: `<h2>Revisão · dominação</h2><ul><li>Tradicional, carismática, racional-legal.</li><li>Legitimidade sustenta a obediência.</li><li>Carisma é instável e se rotiniza.</li><li>Burocracia = tipo legal.</li></ul><p><strong>Teste rápido:</strong> força bruta não basta para durar.</p>`,
+      <p><strong>Poder</strong> (Macht): capacidade de impor a própria vontade mesmo contra resistência — é amorfo, pode surgir em qualquer relação.</p>
+      <p><strong>Dominação</strong> (Herrschaft): poder exercido com probabilidade de obediência continuada, apoiado em legitimidade.</p>
+      <p>Por isso Weber estuda a dominação: ela é mais estável que a força bruta.</p>
+      <p>Um governo que só usa violência é frágil; um que é reconhecido como legítimo dura.</p></section>
+      <section id="tradicional"><h2>Dominação tradicional</h2>
+      <p>Base: "sempre foi assim". A legitimidade vem do costume e da crença na santidade das ordens antigas.</p>
+      <p>Formas: patriarcalismo, patrimonialismo, feudalismo.</p>
+      <p>Quem manda é o senhor; quem obedece é o súdito. Não há regras universais: a vontade do senhor, limitada pela tradição, é a lei.</p>
+      <p>No Brasil, o patrimonialismo descrito por Sérgio Buarque é parente dessa forma: o público tratado como extensão do privado.</p></section>
+      <section id="carismatica"><h2>Dominação carismática</h2>
+      <p>Base: a crença nas qualidades extraordinárias de um líder — heroísmo, santidade, dom de palavra.</p>
+      <p>É instável por definição: depende do reconhecimento contínuo e do sucesso; não se herda nem se burocratiza facilmente.</p>
+      <p>Exemplos históricos: profetas religiosos, líderes revolucionários, caudilhos.</p>
+      <p>O problema é a sucessão: o carisma morre com a pessoa; daí a rotinização do carisma em tradição ou em regras.</p></section>
+      <section id="legal"><h2>Dominação racional-legal</h2>
+      <p>Base: a crença na legalidade das normas e no direito de quem foi nomeado conforme elas.</p>
+      <p>Aqui se obedece à <strong>regra</strong>, não à pessoa: o policial é obedecido por ser agente da lei, não por suas qualidades pessoais.</p>
+      <p>A forma administrativa típica é a burocracia, com competências definidas, hierarquia, registros e impessoalidade.</p>
+      <p>É a dominação típica do Estado moderno e das grandes organizações.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Uma escola pode ser dirigida de três modos.</p>
+      <p>Tradicional: o diretor manda porque "sempre foi o dono aqui", e as regras são o que ele costuma decidir.</p>
+      <p>Carismática: o diretor mobiliza porque é admirado, e a equipe o segue por confiança pessoal.</p>
+      <p>Racional-legal: há regimento, critérios, conselho e atas; obedece-se ao estatuto. Note que as três podem se combinar.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Tipos ideais</strong>: são instrumentos analíticos, não realidades puras — a mistura é a regra.</p>
+      <p><strong>Legitimidade suposta</strong>: a crença na legitimidade pode ser fabricada por propaganda.</p>
+      <p><strong>Pouca atenção à economia</strong>: críticos apontam que a análise da dominação subestima relações materiais.</p>
+      <p><strong>Carisma difícil de medir</strong>: como operacionalizar um conceito tão fluido?</p></section>
+      <section id="atual"><h2>Atualidade</h2>
+      <p>Líderes políticos digitais combinam carisma (adesão emocional) e legalidade (eleição formal).</p>
+      <p>Empresas tecnológicas exibem traços patrimonialistas (decisão do fundador) e burocráticos (processos, métricas).</p>
+      <p>A análise evita explicações simplistas como "as pessoas obedecem porque são ingênuas".</p>
+      <p>Obedece-se por razões que precisam ser compreendidas.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: identificar o tipo de dominação em situações; relacionar burocracia e dominação legal; distinguir poder de dominação.</p>
+      <p>Erro comum: achar que dominação tradicional é só "antiga" — ela sobrevive em práticas políticas atuais.</p>
+      <p>Na redação, serve a temas de autoridade, instituições e personalismo político.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Quando a autoridade se apoia apenas no carisma, a sucessão vira crise: instituições fortes são as que convertem confiança em regras".</p>
+      <p>Combine com exemplos de personalismo na política brasileira.</p>
+      <p>Evite usar "carisma" como elogio: no vocabulário weberiano, é um tipo de legitimidade, com riscos.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Poder</strong>: impor vontade. <strong>Domingação</strong>: obediência com legitimidade. <strong>Patrimonialismo</strong>: confusão entre público e privado. <strong>Rotinização do carisma</strong>: conversão em tradição ou regra.</p>
+      <p>Síntese: a obediência duradoura precisa de legitimidade; tradição, carisma e legalidade são seus três fundamentos.</p></section>`,
+    review: `<h2>Revisão · tipos de dominação</h2><ul><li>Poder (impor vontade) ≠ dominação (obediência legitimada).</li><li>Tradicional: costume, patriarcado, patrimonialismo.</li><li>Carismática: qualidades extraordinárias; instável e com problema de sucessão.</li><li>Racional-legal: normas e competências; burocracia como forma típica.</li><li>Tipos ideais se combinam na realidade.</li></ul><p><strong>Teste rápido:</strong> na dominação legal, obedece-se à regra, não à pessoa.</p>`,
     questions: [
       {question:'Dominação, para Weber, implica:',options:['apenas força','obediência com algum grau de legitimidade','riqueza','violência estatal','costume'],answer:1,explanation:'A aceitação sustenta o mando.'},
       {question:'A dominação tradicional baseia-se em:',options:['leis escritas','costumes e tradição','carisma','eleições','contrato'],answer:1,explanation:'"Sempre foi assim".'},
@@ -643,18 +723,57 @@ export const sociologiaClassicos = {
     ]
   },
   'sociologia::Fundamentos e Clássicos da Sociologia::Burocracia': {
-    intro: 'Burocracia, em Weber, é a forma mais eficiente e mais desumanizante de organização racional.',
+    intro: 'Burocracia não é sinônimo de papelada inútil: é a forma de organização que sustenta o Estado moderno, as empresas e as escolas — eficaz por um lado, desumanizante por outro.',
     article: `
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Para tirar um documento, você segue etapas: protocolo, conferência, assinatura, registro. Nada depende da boa vontade pessoal do atendente.</p>
+      <p>Isso é burocracia: organização por normas gerais, funções definidas e registros escritos.</p>
+      <p>Weber a analisa como a forma administrativa típica da dominação racional-legal.</p>
+      <p>Em outras palavras: burocracia é a técnica de transformar regras em rotina previsível.</p></section>
       <section id="caracteristicas"><h2>Características</h2>
-      <p>Divisão de competências, hierarquia, normas escritas, impessoalidade, mérito e registro documental. O funcionário obedece ao cargo, não à pessoa.</p>
-      <p>É a expressão administrativa da dominação racional-legal.</p></section>
-      <section id="efeitos"><h2>Efeitos</h2>
-      <p>Previsibilidade, calculabilidade e eficiência técnica. Ao mesmo tempo, produz "jaula de ferro": a rotina impessoal aprisiona a liberdade e a criatividade.</p>
-      <p>Merton analisa disfunções: ritualismo, apego às regras e transferência de metas.</p></section>
-      <section id="debate"><h2>Debate</h2>
-      <p>Para Weber, não há alternativa simples: a organização moderna exige burocracia. Críticos propõem desburocratização, gestão participativa e digitalização.</p>
-      <p>No Brasil, o debate sobre meritocracia e clientelismo atravessa a administração pública.</p></section>`,
-    review: `<h2>Revisão · burocracia</h2><ul><li>Normas, hierarquia, impessoalidade, mérito.</li><li>Eficiência e "jaula de ferro".</li><li>Disfunções: ritualismo.</li><li>Debate: reforma e digitalização.</li></ul><p><strong>Teste rápido:</strong> obedece-se ao cargo, não à pessoa.</p>`,
+      <p><strong>Jurisdição definida</strong>: cada setor tem competências delimitadas.</p>
+      <p><strong>Hierarquia</strong>: instâncias superiores e inferiores com controle.</p>
+      <p><strong>Regras escritas</strong>: o direito administrativo governa a ação, não o arbítrio.</p>
+      <p><strong>Impessoalidade</strong>: atende-se conforme o caso previsto na regra, sem favoritismo.</p>
+      <p><strong>Qualificação técnica</strong>: o cargo exige formação e concurso.</p>
+      <p><strong>Carreira e registro</strong>: promoção por critérios, arquivos e atas que garantem memória institucional.</p></section>
+      <section id="racionalidade"><h2>Por que ela é eficiente</h2>
+      <p>Comparada ao favor e ao compadrio, a burocracia é previsível: você sabe o que precisa e quanto tempo leva.</p>
+      <p>Ela permite coordenar milhares de pessoas em organizações grandes, com informação registrada.</p>
+      <p>É também uma proteção contra o arbítrio: se a regra é pública, o cidadão pode exigir seu cumprimento.</p>
+      <p>Daí a tese weberiana: a burocracia é tecnicamente superior a outras formas de administração.</p></section>
+      <section id="ferro"><h2>A "gaiola de ferro"</h2>
+      <p>Weber vê um paradoxo: a mesma racionalidade que liberta do arbítrio cria uma máquina que ninguém controla por inteiro.</p>
+      <p>A "gaiola de ferro" (stahlhartes Gehäuse) é a imagem dessa prisão racional: regras que se multiplicam, procedimentos que se tornam fins em si.</p>
+      <p>O especialista sabe cada vez mais sobre cada vez menos; o sentido geral do trabalho se perde.</p>
+      <p>É a crítica da racionalização como destino da modernidade.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um hospital: protocolos salvam vidas ao padronizar condutas, mas podem impedir atenção ao caso singular.</p>
+      <p>Uma escola: o diário de classe garante direitos e registra trajetórias, mas consome tempo que poderia ser de aula.</p>
+      <p>O problema não é "ter regra": é quando a regra substitui o objetivo que a justificava.</p>
+      <p>Weber chamaria isso de inversão de meios e fins.</p></section>
+      <section id="brasil"><h2>Burocracia no Brasil</h2>
+      <p>O Estado brasileiro combinou, historicamente, formalismo legal e práticas patrimonialistas.</p>
+      <p>Daí a expressão "jeitinho": informalidade que resolve o que a regra não resolve — e que também reproduz privilégios.</p>
+      <p>A burocracia moderna se consolidou com o concurso público e o controle externo, mas convive com filas, excesso de exigências e baixa digitalização.</p>
+      <p>Debater desburocratização exige distinguir simplificação de desregulamentação.</p></section>
+      <section id="criticas"><h2>Críticas e releituras</h2>
+      <p><strong>Modelo rígido</strong>: a sociologia das organizações mostra formas mais flexíveis (gestão por projetos, redes).</p>
+      <p><strong>Disfunções</strong>: Merton descreve o "ritualismo" — cumprir a norma esquecendo o objetivo.</p>
+      <p><strong>Poder</strong>: a burocracia não é neutra; distribui acesso e informação de modo desigual.</p>
+      <p><strong>Nova gestão pública</strong>: introduz metas e indicadores — que podem gerar novos problemas, como manipulação de números.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: caracterizar a burocracia weberiana; relacionar à dominação legal; reconhecer disfunções.</p>
+      <p>Erro comum: usar "burocracia" apenas como sinônimo de "excesso de papelada" — isso é a disfunção, não o conceito.</p>
+      <p>Na redação, é conceito central para serviços públicos, saúde e educação.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a burocracia garante impessoalidade, sua disfunção aparece quando o procedimento passa a valer mais que o cidadão".</p>
+      <p>Proposta de intervenção coerente: digitalização com metas de atendimento e avaliação por usuário.</p>
+      <p>Evite soluções vagas como "acabar com a burocracia": sem regras, volta o favor.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Impessoalidade</strong>: tratar conforme a regra. <strong>Ritualismo</strong>: cumprir a norma sem objetivo. <strong>Gaiola de ferro</strong>: racionalização que aprisiona. <strong>Patrimonialismo</strong>: confusão público/privado.</p>
+      <p>Síntese: a burocracia é eficaz e opressiva ao mesmo tempo; analisá-la exige separar o conceito de suas disfunções.</p></section>`,
+    review: `<h2>Revisão · burocracia</h2><ul><li>Forma administrativa da dominação racional-legal.</li><li>Traços: competências, hierarquia, regras escritas, impessoalidade, qualificação, registros.</li><li>Eficiência e proteção contra o arbítrio.</li><li>Gaiola de ferro: racionalização que se volta contra os fins.</li><li>Disfunções: ritualismo (Merton), excesso de formalismo.</li><li>Brasil: formalismo + patrimonialismo + digitalização desigual.</li></ul><p><strong>Teste rápido:</strong> burocracia é conceito técnico; "papelada inútil" é sua disfunção.</p>`,
     questions: [
       {question:'A burocracia weberiana caracteriza-se por:',options:['favores pessoais','normas escritas e impessoalidade','carisma','hereditariedade','informalidade'],answer:1,explanation:'Racionalidade legal e previsibilidade.'},
       {question:'"Jaula de ferro" expressa:',options:['eficiência plena','aprisionamento da liberdade pela rotina racional','religiosidade','lucro','carisma'],answer:1,explanation:'A racionalização limita a autonomia.'},
@@ -664,18 +783,60 @@ export const sociologiaClassicos = {
     ]
   },
   'sociologia::Fundamentos e Clássicos da Sociologia::A Ética Protestante e o Espírito do Capitalismo': {
-    intro: 'Weber mostra que ideias religiosas podem impulsionar a economia: a ascese protestante favoreceu o espírito do capitalismo.',
+    intro: 'Weber não explica o capitalismo só por economia: mostra como uma ética religiosa — a ascese protestante — ajudou a formar um modo de vida disciplinado, poupador e voltado ao trabalho.',
     article: `
-      <section id="tese"><h2>A tese</h2>
-      <p>1905: o capitalismo moderno não nasce apenas de fatores econômicos. A ética calvinista — trabalho como vocação, disciplina e recusa do luxo — gerou poupança e racionalidade econômica.</p>
-      <p>A angústia da predestinação levou ao esforço como sinal de eleição.</p></section>
-      <section id="espirito"><h2>Espírito do capitalismo</h2>
-      <p>Mentalidade de acumular sem consumir, calcular e organizar racionalmente a vida. O lucro deixa de ser ocasional e passa a ser fim sistemático.</p>
-      <p>Weber não afirma causalidade única: fala de afinidade eletiva entre religião e economia.</p></section>
-      <section id="desdobramento"><h2>Desdobramento</h2>
-      <p>Com o tempo, o capitalismo se autonomiza: a "jaula de ferro" funciona sem o impulso religioso. O tema dialoga com a crítica ao trabalho como identidade.</p>
-      <p>A obra é referência em sociologia da religião e da cultura.</p></section>`,
-    review: `<h2>Revisão · ética protestante</h2><ul><li>Ideias influenciam a economia.</li><li>Ascese intramundana e vocação.</li><li>Afinidade eletiva, não causa única.</li><li>Capitalismo se autonomiza.</li></ul><p><strong>Teste rápido:</strong> afinidade eletiva ≠ determinismo econômico.</p>`,
+      <section id="pergunta"><h2>A pergunta do livro</h2>
+      <p>Em <em>A ética protestante e o espírito do capitalismo</em> (1905), Weber observa que, na Alemanha de sua época, os postos de direção econômica estavam desproporcionalmente ocupados por protestantes.</p>
+      <p>Por quê? Sua hipótese: há uma afinidade entre certa ética religiosa e o "espírito" do capitalismo.</p>
+      <p>Note o cuidado: ele não diz que o protestantismo "causou" o capitalismo, e sim que favoreceu um ethos.</p>
+      <p>Em outras palavras: ideias e crenças também movem a economia.</p></section>
+      <section id="espirito"><h2>O que é "espírito do capitalismo"</h2>
+      <p>Não é a ganância — a ganância existe em todas as épocas.</p>
+      <p>É uma disposição específica: trabalhar metodicamente, reinvestir, poupar, considerar o tempo uma riqueza a ser usada, encarar o lucro como sinal de dever cumprido.</p>
+      <p>Weber cita os conselhos de Benjamin Franklin ("tempo é dinheiro", "o crédito é dinheiro") como expressão típica.</p>
+      <p>É uma ética racional de vida, e não um impulso momentâneo.</p></section>
+      <section id="calvinismo"><h2>O papel do calvinismo</h2>
+      <p>O calvinismo sustenta a doutrina da predestinação: salvação decidida por Deus, sem que o fiel possa influir.</p>
+      <p>Isso gera uma angústia profunda: "sou eu um eleito?". Ninguém podia saber com certeza.</p>
+      <p>A saída psicológica: o sucesso no trabalho e a disciplina de vida passam a funcionar como sinais de eleição.</p>
+      <p>Assim, o trabalho profissional deixa de ser atividade mundana e se torna vocação (Beruf), com sentido religioso.</p></section>
+      <section id="ascese"><h2>Ascese intramundana</h2>
+      <p>A ascese é disciplina de si; intramundana é aquela vivida no mundo, e não no convento.</p>
+      <p>O puritano trabalha, produz e poupa, mas não pode gastar em luxo ou prazer: o consumo é suspeito.</p>
+      <p>Resultado involuntário: acúmulo de capital que se reinveste.</p>
+      <p>A riqueza surge como efeito colateral de uma ética de renúncia — e não como objetivo declarado.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Compare duas éticas de trabalho.</p>
+      <p>Na ética tradicional, trabalha-se para viver: atingido o necessário, para-se. Na ética protestante descrita por Weber, trabalha-se como dever, sem limite de suficiência.</p>
+      <p>Isso explica por que aumentos salariais podiam não aumentar a produção — o trabalhador tradicional reduzia horas.</p>
+      <p>É a diferença entre trabalho como meio e trabalho como vocação.</p></section>
+      <section id="desencantamento"><h2>Desencantamento e secularização</h2>
+      <p>Weber fala de "desencantamento do mundo": a racionalização retira do mundo o mistério e a magia.</p>
+      <p>Com o tempo, a ética religiosa se seculariza: o capitalismo moderno dispensa o fundamento religioso, mas mantém o comportamento.</p>
+      <p>Daí a imagem do "estojos de aço" (ou gaiola): a máquina econômica segue funcionando sem a crença que a originou.</p>
+      <p>É o tema da racionalização como destino.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Relação não é causalidade</strong>: Weber apresenta afinidade eletiva, não causa única.</p>
+      <p><strong>Outros fatores</strong>: tecnologia, comércio colonial, Estado e finanças explicam mais que a ética.</p>
+      <p><strong>Generalização histórica</strong>: o mapa protestante não coincide perfeitamente com o desenvolvimento capitalista.</p>
+      <p>O próprio Weber reconhece limites; a força do livro está no argumento cultural, não na monocausalidade.</p></section>
+      <section id="atual"><h2>Atualidade</h2>
+      <p>A "mentalidade empreendedora" contemporânea guarda traços desse ethos: disciplina, produtividade, culpa pelo ócio.</p>
+      <p>Discursos de coaching repetem a ideia de que o sucesso financeiro sinaliza mérito moral.</p>
+      <p>A crítica é justamente essa: transformar pobreza em sinal de fracasso moral.</p>
+      <p>Ler Weber ajuda a reconhecer o argumento sem endossá-lo.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: relacionar ética protestante e capitalismo; explicar predestinação e ascese; entender desencantamento do mundo.</p>
+      <p>Erro comum: dizer que Weber afirmou que "o protestantismo criou o capitalismo". Ele fala de afinidade e influência cultural.</p>
+      <p>Na redação, serve a temas de trabalho, meritocracia e religiosidade.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se o trabalho já foi vocação religiosa, hoje ele se apresenta como dever de produtividade — e a mesma lógica transforma o fracasso material em culpa moral".</p>
+      <p>Combine com dados de jornada e adoecimento mental.</p>
+      <p>Evite determinismo: cultura influencia, mas não explica tudo.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Predestinação</strong>: salvação decidida por Deus. <strong>Beruf</strong>: vocação profissional. <strong>Ascese intramundana</strong>: disciplina no mundo. <strong>Afinidade eletiva</strong>: aproximação histórica entre ideias e práticas. <strong>Desencantamento</strong>: racionalização do mundo.</p>
+      <p>Síntese: uma ética religiosa disciplinada favoreceu o espírito do capitalismo, que depois se autonomizou dela.</p></section>`,
+    review: `<h2>Revisão · ética protestante</h2><ul><li>Livro de 1905; pergunta pela afinidade entre protestantismo e capitalismo.</li><li>Espírito do capitalismo: disciplina, poupança, tempo produtivo.</li><li>Calvinismo: predestinação gera angústia e sinal de eleição pelo trabalho.</li><li>Ascese intramundana: produz riqueza sem consumo de luxo.</li><li>Desencantamento do mundo e secularização do ethos.</li><li>Crítica: afinidade, não causa única.</li></ul><p><strong>Teste rápido:</strong> Weber fala de afinidade eletiva — não de causalidade exclusiva.</p>`,
     questions: [
       {question:'A tese de Weber é que:',options:['a economia determina a religião','ideias religiosas favoreceram o capitalismo','a religião é irrelevante','o capitalismo é natural','o lucro é pecado'],answer:1,explanation:'Afinidade entre ética protestante e espírito capitalista.'},
       {question:'A ascese intramundana valoriza:',options:['fuga do mundo','trabalho disciplinado e recusa do luxo','consumo','caridade apenas','misticismo'],answer:1,explanation:'Disciplina no mundo, sem fruição dos bens.'},
@@ -685,18 +846,56 @@ export const sociologiaClassicos = {
     ]
   },
   'sociologia::Fundamentos e Clássicos da Sociologia::Tipo Ideal': {
-    intro: 'Tipo ideal é um conceito construído pelo pesquisador para comparar a realidade — não é um modelo a ser imitado.',
+    intro: 'Tipo ideal é um instrumento de análise: um conceito construído pelo pesquisador com traços exagerados e coerentes, para comparar com a realidade — que nunca corresponde exatamente a ele.',
     article: `
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Quando dizemos "cidade grande", ninguém pergunta qual: o conceito reúne traços típicos (densidade, anonimato, serviços, trânsito).</p>
+      <p>Nenhuma cidade real é "a cidade grande" em todos os aspectos — mas o conceito permite comparar e analisar.</p>
+      <p>Isso é um tipo ideal: uma construção conceitual, não uma média nem um modelo a ser copiado.</p>
+      <p>Em outras palavras: é uma régua de comparação, não uma fotografia.</p></section>
       <section id="definicao"><h2>Definição</h2>
-      <p>Construção analítica que acentua traços de um fenômeno para formar um quadro coerente. Serve como instrumento de comparação e medida.</p>
-      <p>Não descreve nenhum caso real: a realidade é sempre mais complexa.</p></section>
-      <section id="uso"><h2>Uso</h2>
-      <p>Tipos de dominação, ação social, capitalismo, cidade. Comparar o real com o tipo permite identificar desvios e explicar diferenças.</p>
-      <p>Weber fala de "tipos ideais" no plural, sempre parciais e revisáveis.</p></section>
-      <section id="mal-entendidos"><h2>Mal-entendidos</h2>
-      <p>Não é ideal no sentido de "melhor" nem de "utopia". Também não é média estatística, embora possa dialogar com dados.</p>
-      <p>A confusão é comum em provas: tipo ideal é ferramenta metodológica.</p></section>`,
-    review: `<h2>Revisão · tipo ideal</h2><ul><li>Construção analítica com traços acentuados.</li><li>Compara, não descreve.</li><li>Não é "ideal" moral nem média.</li><li>Instrumento revisável.</li></ul><p><strong>Teste rápido:</strong> tipo ideal é método, não modelo.</p>`,
+      <p>Para Weber, o tipo ideal é obtido pela acentuação unilateral de um ou vários pontos de vista, combinando fenômenos difusos em um quadro conceitual coerente.</p>
+      <p>Três consequências: não é descrição da realidade; não é hipótese a ser testada; é instrumento heurístico (ajuda a descobrir).</p>
+      <p>Serve para medir o afastamento entre o conceito e o caso concreto.</p>
+      <p>É por isso que os tipos de ação social e de dominação são "ideais": funcionam como referência.</p></section>
+      <section id="nao-e"><h2>O que ele não é</h2>
+      <p>Não é média estatística: a média de renda não é um tipo ideal.</p>
+      <p>Não é ideal no sentido de "desejável": o tipo ideal de "burocracia" não é uma meta a alcançar.</p>
+      <p>Não é uma essência escondida: é uma construção do pesquisador, com finalidade analítica.</p>
+      <p>Cuidado com essa confusão: "ideal" aqui é do plano das ideias, não dos valores.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Tipo ideal de "mercado": compradores e vendedores informados, concorrência livre, preços formados pela oferta e demanda.</p>
+      <p>Na realidade, há assimetria de informação, monopólios, subsídios, informalidade.</p>
+      <p>Comparar o caso real com o tipo mostra onde e quanto ele se afasta — e isso gera explicação.</p>
+      <p>O mesmo vale para "democracia", "família nuclear" e "emprego formal".</p></section>
+      <section id="metodo"><h2>Como se constrói</h2>
+      <p>1. Escolher um ponto de vista relevante para o problema de pesquisa.</p>
+      <p>2. Selecionar traços observados em vários casos.</p>
+      <p>3. Combiná-los de forma coerente, acentuando o que é típico.</p>
+      <p>4. Confrontar com os casos reais, identificando desvios.</p>
+      <p>A construção é interpretativa: outro pesquisador pode propor outro tipo para o mesmo fenômeno.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Subjetividade</strong>: se o ponto de vista é escolhido pelo pesquisador, o tipo pode reproduzir seus pressupostos.</p>
+      <p><strong>Risco de reificação</strong>: usar o tipo como se fosse a realidade é erro frequente.</p>
+      <p><strong>Pouca operacionalização</strong>: nem sempre é claro como medir o desvio.</p>
+      <p>Ainda assim, é uma das ferramentas metodológicas mais influentes das ciências sociais.</p></section>
+      <section id="atual"><h2>Atualidade</h2>
+      <p>Tipos ideais contemporâneos: "trabalhador de plataforma", "eleitor polarizado", "cidade inteligente".</p>
+      <p>Eles organizam pesquisa e comparação, mas não devem virar estereótipos.</p>
+      <p>Quando um tipo ideal vira rótulo de pessoas reais, perde a função científica.</p>
+      <p>Daí a importância de explicitar o uso.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir tipo ideal; distinguir de média e de modelo normativo; reconhecer seu uso weberiano.</p>
+      <p>Erro comum: dizer que o tipo ideal "descreve" a realidade — ele serve de referência para comparar.</p>
+      <p>Na redação, pouco aparece diretamente, mas o raciocínio comparativo é útil.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Um bom argumento compara o caso real com um modelo: "a escola prevista na lei" versus "a escola que recebe os alunos".</p>
+      <p>Esse movimento é tipicamente weberiano e dá densidade ao parágrafo.</p>
+      <p>Tese possível: "Comparar o modelo legal de proteção à infância com a prática cotidiana revela onde a norma falha".</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Tipo ideal</strong>: construção conceitual de traços acentuados. <strong>Heurístico</strong>: que ajuda a investigar. <strong>Desvio</strong>: distância entre tipo e caso. <strong>Reificação</strong>: tratar conceito como coisa.</p>
+      <p>Síntese: o tipo ideal é régua, não retrato; serve para comparar e explicar, não para descrever nem prescrever.</p></section>`,
+    review: `<h2>Revisão · tipo ideal</h2><ul><li>Construção conceitual com traços acentuados e coerentes.</li><li>Não é média, não é modelo desejável, não é essência.</li><li>Serve para comparar o caso real e medir desvios.</li><li>Construção: ponto de vista, seleção, combinação, confronto.</li><li>Riscos: subjetividade, reificação, operacionalização difícil.</li></ul><p><strong>Teste rápido:</strong> tipo ideal é instrumento de comparação — "ideal" não significa desejável.</p>`,
     questions: [
       {question:'Tipo ideal é:',options:['modelo perfeito a imitar','construção analítica para comparar a realidade','média estatística','utopia política','lei natural'],answer:1,explanation:'Instrumento metodológico weberiano.'},
       {question:'O tipo ideal serve para:',options:['substituir a pesquisa','comparar e explicar a realidade','definir moral','prever o futuro','legislar'],answer:1,explanation:'Mede desvios em relação ao quadro construído.'},
@@ -706,18 +905,60 @@ export const sociologiaClassicos = {
     ]
   },
   'sociologia::Fundamentos e Clássicos da Sociologia::Estratificação Social em Weber': {
-    intro: 'Weber pluraliza a desigualdade: classe, status e partido são dimensões distintas da distribuição de poder numa sociedade.',
+    intro: 'Para Weber, a desigualdade não se reduz à economia: há três dimensões — classe (recursos), status (prestígio) e partido (poder) — e elas nem sempre coincidem.',
     article: `
-      <section id="tres"><h2>Três dimensões</h2>
-      <p>Classe: posição no mercado (chances econômicas). Estamento/status: honra e prestígio social, estilo de vida. Partido: poder de influir na organização política.</p>
-      <p>As três se cruzam, mas não se reduzem umas às outras.</p></section>
-      <section id="classe"><h2>Classe</h2>
-      <p>Não é comunidade, mas categoria com chances semelhantes de vida: classe proprietária, classe de serviços e classe trabalhadora, entre outras.</p>
-      <p>Mobilidade depende de educação, credenciais e redes, não só de renda.</p></section>
-      <section id="contraste"><h2>Contraste com Marx</h2>
-      <p>Marx reduz a estratificação à posição nos meios de produção e ao conflito de classes; Weber acrescenta status e poder político e recusa a inevitabilidade da revolução.</p>
-      <p>A sociologia contemporânea combina ambas as leituras.</p></section>`,
-    review: `<h2>Revisão · estratificação em Weber</h2><ul><li>Classe, status, partido.</li><li>Classe = chances de mercado.</li><li>Status = prestígio e estilo de vida.</li><li>Contraste com Marx.</li></ul><p><strong>Teste rápido:</strong> status pode não acompanhar a renda.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um médico e um influenciador digital podem ter a mesma renda e prestígios sociais bem diferentes.</p>
+      <p>Um político com salário médio pode ter mais poder que um empresário rico.</p>
+      <p>Weber observa esses descompassos e propõe analisar a estratificação em três dimensões.</p>
+      <p>Em outras palavras: dinheiro, honra e poder são recursos distintos, que se combinam de modos variados.</p></section>
+      <section id="classe"><h2>Classe (ordem econômica)</h2>
+      <p>Classe é um conjunto de pessoas com chances semelhantes de acesso a bens e renda no mercado.</p>
+      <p>Weber fala de <strong>situação de classe</strong>: quem tem propriedade, quem tem qualificação, quem só tem força de trabalho.</p>
+      <p>Não é uma comunidade com consciência própria — é uma posição no mercado.</p>
+      <p>Por isso ele não reduz tudo à luta de classes: classe é uma dimensão, não o eixo único.</p></section>
+      <section id="status"><h2>Estamento (ordem social)</h2>
+      <p>Estamento (Stand) é um grupo definido por <strong>prestígio</strong> e estilo de vida compartilhado: honra social, formas de consumo, padrões de conduta.</p>
+      <p>Exemplo: profissões com forte reconhecimento simbólico, grupos religiosos, famílias tradicionais.</p>
+      <p>O fechamento estamental ocorre quando um grupo restringe o acesso a seus privilégios (concursos, títulos, círculos sociais).</p>
+      <p>Pode haver estamento sem riqueza e riqueza sem prestígio.</p></section>
+      <section id="partido"><h2>Partido (ordem política)</h2>
+      <p>Partido, em sentido amplo, é todo grupo que busca influir na direção de uma organização ou da sociedade.</p>
+      <p>Pode ser partido eleitoral, sindicato, associação empresarial, movimento.</p>
+      <p>Aqui o recurso central é o <strong>poder</strong>: capacidade de orientar decisões coletivas.</p>
+      <p>Nem sempre coincide com classe ou status — daí a complexidade da análise.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Professores da rede pública: renda média, prestígio social razoável, poder político limitado, mas capacidade de organização sindical.</p>
+      <p>Influenciadores: renda alta, prestígio variável e poder de pautar opinião.</p>
+      <p>Comparar apenas pela renda perderia o essencial.</p>
+      <p>A análise tridimensional revela hierarquias diferentes da simples soma de dinheiro.</p></section>
+      <section id="vsmarx"><h2>Contraste com Marx</h2>
+      <p>Marx: a estrutura é fundamentalmente econômica, e a luta de classes é o motor da história.</p>
+      <p>Weber: economia, prestígio e poder são dimensões relativamente independentes, com conflitos próprios.</p>
+      <p>Para Marx, ideologia encobre a exploração; para Weber, valores também estruturam a ação.</p>
+      <p>Ambos, porém, vêem a sociedade como campo de desigualdades e disputas.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Complexidade</strong>: três dimensões dificultam comparações simples e medições.</p>
+      <p><strong>Pouca historicidade</strong>: a tipologia pode ficar estática diante de processos de mudança.</p>
+      <p><strong>Uso eclético</strong>: muitas vezes se somam classe, status e poder sem rigor, gerando listas de "fatores".</p>
+      <p>Ainda assim, evita reducionismos e capta desigualdades não econômicas.</p></section>
+      <section id="atual"><h2>Atualidade</h2>
+      <p>Redes sociais criam novas formas de prestígio descoladas da renda: seguidores, reputação, cancelamento.</p>
+      <p>Certificações profissionais funcionam como fechamento estamental.</p>
+      <p>Grupos com pouco dinheiro podem ter enorme poder de mobilização.</p>
+      <p>A tríade weberiana continua útil para analisar essas configurações.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir classe, estamento e partido; comparar Weber e Marx; aplicar a casos de prestígio e poder.</p>
+      <p>Erro comum: tratar estamento como sinônimo de classe social.</p>
+      <p>Na redação, ajuda a analisar preconceito, distinção social e representação política.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Reduzir a desigualdade à renda invisibiliza a exclusão simbólica: há grupos com salário digno e nenhum reconhecimento social".</p>
+      <p>Exemplos: trabalhadores domésticos, catadores, profissionais do cuidado.</p>
+      <p>Combine com dados de renda para mostrar a defasagem entre as dimensões.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Classe</strong>: posição no mercado. <strong>Estamento</strong>: prestígio e estilo de vida. <strong>Partido</strong>: busca de poder. <strong>Fechamento estamental</strong>: restrição de acesso a privilégios.</p>
+      <p>Síntese: a estratificação tem três eixos; analisar desigualdade exige ver como eles se combinam ou se desencontram.</p></section>`,
+    review: `<h2>Revisão · estratificação em Weber</h2><ul><li>Três dimensões: classe (econômica), estamento (social), partido (política).</li><li>Classe: chances de mercado; não é comunidade consciente.</li><li>Estamento: prestígio, estilo de vida, fechamento.</li><li>Partido: busca de poder, em sentido amplo.</li><li>Contraste com Marx: não há eixo único.</li><li>Atualidade: prestígio digital e certificações.</li></ul><p><strong>Teste rápido:</strong> dinheiro, honra e poder não caminham necessariamente juntos.</p>`,
     questions: [
       {question:'As três dimensões da estratificação em Weber são:',options:['classe, status e partido','renda, raça e gênero','campo, cidade e litoral','família, escola e igreja','produção, consumo e troca'],answer:0,explanation:'Dimensões econômica, social e política.'},
       {question:'Classe, para Weber, define-se por:',options:['prestígio','chances no mercado','filiação partidária','religião','etnia'],answer:1,explanation:'Posição nas oportunidades econômicas.'},
@@ -727,18 +968,55 @@ export const sociologiaClassicos = {
     ]
   },
   'sociologia::Fundamentos e Clássicos da Sociologia::Classes Sociais e Luta de Classes': {
-    intro: 'Para Marx, a história se move pelo conflito entre grupos definidos pela propriedade dos meios de produção.',
+    intro: 'Para Marx, a história das sociedades é a história das lutas de classes: grupos definidos pela relação com os meios de produção disputam recursos, poder e sentido.',
     article: `
-      <section id="definicao"><h2>Classes</h2>
-      <p>Classe é posição nas relações de produção: proprietários dos meios de produção e trabalhadores que vendem força de trabalho. Interesses são antagônicos.</p>
-      <p>Há também frações (pequena burguesia, camponeses) e o lumpemproletariado.</p></section>
-      <section id="luta"><h2>Luta de classes</h2>
-      <p>O conflito pode ser latente ou aberto; a consciência de classe transforma "classe em si" em "classe para si". Sindicatos e partidos são instrumentos de organização.</p>
-      <p>O Estado, para Marx, expressa os interesses da classe dominante.</p></section>
-      <section id="atualidade"><h2>Atualidade</h2>
-      <p>Debates sobre desindustrialização, precarização e desigualdade de renda reformulam o conceito. Críticos destacam outras clivagens (raça, gênero, território).</p>
-      <p>A leitura de classe permanece central na análise de conflitos distributivos.</p></section>`,
-    review: `<h2>Revisão · classes</h2><ul><li>Posição nas relações de produção.</li><li>Classe em si → para si.</li><li>Sindicatos e partidos.</li><li>Críticas: outras clivagens.</li></ul><p><strong>Teste rápido:</strong> consciência transforma a classe em sujeito político.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Quem é dono da fábrica e quem trabalha nela não têm a mesma relação com a produção — nem o mesmo poder de decisão.</p>
+      <p>Marx chama de classe um grupo de pessoas que compartilha essa posição na estrutura econômica.</p>
+      <p>A luta de classes é o conflito decorrente dessas posições desiguais.</p>
+      <p>Em outras palavras: não é briga entre pessoas más e boas, é tensão estrutural entre posições sociais.</p></section>
+      <section id="estrutura"><h2>A estrutura de classes</h2>
+      <p>Na análise do capitalismo, Marx distingue <strong>burguesia</strong> (proprietária dos meios de produção) e <strong>proletariado</strong> (vende a força de trabalho).</p>
+      <p>A relação é ao mesmo tempo de troca (salário por trabalho) e de exploração (o valor produzido excede o salário).</p>
+      <p>Há também camadas intermediárias: pequena burguesia, camponeses, lumpemproletariado.</p>
+      <p>O critério não é renda, é posição na produção — daí a diferença em relação à estratificação weberiana.</p></section>
+      <section id="em-si"><h2>Classe em si e para si</h2>
+      <p><strong>Em si</strong>: indivíduos compartilham condições objetivas, mas ainda não se reconhecem como grupo.</p>
+      <p><strong>Para si</strong>: passam a se reconhecer, organizam-se e atuam politicamente.</p>
+      <p>A passagem não é automática: depende de experiência comum, organização, discurso e conflito.</p>
+      <p>É uma distinção essencial para entender movimentos operários.</p></section>
+      <section id="historia"><h2>A luta de classes na história</h2>
+      <p>No <em>Manifesto Comunista</em> (1848), Marx e Engels escrevem que a história de todas as sociedades até hoje é a história das lutas de classes.</p>
+      <p>Senhores e escravos, patrícios e plebeus, senhores feudais e servos, burgueses e proletários.</p>
+      <p>Cada modo de produção gera suas contradições, e delas surgem transformações.</p>
+      <p>Essa é a base do materialismo histórico.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Greves por redução de jornada: trabalhadores com interesses comuns se organizam (classe para si) contra a lógica da extração de mais-valia.</p>
+      <p>Foi assim com a jornada de oito horas, conquistada por mobilização sindical.</p>
+      <p>Note que o conflito produziu instituições: direito do trabalho, sindicatos, negociação coletiva.</p>
+      <p>Marx veria aí conquista parcial dentro de uma contradição estrutural que permanece.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Redução econômica</strong>: a sociedade tem clivagens de raça, gênero e território que não se explicam apenas por classe.</p>
+      <p><strong>História do século XX</strong>: a revolução esperada não ocorreu nos países industrializados, e onde houve revolução surgiram regimes autoritários.</p>
+      <p><strong>Classe média</strong>: a expansão de camadas médias complicou o esquema binário.</p>
+      <p><strong>Identidade</strong>: a consciência de classe não é automática nem garantida.</p></section>
+      <section id="atual"><h2>Atualidade</h2>
+      <p>Plataformas criam uma classe de trabalhadores sem vínculo formal, com controle algorítmico.</p>
+      <p>Debates sobre "precariado" retomam a linguagem de classe para explicar insegurança generalizada.</p>
+      <p>Movimentos sociais contemporâneos combinam pautas de classe com raça e gênero.</p>
+      <p>Ler Marx hoje exige atualizar os conceitos, não repetir o vocabulário do século XIX.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir classes e luta de classes; distinguir classe em si e para si; relacionar ao materialismo histórico.</p>
+      <p>Erro comum: confundir classe com "pessoas pobres" — o critério é a posição na produção.</p>
+      <p>Na redação, é repertório clássico para desigualdade e trabalho.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se a exploração é estrutural, políticas de assistência aliviam a pobreza sem alterar a posição dos grupos na produção".</p>
+      <p>Combine com dados de renda do trabalho e produtividade.</p>
+      <p>Evite slogans: explique o conceito antes de usá-lo.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Classe</strong>: posição na produção. <strong>Burguesia</strong>: dona dos meios. <strong>Proletariado</strong>: vende força de trabalho. <strong>Em si/para si</strong>: condição/consciência. <strong>Materialismo histórico</strong>: história pelas condições materiais.</p>
+      <p>Síntese: as classes se definem pela relação com a produção; o conflito entre elas move as transformações históricas.</p></section>`,
+    review: `<h2>Revisão · classes e luta de classes</h2><ul><li>Classe = posição na estrutura produtiva, não faixa de renda.</li><li>Burguesia (meios de produção) × proletariado (força de trabalho).</li><li>Classe em si (condição) → para si (consciência e organização).</li><li>Manifesto Comunista: história como história das lutas de classes.</li><li>Críticas: reducionismo econômico, classe média, raça e gênero.</li></ul><p><strong>Teste rápido:</strong> consciência de classe não vem automaticamente da posição econômica.</p>`,
     questions: [
       {question:'Para Marx, classe define-se por:',options:['renda','posição nas relações de produção','educação','prestígio','partido'],answer:1,explanation:'Propriedade ou não dos meios de produção.'},
       {question:'"Classe para si" indica:',options:['classe isolada','consciência de classe e organização','classe média','classe rural','classe dominante'],answer:1,explanation:'Passagem da condição objetiva à consciência.'},
@@ -748,18 +1026,55 @@ export const sociologiaClassicos = {
     ]
   },
   'sociologia::Fundamentos e Clássicos da Sociologia::Alienação do Trabalho': {
-    intro: 'Alienação é o estranhamento do trabalhador em relação ao que produz, ao processo, a si e aos outros.',
+    intro: 'Alienação, em Marx, não é "perder a noção das coisas": é o trabalhador não se reconhecer no que produz, no processo que realiza, em si mesmo e nos outros.',
     article: `
-      <section id="manuscritos"><h2>Origem</h2>
-      <p>Nos Manuscritos de 1844, Marx descreve o trabalho alienado: o produto se torna independente e hostil, o processo é imposto, o ser genérico é perdido.</p>
-      <p>O trabalho, que deveria humanizar, torna-se mercadoria.</p></section>
-      <section id="dimensoes"><h2>Dimensões</h2>
-      <p>Quatro: do produto, da atividade, do ser humano genérico e dos outros trabalhadores. A divisão do trabalho e a propriedade privada aprofundam o processo.</p>
-      <p>O salário, para Marx, não elimina a alienação: apenas a torna suportável.</p></section>
-      <section id="hoje"><h2>Hoje</h2>
-      <p>Aplicada a call centers, aplicativos e plataformas: o trabalhador não vê o resultado nem controla o ritmo, monitorado por algoritmos.</p>
-      <p>Debates sobre sentido no trabalho e saúde mental retomam o conceito.</p></section>`,
-    review: `<h2>Revisão · alienação</h2><ul><li>Manuscritos de 1844.</li><li>Produto, atividade, ser genérico, outros.</li><li>Salário não elimina.</li><li>Atual: plataformas e algoritmos.</li></ul><p><strong>Teste rápido:</strong> alienação é estranhamento, não simples cansaço.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um operário aperta o mesmo parafuso por oito horas. No fim do dia, não sabe o que a fábrica produziu nem quanto vale seu trabalho.</p>
+      <p>O produto não é dele, o processo não é decidido por ele, o esforço é apenas meio de sobrevivência.</p>
+      <p>Essa separação é a alienação: o trabalho, que deveria ser expressão humana, torna-se algo estranho a quem trabalha.</p>
+      <p>Em outras palavras: o sujeito se torna objeto e o objeto ganha vida própria.</p></section>
+      <section id="origem"><h2>Origem do conceito</h2>
+      <p>Marx desenvolve a ideia nos <em>Manuscritos econômico-filosóficos</em> (1844), dialogando com Hegel e Feuerbach.</p>
+      <p>Em Hegel, a alienação (Entfremdung) é o espírito se exteriorizando e retornando a si; em Feuerbach, é o humano projetando em Deus suas próprias qualidades.</p>
+      <p>Marx desloca o problema para o trabalho concreto: a alienação é material, não apenas espiritual.</p>
+      <p>Por isso ela pode ser analisada em uma fábrica real.</p></section>
+      <section id="quatro"><h2>As quatro dimensões</h2>
+      <p><strong>Do produto</strong>: o que se produz não pertence a quem produziu.</p>
+      <p><strong>Do processo</strong>: as decisões sobre ritmo, método e finalidade não são do trabalhador.</p>
+      <p><strong>De si (do ser genérico)</strong>: o trabalho deixa de ser atividade livre e consciente, tornando-se meio de sobreviver.</p>
+      <p><strong>Dos outros</strong>: as relações se tornam instrumentais; o outro aparece como concorrente ou como patrão.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um entregador de aplicativo: não decide a rota, não conhece a empresa, recebe por tarefa e compete com colegas por corridas.</p>
+      <p>As quatro dimensões aparecem: produto (a entrega não é dele), processo (algoritmo decide), si (trabalho como pura necessidade), outros (concorrência).</p>
+      <p>Compare com um artesão que escolhe material, técnica e destino do que produz.</p>
+      <p>A diferença não é nostalgia: é controle sobre o próprio trabalho.</p></section>
+      <section id="fetichismo"><h2>Fetichismo da mercadoria</h2>
+      <p>Conceito de <em>O Capital</em> (1867): as mercadorias parecem ter valor por si, escondendo as relações sociais de trabalho que as produziram.</p>
+      <p>Um celular no shopping aparece como objeto com preço; não se vê o trabalho, nem as condições em que foi feito.</p>
+      <p>O fetichismo é a alienação no plano da percepção social: relações entre pessoas aparecem como relações entre coisas.</p>
+      <p>É um dos conceitos mais usados para analisar consumo hoje.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Peso excessivo no trabalho</strong>: a experiência de alienação também se dá no consumo, na política e na cultura.</p>
+      <p><strong>Romantismo do artesão</strong>: nem todo trabalho pré-industrial era livre e criativo.</p>
+      <p><strong>Psicologização</strong>: usar "alienação" como sinônimo de "estar perdido" esvazia o conceito.</p>
+      <p><strong>Atualizações</strong>: autores como Braverman e Gorz reaplicam a ideia ao trabalho digital e ao desemprego.</p></section>
+      <section id="atual"><h2>Atualidade</h2>
+      <p>Gig economy: tarefas fragmentadas, avaliações por algoritmo, ausência de vínculo.</p>
+      <p>Trabalho remoto: mais autonomia em alguns casos, mais isolamento em outros.</p>
+      <p>Consumo: marcas vendem identidade, e o processo produtivo desaparece da vitrine.</p>
+      <p>A alienação, hoje, é frequentemente invisível — o que a torna mais eficaz.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir alienação e suas dimensões; relacionar a fetichismo; aplicar a contextos de trabalho contemporâneo.</p>
+      <p>Erro comum: tratar alienação como problema psicológico individual.</p>
+      <p>Na redação, é repertório central para trabalho, consumo e tecnologia.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se o trabalhador não decide o próprio processo, a flexibilidade prometida pelas plataformas pode significar apenas outra forma de alienação".</p>
+      <p>Combine com dados de rotatividade e acidentes.</p>
+      <p>Evite usar "alienado" como insulto: no conceito, é relação social, não defeito pessoal.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Alienação</strong>: separação entre trabalhador e produto/processo/si/outros. <strong>Ser genérico</strong>: potencial humano coletivo. <strong>Fetichismo</strong>: valor da mercadoria ocultando relações sociais. <strong>Trabalho estranhado</strong>: outro nome da alienação.</p>
+      <p>Síntese: a alienação é a perda de controle sobre o próprio trabalho e sobre as relações que ele produz.</p></section>`,
+    review: `<h2>Revisão · alienação</h2><ul><li>Manuscritos de 1844; diálogo com Hegel e Feuerbach.</li><li>Quatro dimensões: produto, processo, si, outros.</li><li>Fetichismo da mercadoria: relações sociais ocultas no objeto.</li><li>Não é problema psicológico: é relação social de produção.</li><li>Atualidade: plataformas, consumo, trabalho remoto.</li></ul><p><strong>Teste rápido:</strong> alienação é separação do trabalhador do que ele produz e de como produz.</p>`,
     questions: [
       {question:'Alienação do trabalho é:',options:['cansaço físico','estranhamento do produto e do processo','desemprego','greve','salário baixo'],answer:1,explanation:'O trabalho se torna exterior ao trabalhador.'},
       {question:'Uma das dimensões da alienação é:',options:['a do salário','a do produto','a do sindicato','a da família','a da escola'],answer:1,explanation:'O produto se torna independente e hostil.'},
@@ -769,18 +1084,60 @@ export const sociologiaClassicos = {
     ]
   },
   'sociologia::Fundamentos e Clássicos da Sociologia::Ideologia e Superestrutura': {
-    intro: 'Para Marx, as ideias não flutuam: nascem das relações materiais e ajudam a reproduzi-las.',
+    intro: 'Por que a dominação raramente é questionada por quem mais perde com ela? Marx responde: porque ideias dominantes organizam o modo de ver o mundo — e elas costumam ser as ideias da classe dominante.',
     article: `
-      <section id="estrutura"><h2>Base e superestrutura</h2>
-      <p>A base econômica (forças e relações de produção) condiciona a superestrutura (direito, política, religião, arte, ideias). Não é reflexo automático, mas condicionamento.</p>
-      <p>A metáfora do edifício é de Marx; a rigidez é de leituras posteriores.</p></section>
-      <section id="ideologia"><h2>Ideologia</h2>
-      <p>Sistema de ideias que apresenta interesses particulares como universais e naturaliza a ordem social. "Não são conscientes disso, mas o fazem."</p>
-      <p>A crítica da ideologia é uma tarefa científica e política.</p></section>
-      <section id="desdobramentos"><h2>Desdobramentos</h2>
-      <p>Gramsci: hegemonia e consentimento. Althusser: aparelhos ideológicos de Estado. A Escola de Frankfurt: indústria cultural.</p>
-      <p>O conceito exige uso cuidadoso para não virar rótulo vazio.</p></section>`,
-    review: `<h2>Revisão · ideologia e superestrutura</h2><ul><li>Base condiciona superestrutura.</li><li>Ideologia universaliza interesses.</li><li>Gramsci: hegemonia.</li><li>Uso exige rigor.</li></ul><p><strong>Teste rápido:</strong> condicionar não é refletir automaticamente.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Ouça frases como "quem se esforça vence" e "o mercado sempre acerta".</p>
+      <p>Elas parecem descrições neutras. Mas explicam o sucesso por mérito individual e naturalizam o funcionamento da economia.</p>
+      <p>Para Marx, esse é o terreno da ideologia: um conjunto de representações que organiza a percepção do mundo e tende a legitimar a ordem existente.</p>
+      <p>Em outras palavras: ideologia não é "mentira consciente", é um modo de ver tornado evidente.</p></section>
+      <section id="estrutura"><h2>Infraestrutura e superestrutura</h2>
+      <p>Na metáfora de Marx, a <strong>infraestrutura</strong> (ou base) é o conjunto das relações de produção: quem é dono, quem trabalha, como se distribui o produto.</p>
+      <p>A <strong>superestrutura</strong> é o conjunto de instituições e formas de consciência: Estado, direito, religião, escola, arte, moral, ideologia.</p>
+      <p>A tese é que a base condiciona a superestrutura — não no sentido mecânico de "determina tudo", mas de estabelecer limites e pressões.</p>
+      <p>Engels chega a falar de ação recíproca, para corrigir leituras economicistas.</p></section>
+      <section id="ideologia"><h2>Ideologia em três camadas</h2>
+      <p>1. <strong>Representações</strong>: ideias e valores que circulam socialmente.</p>
+      <p>2. <strong>Instituições</strong>: escola, mídia, igreja, justiça, que as transmitem e organizam.</p>
+      <p>3. <strong>Efeito prático</strong>: essas ideias orientam condutas e tornam certas relações aceitáveis.</p>
+      <p>Ideologia, assim, não é conteúdo de uma cabeça, é engrenagem social.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um jovem sem emprego ouve que "faltou esforço". A explicação ideológica desloca um problema estrutural (demanda, qualificação, região) para o indivíduo.</p>
+      <p>A frase "empreendedorismo salva" pode ter efeito semelhante: transforma ausência de política pública em responsabilidade pessoal.</p>
+      <p>Isso não quer dizer que esforço não importe — mas que ele não explica tudo.</p>
+      <p>Identificar o deslocamento é o trabalho da análise ideológica.</p></section>
+      <section id="hegemonia"><h2>Gramsci e a hegemonia</h2>
+      <p>Antonio Gramsci (1891–1937) amplia o conceito: a dominação não se mantém só pela força (coerção), mas pelo <strong>consentimento</strong> (hegemonia).</p>
+      <p>A hegemonia é construída na sociedade civil: escola, imprensa, igreja, sindicatos, cultura.</p>
+      <p>Daí a ideia de "guerra de posição": disputar o senso comum, e não apenas o Estado.</p>
+      <p>É um dos conceitos mais usados para analisar mídia e educação.</p></section>
+      <section id="althusser"><h2>Althusser e os aparelhos ideológicos</h2>
+      <p>Louis Althusser (1918–1990) propõe a noção de aparelhos ideológicos do Estado: escola, família, igreja, mídia, sindicato.</p>
+      <p>Eles produzem sujeitos ajustados ao sistema, principalmente pela escola, que naturaliza hierarquias.</p>
+      <p>A tese é forte e criticada: pode sugerir que não há margem de resistência.</p>
+      <p>Serve, porém, para analisar currículos, livros didáticos e discursos institucionais.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Economicismo</strong>: reduzir toda produção cultural a interesse de classe empobrece a análise.</p>
+      <p><strong>Determinismo</strong>: se tudo é ideologia dominante, como explicar a crítica dentro do sistema?</p>
+      <p><strong>Onipotência da ideologia</strong>: o conceito pode virar explicação para tudo e, assim, não explicar nada.</p>
+      <p><strong>Usos políticos</strong>: chamar qualquer opinião contrária de "ideologia" esvazia o debate.</p></section>
+      <section id="atual"><h2>Atualidade</h2>
+      <p>Algoritmos de recomendação produzem um senso comum sob medida: cada um vê o mundo confirmando o que já pensa.</p>
+      <p>Meritocracia, empreendedorismo e "cultura do trabalho duro" circulam como evidências.</p>
+      <p>A análise ideológica ajuda a perguntar: quem ganha quando essa ideia é aceita como natural?</p>
+      <p>Isso vale para todos os lados do espectro político.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: relacionar infraestrutura e superestrutura; definir ideologia; reconhecer hegemonia (Gramsci).</p>
+      <p>Erro comum: tratar ideologia como sinônimo de "doutrina política" ou de "mentira".</p>
+      <p>Na redação, permite analisar discursos de forma rigorosa, sem moralismo.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se o discurso do mérito circula como evidência, ele oculta condições desiguais de partida e transforma desigualdade em fracasso pessoal".</p>
+      <p>Apresente o conceito e imediatamente um exemplo concreto.</p>
+      <p>Evite usar "ideologia" como acusação: explique o mecanismo.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Infraestrutura</strong>: relações de produção. <strong>Superestrutura</strong>: instituições e formas de consciência. <strong>Hegemonia</strong>: dominação por consentimento. <strong>Aparelhos ideológicos</strong>: instituições que produzem adesão.</p>
+      <p>Síntese: ideias organizam a vida social e tendem a legitimar a ordem; analisá-las é perguntar a quem servem.</p></section>`,
+    review: `<h2>Revisão · ideologia e superestrutura</h2><ul><li>Infraestrutura (produção) condiciona superestrutura (instituições e ideias), sem mecanicismo.</li><li>Ideologia: representações que naturalizam a ordem.</li><li>Gramsci: hegemonia = dominação por consentimento; sociedade civil.</li><li>Althusser: aparelhos ideológicos do Estado.</li><li>Críticas: economicismo, determinismo, uso inflacionado do termo.</li></ul><p><strong>Teste rápido:</strong> ideologia, para Marx, não é mentira consciente: é modo de ver tornado evidente.</p>`,
     questions: [
       {question:'Superestrutura inclui:',options:['máquinas','direito, política e ideias','matéria-prima','força de trabalho','terra'],answer:1,explanation:'Instituições e formas de consciência.'},
       {question:'Ideologia, para Marx, serve para:',options:['esclarecer','naturalizar a ordem e universalizar interesses','libertar','produzir','legislar'],answer:1,explanation:'Torna o histórico aparentemente necessário.'},
@@ -790,18 +1147,55 @@ export const sociologiaClassicos = {
     ]
   },
   'sociologia::Fundamentos e Clássicos da Sociologia::Mais-Valia e Exploração': {
-    intro: 'A mais-valia é o trabalho não pago que sustenta o lucro — conceito central para entender a exploração em Marx.',
+    intro: 'De onde vem o lucro? Para Marx, da diferença entre o valor que o trabalhador produz e o valor que recebe como salário. Essa diferença é a mais-valia.',
     article: `
-      <section id="trabalho"><h2>Valor-trabalho</h2>
-      <p>O valor decorre do trabalho socialmente necessário. O salário paga a reprodução da força de trabalho, não todo o valor produzido.</p>
-      <p>A diferença é apropriada pelo capitalista como mais-valia.</p></section>
-      <section id="formas"><h2>Formas</h2>
-      <p>Absoluta: prolongamento da jornada. Relativa: aumento da produtividade que reduz o tempo de trabalho necessário. Extraordinária: ganho temporário por inovação.</p>
-      <p>A taxa de mais-valia mede a exploração relativa.</p></section>
-      <section id="debate"><h2>Debate</h2>
-      <p>Economistas neoclássicos rejeitam a teoria do valor-trabalho e explicam lucro por produtividade marginal e risco. Marxistas respondem com dados sobre distribuição de renda e produtividade.</p>
-      <p>O conceito segue útil para discutir jornada, automatização e plataformas.</p></section>`,
-    review: `<h2>Revisão · mais-valia</h2><ul><li>Trabalho não pago.</li><li>Absoluta e relativa.</li><li>Taxa de mais-valia.</li><li>Debate com a economia neoclássica.</li></ul><p><strong>Teste rápido:</strong> mais-valia relativa vem da produtividade.</p>`,
+      <section id="comecando"><h2>Começando do zero</h2>
+      <p>Um trabalhador produz, numa jornada, mercadorias que valem mais do que o salário que recebe.</p>
+      <p>Se o valor produzido fosse exatamente igual ao salário, não haveria lucro — e a empresa não teria razão econômica para existir.</p>
+      <p>Marx chama essa diferença de <strong>mais-valia</strong>.</p>
+      <p>Em outras palavras: o lucro não nasce da troca nem da esperteza do empresário, mas do trabalho não pago.</p></section>
+      <section id="valor"><h2>Teoria do valor-trabalho</h2>
+      <p>Marx herda de Adam Smith e Ricardo a ideia de que o valor de uma mercadoria depende do trabalho socialmente necessário para produzi-la.</p>
+      <p>A força de trabalho também é mercadoria: seu valor corresponde ao custo de reproduzir o trabalhador (alimentação, moradia, transporte, formação).</p>
+      <p>Mas a força de trabalho tem uma peculiaridade: ao ser usada, produz mais valor do que custa.</p>
+      <p>Essa diferença é a origem do mais-valor.</p></section>
+      <section id="tipos"><h2>Mais-valia absoluta e relativa</h2>
+      <p><strong>Absoluta</strong>: aumentar a jornada ou a intensidade do trabalho, mantendo o salário.</p>
+      <p><strong>Relativa</strong>: aumentar a produtividade por meio de tecnologia e organização, reduzindo o tempo de trabalho necessário.</p>
+      <p>Exemplo histórico: a linha de montagem reduz o tempo por unidade e permite produzir mais na mesma jornada.</p>
+      <p>Há ainda a mais-valia extraordinária, obtida por empresas que inovam antes das concorrentes.</p></section>
+      <section id="exemplo"><h2>Um exemplo concreto</h2>
+      <p>Um trabalhador recebe por hora e produz em 4 horas o equivalente ao próprio salário diário; nas 4 horas restantes, produz valor que não lhe é pago.</p>
+      <p>Se a empresa instala uma máquina que dobra a produção, o tempo necessário cai — o salário tende a não acompanhar.</p>
+      <p>Isso explica por que jornadas caem em alguns setores e, ao mesmo tempo, a intensidade aumenta.</p>
+      <p>É uma leitura econômica com consequência social: a exploração é estrutural, não moral.</p></section>
+      <section id="exploracao"><h2>Exploração não é maldade</h2>
+      <p>Ponto que confunde muita gente: em Marx, "exploração" é um conceito técnico — apropriação de trabalho não pago.</p>
+      <p>O empresário individual pode ser gentil e ainda assim participar da relação de exploração.</p>
+      <p>Daí a crítica ao moralismo: o problema é a estrutura, não o caráter do patrão.</p>
+      <p>É por isso que Marx fala de "fetichismo" e "ideologia": o mecanismo se esconde.</p></section>
+      <section id="criticas"><h2>Críticas</h2>
+      <p><strong>Teoria do valor</strong>: a economia neoclássica substituiu a teoria do valor-trabalho pela utilidade marginal.</p>
+      <p><strong>Lucro</strong>: há outras fontes (risco, inovação, escala, monopólio).</p>
+      <p><strong>Mensuração</strong>: calcular o "trabalho socialmente necessário" é difícil na prática.</p>
+      <p>Ainda assim, a ideia de trabalho não pago segue útil para analisar jornadas e produtividade.</p></section>
+      <section id="atual"><h2>Atualidade</h2>
+      <p>Plataformas: remuneração por tarefa, sem garantia de jornada, com controle algorítmico de ritmo.</p>
+      <p>Trabalho intermitente e pejotização transferem custos ao trabalhador.</p>
+      <p>A automação desloca a discussão: quem fica com o ganho de produtividade?</p>
+      <p>São perguntas marxianas aplicadas ao século XXI.</p></section>
+      <section id="enem"><h2>Na prova</h2>
+      <p>Cobranças: definir mais-valia; distinguir absoluta e relativa; relacionar exploração e lucro.</p>
+      <p>Erro comum: achar que mais-valia é "imposto" ou "lucro do comércio".</p>
+      <p>Na redação, é repertório para produtividade, jornada e desigualdade de renda.</p></section>
+      <section id="redacao"><h2>Como usar na redação</h2>
+      <p>Tese possível: "Se o ganho de produtividade não se converte em salário nem em redução de jornada, o avanço técnico amplia a distância entre quem produz e quem lucra".</p>
+      <p>Combine com dados de produtividade e de renda média.</p>
+      <p>Evite tom panfletário: apresente o conceito e o dado.</p></section>
+      <section id="glossario"><h2>Glossário e síntese</h2>
+      <p><strong>Mais-valia</strong>: valor produzido além do salário. <strong>Absoluta</strong>: mais tempo/intensidade. <strong>Relativa</strong>: mais produtividade. <strong>Trabalho necessário</strong>: tempo para reproduzir o salário.</p>
+      <p>Síntese: o lucro, para Marx, se explica pela apropriação do trabalho não pago — mecanismo estrutural, não falha moral individual.</p></section>`,
+    review: `<h2>Revisão · mais-valia e exploração</h2><ul><li>Mais-valia: diferença entre valor produzido e salário.</li><li>Teoria do valor-trabalho: valor pelo trabalho socialmente necessário.</li><li>Absoluta: jornada/intensidade. Relativa: produtividade.</li><li>Exploração é conceito técnico, não juízo moral sobre o patrão.</li><li>Críticas: teoria do valor, outras fontes de lucro, mensuração.</li></ul><p><strong>Teste rápido:</strong> mais-valia é trabalho não pago, não "lucro do comércio".</p>`,
     questions: [
       {question:'Mais-valia é:',options:['imposto','diferença entre valor produzido e salário','juro','renda','lucro comercial'],answer:1,explanation:'Trabalho excedente apropriado.'},
       {question:'Mais-valia absoluta obtém-se por:',options:['aumento da produtividade','prolongamento da jornada','redução de salários','automação','demissão'],answer:1,explanation:'Mais tempo de trabalho excedente.'},
