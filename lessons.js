@@ -118,7 +118,8 @@ import { geografiaAgrario } from './lessons-geografia-agrario.js';
 import { geografiaEnergia } from './lessons-geografia-energia.js';
 import { geografiaNaturezaGeologia1 } from './lessons-geografia-natureza-geologia-1.js';
 import { geografiaNaturezaGeologia2 } from './lessons-geografia-natureza-geologia-2.js';
-import { geografiaNaturezaClima } from './lessons-geografia-natureza-clima.js';
+import { geografiaNaturezaClima1 } from './lessons-geografia-natureza-clima-1.js';
+import { geografiaNaturezaClima2 } from './lessons-geografia-natureza-clima-2.js';
 import { geografiaNaturezaBiomas } from './lessons-geografia-natureza-biomas.js';
 import { geografiaNaturezaGestao } from './lessons-geografia-natureza-gestao.js';
 import { filosofiaAntiga } from './lessons-filosofia-antiga.js';
@@ -301,7 +302,8 @@ export const lessons = {
   ...geografiaEnergia,
   ...geografiaNaturezaGeologia1,
   ...geografiaNaturezaGeologia2,
-  ...geografiaNaturezaClima,
+  ...geografiaNaturezaClima1,
+  ...geografiaNaturezaClima2,
   ...geografiaNaturezaBiomas,
   ...geografiaNaturezaGestao,
   ...filosofiaAntiga,

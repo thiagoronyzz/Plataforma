@@ -1,4 +1,4 @@
-const CACHE_NAME = 'trilha-enem-2027-v70';
+const CACHE_NAME = 'trilha-enem-2027-v71';
 const APP_FILES = [
   '/',
   '/index.html',
