@@ -1,4 +1,4 @@
-const CACHE_NAME = 'trilha-enem-2027-v76';
+const CACHE_NAME = 'trilha-enem-2027-v77';
 const APP_FILES = [
   '/',
   '/index.html',
@@ -98,6 +98,8 @@ const APP_FILES = [
   '/lessons-geografia-natureza-geologia-2.js',
   '/lessons-geografia-natureza-gestao-1.js',
   '/lessons-geografia-natureza-gestao-2.js',
+  '/lessons-geografia-economia-1.js',
+  '/lessons-geografia-economia-2.js',
   '/lessons-geografia-populacao-1.js',
   '/lessons-geografia-populacao-2.js',
   '/lessons-geografia-populacao-3.js',
