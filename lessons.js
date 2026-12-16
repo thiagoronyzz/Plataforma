@@ -113,6 +113,7 @@ import { historiaDerivados } from './lessons-historia-derivados.js';
 import { geografiaDerivados } from './lessons-geografia-derivados.js';
 import { geografiaPopulacao } from './lessons-geografia-populacao.js';
 import { geografiaPopulacao1 } from './lessons-geografia-populacao-1.js';
+import { geografiaPopulacao2 } from './lessons-geografia-populacao-2.js';
 import { geografiaCartografia1 } from './lessons-geografia-cartografia-1.js';
 import { geografiaCartografia2 } from './lessons-geografia-cartografia-2.js';
 import { geografiaAgrario } from './lessons-geografia-agrario.js';
@@ -300,6 +301,7 @@ export const lessons = {
   ...geografiaGlobalizacao,
   ...geografiaPopulacao,
   ...geografiaPopulacao1,
+  ...geografiaPopulacao2,
   ...geografiaCartografia1,
   ...geografiaCartografia2,
   ...geografiaAgrario,

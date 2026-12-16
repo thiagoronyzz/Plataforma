@@ -39,6 +39,15 @@ export const geografiaPopulacao1 = {
       <p>Arborização, drenagem e transporte coletivo são infraestrutura climática, não apenas urbanística.</p>
       <p>A urbanização também provoca queda da fecundidade: na cidade, filhos custam mais e a mulher tem mais acesso a informação e trabalho. Assim, urbanização e transição demográfica caminham juntas — um dos motivos pelos quais a natalidade caiu primeiro justamente nos países mais urbanizados.</p></section>
 
+      <section id="rural"><h2>O que sobrou do rural</h2>
+      <p>O campo não desapareceu: ele se urbanizou. Produtores usam trator com GPS, vendem por aplicativo e consomem serviços da cidade.</p>
+      <p>Por isso o IBGE mede o rural por critério administrativo, e não pela paisagem: morar perto da cidade já é viver numa lógica urbana.</p></section>
+
+      <section id="difusa"><h2>Urbanização difusa</h2>
+      <p>Nas franjas metropolitanas, indústrias, condomínios e sítios de lazer se misturam, sem limite claro entre campo e cidade.</p>
+      <p>É a urbanização difusa: o urbano se espalha em mancha descontínua, com custo alto de rede e transporte.</p>
+      <p>Esse espraiamento é o que produz o "efeito esteira": o trabalhador mora cada vez mais longe do emprego.</p></section>
+
       <section id="prova"><h2>Na prova</h2>
       <p>Se o texto trata de crescimento urbano acelerado sem industrialização, é urbanização de país subdesenvolvido.</p>
       <p>Se cita reformas sanitárias e processo longo, é urbanização europeia.</p></section>
@@ -100,6 +109,16 @@ export const geografiaPopulacao1 = {
       <p>Algumas cidades europeias e japonesas perdem população por queda da natalidade e desindustrialização.</p>
       <p>Encolher exige reconverter áreas vazias e manter serviços em bairros com menos moradores.</p>
       <p>É desafio oposto ao dos países em desenvolvimento, onde a cidade cresce mais rápido que a infraestrutura.</p></section>
+
+      <section id="desindustrial"><h2>Desindustrialização e cidades</h2>
+      <p>Com a indústria migrando para o Sul global, cidades como Manchester e Detroit perderam fábricas e população.</p>
+      <p>Detroit caiu de 1,8 milhão de habitantes nos anos 1950 para menos de 700 mil: é o caso mais citado de cidade que encolhe.</p>
+      <p>A resposta veio por reconversão: serviços, saúde, educação e cultura no lugar da linha de montagem.</p></section>
+
+      <section id="smart"><h2>Cidades inteligentes</h2>
+      <p>O conceito de smart city usa sensores, dados e aplicativos para gerir trânsito, iluminação, resíduos e segurança.</p>
+      <p>Funciona melhor como apoio à gestão do que como solução: dado sem política pública só produz relatório.</p>
+      <p>O risco é a cidade ficar inteligente para quem paga e continuar opaca para o resto — daí a exigência de dados abertos.</p></section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se o texto cita suburbanização e espraiamento, é padrão norte-americano.</p>
@@ -165,6 +184,16 @@ export const geografiaPopulacao1 = {
       <p>Sem emprego e renda, porém, infraestrutura sozinha não resolve.</p>
       <p>Há ainda o risco da desindustrialização prematura: a cidade cresce em serviços de baixa produtividade antes de completar a industrialização, o que limita o aumento de renda. É o inverso do caminho europeu, em que a indústria financiou a urbanização.</p></section>
 
+      <section id="colonial"><h2>Herança colonial</h2>
+      <p>Muitas cidades periféricas cresceram como portos exportadores, com o centro voltado ao comércio externo.</p>
+      <p>Esse desenho deixou bairros centrais equipados e periferias sem rede — a segregação nasceu antes da industrialização.</p>
+      <p>Cingapura, Hong Kong e Mumbai mostram graus muito diferentes de sucesso ao lidar com essa herança.</p></section>
+
+      <section id="saneamento"><h2>Saneamento como divisor</h2>
+      <p>A falta de esgoto é o indicador que mais separa bairros ricos e pobres nas metrópoles do Sul.</p>
+      <p>Onde a rede não chega, o esgoto corre a céu aberto e contamina água, solo e alimentos.</p>
+      <p>Investir em saneamento tem retorno sanitário e econômico maior que quase qualquer outra obra urbana.</p></section>
+
       <section id="prova"><h2>Na prova</h2>
       <p>Se o enunciado cita urbanização rápida sem industrialização e periferização, é padrão subdesenvolvido.</p>
       <p>Se cita macrocefalia, procure concentração em uma metrópole primaz.</p></section>
@@ -212,11 +241,6 @@ export const geografiaPopulacao1 = {
       <p>A metropolização criou regiões metropolitanas: conurbação entre municípios, com problemas comuns de mobilidade e saneamento.</p>
       <p>Hoje, a Região Metropolitana de São Paulo tem mais de 20 milhões de habitantes.</p></section>
 
-      <section id="favelas"><h2>Favelas e periferias</h2>
-      <p>A falta de moradia acessível produziu favelas, loteamentos irregulares e ocupações em áreas de risco.</p>
-      <p>Segundo o IBGE, milhões de brasileiros vivem em favelas e comunidades urbanas, concentradas no Sudeste.</p>
-      <p>A política de urbanização de favelas, com títulos e infraestrutura, avançou desde os anos 1990, mas segue incompleta.</p></section>
-
       <section id="desconcentração"><h2>Desconcentração e cidades médias</h2>
       <p>Desde os anos 1990, há relativa desconcentração econômica: o interior do país e as cidades médias ganharam indústria e serviços.</p>
       <p>O agronegócio moderno criou cidades prósperas no Centro-Oeste, como Rondonópolis e Rio Verde.</p>
@@ -226,7 +250,23 @@ export const geografiaPopulacao1 = {
       <p>Segregação socioespacial: pobres nas bordas, ricos em condomínios fechados e centros valorizados.</p>
       <p>Mobilidade precária: transporte público insuficiente e tempo de deslocamento elevado nas periferias.</p>
       <p>Enchentes e deslizamentos, ligados à impermeabilização e à ocupação de encostas e fundos de vale.</p>
-      <p>O Estatuto da Cidade (Lei 10.257/2001) criou instrumentos para enfrentar isso: plano diretor obrigatório para cidades maiores, parcelamento e edificação compulsórios, IPTU progressivo e usucapião especial urbana. Na prática, a aplicação desses instrumentos ainda é desigual entre municípios.</p></section>
+      <p>O Estatuto da Cidade (Lei 10.257/2001) criou instrumentos para enfrentar isso: plano diretor obrigatório para cidades maiores, parcelamento e edificação compulsórios, IPTU progressivo e usucapião especial urbana. Na prática, a aplicação desses instrumentos ainda é desigual entre municípios.</p>
+      <p>O texto também reconhece o direito à cidade: moradia, saneamento, transporte e lazer como direitos urbanos, e não como favor. A crítica recorrente é que o plano diretor virou peça de gabinete sem verba para executar.</p></section>
+
+      <section id="favelas"><h2>Favelas e o Censo</h2>
+      <p>O Censo de 2022 contou cerca de 12 milhões de pessoas vivendo em favelas e comunidades urbanas.</p>
+      <p>O IBGE passou a chamar esses territórios de "Favelas e Comunidades Urbanas", reconhecendo sua diversidade.</p>
+      <p>São cidade construída por quem mora nela: comércio, escola, igreja e associação de moradores existem, falta o Estado.</p></section>
+
+      <section id="saneamento-br"><h2>Saneamento e saúde urbana</h2>
+      <p>Mais de um terço dos brasileiros ainda não tem coleta de esgoto; em parte do Norte, o índice passa de 70% sem atendimento.</p>
+      <p>A consequência aparece na saúde: diarreia infantil, dengue e leptospirose acompanham a falta de rede e de drenagem.</p>
+      <p>O Marco Legal do Saneamento (2020) abriu o setor à iniciativa privada com metas de universalização até 2033.</p></section>
+
+      <section id="condominios"><h2>Segregação e condomínios</h2>
+      <p>A classe média alta saiu dos centros para condomínios fechados nas bordas, com segurança privada e acesso controlado.</p>
+      <p>Essa autossegregação aprofunda a distância entre ricos e pobres e privatiza parte do espaço que deveria ser público.</p>
+      <p>O crescimento da periferia, por sua vez, ocorre muitas vezes em áreas ambientalmente frágeis, como mananciais e encostas.</p></section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se o texto cita a virada urbana em 1970, o contexto é industrialização e êxodo rural.</p>
@@ -289,7 +329,18 @@ export const geografiaPopulacao1 = {
       <p>Municípios pequenos dependem de repasses e têm dificuldade de manter serviços; muitos não têm receita própria suficiente.</p>
       <p>A "guerra fiscal" entre cidades e estados distorce investimentos e reduz a arrecadação.</p>
       <p>Integrar a rede com transporte e internet é condição para desconcentrar oportunidades.</p>
-      <p>As regiões metropolitanas, criadas por lei estadual, são a tentativa de gestão conjunta: transporte, saneamento e uso do solo não respeitam limites municipais. Onde a governança metropolitana funciona, os serviços ganham escala e custam menos por habitante.</p></section>
+      <p>As regiões metropolitanas, criadas por lei estadual, são a tentativa de gestão conjunta: transporte, saneamento e uso do solo não respeitam limites municipais. Onde a governança metropolitana funciona, os serviços ganham escala e custam menos por habitante.</p>
+      <p>O limite é político: prefeitos disputam quem paga a conta e quais municípios recebem os equipamentos. Sem consórcio interfederativo, cada um resolve o seu lado da linha e o serviço fica pela metade.</p></section>
+
+      <section id="globais"><h2>Cidades globais</h2>
+      <p>Cidade global é a que concentra comando financeiro e serviços avançados, segundo Saskia Sassen: Nova York, Londres e Tóquio.</p>
+      <p>O critério não é tamanho, é função: decisões tomadas ali afetam economias inteiras.</p>
+      <p>São Paulo é a única brasileira na lista principal e articula a América do Sul ao sistema financeiro mundial.</p></section>
+
+      <section id="digital"><h2>Rede e internet</h2>
+      <p>A hierarquia urbana deixou de depender só da distância física: serviços bancários, educação e comércio migraram para o digital.</p>
+      <p>Isso reduz a dependência das capitais para consumo, mas não para emprego qualificado, que continua concentrado.</p>
+      <p>O teletrabalho criou um fluxo novo: profissionais deixam a metrópole e levam renda para cidades médias.</p></section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se o enunciado descreve deslocamento de moradores para serviços especializados, é hierarquia urbana.</p>
@@ -353,6 +404,16 @@ export const geografiaPopulacao1 = {
       <p>A violência se concentra onde o Estado está ausente, e a resposta costuma ser policial, não social.</p>
       <p>Políticas de cultura, esporte e iluminação têm efeito comprovado sobre a sensação de segurança.</p>
       <p>Há também o problema silencioso da acessibilidade: calçadas estreitas, ausência de rampas e de piso tátil excluem idosos e pessoas com deficiência do espaço público. Mobilidade não é apenas transporte motorizado — é o direito de ir e vir a pé.</p></section>
+
+      <section id="residuos"><h2>Resíduos sólidos</h2>
+      <p>O Brasil gera cerca de 80 milhões de toneladas de resíduos por ano, e uma parcela grande ainda vai para lixões.</p>
+      <p>A Política Nacional de Resíduos Sólidos (2010) previu o fim dos lixões, prazo repetidamente adiado.</p>
+      <p>Catadores são a base da reciclagem no país, mas trabalham quase sempre sem proteção social.</p></section>
+
+      <section id="violencia"><h2>Violência e território</h2>
+      <p>A violência não é distribuída por igual: concentra-se em periferias e em áreas de fraca presença estatal.</p>
+      <p>Onde o Estado não chega, grupos armados regulam o comércio e o uso do solo.</p>
+      <p>A consequência é a cidade partida: o direito de ir e vir varia conforme o endereço.</p></section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se o texto associa enchente a canalização e impermeabilização, procure drenagem urbana.</p>
