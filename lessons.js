@@ -111,7 +111,9 @@ import { quimicaDerivados } from './lessons-quimica-derivados.js';
 import { biologiaDerivados } from './lessons-biologia-derivados.js';
 import { historiaDerivados } from './lessons-historia-derivados.js';
 import { geografiaDerivados } from './lessons-geografia-derivados.js';
-import { geografiaPopulacao } from './lessons-geografia-populacao.js';
+import { geografiaPopulacao1 } from './lessons-geografia-populacao-1.js';
+import { geografiaPopulacao2 } from './lessons-geografia-populacao-2.js';
+import { geografiaPopulacao3 } from './lessons-geografia-populacao-3.js';
 import { geografiaCartografia1 } from './lessons-geografia-cartografia-1.js';
 import { geografiaCartografia2 } from './lessons-geografia-cartografia-2.js';
 import { geografiaAgrario } from './lessons-geografia-agrario.js';
@@ -297,7 +299,9 @@ export const lessons = {
   ...geografiaCapitalismo,
   ...geografiaIndustria,
   ...geografiaGlobalizacao,
-  ...geografiaPopulacao,
+  ...geografiaPopulacao1,
+  ...geografiaPopulacao2,
+  ...geografiaPopulacao3,
   ...geografiaCartografia1,
   ...geografiaCartografia2,
   ...geografiaAgrario,
