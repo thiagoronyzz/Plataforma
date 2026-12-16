@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
 import { subjects } from '../data.js';
 import { lessons } from '../lessons.js';
 
@@ -19,4 +20,8 @@ for (const [key, lesson] of Object.entries(lessons)) {
     assert.ok(question.question && question.explanation, `${key}: questão sem enunciado ou resolução`);
   }
 }
-console.log(`${catalog.size} subtópicos no catálogo; ${Object.keys(lessons).length} aulas estruturadas e validadas.`);
+const swSource = readFileSync(new URL('../service-worker.js', import.meta.url), 'utf8');
+const appFiles = [...swSource.match(/const APP_FILES = \[([\s\S]*?)\];/)[1].matchAll(/'([^']+)'/g)].map(match => match[1]);
+const missingFiles = appFiles.filter(file => !existsSync(new URL(`../${file === '/' ? 'index.html' : file.slice(1)}`, import.meta.url)));
+assert.deepEqual(missingFiles, [], `service-worker.js lista arquivos inexistentes: ${missingFiles.join(', ')}`);
+console.log(`${catalog.size} subtópicos no catálogo; ${Object.keys(lessons).length} aulas estruturadas e validadas; ${appFiles.length} arquivos do cache conferidos.`);
