@@ -103,6 +103,16 @@ export const redacaoParte9 = {
       <p>Se a conexão exigir explicação longa, escolha outra obra.</p>
       <p>Obras com imagens fortes funcionam melhor que enredos complexos.</p>
       <p>Dez obras bem dominadas cobrem quase todos os eixos.</p></section>
+      <section id="alusaoliteraria-pertinencia"><h2>Alusão literária com pertinência</h2>
+      <p>A alusão literária só funciona quando a obra explica o problema, não quando apenas o ilustra vagamente.</p>
+      <p>Três movimentos são necessários: nomear a obra, situar o leitor e conectar ao tema.</p>
+      <p>Sem situar, o leitor que não conhece o livro se perde; sem conectar, a citação vira enfeite.</p>
+      <p>Um exemplo: "Em Vidas Secas, Graciliano Ramos mostra uma família que migra sem nunca alcançar direitos; hoje, a seca ainda empurra trabalhadores para condições análogas à escravidão".</p>
+      <p>A alusão ocupa duas linhas e já entrega tese: a permanência de uma estrutura social.</p>
+      <p>Evite resumir o enredo; o texto não é resenha.</p>
+      <p>Evite também citações decoradas que não dialogam com o recorte: Machado de Assis não serve para qualquer tema.</p>
+      <p>Literatura de língua portuguesa, cinema nacional e música popular são repertórios legítimos.</p>
+      <p>O critério é sempre a produtividade: a referência precisa render um argumento, não apenas uma menção.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: repertório cultural pertinente e produtivo (C2).</p>
       <p>Erro comum: usar literatura para "mostrar cultura" sem relação com o tema.</p>
@@ -162,6 +172,17 @@ export const redacaoParte9 = {
       <p>Distribua entre os eixos: educação, saúde, trabalho, violência, ambiente, tecnologia.</p>
       <p>Releia a cada duas semanas: dado sem uso se esquece.</p>
       <p>Dez dados bem dominados valem mais que cem vistos de passagem.</p></section>
+      <section id="dados-verificaveis"><h2>Usar dado sem inventar dado</h2>
+      <p>Dados dão concretude ao problema, mas exigem três cuidados: fonte, data e escala.</p>
+      <p>Sem fonte, o número parece inventado ou genérico; sem data, perde atualidade; sem escala, perde significado.</p>
+      <p>"Milhões de brasileiros" impressiona pouco; "cerca de 32 milhões de pessoas em insegurança alimentar, segundo o IBGE" localiza o problema.</p>
+      <p>Não é necessário citar o instituto por extenso: "segundo o IBGE", "de acordo com o Ministério da Saúde" já bastam.</p>
+      <p>Se a lembrança do número for imprecisa, use expressão aproximada — "cerca de", "mais de" — em vez de inventar precisão.</p>
+      <p>Outro recurso é comparar proporções: "uma a cada três mulheres" diz mais do que percentuais abstratos.</p>
+      <p>Evite empilhar três dados no mesmo parágrafo: um dado bem interpretado vale mais que uma lista.</p>
+      <p>Depois do número, sempre vem a interpretação: o dado sozinho não argumenta.</p>
+      <p>Uma frase eficiente tem a estrutura: dado + explicação do mecanismo + retomada do eixo da tese.</p>
+      <p>Cuidado com dados desatualizados apresentados como atuais: isso compromete a credibilidade do texto.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: repertório factual pertinente e autoria (C2 e C3).</p>
       <p>Erro comum: citar número e seguir adiante sem dizer o que ele prova.</p>

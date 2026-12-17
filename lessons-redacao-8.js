@@ -99,6 +99,16 @@ export const redacaoParte8 = {
       <p>Escreva a abertura em três frases: dado, explicação, tese.</p>
       <p>Depois, corte a frase que puder sair: abertura enxuta é mais forte.</p>
       <p>Repita até que o corte não mude o sentido.</p></section>
+      <section id="panorama-cautela"><h2>Panorama negativo sem catastrofismo</h2>
+      <p>O panorama negativo apresenta o problema em sua dimensão atual, quase sempre com dado ou cena concreta.</p>
+      <p>Ele é eficaz porque cria urgência, mas exige medida: o exagero enfraquece a credibilidade.</p>
+      <p>"A situação é caótica e irreversível" não argumenta; "o número de casos cresceu 18% em dois anos" argumenta.</p>
+      <p>Prefira descrever o mecanismo à adjetivação: como o problema se reproduz, quem é atingido, o que o mantém.</p>
+      <p>Uma cena breve também funciona: a fila, o atendimento negado, o protocolo inexistente.</p>
+      <p>Evite culpar um único ator social como origem de tudo: isso empobrece a análise e reduz a nota.</p>
+      <p>Evite também generalizações do tipo "todos sabem que", que substituem evidência por senso comum.</p>
+      <p>O equilíbrio está em reconhecer avanços parciais e apontar o que permanece insuficiente.</p>
+      <p>Essa nuance demonstra domínio do tema e evita o tom panfletário.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: repertório pertinente e problematização (C2 e C3).</p>
       <p>Erro comum: confundir denúncia com argumentação.</p>
@@ -155,6 +165,17 @@ export const redacaoParte8 = {
       <p>Direitos: abolição sem reparação → desigualdade racial. Trabalho: industrialização tardia → informalidade. Território: urbanização acelerada → periferização.</p>
       <p>Escreva a abertura com a estrutura processo + consequência + tese.</p>
       <p>Se não conseguir a frase de consequência, o repertório não está compreendido.</p></section>
+      <section id="repertorio-historico-precisao"><h2>História com precisão, não com resumo</h2>
+      <p>O repertório histórico é forte quando demonstra permanência ou ruptura de uma estrutura social.</p>
+      <p>Para isso, precisa de precisão: época, processo e relação com o presente.</p>
+      <p>"Desde a colonização" é vago; "a Lei de Terras de 1850 concentrou a propriedade e excluiu ex-escravizados" é preciso.</p>
+      <p>Não é necessário decorar datas isoladas: basta situar o processo e explicar seu efeito atual.</p>
+      <p>Um bom parágrafo histórico tem três movimentos: o fato, o mecanismo e a herança.</p>
+      <p>O mecanismo é o mais importante e o mais esquecido: por que aquele fato gerou consequências duradouras.</p>
+      <p>Evite resumir a história inteira do Brasil; o texto não é aula, é argumento.</p>
+      <p>Evite também anacronismos, como atribuir a agentes do passado intenções contemporâneas.</p>
+      <p>Se o tema for atual — tecnologia, meio ambiente, saúde —, a ponte histórica deve ser curta e explícita.</p>
+      <p>O critério final: o leitor precisa terminar o período entendendo por que aquele passado ainda pesa.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: repertório histórico pertinente e explicativo (C2 e C3).</p>
       <p>Erro comum: contar a história e esquecer a tese.</p>

@@ -779,6 +779,17 @@ export const sociologiaBrasil = {
       <p><strong>Revisão</strong>: a Lei 12.990/2014 tem prazo e passou por revisão em 2022–2023, com debate no Congresso.</p>
       <p><strong>Mérito</strong>: a discussão sobre "mérito" deve considerar ponto de partida (Bourdieu).</p>
       <p><strong>Liberdade de expressão</strong>: a fronteira entre crime de racismo e opinião é objeto de disputa judicial.</p></section>
+      <section id="racial-estrutural"><h2>Racismo estrutural: o conceito e os dados</h2>
+      <p>A noção de racismo estrutural, sistematizada por Silvio Almeida, desloca o debate do indivíduo para as instituições.</p>
+      <p>Não se trata apenas de atos de preconceito, mas de normas, práticas e resultados que reproduzem desigualdade racial.</p>
+      <p>Os dados ajudam a dimensionar o problema: a população negra tem menor renda média e maior taxa de desemprego.</p>
+      <p>Pesquisas do IBGE mostram que pretos e pardos são maioria entre os desocupados e os mais pobres.</p>
+      <p>Nas estatísticas de violência letal, jovens negros aparecem de forma desproporcional entre as vítimas.</p>
+      <p>O colorismo descreve a hierarquia de tratamento conforme o tom da pele, mesmo dentro de um grupo racial.</p>
+      <p>As ações afirmativas buscam corrigir desigualdades históricas: a lei de cotas é de 2012, e o STF a considerou constitucional no mesmo ano.</p>
+      <p>O Estatuto da Igualdade Racial, de 2010, reúne direitos e políticas de promoção da igualdade.</p>
+      <p>Em 2023, a Lei 14.532 equiparou a injúria racial ao crime de racismo, tornando-a inafiançável e imprescritível.</p>
+      <p>Debates atuais incluem cotas em concursos, segurança pública, intolerância religiosa e representação política.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: interpretar dados raciais; definir racismo estrutural; avaliar políticas de ação afirmativa.</p>
       <p>Erro comum: exigir intenção individual para reconhecer racismo.</p>

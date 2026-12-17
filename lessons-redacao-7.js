@@ -42,6 +42,16 @@ export const redacaoParte7 = {
       <p>Se uma frase passar de 30 palavras, provavelmente há duas ideias nela — e a leitura fica difícil logo na abertura, onde o corretor forma a primeira impressão.</p>
       <p>Frases curtas na introdução sinalizam controle.</p>
       </section>
+      <section id="introducao-proporcao"><h2>A proporção interna da introdução</h2>
+      <p>A introdução de quatro a cinco linhas comporta três funções, e a proporção entre elas importa.</p>
+      <p>Cerca de duas linhas para contextualizar, uma para problematizar e uma ou duas para a tese.</p>
+      <p>Quando a contextualização ocupa quatro linhas, a tese entra comprimida e o leitor não sabe o que será defendido.</p>
+      <p>Quando a tese ocupa três linhas, ela vira resumo do texto inteiro e elimina a progressão.</p>
+      <p>Há ainda a introdução em duas camadas, que começa pelo dado e já o interpreta.</p>
+      <p>Nesse formato, a primeira frase já é argumentativa e a segunda explica o mecanismo.</p>
+      <p>A escolha depende do repertório disponível: quem tem um dado forte pode começar por ele.</p>
+      <p>Um teste de legibilidade: leia apenas a introdução e verifique se é possível prever os dois parágrafos seguintes.</p>
+      <p>Se não for, falta tese clara; se for com precisão excessiva, a introdução está longa demais.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: compreensão do tema, tese e organização (C2 e C3).</p>
       <p>Erro comum: gastar 8 das 30 linhas na introdução.</p>
@@ -101,6 +111,17 @@ export const redacaoParte7 = {
       <p>Veja qual conduz melhor à tese e qual você escreve sem hesitar.</p>
       <p>Repita com cinco temas: você terá um repertório de aberturas por tipo.</p>
       <p>Isso reduz o tempo de decisão na prova.</p></section>
+      <section id="contextualizacao-encaixe"><h2>Contextualizar é encaixar, não enfeitar</h2>
+      <p>A contextualização abre o texto e cria o chão em que a tese se apoia.</p>
+      <p>Há quatro repertórios mais usados: histórico, sociológico, literário e estatístico.</p>
+      <p>O critério de escolha não é a erudição, mas a pertinência: o repertório deve explicar o problema, não apenas antecedê-lo.</p>
+      <p>Uma contextualização ocupa de duas a quatro linhas, o que corresponde a um período bem construído.</p>
+      <p>Se passar disso, o texto vira resumo de conteúdo e a tese chega tarde.</p>
+      <p>Uma boa fórmula é partir do geral e estreitar até o recorte: contexto amplo, dado ou referência, problema específico.</p>
+      <p>Evite o clichê de abertura ("desde os tempos remotos", "na sociedade atual"), que não informa nada.</p>
+      <p>Evite também repertório que você não sabe explicar: se a banca perguntar o que ele significa, a resposta precisa estar no texto.</p>
+      <p>O teste final é a pergunta: se eu retirasse essa contextualização, a tese perderia força?</p>
+      <p>Se a resposta for não, ela é dispensável.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: repertório produtivo e pertinente (C2).</p>
       <p>Erro comum: confundir contextualização com cópia do motivador.</p>

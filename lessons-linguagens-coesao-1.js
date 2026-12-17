@@ -100,6 +100,17 @@ export const linguagensCoesao1 = {
       <p>Empilhar conectivos de mesmo valor.</p>
       <p>Confundir coesão com coerência.</p>
       <p>Usar "o mesmo" como pronome pessoal.</p></section>
+      <section id="coesao-mecanismos"><h2>Coesão: os fios que sustentam o texto</h2>
+      <p>Coesão é a ligação formal entre as partes do texto; coerência é a ligação de sentido.</p>
+      <p>Um texto pode ter coesão e não ter coerência, se as frases se encaixam gramaticalmente e não fazem sentido.</p>
+      <p>A coesão referencial retoma ou antecipa termos por pronomes, advérbios, elipse e sinônimos.</p>
+      <p>"Maria chegou. Ela estava cansada" usa anáfora pronominal; "chegou cansada" usa elipse do sujeito.</p>
+      <p>A substituição lexical evita repetição: "o país", "a nação", "o território" alternam-se.</p>
+      <p>A coesão sequencial organiza a progressão por conectivos, tempos verbais e ordenadores.</p>
+      <p>Conectivos mal escolhidos quebram a lógica: um "assim" conclusivo onde caberia um "porém" adversativo.</p>
+      <p>Outro problema comum é a anáfora ambígua: "João disse a Pedro que seu carro quebrou" — de quem é o carro?</p>
+      <p>A repetição excessiva de "isso" e "dessa forma" empobrece o texto e esconde a falta de argumento.</p>
+      <p>Na revisão, sublinhe os conectivos e verifique se cada um expressa a relação real entre as ideias.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>A Competência 4 avalia a coesão; na leitura, a cobrança é o termo retomado e o valor do conectivo.</p>
       <p>Erro comum: identificar o referente errado em cadeias longas.</p>

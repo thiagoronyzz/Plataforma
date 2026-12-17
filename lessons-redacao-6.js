@@ -41,6 +41,17 @@ export const redacaoParte6 = {
       <p>Argumentos que dizem a mesma coisa com sinônimos.</p>
       <p>Proposta decidida só no final, desconectada do texto.</p>
       <p>Esqueleto longo demais: vira redação e sobra pouco tempo para escrever.</p></section>
+      <section id="esqueleto-tempo"><h2>O esqueleto em cinco linhas</h2>
+      <p>O esqueleto é a versão mínima do texto, escrita antes de redigir, para garantir unidade.</p>
+      <p>Ele cabe em cinco linhas: tese, eixo 1 com repertório, eixo 2 com repertório, agente da proposta, detalhamento.</p>
+      <p>Não é o texto completo nem um rascunho: é um mapa de decisões já tomadas.</p>
+      <p>Escrever o esqueleto evita o parágrafo que começa bem e termina sem direção.</p>
+      <p>Também impede a repetição de repertório entre os dois parágrafos, erro que custa competência 2.</p>
+      <p>Em termos de tempo, vale reservar de cinco a sete minutos para o esqueleto em uma prova de uma hora.</p>
+      <p>O tempo gasto é compensado pela redução de rasuras e de reescritas.</p>
+      <p>Depois de escrever, risque mentalmente cada item: se todos foram usados, o texto tem unidade.</p>
+      <p>Se algum repertório ficou de fora, o esqueleto estava ambicioso demais.</p>
+      <p>Se apareceu algo que não estava no esqueleto, verifique se é pertinente ou apenas uma digressão.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: progressão, coerência e proposta vinculada.</p>
       <p>Erro comum: achar que planejar é perda de tempo — é o que garante as 30 linhas.</p>
@@ -100,6 +111,17 @@ export const redacaoParte6 = {
       <p>Estrutura: afirmação → evidência → interpretação → vínculo com a tese.</p>
       <p>Sem a interpretação, o dado fica solto e o corretor não vê a relação.</p>
       <p>Escreva a interpretação no esqueleto: é a parte que se perde na pressa.</p></section>
+      <section id="problema-recorte"><h2>Do tema ao problema, do problema aos argumentos</h2>
+      <p>Tema é o assunto; problema é o obstáculo dentro dele.</p>
+      <p>"Desigualdade no acesso à internet" é tema; "a falta de infraestrutura em áreas rurais impede o ensino remoto" é problema.</p>
+      <p>Sem esse recorte, os argumentos ficam genéricos e o texto repete obviedades.</p>
+      <p>Depois de formular o problema, liste causas e consequências em duas colunas.</p>
+      <p>Dessas listas saem os dois eixos, que precisam ser distintos e complementares.</p>
+      <p>Um eixo estrutural — o Estado, a economia, a infraestrutura — e um eixo cultural — valores, preconceitos, hábitos — costuma funcionar bem.</p>
+      <p>Evite escolher dois eixos que dependam do mesmo exemplo, pois os parágrafos se repetirão.</p>
+      <p>Verifique também se há repertório disponível para cada eixo antes de fixar a tese.</p>
+      <p>Um argumento sem repertório vira opinião; com repertório mal encaixado, vira citação solta.</p>
+      <p>O recorte mais seguro é aquele que você consegue explicar em uma frase, com agente e consequência.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: selecionar e relacionar informações em defesa de um ponto de vista (C3).</p>
       <p>Erro comum: tentar mostrar que sabe tudo e não aprofundar nada.</p>

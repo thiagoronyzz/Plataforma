@@ -41,6 +41,17 @@ export const redacaoParte11 = {
       <p>Depois, compare: o texto ficou mais fácil de seguir?</p>
       <p>Se sim, você acabou de ganhar pontos em Competência IV.</p>
       <p>O exercício leva dez minutos e vale 40 pontos.</p></section>
+      <section id="encaminhamento-transicao"><h2>Encaminhar sem antecipar a conclusão</h2>
+      <p>O encaminhamento argumentativo é a frase que fecha a introdução e aponta o percurso do texto.</p>
+      <p>Ele deve anunciar os dois eixos sem desenvolvê-los, como um índice breve.</p>
+      <p>Uma formulação econômica: "Isso ocorre tanto pela omissão do poder público quanto pela naturalização do problema na sociedade".</p>
+      <p>O "tanto ... quanto" distribui os eixos e já sugere a ordem dos parágrafos.</p>
+      <p>Evite explicar as causas na introdução: isso consome linhas e enfraquece o desenvolvimento.</p>
+      <p>Evite também encaminhamentos puramente retóricos, como "será mesmo que isso é verdade?".</p>
+      <p>Um bom encaminhamento tem três qualidades: é breve, é específico e é coerente com a proposta de intervenção.</p>
+      <p>Se a conclusão responsabiliza a escola, o encaminhamento pode indicar a dimensão educacional desde já.</p>
+      <p>Essa antecipação sutil dá coesão ao texto e evita a sensação de conclusão desconectada.</p>
+      <p>Revise a última frase da introdução: ela precisa ser capaz de, sozinha, resumir o projeto do texto.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: progressão e coesão (C3 e C4).</p>
       <p>Erro comum: cuidar só dos conectivos entre frases e esquecer a passagem entre parágrafos.</p>

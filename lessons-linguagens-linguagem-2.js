@@ -95,6 +95,17 @@ export const linguagensLinguagem2 = {
       <p>Ignorar o contexto histórico da charge.</p>
       <p>Tratar gestos como universais.</p>
       <p>Classificar Libras como linguagem não verbal.</p></section>
+      <section id="naoverbal-codigos"><h2>Os códigos do não verbal</h2>
+      <p>A linguagem não verbal se organiza em sistemas: cor, forma, gesto, som, textura, movimento.</p>
+      <p>Cada sistema tem convenções aprendidas culturalmente — o preto é luto em algumas sociedades e festa em outras.</p>
+      <p>Na semiótica, costuma-se distinguir três tipos de signo não verbal.</p>
+      <p><strong>Ícone:</strong> mantém semelhança com o que representa, como a silhueta de uma pessoa na placa de banheiro.</p>
+      <p><strong>Índice:</strong> aponta uma relação de causa ou contiguidade, como a fumaça que indica fogo.</p>
+      <p><strong>Símbolo:</strong> a relação é convencional, como a balança que representa a justiça.</p>
+      <p>Essa distinção ajuda a interpretar placas, mapas, gráficos, emojis e obras de arte.</p>
+      <p>No Enem, a questão costuma pedir o efeito de sentido produzido pela combinação de imagem e texto.</p>
+      <p>Um mesmo gesto pode ser cortesia ou ofensa conforme a cultura: por isso se fala em competência intercultural.</p>
+      <p>Ao analisar, descreva o elemento concreto antes de interpretar: cor, enquadramento, expressão, posição.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Questões com imagem pedem, quase sempre, a relação entre recurso e efeito de sentido.</p>
       <p>Erro comum: escolher a alternativa que só descreve o que aparece, sem interpretar.</p>

@@ -167,6 +167,17 @@ export const redacaoParte16 = {
       <p>Proposta desconectada é o erro de coerência mais comum na Competência V.</p>
       <p>Faça o teste do espelho: leia o tópico-frasal de cada desenvolvimento e verifique se a ação responde a ele.</p>
       <p>Se não responde, ajuste a ação — não o diagnóstico.</p></section>
+      <section id="acao-executavel"><h2>A ação que cabe na proposta</h2>
+      <p>A ação precisa ser um verbo de resultado, não de intenção.</p>
+      <p>"Conscientizar" e "sensibilizar" indicam processo, e a banca costuma cobrar o que será feito concretamente.</p>
+      <p>Prefira "promover campanhas", "ampliar o acesso", "instalar canais de denúncia", "incluir na grade curricular".</p>
+      <p>A ação deve ser compatível com o agente escolhido: a escola não pode mudar a legislação trabalhista.</p>
+      <p>Também deve responder a um dos eixos do desenvolvimento, para haver unidade entre problema e solução.</p>
+      <p>Se o texto tratou da omissão do Estado, a ação não pode responsabilizar apenas a família.</p>
+      <p>Uma ação forte tem quatro características: é específica, é plausível, é verificável e é pertinente ao tema.</p>
+      <p>Vocabulário útil: "implementar", "destinar recursos", "fiscalizar", "capacitar", "criar protocolos".</p>
+      <p>Evite ações vagas como "investir em educação", que servem para qualquer tema e, por isso, não pontuam.</p>
+      <p>Um teste rápido: a ação pode ser descrita em uma manchete de jornal? Se sim, é concreta.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: proposta detalhada e articulada à discussão (C5).</p>
       <p>Erro comum: substituir ação por apelo moral.</p>
