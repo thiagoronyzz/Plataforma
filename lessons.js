@@ -83,6 +83,8 @@ import { historiaDemocratico1 } from './lessons-historia-democratico-1.js';
 import { historiaDemocratico2 } from './lessons-historia-democratico-2.js';
 import { historiaNovaRepublica1 } from './lessons-historia-nova-republica-1.js';
 import { historiaImperialismo1 } from './lessons-historia-imperialismo-1.js';
+import { historiaImperialismo2 } from './lessons-historia-imperialismo-2.js';
+import { historiaImperialismo3 } from './lessons-historia-imperialismo-3.js';
 import { historiaImperio } from './lessons-historia-imperio.js';
 import { historiaRepublicaVelha } from './lessons-historia-republica-velha.js';
 import { historiaVargas } from './lessons-historia-vargas.js';
@@ -394,6 +396,8 @@ export const lessons = {
   ...historiaDerivados,
   ...historiaNovaRepublica1,
   ...historiaImperialismo1,
+  ...historiaImperialismo2,
+  ...historiaImperialismo3,
   ...geografiaNaturezaEventos,
   ...filosofiaSociologiaDerivados,
   ...linguagensDerivados,
