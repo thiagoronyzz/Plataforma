@@ -39,6 +39,17 @@ export const linguagensLiteratura2 = {
       <p>Ignorar que os autores são europeus falando sobre o Brasil.</p>
       <p>Achar que a idealização da terra é só entusiasmo, sem interesse econômico.</p>
       <p>Confundir Anchieta (século XVI) com o Romantismo indianista.</p></section>
+      <section id="quinhentismo-documentos"><h2>Quinhentismo: o que se escreveu sobre o Brasil</h2>
+      <p>Quinhentismo é o conjunto de textos escritos no século XVI sobre a terra recém-encontrada.</p>
+      <p>Não é um movimento literário com programa estético: é documentação e catequese.</p>
+      <p>Divide-se em literatura de informação e literatura de catequese.</p>
+      <p>A Carta de Pero Vaz de Caminha, de 1500, é o texto fundador da literatura de informação.</p>
+      <p>Descreve a paisagem, os povos e as possibilidades de exploração, com olhar europeu e projeto colonial embutido.</p>
+      <p>Outros cronistas, como Gabriel Soares de Sousa e Pero de Magalhães Gândavo, escreveram tratados sobre a colônia.</p>
+      <p>Na catequese, destaca-se o padre José de Anchieta, com cartas, sermões e poemas em tupi e em português.</p>
+      <p>A poesia de Anchieta era instrumento de conversão, com métrica simples e imagens cristãs.</p>
+      <p>Alguns estudiosos preferem chamar esses textos de "manifestações literárias", pois não havia sistema literário no Brasil.</p>
+      <p>Para a prova, o essencial é reconhecer o olhar colonizador e a função prática da escrita.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>A cobrança típica pede o olhar europeu sobre o indígena, a função do texto ou o contraste entre descrição e interesse.</p>
       <p>Erro comum: ler a Carta como elogio desinteressado, sem notar o projeto de colonização.</p>

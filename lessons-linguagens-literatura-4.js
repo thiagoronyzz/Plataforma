@@ -108,6 +108,17 @@ export const linguagensLiteratura4 = {
       <p>Confundir sinestesia com metáfora comum.</p>
       <p>Achar que o movimento foi hegemônico no Brasil.</p>
       <p>Ler o poema buscando sentido literal.</p></section>
+      <section id="simbolismo-linguagem"><h2>A linguagem do Simbolismo</h2>
+      <p>O Simbolismo chegou ao Brasil em 1893, com a publicação de Broquéis, de Cruz e Sousa.</p>
+      <p>Nasceu na França, com Baudelaire e Mallarmé, em reação ao Realismo e ao Parnasianismo.</p>
+      <p>Recusa a objetividade científica e a descrição fotográfica: busca o que não se vê.</p>
+      <p>Suas marcas são a musicalidade, a sinestesia, a sugestão e o vocabulário litúrgico.</p>
+      <p>Sinestesia é a fusão de sentidos: "som dourado", "perfume azul", "luz que cheira".</p>
+      <p>A pontuação se torna fluida, e o verso livre aparece como recurso de musicalidade.</p>
+      <p>Temas recorrentes: morte, misticismo, tédio, erotismo velado, angústia existencial.</p>
+      <p>Cruz e Sousa, filho de escravizados, trouxe para a poesia a experiência do racismo e da exclusão.</p>
+      <p>Alphonsus de Guimaraens é outro nome central, com poesia marcada pela religiosidade e pela morte.</p>
+      <p>O movimento conviveu com o Pré-Modernismo e antecipou a subjetividade moderna.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>A cobrança típica pede a sinestesia, a musicalidade, o misticismo ou a sugestão.</p>
       <p>Erro comum: cobrar "mensagem clara" de um poema que trabalha justamente a imprecisão.</p>

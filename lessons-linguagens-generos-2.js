@@ -160,6 +160,17 @@ export const linguagensGeneros2 = {
       <p>Usar mudança de parágrafo como pausa de respiração, sem mudança de ideia.</p>
       <p>Escrever parágrafos de uma linha em texto dissertativo.</p>
       <p>Deixar a conclusão sem fechamento, apenas repetindo a introdução.</p></section>
+      <section id="paragrafo-unidade"><h2>Parágrafo como unidade de sentido</h2>
+      <p>Paragrafar é dividir o texto em blocos de sentido, não em blocos de tamanho.</p>
+      <p>Cada parágrafo desenvolve uma ideia central, anunciada ou sustentada por um tópico-frasal.</p>
+      <p>Quando surgem duas ideias no mesmo parágrafo, o leitor perde o fio; quando uma ideia se divide em dois, o texto fica picado.</p>
+      <p>Há três movimentos típicos: introdução, desenvolvimento e conclusão, com funções distintas.</p>
+      <p>Parágrafos de uma única frase costumam soar abruptos, salvo quando produzem efeito expressivo deliberado.</p>
+      <p>Parágrafos muito longos, com dez linhas, dificultam a leitura e escondem a progressão.</p>
+      <p>Na dissertação escolar, quatro parágrafos são a estrutura mais segura: introdução, dois desenvolvimentos e conclusão.</p>
+      <p>Narrativas e crônicas admitem parágrafos curtos para marcar ritmo e mudança de cena.</p>
+      <p>Textos digitais usam parágrafos ainda menores, adaptados à leitura em tela.</p>
+      <p>Na revisão, verifique se cada parágrafo poderia receber um subtítulo: se não, a unidade de sentido está difusa.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>A paragrafação integra a Competência 4: o corretor avalia se cada bloco tem unidade e se a sequência avança.</p>
       <p>Erro comum: parágrafos longos que misturam diagnóstico e proposta.</p>

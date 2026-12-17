@@ -31,6 +31,17 @@ export const redacaoParte10 = {
       <p>Repare que todas mantêm as palavras-chave e trazem um operador de tensão: "apesar de", "descompasso", "distância entre".</p>
       <p>Esses operadores fazem o trabalho da problematização em três palavras.</p>
       </section>
+      <section id="tema-em-duas-camadas"><h2>Do tema ao problema, em duas camadas</h2>
+      <p>Apresentar o tema não é repetir a frase motivadora: é transformá-la em pergunta que o texto responderá.</p>
+      <p>A primeira camada é a delimitação: qual aspecto do tema está sendo tratado, em que contexto brasileiro.</p>
+      <p>A segunda é a problematização: o que, nesse recorte, constitui obstáculo concreto.</p>
+      <p>Exemplo de tema sobre saúde mental: delimitar para "o acesso de jovens ao atendimento psicológico na rede pública".</p>
+      <p>Problematizar: "a fila de espera e o estigma dificultam a busca por ajuda antes do agravamento".</p>
+      <p>A frase temática ganha, assim, dois elementos verificáveis: uma barreira material e uma barreira cultural.</p>
+      <p>Evite perguntas retóricas soltas, que não se conectam à tese e soam artificiais.</p>
+      <p>Evite também o anúncio metalinguístico: "este texto vai falar sobre".</p>
+      <p>O tema problematizado deve ser uma afirmação, não uma promessa de conteúdo.</p>
+      <p>Um bom teste: se a frase puder ser transformada em pergunta e respondida com "sim" ou "não", ela ainda é tema, não problema.</p></section>
       <section id="erros"><h2>Erros frequentes</h2>
       <p>Copiar a frase temática inteira como primeira frase.</p>
       <p>Reformular de modo tão amplo que o recorte desaparece.</p>
@@ -88,6 +99,18 @@ export const redacaoParte10 = {
       <p>Evite "é fundamental conscientizar": vago e sem eixo.</p><p>Um teste de coerência: escreva a tese e, abaixo, o tópico-frasal de cada desenvolvimento. Se os tópicos não corresponderem aos eixos, a tese precisa ser reescrita — e é melhor descobrir no esqueleto que na linha 28.</p>
       <p>Outro teste: retire um dos eixos. O texto ainda se sustenta? Se sim, o eixo era dispensável; se não, ele é estrutural e deve vir primeiro.</p>
       </section>
+      <section id="tese-dois-eixos"><h2>Tese de dois eixos: como fazer</h2>
+      <p>Uma tese de dois argumentos não é uma lista de dois assuntos: é uma promessa de percurso.</p>
+      <p>O leitor precisa entender, ao fim da introdução, que o texto vai tratar de duas causas distintas do mesmo problema.</p>
+      <p>Por isso, os dois eixos devem ser paralelos em nível de abstração e complementares em conteúdo.</p>
+      <p>Se um eixo é "a falta de fiscalização" e o outro é "a Constituição de 1988", o paralelismo se quebra: um é causa, o outro é documento.</p>
+      <p>Uma formulação consistente: "A omissão do poder público e a naturalização social do problema perpetuam o cenário".</p>
+      <p>Os dois núcleos são agentes distintos — Estado e sociedade —, o que garante dois parágrafos de desenvolvimento independentes.</p>
+      <p>Evite o "e também", que apenas justapõe ideias sem hierarquia argumentativa.</p>
+      <p>Prefira conectores de adição compensada, como "ao lado de", "somado a isso", ou construções correlatas: "tanto ... quanto".</p>
+      <p>Um teste prático: escreva a tese e pergunte se cada um dos dois parágrafos seguintes poderia começar retomando um dos eixos.</p>
+      <p>Se a resposta for sim e os parágrafos não se repetirem, a tese está funcional.</p>
+      <p>Se os dois eixos apontarem para a mesma causa, há repetição disfarçada e o texto perde progressão.</p></section>
       <section id="erros"><h2>Erros frequentes</h2>
       <p>Tese ausente: introdução termina sem posição.</p>
       <p>Tese que repete o tema sem propor nada.</p>
@@ -146,6 +169,17 @@ export const redacaoParte10 = {
       <p>Não use marcador de certeza para afirmação discutível: enfraquece a credibilidade.</p>
       <p>Não use primeira pessoa do singular.</p>
       <p>Não confunda marcador com conectivo: um sinaliza posição, o outro liga ideias.</p></section>
+      <section id="marcadores-impessoais"><h2>Marcadores de opinião e impessoalidade</h2>
+      <p>A dissertação do Enem admite posicionamento, mas exige que ele apareça como constatação argumentada, não como desabafo.</p>
+      <p>Expressões como "eu acho", "na minha opinião" e "particularmente" enfraquecem a tese, porque deslocam o debate do problema para o autor.</p>
+      <p>O caminho é usar marcadores impessoais de avaliação: "é inadmissível", "configura-se como", "revela-se insuficiente".</p>
+      <p>Esses marcadores modalizam o enunciado sem comprometer a objetividade formal do gênero.</p>
+      <p>Outro recurso é o operador argumentativo: "inclusive", "sobretudo", "precisamente" orientam a leitura e reforçam o ponto de vista.</p>
+      <p>Já o advérbio de dúvida — "talvez", "possivelmente" — deve ser usado com cuidado, pois reduz a força da afirmação.</p>
+      <p>Cuidado também com o "nós": "devemos" supõe um coletivo que o texto não definiu e pode soar vago na proposta de intervenção.</p>
+      <p>Se quiser mobilizar a sociedade, nomeie o agente: "cabe às escolas", "compete ao poder público".</p>
+      <p>Há, ainda, o risco oposto: o texto tão impessoal que não assume posição alguma e vira relatório.</p>
+      <p>Equilíbrio: verbo de avaliação na tese, dado no desenvolvimento, agente na conclusão.</p></section>
       <section id="erros"><h2>Erros frequentes</h2>
       <p>"Na minha opinião", "eu penso que", "particularmente acredito".</p>
       <p>"Todos sabem que" — generalização sem prova.</p>

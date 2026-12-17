@@ -109,6 +109,17 @@ export const linguagensMidia1 = {
       <p>Tomar número como prova automática.</p>
       <p>Não perceber falso dilema.</p>
       <p>Ver manipulação onde há argumento legítimo.</p></section>
+      <section id="persuasao-analise"><h2>Anatomia de um anúncio</h2>
+      <p>Analisar um anúncio é separar o que ele mostra, o que ele diz e o que ele quer que o leitor faça.</p>
+      <p>Comece pela função predominante: na publicidade, quase sempre a conativa, com verbos no imperativo.</p>
+      <p>"Compre", "experimente", "venha" apontam diretamente para o interlocutor.</p>
+      <p>Depois, observe a imagem: ela pode reforçar o texto, contradizê-lo ou acrescentar informação.</p>
+      <p>O slogan condensa a promessa e costuma usar ritmo, rima ou repetição para fixar-se na memória.</p>
+      <p>Repare nos adjetivos valorativos: "novo", "único", "exclusivo" criam distinção sem comprovação.</p>
+      <p>A polissemia é recurso frequente: uma palavra com dois sentidos sugere vantagens diferentes ao mesmo tempo.</p>
+      <p>Campanhas sociais invertem a lógica: em vez de vender produto, buscam mudar comportamento.</p>
+      <p>Nesse caso, o apelo pode ser ético ou emocional, com imagens de consequências do problema.</p>
+      <p>Há limites legais: a publicidade infantil é restringida por resoluções do Conanda, e o Código de Defesa do Consumidor proíbe propaganda enganosa.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>A cobrança típica pede a estratégia usada e o efeito pretendido.</p>
       <p>Erro comum: classificar como "argumento de autoridade" um testemunho de consumidor.</p>

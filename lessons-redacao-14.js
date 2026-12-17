@@ -43,6 +43,17 @@ export const redacaoParte14 = {
       <p>Responder a pergunta 3 com adjetivo ("porque o governo é ruim").</p>
       <p>Fazer a pergunta 4 sem prova e soar acusatório.</p>
       <p>Investigar o eixo em vez do recorte do tema.</p></section>
+      <section id="perguntas-cinco"><h2>Cinco perguntas antes de escrever</h2>
+      <p>Antes de redigir, cinco perguntas organizam o raciocínio e evitam o texto genérico.</p>
+      <p><strong>O quê:</strong> qual é exatamente o problema, em uma frase com agente e consequência.</p>
+      <p><strong>Quem:</strong> quais grupos são atingidos e quais são responsáveis pela solução.</p>
+      <p><strong>Por quê:</strong> quais causas estruturais e culturais o mantêm.</p>
+      <p><strong>Como:</strong> por qual mecanismo concreto o problema se reproduz no cotidiano.</p>
+      <p><strong>Para quê:</strong> qual transformação a proposta deve produzir.</p>
+      <p>As respostas de "por quê" viram os dois eixos da tese; a de "como" vira o exemplo do desenvolvimento.</p>
+      <p>A de "quem" define o agente da proposta de intervenção; a de "para quê" define a finalidade.</p>
+      <p>Esse roteiro leva cerca de cinco minutos e evita a paralisia diante da folha em branco.</p>
+      <p>Se alguma resposta não vier, o recorte ainda está amplo: estreite o tema até conseguir responder.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: compreensão do problema e capacidade de relacionar informações (C2 e C3).</p>
       <p>Erro comum: escrever sobre impressões em vez de mecanismos.</p>
@@ -165,6 +176,16 @@ export const redacaoParte14 = {
       <p>Ele acrescenta o efeito: "por isso, a lei alcança apenas quem já cumpre a lei".</p>
       <p>A regra é simples: tópico-frasal afirma a ideia; encerramento extrai a consequência.</p>
       <p>Se a frase final puder substituir a primeira, ela está repetindo.</p></section>
+      <section id="encerramento-remate"><h2>Fechar o parágrafo sem repetir</h2>
+      <p>O encerramento do parágrafo de desenvolvimento é o remate: ele conclui o raciocínio e prepara o próximo.</p>
+      <p>Não deve resumir o que já foi dito, mas tirar a consequência do que foi demonstrado.</p>
+      <p>Uma fórmula produtiva: "Assim, a ausência de fiscalização transforma uma norma existente em letra morta".</p>
+      <p>A frase traduz o efeito do argumento, sem repetir palavras do tópico-frasal.</p>
+      <p>É também o lugar de criar a ponte para o segundo parágrafo, com uma expressão de adição ou contraste.</p>
+      <p>Evite "portanto, é fundamental que o governo tome providências": a conclusão antecipada rouba a função da proposta de intervenção.</p>
+      <p>Evite frases de efeito sem conexão lógica, como "a sociedade precisa acordar".</p>
+      <p>Um bom teste: se o encerramento fosse retirado, o parágrafo ainda terminaria no ar?</p>
+      <p>Se sim, ele está cumprindo seu papel de fechamento.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: progressão, coerência e fechamento de raciocínio (C3).</p>
       <p>Erro comum: parágrafos que terminam "no ar".</p>

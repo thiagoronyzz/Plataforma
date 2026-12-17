@@ -41,6 +41,17 @@ export const redacaoParte13 = {
       <p>Alternativa: D1 com conceito aplicado (dá densidade teórica) e D2 com dado interpretado (dá concretude).</p>
       <p>Evite: D1 e D2 ambos com dado — o texto vira boletim estatístico; ambos com conceito — vira ensaio abstrato.</p>
       <p>Uma estratégia abstrata e uma concreta é o par mais equilibrado.</p></section>
+      <section id="topico-frasal-verbos"><h2>Verbos que sustentam a frase</h2>
+      <p>A escolha do verbo define se o tópico-frasal argumenta ou apenas descreve.</p>
+      <p>Verbos como "existir", "haver" e "ter" descrevem estado; "agravar", "perpetuar", "inviabilizar" e "revelar" argumentam.</p>
+      <p>Compare: "há preconceito nas escolas" e "a naturalização do preconceito nas escolas inviabiliza a permanência de estudantes".</p>
+      <p>A segunda versão já contém a consequência que será demonstrada.</p>
+      <p>Outra estratégia é começar pela consequência e explicar a causa no período seguinte.</p>
+      <p>Isso cria um efeito de suspense argumentativo útil, desde que a causa apareça de fato.</p>
+      <p>Evite fórmulas vazias como "é importante destacar que", que ocupam linha sem acrescentar conteúdo.</p>
+      <p>Evite também começar todos os parágrafos com "Primeiramente" e "Além disso": a repetição empobrece o estilo.</p>
+      <p>Varie a abertura com um dado, uma comparação ou uma retomada de termo do parágrafo anterior.</p>
+      <p>O tópico-frasal precisa parecer inevitável: o leitor deve sentir que aquele era o próximo passo do raciocínio.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: organização do raciocínio e progressão (C3).</p>
       <p>Erro comum: repetir "é importante destacar que" nos dois parágrafos.</p>
@@ -98,6 +109,17 @@ export const redacaoParte13 = {
       <p>Fraca: "isso é preocupante". Forte: "isso indica que o custo do adoecimento será transferido ao SUS".</p>
       <p>A diferença está em nomear o efeito concreto, não em intensificar o adjetivo.</p>
       <p>Quanto mais específica a conexão, mais autoral o parágrafo.</p></section>
+      <section id="conexao-encadeamento"><h2>Conectar sem repetir</h2>
+      <p>Conectar é mostrar a relação lógica entre duas informações, não apenas emendá-las.</p>
+      <p>Causa e consequência pedem "porque", "visto que", "de modo que", "por conseguinte".</p>
+      <p>Oposição pede "entretanto", "contudo", "ainda que", "se por um lado".</p>
+      <p>Finalidade pede "a fim de", "com o objetivo de"; explicação pede "isto é", "ou seja".</p>
+      <p>O erro mais comum é usar o conectivo pela sonoridade e não pela relação que ele estabelece.</p>
+      <p>Um "portanto" que liga duas frases sem nexo causal deixa o texto formalmente coeso e logicamente vazio.</p>
+      <p>Outro erro é encadear conectivos: "mas, porém, contudo" na mesma frase, como se a força aumentasse.</p>
+      <p>A conexão também pode ser feita por retomada lexical, repetindo um termo-chave com variação.</p>
+      <p>Isso evita a repetição mecânica de "isso" e "dessa forma", que empobrece o parágrafo.</p>
+      <p>Na revisão, sublinhe cada conectivo e pergunte que relação ele marca.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: interpretar informações em defesa de um ponto de vista (C3).</p>
       <p>Erro comum: entregar dados impressionantes sem dizer o que provam.</p>
@@ -156,6 +178,16 @@ export const redacaoParte13 = {
       <p>Tem autor que explica o fenômeno? Conceitual + mecanismo.</p>
       <p>Tem caso notório? Factual + contraste.</p>
       <p>Quatro decisões, quatro parágrafos possíveis: escolha dois e escreva.</p></section>
+      <section id="fundamentacao-repertorio"><h2>Repertório a serviço da prova</h2>
+      <p>Fundamentar é responder à pergunta "por que essa afirmação é verdadeira?".</p>
+      <p>Há quatro caminhos principais: explicação causal, exemplificação, dado estatístico e argumento de autoridade.</p>
+      <p>Cada um tem um custo e um risco. A explicação causal exige clareza de mecanismo; o exemplo exige representatividade.</p>
+      <p>O dado exige fonte e data; a autoridade exige pertinência ao tema.</p>
+      <p>Um repertório forte não é o mais raro, mas o mais bem encaixado.</p>
+      <p>Citar a Constituição de 1988 só vale se o artigo ou o princípio for mobilizado para explicar o caso concreto.</p>
+      <p>Do mesmo modo, um filósofo citado sem explicação vira enfeite e não pontua como repertório produtivo.</p>
+      <p>A conexão é o que transforma citação em argumento: é ela que diz "logo", "por isso", "nesse sentido".</p>
+      <p>Sem conexão, o leitor recebe dois blocos justapostos e precisa fazer o trabalho sozinho.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: relacionar informações e demonstrar autoria (C3).</p>
       <p>Erro comum: dois parágrafos com estrutura idêntica.</p>

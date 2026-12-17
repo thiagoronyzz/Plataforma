@@ -169,6 +169,18 @@ export const redacaoParte17 = {
       <p>É a especificação que mais rapidamente demonstra precisão e menos risco oferece de erro institucional.</p>
       <p>Depois dela, se sobrar espaço, detalhe o meio.</p>
       <p>Prioridade: público, meio, periodicidade.</p></section>
+      <section id="detalhamento-como"><h2>Detalhar: o como dentro da proposta</h2>
+      <p>O detalhamento é o elemento que responde "de que maneira, especificamente?".</p>
+      <p>Ele não repete o meio: acrescenta uma informação que torna a ação executável e verificável.</p>
+      <p>Se o meio é "por meio de palestras", o detalhamento pode indicar periodicidade, público e formato.</p>
+      <p>Exemplo: "com encontros mensais mediados por psicólogos da rede pública e dinâmicas em pequenos grupos".</p>
+      <p>Há três tipos frequentes: detalhamento de público, de instrumento e de conteúdo.</p>
+      <p>O detalhamento de público especifica quem será atingido — estudantes do Ensino Médio, famílias, professores.</p>
+      <p>O de instrumento descreve o recurso material ou institucional — cartilha, aplicativo, comissão, verba.</p>
+      <p>O de conteúdo explicita o que será tratado — saúde mental, direitos do consumidor, segurança alimentar.</p>
+      <p>Um detalhamento convincente não precisa ser extenso: uma oração bem colocada já pontua.</p>
+      <p>O que se evita é o genérico "de forma eficiente e democrática", que não informa nada.</p>
+      <p>Na dúvida, pergunte: um gestor público conseguiria executar essa proposta com essa descrição? Se não, falta detalhe.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: proposta detalhada (C5, nível 5).</p>
       <p>Erro comum: escrever proposta completa nos quatro primeiros elementos e esquecer o detalhamento.</p>

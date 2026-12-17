@@ -92,6 +92,17 @@ export const redacaoParte12 = {
       <p>"[Ideia central do eixo] (tópico). Segundo [fonte/lei/autor], [evidência específica] (fundamentação). Isso [indica/revela/significa] que [mecanismo] (conexão). Assim, [consequência para o problema] (encerramento)."</p>
       <p>Escreva o molde com lacunas no esqueleto e preencha na redação: reduz pela metade o tempo de escrita.</p>
       <p>Com o tempo, o molde deixa de ser necessário — ele vira hábito.</p></section>
+      <section id="desenvolvimento-checklist"><h2>O parágrafo em quatro tempos</h2>
+      <p>Um parágrafo de desenvolvimento bem construído tem quatro movimentos reconhecíveis.</p>
+      <p>Tópico-frasal: a afirmação que será defendida, ligada a um eixo da tese.</p>
+      <p>Fundamentação: explicação do mecanismo, com repertório, dado ou exemplo que sustente a afirmação.</p>
+      <p>Conexão: o elo explícito entre a evidência e a tese, por meio de operador lógico.</p>
+      <p>Encerramento: uma frase que conclui o raciocínio do parágrafo e prepara o próximo.</p>
+      <p>Na prática, isso costuma ocupar de quatro a seis períodos, sem necessidade de contagem rígida.</p>
+      <p>O que importa é a função de cada parte, não o número de linhas.</p>
+      <p>Um sinal de desorganização é a fundamentação aparecer antes da afirmação, deixando o leitor sem bússola.</p>
+      <p>Outro é a conexão virar repetição: "portanto, isso mostra que é importante".</p>
+      <p>A conexão forte nomeia a relação: causa, consequência, contradição, finalidade.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: organização e progressão do raciocínio (C3) e coesão (C4).</p>
       <p>Erro comum: parágrafos com boa informação e nenhuma conexão.</p>
@@ -149,6 +160,17 @@ export const redacaoParte12 = {
       <p>Se a resposta for "não, é óbvio", a frase é consenso — e consenso não argumenta.</p>
       <p>Tese e tópico-frasal precisam ser discutíveis; o dado entra justamente para sustentar o que é discutível.</p>
       <p>Esse teste simples separa afirmação de truísmo.</p></section>
+      <section id="topico-frasal-logica"><h2>A lógica interna do tópico-frasal</h2>
+      <p>O tópico-frasal é a primeira frase do parágrafo e cumpre três funções simultâneas.</p>
+      <p>Primeiro, retoma o eixo da tese, mantendo a unidade do texto.</p>
+      <p>Segundo, apresenta uma afirmação que precisa de prova, criando expectativa no leitor.</p>
+      <p>Terceiro, define o recorte do parágrafo: quem, onde, em que dimensão.</p>
+      <p>Uma frase que apenas descreve um fato — "muitos jovens usam redes sociais" — não funciona, porque não há tese a defender.</p>
+      <p>Já "a arquitetura dos algoritmos favorece conteúdos que geram engajamento, e não informação qualificada" é um tópico-frasal argumentativo.</p>
+      <p>Ele contém sujeito definido, relação causal e juízo que pode ser sustentado.</p>
+      <p>Outro erro comum é o tópico-frasal que já traz a conclusão inteira e deixa o resto do parágrafo repetindo.</p>
+      <p>O ideal é que a frase abra uma promessa que os períodos seguintes cumpram com explicação e exemplo.</p>
+      <p>Se o parágrafo puder ser resumido na primeira frase sem perda, é sinal de que a fundamentação está fraca.</p></section>
       <section id="enem"><h2>Na prova</h2>
       <p>Cobranças: organização e defesa de ponto de vista (C3).</p>
       <p>Erro comum: substituir argumento por anúncio de argumento ("falarei sobre a educação").</p>
