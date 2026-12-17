@@ -80,6 +80,7 @@ import { historiaRepublicaVelha1 } from './lessons-historia-republica-velha-1.js
 import { historiaVargas1 } from './lessons-historia-vargas-1.js';
 import { historiaVargas2 } from './lessons-historia-vargas-2.js';
 import { historiaDemocratico1 } from './lessons-historia-democratico-1.js';
+import { historiaDemocratico2 } from './lessons-historia-democratico-2.js';
 import { historiaImperio } from './lessons-historia-imperio.js';
 import { historiaRepublicaVelha } from './lessons-historia-republica-velha.js';
 import { historiaVargas } from './lessons-historia-vargas.js';
@@ -322,6 +323,7 @@ export const lessons = {
   ...historiaDemocratico,
   ...historiaMilitar,
   ...historiaDemocratico1,
+  ...historiaDemocratico2,
   ...historiaImperialismo,
   ...historiaPrimeiraGuerra,
   ...historiaEntreGuerras,
