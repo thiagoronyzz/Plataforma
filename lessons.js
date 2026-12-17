@@ -60,6 +60,7 @@ import { biologiaBotanica } from './lessons-biologia-botanica.js';
 import { biologiaZoologia } from './lessons-biologia-zoologia.js';
 import { biologiaReproducao } from './lessons-biologia-reproducao.js';
 import { historiaAntiguidade } from './lessons-historia-antiguidade.js';
+import { historiaAntiguidade1 } from './lessons-historia-antiguidade-1.js';
 import { historiaMedieval } from './lessons-historia-medieval.js';
 import { historiaModerna } from './lessons-historia-moderna.js';
 import { historiaExpansao } from './lessons-historia-expansao.js';
@@ -282,6 +283,7 @@ export const lessons = {
   ...biologiaReproducao,
   ...historiaAntiguidade,
   ...historiaMedieval,
+  ...historiaAntiguidade1,
   ...historiaModerna,
   ...historiaExpansao,
   ...historiaBrasilColonia,
