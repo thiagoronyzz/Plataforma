@@ -70,6 +70,8 @@ import { historiaModerna3 } from './lessons-historia-moderna-3.js';
 import { historiaModerna4 } from './lessons-historia-moderna-4.js';
 import { historiaExpansao } from './lessons-historia-expansao.js';
 import { historiaBrasilColonia } from './lessons-historia-brasil-colonia.js';
+import { historiaBrasilColonial1 } from './lessons-historia-brasil-colonial-1.js';
+import { historiaBrasilColonial2 } from './lessons-historia-brasil-colonial-2.js';
 import { historiaImperio } from './lessons-historia-imperio.js';
 import { historiaRepublicaVelha } from './lessons-historia-republica-velha.js';
 import { historiaVargas } from './lessons-historia-vargas.js';
@@ -297,6 +299,8 @@ export const lessons = {
   ...historiaModerna3,
   ...historiaModerna4,
   ...historiaBrasilColonia,
+  ...historiaBrasilColonial1,
+  ...historiaBrasilColonial2,
   ...historiaImperio,
   ...historiaRepublicaVelha,
   ...historiaVargas,
