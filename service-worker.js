@@ -1,4 +1,4 @@
-const CACHE_NAME = 'trilha-enem-2027-v97';
+const CACHE_NAME = 'trilha-enem-2027-v98';
 const APP_FILES = [
   '/',
   '/index.html',
@@ -90,6 +90,9 @@ const APP_FILES = [
   '/lessons-historia-imperialismo-1.js',
   '/lessons-historia-imperialismo-2.js',
   '/lessons-historia-imperialismo-3.js',
+  '/lessons-historia-guerra-fria-1.js',
+  '/lessons-historia-guerra-fria-2.js',
+  '/lessons-historia-guerra-fria-3.js',
   '/lessons-historia-imperio.js',
   '/lessons-historia-republica-velha.js',
   '/lessons-historia-vargas.js',

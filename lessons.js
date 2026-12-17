@@ -85,6 +85,9 @@ import { historiaNovaRepublica1 } from './lessons-historia-nova-republica-1.js';
 import { historiaImperialismo1 } from './lessons-historia-imperialismo-1.js';
 import { historiaImperialismo2 } from './lessons-historia-imperialismo-2.js';
 import { historiaImperialismo3 } from './lessons-historia-imperialismo-3.js';
+import { historiaGuerraFria1 } from './lessons-historia-guerra-fria-1.js';
+import { historiaGuerraFria2 } from './lessons-historia-guerra-fria-2.js';
+import { historiaGuerraFria3 } from './lessons-historia-guerra-fria-3.js';
 import { historiaImperio } from './lessons-historia-imperio.js';
 import { historiaRepublicaVelha } from './lessons-historia-republica-velha.js';
 import { historiaVargas } from './lessons-historia-vargas.js';
@@ -398,6 +401,9 @@ export const lessons = {
   ...historiaImperialismo1,
   ...historiaImperialismo2,
   ...historiaImperialismo3,
+  ...historiaGuerraFria1,
+  ...historiaGuerraFria2,
+  ...historiaGuerraFria3,
   ...geografiaNaturezaEventos,
   ...filosofiaSociologiaDerivados,
   ...linguagensDerivados,
