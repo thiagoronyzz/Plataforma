@@ -107,7 +107,7 @@ import { fisicaDerivados } from './lessons-fisica-derivados.js';
 import { quimicaDerivados } from './lessons-quimica-derivados.js';
 import { biologiaDerivados } from './lessons-biologia-derivados.js';
 import { historiaDerivados } from './lessons-historia-derivados.js';
-import { geografiaDerivados } from './lessons-geografia-derivados.js';
+import { geografiaNaturezaEventos } from './lessons-geografia-natureza-eventos.js';
 import { geografiaPopulacao1 } from './lessons-geografia-populacao-1.js';
 import { geografiaPopulacao2 } from './lessons-geografia-populacao-2.js';
 import { geografiaPopulacao3 } from './lessons-geografia-populacao-3.js';
@@ -356,7 +356,7 @@ export const lessons = {
   ...quimicaDerivados,
   ...biologiaDerivados,
   ...historiaDerivados,
-  ...geografiaDerivados,
+  ...geografiaNaturezaEventos,
   ...filosofiaSociologiaDerivados,
   ...linguagensDerivados,
   ...redacao,

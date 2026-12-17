@@ -226,7 +226,8 @@ export const geografiaNaturezaGestao1 = {
       <p>A desertificação empobrece: reduz a produção, força migração e aumenta a vulnerabilidade à seca.</p>
       <p>Comunidades rurais do semiárido são as mais afetadas, sobretudo mulheres e jovens, que migram primeiro.</p>
       <p>Por isso, políticas de combate articulam ambiente, agricultura e assistência social.</p>
-      <p>O Brasil tem o Programa de Ação Nacional de Combate à Desertificação (PAN-Brasil), alinhado à convenção da ONU, com metas de recuperação de áreas degradadas. O monitoramento usa índices de vulnerabilidade que combinam chuva, solo, cobertura vegetal e indicadores sociais.</p></section>
+      <p>O Brasil tem o Programa de Ação Nacional de Combate à Desertificação (PAN-Brasil), alinhado à convenção da ONU, com metas de recuperação de áreas degradadas. O monitoramento usa índices de vulnerabilidade que combinam chuva, solo, cobertura vegetal e indicadores sociais.</p>      <p>A desertificação empurra famílias para as cidades e reduz a produção de alimento no semiárido. Por isso combatê-la é também política de emprego e de fixação da população no campo, e não apenas obra de contenção de solo.</p>
+      </section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se o texto cita Gilbués ou Seridó, é desertificação. Se cita areais no RS, é arenização.</p>

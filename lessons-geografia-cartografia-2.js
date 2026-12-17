@@ -163,7 +163,8 @@ export const geografiaCartografia2 = {
       <section id="aplicacao"><h2>Onde isso é usado</h2>
       <p>Planejamento participativo usa mapas mentais para ouvir moradores sobre problemas do bairro, antes de propor intervenções.</p>
       <p>Educação geográfica trabalha o mapa mental para alfabetizar cartograficamente: do desenho do quintal ao mapa do município.</p>
-      <p>Marketing e turismo também recorrem a ele, ao construir imagens de cidade que vendem destinos.</p></section>
+      <p>Marketing e turismo também recorrem a ele, ao construir imagens de cidade que vendem destinos.</p>      <p>No debate sobre risco, mapas mentais revelam quais ruas a população evita antes de qualquer dado oficial de ocorrência. Em processos participativos, desenhar o bairro em conjunto faz aparecer conflitos e usos que o mapa técnico não registra — e é aí que o conceito vira instrumento de política pública.</p>
+      </section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>O tema aparece em questões sobre lugar, identidade e percepção. A chave é distinguir espaço (abstrato) de lugar (com significado).</p>
@@ -225,7 +226,8 @@ export const geografiaCartografia2 = {
       <section id="aplicacoes"><h2>O que a geolocalização mudou</h2>
       <p>Logística: rastreamento de frota e otimização de rotas, com redução de custo.</p>
       <p>Gestão pública: cadastro territorial, fiscalização ambiental, defesa civil.</p>
-      <p>Vida cotidiana: transporte por aplicativo, mapas e recomendação de lugares. E vigilância: os mesmos dados permitem monitorar pessoas.</p></section>
+      <p>Vida cotidiana: transporte por aplicativo, mapas e recomendação de lugares. E vigilância: os mesmos dados permitem monitorar pessoas.</p>      <p>Aplicativos de entrega e transporte usam o GNSS para distribuir corridas e avaliar entregadores, o que criou uma forma nova de controle do trabalho. Ao mesmo tempo, o rastreamento de frotas reduziu roubos de carga e melhorou a logística de grãos no interior do país.</p>
+      </section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se a questão trata de precisão, procure a tecnologia usada (RTK, DGPS). Se trata de soberania, procure a pluralidade de constelações.</p>

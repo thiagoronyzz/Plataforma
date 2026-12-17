@@ -353,7 +353,8 @@ export const geografiaNaturezaGeologia2 = {
       <section id="semiárido"><h2>No semiárido</h2>
       <p>Além da erosão hídrica concentrada em chuvas torrenciais, o semiárido enfrenta salinização em perímetros irrigados.</p>
       <p>A desertificação avança onde a cobertura vegetal foi removida e o solo compactado.</p>
-      <p>Açudes e barragens subterrâneas são estratégias de convivência com a seca.</p></section>
+      <p>Açudes e barragens subterrâneas são estratégias de convivência com a seca.</p>      <p>No semiárido, a erosão avança onde o pasto é superpastejado e a caatinga foi desmatada para lenha. Barramentos e curvas de nível reduzem a perda de solo, mas dependem de assistência técnica que raramente chega às pequenas propriedades.</p>
+      </section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se a questão mostra sulcos profundos, a resposta é ravina ou voçoroca, conforme a profundidade e a exposição do lençol.</p>

@@ -104,7 +104,8 @@ export const geografiaNaturezaBiomas1 = {
       <p>Os domínios não se tocam de forma abrupta: há faixas de transição com características misturadas.</p>
       <p>Exemplos: o agreste entre a Zona da Mata e o sertão; o Pantanal entre o cerrado e a Amazônia; os campos de altitude no Sudeste.</p>
       <p>A matriz do Enem cobra a leitura dessas transições, não apenas dos núcleos.</p>
-      <p>Ab'Sáber revisou a proposta em 2003, em "Os domínios de natureza no Brasil", reforçando a ideia de que os domínios são sistemas integrados e não recortes rígidos. O conceito é usado até hoje em planejamento territorial, porque aponta potencialidades e fragilidades de cada área — por exemplo, a vulnerabilidade dos mares de morros à ocupação urbana.</p></section>
+      <p>Ab'Sáber revisou a proposta em 2003, em "Os domínios de natureza no Brasil", reforçando a ideia de que os domínios são sistemas integrados e não recortes rígidos. O conceito é usado até hoje em planejamento territorial, porque aponta potencialidades e fragilidades de cada área — por exemplo, a vulnerabilidade dos mares de morros à ocupação urbana.</p>      <p>As faixas de transição — como o agreste entre a mata e a caatinga e o Pantanal entre cerrado e amazônia — abrigam espécies das duas áreas e funcionam como corredores ecológicos. São também as mais pressionadas pela expansão agrícola, justamente por terem solos e chuvas intermediários.</p>
+      </section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se o enunciado cita "mares de morros", é Sudeste úmido; "caatingas", semiárido; "araucárias", Sul.</p>
@@ -167,7 +168,8 @@ export const geografiaNaturezaBiomas1 = {
       <p>Cientistas calculam que, ao passar de 20% a 25% de desmatamento, parte da floresta pode entrar em processo de savanização.</p>
       <p>O mecanismo: menos árvores, menos evapotranspiração, menos chuva, mais mortalidade de árvores.</p>
       <p>Como boa parte da chuva do Centro-Sul depende da umidade amazônica, o efeito ultrapassa a região.</p>
-      <p>Do ponto de vista econômico, a floresta em pé também tem valor: a Zona Franca de Manaus industrializa, o extrativismo do açaí e da castanha movimenta cadeias locais e o turismo de base comunitária cresce. O problema não é a ausência de economia na floresta, mas a diferença de rentabilidade imediata entre derrubar e conservar.</p></section>
+      <p>Do ponto de vista econômico, a floresta em pé também tem valor: a Zona Franca de Manaus industrializa, o extrativismo do açaí e da castanha movimenta cadeias locais e o turismo de base comunitária cresce. O problema não é a ausência de economia na floresta, mas a diferença de rentabilidade imediata entre derrubar e conservar.</p>      <p>Estimativas indicam que o desmatamento acumulado da porção brasileira está próximo de 20%, e o limiar crítico costuma ser situado entre 20% e 25%. Passado esse ponto, boa parte da floresta perderia a capacidade de reciclar água e tenderia à savanização.</p>
+      </section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se o texto repete o "pulmão do mundo", a questão provavelmente pede a crítica a esse mito.</p>
@@ -296,7 +298,8 @@ export const geografiaNaturezaBiomas1 = {
       <p>Corredores ecológicos, viveiros de mudas nativas e pagamentos por serviços ambientais são instrumentos usados.</p>
       <p>Restaurar é possível, mas exige tempo: uma floresta madura não se recria em uma década.</p>
       <p>Nas cidades, a Mata Atlântica presta serviços diretos: sombreamento e redução da temperatura, contenção de encostas, drenagem e abastecimento. Desmatar encosta em área urbana é, antes de tudo, problema de defesa civil.</p>
-      <p>O Atlas dos Remanescentes Florestais, produzido pela SOS Mata Atlântica com o Inpe, monitora o bioma desde 1985 e é a principal fonte de dados sobre perdas e ganhos de cobertura. Sem esse monitoramento, a fiscalização ficaria cega.</p></section>
+      <p>O Atlas dos Remanescentes Florestais, produzido pela SOS Mata Atlântica com o Inpe, monitora o bioma desde 1985 e é a principal fonte de dados sobre perdas e ganhos de cobertura. Sem esse monitoramento, a fiscalização ficaria cega.</p>      <p>A restauração usa viveiros de espécies nativas e, em áreas de declive, técnicas de nucleação que aceleram a regeneração natural. O Pacto pela Restauração da Mata Atlântica assumiu a meta de recuperar 15 milhões de hectares até 2050.</p>
+      </section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se a questão cita bioma mais ameaçado e maior população, é Mata Atlântica.</p>
