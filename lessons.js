@@ -114,6 +114,8 @@ import { geografiaPopulacao3 } from './lessons-geografia-populacao-3.js';
 import { geografiaEconomia1 } from './lessons-geografia-economia-1.js';
 import { geografiaEconomia2 } from './lessons-geografia-economia-2.js';
 import { geografiaEconomia3 } from './lessons-geografia-economia-3.js';
+import { geografiaEnergia1 } from './lessons-geografia-energia-1.js';
+import { geografiaEnergia2 } from './lessons-geografia-energia-2.js';
 import { geografiaCartografia1 } from './lessons-geografia-cartografia-1.js';
 import { geografiaCartografia2 } from './lessons-geografia-cartografia-2.js';
 import { geografiaAgrario } from './lessons-geografia-agrario.js';
@@ -306,6 +308,8 @@ export const lessons = {
   ...geografiaCartografia2,
   ...geografiaAgrario,
   ...geografiaEnergia,
+  ...geografiaEnergia1,
+  ...geografiaEnergia2,
   ...geografiaNaturezaGeologia1,
   ...geografiaNaturezaGeologia2,
   ...geografiaNaturezaClima1,
