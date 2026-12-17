@@ -72,6 +72,8 @@ import { historiaExpansao } from './lessons-historia-expansao.js';
 import { historiaBrasilColonia } from './lessons-historia-brasil-colonia.js';
 import { historiaBrasilColonial1 } from './lessons-historia-brasil-colonial-1.js';
 import { historiaBrasilColonial2 } from './lessons-historia-brasil-colonial-2.js';
+import { historiaBrasilColonial3 } from './lessons-historia-brasil-colonial-3.js';
+import { historiaBrasilColonial4 } from './lessons-historia-brasil-colonial-4.js';
 import { historiaImperio } from './lessons-historia-imperio.js';
 import { historiaRepublicaVelha } from './lessons-historia-republica-velha.js';
 import { historiaVargas } from './lessons-historia-vargas.js';
@@ -302,6 +304,8 @@ export const lessons = {
   ...historiaBrasilColonial1,
   ...historiaBrasilColonial2,
   ...historiaImperio,
+  ...historiaBrasilColonial3,
+  ...historiaBrasilColonial4,
   ...historiaRepublicaVelha,
   ...historiaVargas,
   ...historiaDemocratico,
