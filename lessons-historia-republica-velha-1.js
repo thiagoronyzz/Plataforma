@@ -451,6 +451,11 @@ export const historiaRepublicaVelha1 = {
       <p>Depois da vitória, ocuparam interventorias estaduais e pressionaram por reformas.</p>
       <p>A aliança com Vargas se desfez ao longo dos anos 1930.</p></section>
 
+      <section id="repercussao"><h2>Repercussão e repressão</h2>
+      <p>As revoltas tenentistas ocuparam manchetes e viraram assunto nas escolas militares e nos cafés.</p>
+      <p>O governo respondeu com estado de sítio, transferências de oficiais e prisões, o que ampliou o ressentimento nos quartéis.</p>
+      <p>Ao mesmo tempo, parte da imprensa e da classe média passou a ver os revoltosos como heróis moralizadores, e não como amotinados.</p></section>
+
       <section id="crítica"><h2>A crítica ao tenentismo</h2>
       <p>Era um movimento de classe média militar, sem base popular organizada.</p>
       <p>Defendia a intervenção do Estado sem mecanismos de participação democrática.</p>
