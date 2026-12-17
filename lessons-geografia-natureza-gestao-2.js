@@ -100,7 +100,8 @@ export const geografiaNaturezaGestao2 = {
       <p>Bacia do Reno: comissão internacional reduziu drasticamente a poluição industrial.</p>
       <p>Bacia do Zambeze e do Nilo também têm mecanismos de coordenação, ainda que frágeis.</p>
       <p>A experiência mostra que instituições permanentes — e não apenas tratados — sustentam a cooperação.</p>
-      <p>No Brasil, a ANA representa o país em instâncias internacionais e mantém acordos bilaterais de monitoramento com vizinhos. A cooperação técnica em hidrologia — compartilhar dados de chuva e vazão — é a base discreta de quase todo acordo hídrico que funciona.</p></section>
+      <p>No Brasil, a ANA representa o país em instâncias internacionais e mantém acordos bilaterais de monitoramento com vizinhos. A cooperação técnica em hidrologia — compartilhar dados de chuva e vazão — é a base discreta de quase todo acordo hídrico que funciona.</p>      <p>A bacia do Prata tem governança que sobreviveu a crises políticas, com comitês técnicos permanentes. Já o Aquífero Guarani é gerido por acordos bilaterais entre Brasil, Argentina, Paraguai e Uruguai, sem tratado único de partilha das águas.</p>
+      </section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se o texto cita Itaipu e Paraguai, é bacia do Prata. Se cita aquífero compartilhado no Mercosul, é Guarani.</p>
@@ -164,7 +165,8 @@ export const geografiaNaturezaGestao2 = {
       <p>Serviços "gratuitos" raramente entram no cálculo de projetos, o que leva a decisões que destroem valor.</p>
       <p>Metodologias de valoração econômica tentam traduzir em reais o que a natureza faz — de tratamento de água a polinização.</p>
       <p>A contabilidade de capital natural é tema crescente em empresas e governos.</p>
-      <p>Um exemplo concreto é a dependência hídrica da agricultura: sem a floresta que alimenta a chuva, o custo de produção sobe. Nesse sentido, conservar não é gasto ambiental, é investimento na cadeia produtiva.</p></section>
+      <p>Um exemplo concreto é a dependência hídrica da agricultura: sem a floresta que alimenta a chuva, o custo de produção sobe. Nesse sentido, conservar não é gasto ambiental, é investimento na cadeia produtiva.</p>      <p>Estimar o valor dos serviços ecossistêmicos permite comparar o custo de preservar com o de remediar: tratar a água de um manancial degradado custa mais do que proteger a mata ciliar que o abastece. Esse cálculo é a base econômica das políticas de pagamento por serviços ambientais.</p>
+      </section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se o enunciado pergunta por que conservar uma área tem valor econômico, procure serviços ecossistêmicos.</p>
@@ -227,7 +229,8 @@ export const geografiaNaturezaGestao2 = {
       <p>Compradores internacionais passaram a exigir rastreabilidade: o regulamento europeu contra desmatamento importado (EUDR) entrou em vigor para barrar commodities de áreas desmatadas.</p>
       <p>Isso pressiona o setor produtivo a comprovar origem e a regularizar o Cadastro Ambiental Rural.</p>
       <p>Comércio e conservação passaram a se cruzar na planilha, não apenas no discurso.</p>
-      <p>No Brasil, o Sistema Nacional de Informações sobre a Gestão dos Resíduos e o CAR formam a base de dados usada por compradores. A rastreabilidade chega ao talhão: sem georreferenciamento do imóvel, a commodity perde mercado.</p></section>
+      <p>No Brasil, o Sistema Nacional de Informações sobre a Gestão dos Resíduos e o CAR formam a base de dados usada por compradores. A rastreabilidade chega ao talhão: sem georreferenciamento do imóvel, a commodity perde mercado.</p>      <p>Compradores internacionais passaram a exigir prova de origem lícita e ausência de desmatamento, o que fez do Cadastro Ambiental Rural uma ferramenta comercial, não apenas ambiental. Propriedade sem cadastro regular tende a perder acesso a crédito e a mercados.</p>
+      </section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se a questão traz mapas de uso da terra em anos diferentes, o tema é mudança de cobertura.</p>

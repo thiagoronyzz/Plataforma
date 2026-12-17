@@ -222,7 +222,8 @@ export const geografiaNaturezaGeologia1 = {
       <section id="brasil"><h2>O tempo geológico no Brasil</h2>
       <p>O país tem rochas muito antigas: o Cráton Amazônico guarda formações de mais de 2 bilhões de anos.</p>
       <p>Os derrames basálticos da Bacia do Paraná ocorreram há cerca de 134 milhões de anos; a separação da América do Sul da África, há cerca de 100 milhões.</p>
-      <p>Fósseis brasileiros importantes incluem a megafauna do Quaternário no Pantanal e dinossauros na Bacia do Araripe.</p></section>
+      <p>Fósseis brasileiros importantes incluem a megafauna do Quaternário no Pantanal e dinossauros na Bacia do Araripe.</p>      <p>As rochas mais antigas do Brasil estão no Cráton Amazônico e no São Francisco, com idades superiores a 2 bilhões de anos. Já as bacias do Paraná e do Parnaíba guardam registro de mares antigos e do vulcanismo que precedeu a separação da Gondwana.</p>
+      </section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Questões costumam pedir a distinção entre datação relativa e absoluta, ou a identificação da era de um evento.</p>
@@ -284,7 +285,8 @@ export const geografiaNaturezaGeologia1 = {
       <section id="mapa"><h2>Como ler o mapa geológico</h2>
       <p>Em mapas geológicos, cores indicam idades: tons mais escuros ou avermelhados costumam marcar rochas pré-cambrianas; azuis e verdes, bacias sedimentares.</p>
       <p>A legenda traz a coluna estratigráfica, com éons, eras e períodos.</p>
-      <p>Na prova, a leitura costuma pedir a relação entre unidade geológica e atividade econômica.</p></section>
+      <p>Na prova, a leitura costuma pedir a relação entre unidade geológica e atividade econômica.</p>      <p>Ao comparar o mapa geológico com o de relevo, percebe-se que planaltos cristalinos coincidem com escudos, enquanto as bacias sedimentares aparecem como depressões e chapadas. Terreno cristalino favorece minério e hidrelétrica; bacia sedimentar favorece água subterrânea e petróleo.</p>
+      </section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Se a questão fala de "ausência de dobramentos modernos", a resposta envolve estabilidade tectônica.</p>
@@ -346,7 +348,8 @@ export const geografiaNaturezaGeologia1 = {
       <section id="regulacao"><h2>Regulação e royalties</h2>
       <p>A Agência Nacional de Mineração (ANM), criada em 2017, regula a atividade, antes sob o DNPM.</p>
       <p>A CFEM (Compensação Financeira pela Exploração Mineral) é o royalty pago por municípios, estados e União.</p>
-      <p>A crítica recorrente: municípios mineradores recebem muito e dependem demais dessa renda, com pouco planejamento pós-mineração.</p></section>
+      <p>A crítica recorrente: municípios mineradores recebem muito e dependem demais dessa renda, com pouco planejamento pós-mineração.</p>      <p>A Compensação Financeira pela Exploração de Recursos Minerais, a CFEM, é hoje a principal receita mineral de municípios mineradores. O debate é sobre o destino desses recursos: criar fundo de longo prazo ou custear despesa corrente que se esgota quando a mina fecha.</p>
+      </section>
 
       <section id="prova"><h2>Na prova</h2>
       <p>Questões costumam ligar minério a escudo cristalino e a exportação de commodities.</p>

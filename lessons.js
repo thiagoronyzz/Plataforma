@@ -60,10 +60,34 @@ import { biologiaBotanica } from './lessons-biologia-botanica.js';
 import { biologiaZoologia } from './lessons-biologia-zoologia.js';
 import { biologiaReproducao } from './lessons-biologia-reproducao.js';
 import { historiaAntiguidade } from './lessons-historia-antiguidade.js';
+import { historiaAntiguidade1 } from './lessons-historia-antiguidade-1.js';
+import { historiaAntiguidade2 } from './lessons-historia-antiguidade-2.js';
 import { historiaMedieval } from './lessons-historia-medieval.js';
 import { historiaModerna } from './lessons-historia-moderna.js';
+import { historiaModerna1 } from './lessons-historia-moderna-1.js';
+import { historiaModerna2 } from './lessons-historia-moderna-2.js';
+import { historiaModerna3 } from './lessons-historia-moderna-3.js';
+import { historiaModerna4 } from './lessons-historia-moderna-4.js';
 import { historiaExpansao } from './lessons-historia-expansao.js';
 import { historiaBrasilColonia } from './lessons-historia-brasil-colonia.js';
+import { historiaBrasilColonial1 } from './lessons-historia-brasil-colonial-1.js';
+import { historiaBrasilColonial2 } from './lessons-historia-brasil-colonial-2.js';
+import { historiaBrasilColonial3 } from './lessons-historia-brasil-colonial-3.js';
+import { historiaBrasilColonial4 } from './lessons-historia-brasil-colonial-4.js';
+import { historiaImperio1 } from './lessons-historia-imperio-1.js';
+import { historiaImperio2 } from './lessons-historia-imperio-2.js';
+import { historiaRepublicaVelha1 } from './lessons-historia-republica-velha-1.js';
+import { historiaVargas1 } from './lessons-historia-vargas-1.js';
+import { historiaVargas2 } from './lessons-historia-vargas-2.js';
+import { historiaDemocratico1 } from './lessons-historia-democratico-1.js';
+import { historiaDemocratico2 } from './lessons-historia-democratico-2.js';
+import { historiaNovaRepublica1 } from './lessons-historia-nova-republica-1.js';
+import { historiaImperialismo1 } from './lessons-historia-imperialismo-1.js';
+import { historiaImperialismo2 } from './lessons-historia-imperialismo-2.js';
+import { historiaImperialismo3 } from './lessons-historia-imperialismo-3.js';
+import { historiaGuerraFria1 } from './lessons-historia-guerra-fria-1.js';
+import { historiaGuerraFria2 } from './lessons-historia-guerra-fria-2.js';
+import { historiaGuerraFria3 } from './lessons-historia-guerra-fria-3.js';
 import { historiaImperio } from './lessons-historia-imperio.js';
 import { historiaRepublicaVelha } from './lessons-historia-republica-velha.js';
 import { historiaVargas } from './lessons-historia-vargas.js';
@@ -107,7 +131,7 @@ import { fisicaDerivados } from './lessons-fisica-derivados.js';
 import { quimicaDerivados } from './lessons-quimica-derivados.js';
 import { biologiaDerivados } from './lessons-biologia-derivados.js';
 import { historiaDerivados } from './lessons-historia-derivados.js';
-import { geografiaDerivados } from './lessons-geografia-derivados.js';
+import { geografiaNaturezaEventos } from './lessons-geografia-natureza-eventos.js';
 import { geografiaPopulacao1 } from './lessons-geografia-populacao-1.js';
 import { geografiaPopulacao2 } from './lessons-geografia-populacao-2.js';
 import { geografiaPopulacao3 } from './lessons-geografia-populacao-3.js';
@@ -282,14 +306,31 @@ export const lessons = {
   ...biologiaReproducao,
   ...historiaAntiguidade,
   ...historiaMedieval,
+  ...historiaAntiguidade1,
+  ...historiaAntiguidade2,
   ...historiaModerna,
+  ...historiaModerna1,
+  ...historiaModerna2,
   ...historiaExpansao,
+  ...historiaModerna3,
+  ...historiaModerna4,
   ...historiaBrasilColonia,
+  ...historiaBrasilColonial1,
+  ...historiaBrasilColonial2,
   ...historiaImperio,
+  ...historiaBrasilColonial3,
+  ...historiaBrasilColonial4,
+  ...historiaImperio1,
+  ...historiaImperio2,
   ...historiaRepublicaVelha,
   ...historiaVargas,
+  ...historiaRepublicaVelha1,
+  ...historiaVargas1,
+  ...historiaVargas2,
   ...historiaDemocratico,
   ...historiaMilitar,
+  ...historiaDemocratico1,
+  ...historiaDemocratico2,
   ...historiaImperialismo,
   ...historiaPrimeiraGuerra,
   ...historiaEntreGuerras,
@@ -356,7 +397,14 @@ export const lessons = {
   ...quimicaDerivados,
   ...biologiaDerivados,
   ...historiaDerivados,
-  ...geografiaDerivados,
+  ...historiaNovaRepublica1,
+  ...historiaImperialismo1,
+  ...historiaImperialismo2,
+  ...historiaImperialismo3,
+  ...historiaGuerraFria1,
+  ...historiaGuerraFria2,
+  ...historiaGuerraFria3,
+  ...geografiaNaturezaEventos,
   ...filosofiaSociologiaDerivados,
   ...linguagensDerivados,
   ...redacao,
