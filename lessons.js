@@ -116,10 +116,10 @@ import { geografiaEconomia2 } from './lessons-geografia-economia-2.js';
 import { geografiaEconomia3 } from './lessons-geografia-economia-3.js';
 import { geografiaEnergia1 } from './lessons-geografia-energia-1.js';
 import { geografiaEnergia2 } from './lessons-geografia-energia-2.js';
+import { geografiaEnergia3 } from './lessons-geografia-energia-3.js';
 import { geografiaCartografia1 } from './lessons-geografia-cartografia-1.js';
 import { geografiaCartografia2 } from './lessons-geografia-cartografia-2.js';
-import { geografiaAgrario } from './lessons-geografia-agrario.js';
-import { geografiaEnergia } from './lessons-geografia-energia.js';
+import { geografiaAgrario1 } from './lessons-geografia-agrario-1.js';
 import { geografiaNaturezaGeologia1 } from './lessons-geografia-natureza-geologia-1.js';
 import { geografiaNaturezaGeologia2 } from './lessons-geografia-natureza-geologia-2.js';
 import { geografiaNaturezaClima1 } from './lessons-geografia-natureza-clima-1.js';
@@ -306,10 +306,10 @@ export const lessons = {
   ...geografiaEconomia3,
   ...geografiaCartografia1,
   ...geografiaCartografia2,
-  ...geografiaAgrario,
-  ...geografiaEnergia,
+  ...geografiaAgrario1,
   ...geografiaEnergia1,
   ...geografiaEnergia2,
+  ...geografiaEnergia3,
   ...geografiaNaturezaGeologia1,
   ...geografiaNaturezaGeologia2,
   ...geografiaNaturezaClima1,
