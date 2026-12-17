@@ -77,9 +77,6 @@ import { historiaNovaRepublica } from './lessons-historia-nova-republica.js';
 import { historiaGuerraFria } from './lessons-historia-guerra-fria.js';
 import { historiaGlobalizacao } from './lessons-historia-globalizacao.js';
 import { historiaAfricaAsia } from './lessons-historia-africa-asia.js';
-import { geografiaCapitalismo } from './lessons-geografia-capitalismo.js';
-import { geografiaIndustria } from './lessons-geografia-industria.js';
-import { geografiaGlobalizacao } from './lessons-geografia-globalizacao.js';
 import { linguagensLema } from './lessons-linguagens-lem-1.js';
 import { linguagensLemb } from './lessons-linguagens-lem-2.js';
 import { linguagensCorpoA } from './lessons-linguagens-corpo-1.js';
@@ -116,6 +113,9 @@ import { geografiaPopulacao2 } from './lessons-geografia-populacao-2.js';
 import { geografiaPopulacao3 } from './lessons-geografia-populacao-3.js';
 import { geografiaEconomia1 } from './lessons-geografia-economia-1.js';
 import { geografiaEconomia2 } from './lessons-geografia-economia-2.js';
+import { geografiaEconomia3 } from './lessons-geografia-economia-3.js';
+import { geografiaEnergia1 } from './lessons-geografia-energia-1.js';
+import { geografiaEnergia2 } from './lessons-geografia-energia-2.js';
 import { geografiaCartografia1 } from './lessons-geografia-cartografia-1.js';
 import { geografiaCartografia2 } from './lessons-geografia-cartografia-2.js';
 import { geografiaAgrario } from './lessons-geografia-agrario.js';
@@ -298,18 +298,18 @@ export const lessons = {
   ...historiaGuerraFria,
   ...historiaGlobalizacao,
   ...historiaAfricaAsia,
-  ...geografiaCapitalismo,
-  ...geografiaIndustria,
-  ...geografiaGlobalizacao,
   ...geografiaPopulacao1,
   ...geografiaPopulacao2,
   ...geografiaPopulacao3,
   ...geografiaEconomia1,
   ...geografiaEconomia2,
+  ...geografiaEconomia3,
   ...geografiaCartografia1,
   ...geografiaCartografia2,
   ...geografiaAgrario,
   ...geografiaEnergia,
+  ...geografiaEnergia1,
+  ...geografiaEnergia2,
   ...geografiaNaturezaGeologia1,
   ...geografiaNaturezaGeologia2,
   ...geografiaNaturezaClima1,

@@ -1,26 +1,5 @@
 // Conteúdo autoral por subtópico. Não há geração por substituição de palavras.
 export const geografiaDerivados = {
-  'geografia::Economia, Indústria e Globalização::Cadeias Globais de Valor e Deslocalização': {
-    intro: 'Um celular pode ser projetado em um país, ter peças de três continentes e ser montado em outro. Entender essa fragmentação explica salários, logística e poder econômico.',
-    article: `
-      <section id="cadeia"><h2>Cadeia global de valor</h2>
-      <p>Cadeia global de valor é a divisão de um produto em etapas realizadas em países diferentes: concepção, pesquisa, componentes, montagem, marca, distribuição e pós-venda.</p>
-      <p>O valor não se distribui igualmente. Projeto, patente e marca concentram a maior margem; a montagem intensiva em mão de obra fica com a menor. Essa curva em “U” é chamada de sorriso do valor.</p></section>
-      <section id="deslocalizacao"><h2>Deslocalização e offshoring</h2>
-      <p>Deslocalizar é transferir etapas produtivas para outro país, buscando custo menor de mão de obra, incentivos fiscais, proximidade de mercado ou legislação ambiental e trabalhista mais flexível.</p>
-      <p>Exemplos: maquiladoras no México voltadas ao mercado dos EUA; indústria têxtil em Bangladesh; montagem de eletrônicos no Vietnã. A deslocalização cria emprego nos países receptores e desindustrializa regiões nos países de origem.</p></section>
-      <section id="consequencias"><h2>Consequências territoriais</h2>
-      <p>Logística passa a ser decisiva: portos, aeroportos e rotas marítimas definem competitividade. Cadeias longas são eficientes, mas frágeis — a pandemia e a crise de contêineres de 2021 mostraram que um gargalo asiático paralisa fábricas no mundo todo.</p>
-      <p>Por isso cresce o <em>nearshoring</em>: aproximar fornecedores do mercado consumidor, trocando parte da eficiência por resiliência. O Brasil entra como fornecedor de commodities e de alguns componentes, com participação limitada nas etapas de maior valor.</p></section>`,
-    review: `<h2>Revisão · cadeias globais</h2><ul><li>Cadeia global: etapas produtivas em países distintos.</li><li>Curva do sorriso: projeto e marca valem mais que montagem.</li><li>Deslocalização busca custo, incentivo e flexibilidade.</li><li>Cadeias longas são eficientes e frágeis; daí o nearshoring.</li></ul><p><strong>Teste rápido:</strong> montagem é a etapa de menor valor agregado na cadeia.</p>`,
-    questions: [
-      {question:'Na cadeia global de valor, a etapa que costuma concentrar maior valor agregado é:',options:['montagem','projeto, patente e marca','transporte marítimo','embalagem','estocagem'],answer:1,explanation:'Concepção, tecnologia e marca capturam as maiores margens.'},
-      {question:'Deslocalização industrial consiste em:',options:['fechar fábricas e importar tudo','transferir etapas produtivas para outros países','aumentar impostos','proibir exportações','reduzir o consumo'],answer:1,explanation:'A produção é redistribuída entre países conforme custos e vantagens.'},
-      {question:'A crise global de contêineres evidenciou que cadeias longas são:',options:['resilientes','frágeis a gargalos logísticos','desnecessárias','baratas sempre','imunes a crises'],answer:1,explanation:'Um gargalo em um ponto interrompe produção em vários países.'},
-      {question:'Nearshoring significa:',options:['produzir apenas no país de origem','aproximar fornecedores do mercado consumidor','aumentar a distância produtiva','eliminar a logística','proibir a importação'],answer:1,explanation:'Busca reduzir distâncias para ganhar resiliência, trocando parte da eficiência.'},
-      {question:'A participação brasileira nas cadeias globais é marcada por:',options:['liderança em semicondutores','predominância de commodities e poucas etapas de alto valor','ausência total de exportação','monopólio de patentes','produção apenas de serviços'],answer:1,explanation:'O país exporta sobretudo commodities e ocupa poucas etapas de maior valor.'}
-    ]
-  },
   'geografia::Natureza, Clima e Meio Ambiente::Eventos Extremos e Desastres Naturais': {
     intro: 'Chuva intensa é ameaça; deslizamento é desastre. A diferença está na vulnerabilidade do território e das pessoas que vivem nele.',
     article: `
