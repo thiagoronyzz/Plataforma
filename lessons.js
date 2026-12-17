@@ -66,6 +66,7 @@ import { historiaMedieval } from './lessons-historia-medieval.js';
 import { historiaModerna } from './lessons-historia-moderna.js';
 import { historiaModerna1 } from './lessons-historia-moderna-1.js';
 import { historiaModerna2 } from './lessons-historia-moderna-2.js';
+import { historiaModerna3 } from './lessons-historia-moderna-3.js';
 import { historiaExpansao } from './lessons-historia-expansao.js';
 import { historiaBrasilColonia } from './lessons-historia-brasil-colonia.js';
 import { historiaImperio } from './lessons-historia-imperio.js';
@@ -292,6 +293,7 @@ export const lessons = {
   ...historiaModerna1,
   ...historiaModerna2,
   ...historiaExpansao,
+  ...historiaModerna3,
   ...historiaBrasilColonia,
   ...historiaImperio,
   ...historiaRepublicaVelha,
