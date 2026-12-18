@@ -140,6 +140,23 @@ import { biologiaGenetica3 } from './lessons-biologia-genetica-3.js';
 import { biologiaGenetica4 } from './lessons-biologia-genetica-4.js';
 import { biologiaEvolucao1 } from './lessons-biologia-evolucao-1.js';
 import { biologiaEvolucao2 } from './lessons-biologia-evolucao-2.js';
+import { biologiaEvolucao3 } from './lessons-biologia-evolucao-3.js';
+import { biologiaEvolucao4 } from './lessons-biologia-evolucao-4.js';
+import { biologiaEvolucao5 } from './lessons-biologia-evolucao-5.js';
+import { biologiaEvolucao6 } from './lessons-biologia-evolucao-6.js';
+import { biologiaEvolucao7 } from './lessons-biologia-evolucao-7.js';
+import { biologiaEvolucao8 } from './lessons-biologia-evolucao-8.js';
+import { biologiaEcologia1 } from './lessons-biologia-ecologia-1.js';
+import { biologiaEcologia2 } from './lessons-biologia-ecologia-2.js';
+import { biologiaEcologia3 } from './lessons-biologia-ecologia-3.js';
+import { biologiaEcologia4 } from './lessons-biologia-ecologia-4.js';
+import { biologiaFisiologia1 } from './lessons-biologia-fisiologia-1.js';
+import { biologiaFisiologia2 } from './lessons-biologia-fisiologia-2.js';
+import { biologiaFisiologia3 } from './lessons-biologia-fisiologia-3.js';
+import { biologiaReproducao1 } from './lessons-biologia-reproducao-1.js';
+import { biologiaReproducao2 } from './lessons-biologia-reproducao-2.js';
+import { biologiaSaude1 } from './lessons-biologia-saude-1.js';
+import { biologiaSaude2 } from './lessons-biologia-saude-2.js';
 import { historiaDerivados } from './lessons-historia-derivados.js';
 import { geografiaNaturezaEventos } from './lessons-geografia-natureza-eventos.js';
 import { geografiaPopulacao1 } from './lessons-geografia-populacao-1.js';
@@ -416,6 +433,23 @@ export const lessons = {
   ...biologiaGenetica4,
   ...biologiaEvolucao1,
   ...biologiaEvolucao2,
+  ...biologiaEvolucao3,
+  ...biologiaEvolucao4,
+  ...biologiaEvolucao5,
+  ...biologiaEvolucao6,
+  ...biologiaEvolucao7,
+  ...biologiaEvolucao8,
+  ...biologiaEcologia1,
+  ...biologiaEcologia2,
+  ...biologiaEcologia3,
+  ...biologiaEcologia4,
+  ...biologiaFisiologia1,
+  ...biologiaFisiologia2,
+  ...biologiaFisiologia3,
+  ...biologiaReproducao1,
+  ...biologiaReproducao2,
+  ...biologiaSaude1,
+  ...biologiaSaude2,
   ...historiaDerivados,
   ...historiaNovaRepublica1,
   ...historiaImperialismo1,
