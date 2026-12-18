@@ -130,6 +130,8 @@ import { matematicaDerivados } from './lessons-matematica-derivados.js';
 import { fisicaDerivados } from './lessons-fisica-derivados.js';
 import { quimicaDerivados } from './lessons-quimica-derivados.js';
 import { biologiaDerivados } from './lessons-biologia-derivados.js';
+import { biologiaCelula1 } from './lessons-biologia-celula-1.js';
+import { biologiaCelula2 } from './lessons-biologia-celula-2.js';
 import { historiaDerivados } from './lessons-historia-derivados.js';
 import { geografiaNaturezaEventos } from './lessons-geografia-natureza-eventos.js';
 import { geografiaPopulacao1 } from './lessons-geografia-populacao-1.js';
@@ -396,6 +398,8 @@ export const lessons = {
   ...fisicaDerivados,
   ...quimicaDerivados,
   ...biologiaDerivados,
+  ...biologiaCelula1,
+  ...biologiaCelula2,
   ...historiaDerivados,
   ...historiaNovaRepublica1,
   ...historiaImperialismo1,
