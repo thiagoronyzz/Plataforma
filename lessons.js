@@ -130,6 +130,16 @@ import { matematicaDerivados } from './lessons-matematica-derivados.js';
 import { fisicaDerivados } from './lessons-fisica-derivados.js';
 import { quimicaDerivados } from './lessons-quimica-derivados.js';
 import { biologiaDerivados } from './lessons-biologia-derivados.js';
+import { biologiaCelula1 } from './lessons-biologia-celula-1.js';
+import { biologiaCelula2 } from './lessons-biologia-celula-2.js';
+import { biologiaCelula3 } from './lessons-biologia-celula-3.js';
+import { biologiaCelula4 } from './lessons-biologia-celula-4.js';
+import { biologiaGenetica1 } from './lessons-biologia-genetica-1.js';
+import { biologiaGenetica2 } from './lessons-biologia-genetica-2.js';
+import { biologiaGenetica3 } from './lessons-biologia-genetica-3.js';
+import { biologiaGenetica4 } from './lessons-biologia-genetica-4.js';
+import { biologiaEvolucao1 } from './lessons-biologia-evolucao-1.js';
+import { biologiaEvolucao2 } from './lessons-biologia-evolucao-2.js';
 import { historiaDerivados } from './lessons-historia-derivados.js';
 import { geografiaNaturezaEventos } from './lessons-geografia-natureza-eventos.js';
 import { geografiaPopulacao1 } from './lessons-geografia-populacao-1.js';
@@ -396,6 +406,16 @@ export const lessons = {
   ...fisicaDerivados,
   ...quimicaDerivados,
   ...biologiaDerivados,
+  ...biologiaCelula1,
+  ...biologiaCelula2,
+  ...biologiaCelula3,
+  ...biologiaCelula4,
+  ...biologiaGenetica1,
+  ...biologiaGenetica2,
+  ...biologiaGenetica3,
+  ...biologiaGenetica4,
+  ...biologiaEvolucao1,
+  ...biologiaEvolucao2,
   ...historiaDerivados,
   ...historiaNovaRepublica1,
   ...historiaImperialismo1,
