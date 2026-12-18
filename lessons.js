@@ -144,6 +144,8 @@ import { biologiaEvolucao3 } from './lessons-biologia-evolucao-3.js';
 import { biologiaEvolucao4 } from './lessons-biologia-evolucao-4.js';
 import { biologiaEvolucao5 } from './lessons-biologia-evolucao-5.js';
 import { biologiaEvolucao6 } from './lessons-biologia-evolucao-6.js';
+import { biologiaEvolucao7 } from './lessons-biologia-evolucao-7.js';
+import { biologiaEvolucao8 } from './lessons-biologia-evolucao-8.js';
 import { historiaDerivados } from './lessons-historia-derivados.js';
 import { geografiaNaturezaEventos } from './lessons-geografia-natureza-eventos.js';
 import { geografiaPopulacao1 } from './lessons-geografia-populacao-1.js';
@@ -424,6 +426,8 @@ export const lessons = {
   ...biologiaEvolucao4,
   ...biologiaEvolucao5,
   ...biologiaEvolucao6,
+  ...biologiaEvolucao7,
+  ...biologiaEvolucao8,
   ...historiaDerivados,
   ...historiaNovaRepublica1,
   ...historiaImperialismo1,
