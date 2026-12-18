@@ -137,6 +137,7 @@ import { biologiaCelula4 } from './lessons-biologia-celula-4.js';
 import { biologiaGenetica1 } from './lessons-biologia-genetica-1.js';
 import { biologiaGenetica2 } from './lessons-biologia-genetica-2.js';
 import { biologiaGenetica3 } from './lessons-biologia-genetica-3.js';
+import { biologiaGenetica4 } from './lessons-biologia-genetica-4.js';
 import { historiaDerivados } from './lessons-historia-derivados.js';
 import { geografiaNaturezaEventos } from './lessons-geografia-natureza-eventos.js';
 import { geografiaPopulacao1 } from './lessons-geografia-populacao-1.js';
@@ -410,6 +411,7 @@ export const lessons = {
   ...biologiaGenetica1,
   ...biologiaGenetica2,
   ...biologiaGenetica3,
+  ...biologiaGenetica4,
   ...historiaDerivados,
   ...historiaNovaRepublica1,
   ...historiaImperialismo1,
