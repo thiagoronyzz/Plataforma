@@ -208,7 +208,16 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .simulado-run-head .button { flex: none; }
 .simulado-progress { height: 6px; background: #e7e3de; border-radius: 999px; margin: 20px 0 6px; overflow: hidden; }
 .simulado-progress span { display: block; height: 100%; background: linear-gradient(90deg, #a8452f, #d0805f); border-radius: 999px; transition: width .2s; }
-.simulado-progress-meta { display: flex; justify-content: space-between; gap: 16px; color: var(--muted); font-size: 11px; margin-bottom: 24px; }
+.simulado-progress-meta { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px 16px; color: var(--muted); font-size: 11px; margin-bottom: 24px; }
+.simulado-timer { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.timer-clock { font-variant-numeric: tabular-nums; font-size: 12px; font-weight: 800; letter-spacing: .04em; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
+.timer-clock.is-paused { color: var(--muted); border-style: dashed; }
+.timer-toggle { font: inherit; font-size: 10px; font-weight: 850; letter-spacing: .06em; text-transform: uppercase; color: #8a3f2b; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; cursor: pointer; transition: background .15s, border-color .15s; }
+.timer-toggle:hover { background: var(--accent-soft); border-color: #a8452f; }
+.timer-toggle[aria-pressed="true"] { background: var(--accent-soft); border-color: #e0c4b8; color: #7a3323; }
+.timer-off { font: inherit; font-size: 14px; line-height: 1; color: var(--muted); background: none; border: 0; padding: 4px 2px; cursor: pointer; }
+.timer-off:hover { color: #a8452f; }
+.timer-toggle:focus-visible, .timer-off:focus-visible { outline: 2px solid #a8452f; outline-offset: 2px; }
 .simulado-layout { display: grid; grid-template-columns: minmax(0, 1fr) 265px; gap: 34px; align-items: start; }
 .simulado-question { background: #fff; border: 1px solid var(--line); border-top: 3px solid #a8452f; border-radius: 0 0 7px 7px; padding: 24px; scroll-margin-top: 20px; }
 .simulado-question:focus { outline: none; }
@@ -273,6 +282,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .result-stat span { color: var(--muted); font-size: 10px; }
 .result-stat.is-correct strong { color: #2f7a52; }
 .result-stat.is-wrong strong { color: #b04633; }
+.result-stat.is-time strong { font-size: 16px; line-height: 1.35; color: #8a3f2b; }
 .result-bar { display: flex; height: 8px; margin-top: 18px; border-radius: 999px; overflow: hidden; background: #ece8e3; }
 .result-bar span { display: block; height: 100%; }
 .result-bar .is-correct { background: #3f9a6b; }

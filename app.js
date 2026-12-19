@@ -45,6 +45,7 @@ const simuladoAreaMap = Object.fromEntries(simuladoAreas.map(area => [area.id, a
 const simuladosById = new Map(simulados.map(simulado => [simulado.id, simulado]));
 let simuladoFilter = 'todas';
 let activeSimulado = null;
+let simuladoClockId = null;
 
 function parseRoute() {
   const parts = location.hash.slice(1).split('/');
@@ -281,7 +282,7 @@ function renderSimulados() {
       ${history.length ? `<ul class="simulado-history-list">${history.slice(0,8).map(item => {
         const itemSimulado = simuladosById.get(item.simuladoId);
         if (!itemSimulado) return '';
-        return `<li><div><strong>${esc(itemSimulado.title)}</strong><small>${esc(simuladoDate(item.date))} · ${item.correct} acertos · ${item.wrong} erros${item.blank ? ` · ${item.blank} em branco` : ''}</small></div><span class="history-score">${item.correct}/${item.total}</span><a class="text-link" href="${simuladoPath(itemSimulado)}" aria-label="Refazer ${esc(itemSimulado.title)}">Refazer →</a></li>`;
+        return `<li><div><strong>${esc(itemSimulado.title)}</strong><small>${esc(simuladoDate(item.date))} · ${item.correct} acertos · ${item.wrong} erros${item.blank ? ` · ${item.blank} em branco` : ''}${item.seconds ? ` · ${formatDuration(item.seconds)}` : ''}</small></div><span class="history-score">${item.correct}/${item.total}</span><a class="text-link" href="${simuladoPath(itemSimulado)}" aria-label="Refazer ${esc(itemSimulado.title)}">Refazer →</a></li>`;
       }).join('')}</ul>` : '<p class="empty-inline">Nenhum simulado concluído ainda. Escolha um acima para começar.</p>'}
     </section>
     <p class="simulado-footnote">As quatro áreas reúnem as 9 matérias objetivas do programa: Linguagens (Português, Literatura, Inglês e Artes), Humanas (História, Geografia, Filosofia e Sociologia), Natureza (Biologia, Química e Física) e Matemática. Redação não entra nos simulados objetivos porque não há gabarito de acertos e erros para uma proposta de redação.</p>
@@ -301,18 +302,76 @@ function renderSimuladoGrid(lastBySim) {
     const items = simulados.filter(item => item.area===area.id);
     return `<section class="simulado-group"><div class="section-title"><div><span class="eyebrow">${esc(area.label)}</span><h2>${esc(area.full)}</h2></div><span>${items.length} simulados</span></div><p class="simulado-group-desc">Inclui ${area.subjects.map(subject => esc(subject)).join(' · ')}. ${esc(area.description)}</p><div class="simulado-cards">${items.map(item => {
       const last = lastBySim.get(item.id);
-      return `<article class="simulado-card"><div class="simulado-card-head"><span class="area-chip is-${esc(area.tone)}">${esc(area.label)}</span><span class="simulado-card-number">SIMULADO ${String(item.number).padStart(2,'0')}</span></div><h3>Simulado ${String(item.number).padStart(2,'0')}</h3><p class="simulado-card-meta">25 questões · ${esc(simuladoSourceSummary(item))}</p><p class="simulado-card-subjects">${esc(area.subjects.join(' · '))}</p><div class="simulado-card-foot"><span class="simulado-last">${last ? `Último: ${last.correct}/${last.total}` : 'Ainda não feito'}</span><a class="button button-dark" href="${simuladoPath(item)}" aria-label="${last ? 'Refazer' : 'Iniciar'} ${esc(item.title)}">${last ? 'Refazer' : 'Iniciar'} <span aria-hidden="true">→</span></a></div></article>`;
+      return `<article class="simulado-card"><div class="simulado-card-head"><span class="area-chip is-${esc(area.tone)}">${esc(area.label)}</span><span class="simulado-card-number">SIMULADO ${String(item.number).padStart(2,'0')}</span></div><h3>Simulado ${String(item.number).padStart(2,'0')}</h3><p class="simulado-card-meta">25 questões · ${esc(simuladoSourceSummary(item))}</p><p class="simulado-card-subjects">${esc(area.subjects.join(' · '))}</p><div class="simulado-card-foot"><span class="simulado-last">${last ? `Último: ${last.correct}/${last.total}${last.seconds ? ` · ${formatDuration(last.seconds)}` : ''}` : 'Ainda não feito'}</span><a class="button button-dark" href="${simuladoPath(item)}" aria-label="${last ? 'Refazer' : 'Iniciar'} ${esc(item.title)}">${last ? 'Refazer' : 'Iniciar'} <span aria-hidden="true">→</span></a></div></article>`;
     }).join('')}</div></section>`;
   }).join('');
 }
 function initSimulado(simulado) {
-  activeSimulado = {simulado, answers:Array(simulado.questionIds.length).fill(null), index:0, finished:false, result:null, saved:false};
+  stopSimuladoClock();
+  activeSimulado = {simulado, answers:Array(simulado.questionIds.length).fill(null), index:0, finished:false, result:null, saved:false,
+    timer:{enabled:false, running:false, elapsed:0, since:null}};
+}
+// Cronômetro opcional: só conta depois que a pessoa liga e pode ser pausado.
+function simuladoElapsed(timer) {
+  if (!timer?.enabled) return 0;
+  return timer.elapsed + (timer.running ? Date.now() - timer.since : 0);
+}
+function formatClock(milliseconds) {
+  const total = Math.max(0, Math.floor(milliseconds / 1000));
+  const hours = Math.floor(total / 3600), minutes = Math.floor(total % 3600 / 60), seconds = total % 60;
+  const pad = value => String(value).padStart(2, '0');
+  return hours ? `${hours}:${pad(minutes)}:${pad(seconds)}` : `${pad(minutes)}:${pad(seconds)}`;
+}
+function formatDuration(seconds) {
+  const total = Math.max(0, Math.round(seconds));
+  const minutes = Math.round(total / 60);
+  if (minutes < 1) return `${total} s`;
+  if (minutes < 60) return `${minutes} min`;
+  const hours = Math.floor(minutes / 60), rest = minutes % 60;
+  return rest ? `${hours} h ${String(rest).padStart(2, '0')} min` : `${hours} h`;
+}
+function stopSimuladoClock() {
+  if (simuladoClockId) { clearInterval(simuladoClockId); simuladoClockId = null; }
+}
+function startSimuladoClock() {
+  stopSimuladoClock();
+  simuladoClockId = setInterval(updateSimuladoClock, 1000);
+}
+function updateSimuladoClock() {
+  const clock = main.querySelector('[data-timer-clock]');
+  const timer = activeSimulado?.timer;
+  if (!clock || !timer?.enabled) return;
+  clock.textContent = formatClock(simuladoElapsed(timer));
+}
+function updateSimuladoTimerUI() {
+  const timer = activeSimulado?.timer;
+  if (!timer) return;
+  const clock = main.querySelector('[data-timer-clock]');
+  const toggle = main.querySelector('#timerToggle');
+  const off = main.querySelector('#timerOff');
+  if (clock) { clock.hidden = !timer.enabled; clock.textContent = formatClock(simuladoElapsed(timer)); clock.classList.toggle('is-paused', !timer.running); }
+  if (toggle) { toggle.setAttribute('aria-pressed', String(timer.enabled)); toggle.textContent = timer.enabled ? (timer.running ? 'Pausar' : 'Retomar') : 'Iniciar cronômetro'; }
+  if (off) off.hidden = !timer.enabled;
+}
+function freezeSimuladoTimer(state) {
+  const timer = state?.timer;
+  if (!timer?.enabled) return 0;
+  timer.elapsed = simuladoElapsed(timer);
+  timer.running = false;
+  timer.since = null;
+  stopSimuladoClock();
+  updateSimuladoTimerUI();
+  return Math.round(timer.elapsed / 1000);
+}
+function setSimuladoMessage(text) {
+  const message = main.querySelector('#simuladoMessage');
+  if (message) message.textContent = text;
 }
 function updateSimuladoProgress() {
   if (!activeSimulado) return;
   const state = activeSimulado;
   const answered = state.answers.filter(answer => answer !== null).length;
-  const meta = main.querySelector('.simulado-progress-meta span:last-child');
+  const meta = main.querySelector('[data-answered]');
   if (meta) meta.textContent = `${answered} respondida${answered===1?'':'s'}`;
   const sheetCount = main.querySelector('.answer-sheet-head span');
   if (sheetCount) sheetCount.textContent = `${answered}/${state.simulado.questionIds.length}`;
@@ -344,7 +403,7 @@ function renderSimuladoRunner() {
     ${crumb([{label:'Início',href:'#inicio'},{label:'Simulados',href:'#simulados'},{label:simulado.title}])}
     <header class="simulado-run-head"><div><span class="eyebrow">${esc(area.full)}</span><h1>${esc(simulado.title)}</h1><p>25 questões · ${esc(simuladoSourceSummary(simulado))} · fonte em cada questão</p></div><button type="button" class="button button-outline" id="simuladoFinishTop">Concluir</button></header>
     <div class="simulado-progress" role="progressbar" aria-label="Progresso do simulado" aria-valuemin="1" aria-valuemax="${simulado.questionIds.length}" aria-valuenow="${state.index+1}"><span style="width:${(state.index+1)/simulado.questionIds.length*100}%"></span></div>
-    <div class="simulado-progress-meta"><span>Questão ${state.index+1} de ${simulado.questionIds.length}</span><span>${answered} respondida${answered===1?'':'s'}</span></div>
+    <div class="simulado-progress-meta"><span>Questão ${state.index+1} de ${simulado.questionIds.length}</span><span data-answered>${answered} respondida${answered===1?'':'s'}</span><div class="simulado-timer"><span class="timer-clock${state.timer.running?'':' is-paused'}" role="timer" aria-label="Tempo do simulado" data-timer-clock ${state.timer.enabled?'':'hidden'}>${formatClock(simuladoElapsed(state.timer))}</span><button type="button" class="timer-toggle" id="timerToggle" aria-pressed="${state.timer.enabled}">${state.timer.enabled ? (state.timer.running ? 'Pausar' : 'Retomar') : 'Iniciar cronômetro'}</button><button type="button" class="timer-off" id="timerOff" aria-label="Desligar cronômetro" ${state.timer.enabled?'':'hidden'}>×</button></div></div>
     <div class="simulado-layout">
       <section class="simulado-main">
         <article class="simulado-question" id="simuladoQuestion" tabindex="-1">
@@ -358,7 +417,7 @@ function renderSimuladoRunner() {
       </section>
       <aside class="simulado-side">
         <div class="answer-sheet"><div class="answer-sheet-head"><h2>Mapa do simulado</h2><span>${answered}/${simulado.questionIds.length}</span></div><div class="answer-grid" role="group" aria-label="Ir para uma questão">${sheet}</div><div class="answer-legend"><span><i class="dot answered" aria-hidden="true"></i>Respondida</span><span><i class="dot" aria-hidden="true"></i>Em branco</span><span><i class="dot current" aria-hidden="true"></i>Atual</span></div></div>
-        <div class="simulado-side-card"><span class="eyebrow">COMO FUNCIONA</span><p>Você pode deixar questões em branco e concluir quando quiser. O resultado mostra acertos, erros, questões em branco e o gabarito de cada item.</p><button type="button" class="button button-dark" id="simuladoFinishSide">Concluir simulado</button><a class="text-link" href="#simulados">Sair do simulado</a></div>
+        <div class="simulado-side-card"><span class="eyebrow">COMO FUNCIONA</span><p>Você pode deixar questões em branco e concluir quando quiser. O resultado mostra acertos, erros, questões em branco e o gabarito de cada item.</p><p class="muted-small">O cronômetro é opcional: ligue acima para marcar o tempo da tentativa. Ele fica registrado no resultado.</p><button type="button" class="button button-dark" id="simuladoFinishSide">Concluir simulado</button><a class="text-link" href="#simulados">Sair do simulado</a></div>
       </aside>
     </div>
   </div>`;
@@ -367,6 +426,30 @@ function renderSimuladoRunner() {
     main.querySelectorAll('.simulado-option').forEach(label => label.classList.toggle('is-selected', label.querySelector('input').checked));
     updateSimuladoProgress();
   }));
+  main.querySelector('#timerToggle')?.addEventListener('click', () => {
+    const timer = state.timer;
+    if (!timer.enabled) {
+      timer.enabled = true; timer.running = true; timer.elapsed = 0; timer.since = Date.now();
+      startSimuladoClock();
+      setSimuladoMessage('Cronômetro ligado. O tempo fica registrado no resultado.');
+    } else if (timer.running) {
+      timer.elapsed = simuladoElapsed(timer); timer.running = false; timer.since = null;
+      stopSimuladoClock();
+      setSimuladoMessage('Cronômetro pausado.');
+    } else {
+      timer.running = true; timer.since = Date.now();
+      startSimuladoClock();
+      setSimuladoMessage('Cronômetro retomado.');
+    }
+    updateSimuladoTimerUI();
+  });
+  main.querySelector('#timerOff')?.addEventListener('click', () => {
+    stopSimuladoClock();
+    state.timer = {enabled:false, running:false, elapsed:0, since:null};
+    updateSimuladoTimerUI();
+    setSimuladoMessage('Cronômetro desligado.');
+  });
+  if (state.timer.enabled && state.timer.running) startSimuladoClock();
   const goToQuestion = index => {
     state.index = index;
     renderSimuladoRunner();
@@ -397,6 +480,7 @@ function finishSimulado() {
   const state = activeSimulado;
   const simulado = state.simulado;
   const questions = simulado.questionIds.map(id => simuladoQuestions[id]);
+  const seconds = freezeSimuladoTimer(state);
   let correct = 0, wrong = 0, blank = 0;
   const bySource = {};
   questions.forEach((question, index) => {
@@ -408,7 +492,7 @@ function finishSimulado() {
     else if (selected === question.answer) { correct += 1; bySource[exam].correct += 1; }
     else wrong += 1;
   });
-  const result = {simuladoId:simulado.id, area:simulado.area, title:simulado.title, correct, wrong, blank, total:questions.length, bySource, date:new Date().toISOString()};
+  const result = {simuladoId:simulado.id, area:simulado.area, title:simulado.title, correct, wrong, blank, total:questions.length, bySource, seconds, date:new Date().toISOString()};
   if (!state.saved) {
     store(simuladoResultsKey, [result, ...simuladoHistory()].slice(0,100));
     state.saved = true;
@@ -443,7 +527,7 @@ function renderSimuladoResult() {
   }).join('');
   main.innerHTML = `<div class="page simulado-result-page">
     ${crumb([{label:'Início',href:'#inicio'},{label:'Simulados',href:'#simulados'},{label:simulado.title},{label:'Resultado'}])}
-    <header class="simulado-result-head"><div><span class="eyebrow">RESULTADO · ${esc(area.full)}</span><h1>${result.correct} <small>/ ${result.total}</small></h1><p>${percentage}% de acertos · ${esc(simulado.title)}</p></div><div class="result-stats"><div class="result-stat is-correct"><strong>${result.correct}</strong><span>acertos</span></div><div class="result-stat is-wrong"><strong>${result.wrong}</strong><span>erros</span></div><div class="result-stat"><strong>${result.blank}</strong><span>em branco</span></div></div></header>
+    <header class="simulado-result-head"><div><span class="eyebrow">RESULTADO · ${esc(area.full)}</span><h1>${result.correct} <small>/ ${result.total}</small></h1><p>${percentage}% de acertos · ${esc(simulado.title)}</p></div><div class="result-stats"><div class="result-stat is-correct"><strong>${result.correct}</strong><span>acertos</span></div><div class="result-stat is-wrong"><strong>${result.wrong}</strong><span>erros</span></div><div class="result-stat"><strong>${result.blank}</strong><span>em branco</span></div>${result.seconds ? `<div class="result-stat is-time"><strong>${formatDuration(result.seconds)}</strong><span>tempo</span></div>` : ''}</div></header>
     <div class="result-bar" aria-hidden="true"><span class="is-correct" style="width:${result.correct/result.total*100}%"></span><span class="is-wrong" style="width:${result.wrong/result.total*100}%"></span><span class="is-blank" style="width:${result.blank/result.total*100}%"></span></div>
     <div class="result-summary"><section><h2>Desempenho por fonte</h2><div class="source-breakdown">${sourceRows}</div><h2 style="margin-top:26px">O que este simulado cobriu</h2><p class="result-hint">${simulado.area === 'linguagens' ? `Português, Literatura, Inglês e Artes — ${simulado.mix.Linguagens || simulado.questionIds.length} questões` : Object.entries(simulado.mix).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'pt-BR')).map(([subject, count]) => `${esc(subject)} ${count}`).join(' · ')}. Cada questão traz a prova, o ano e o número original; confira o gabarito oficial no link da fonte.</p></section><aside class="result-actions"><span class="eyebrow">CONTINUAR</span><p>Refaça este simulado ou escolha outro da área. Seu histórico fica salvo neste aparelho.</p><button type="button" class="button button-dark" id="simuladoRedo">Refazer simulado</button><a class="button button-outline" href="#simulados">Voltar aos simulados</a><a class="text-link" href="#simulados">Ver histórico completo →</a></aside></div>
     <h2>Correção questão a questão</h2>
@@ -461,7 +545,7 @@ function navigate() {
   lessonTab='article';
   const route=parseRoute();
   if (route.view !== 'simulado') quiz=null;
-  if (route.view !== 'simulado-run') activeSimulado=null;
+  if (route.view !== 'simulado-run') { activeSimulado=null; stopSimuladoClock(); }
   document.querySelectorAll('[data-nav]').forEach(link=>{const active=route.view==='inicio'?'inicio':route.view==='checklist'?'checklist':route.view==='simulados'||route.view==='simulado-run'?'simulados':'materias';if(link.dataset.nav===active)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');});
   if(route.view==='inicio')renderHome();
   else if(route.view==='materias'||route.view==='checklist')renderCatalog(route.view==='checklist');
@@ -481,6 +565,14 @@ document.addEventListener('click', event => {if(event.defaultPrevented)return;co
 window.addEventListener('beforeunload',event=>{if((quiz&&!quiz.finished)||(activeSimulado&&!activeSimulado.finished)){event.preventDefault();event.returnValue='';}});
 document.querySelector('.skip-link').addEventListener('click', event=>{event.preventDefault();main.focus();});
 document.querySelectorAll('.main-nav a').forEach(link=>link.addEventListener('click', event=>{if(link.hash===location.hash && !quiz && !activeSimulado){event.preventDefault();searchText='';navigate();}}));
+document.addEventListener('visibilitychange', () => {
+  const timer = activeSimulado?.timer;
+  if (!document.hidden || !timer?.running) return;
+  timer.elapsed = simuladoElapsed(timer); timer.running = false; timer.since = null;
+  stopSimuladoClock();
+  updateSimuladoTimerUI();
+  setSimuladoMessage('Cronômetro pausado enquanto você esteve fora.');
+});
 window.addEventListener('hashchange',navigate);
 window.addEventListener('storage',event=>{if(event.key===progressKey){const value=readJSON(progressKey,[]);completed.clear();if(Array.isArray(value))value.filter(item=>typeof item==='string').forEach(item=>completed.add(item));if(!quiz && !activeSimulado)navigate();}});
 const installButton=document.querySelector('#installButton');
