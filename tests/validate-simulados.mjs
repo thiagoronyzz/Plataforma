@@ -1,9 +1,19 @@
-// Validação estrutural dos 40 simulados oficiais.
+// Validação estrutural e de integridade dos 40 simulados oficiais.
+// Além da estrutura, garante que nenhuma questão chegue à tela sem o texto
+// de apoio de que depende (comando órfão, contexto só com a fonte, etc.).
 // Uso: node tests/validate-simulados.mjs
 import assert from 'node:assert/strict';
 import {simulados, simuladoQuestions, simuladoAreas, simuladoMeta} from '../simulados-data.js';
 
 const areas = new Map(simuladoAreas.map(area => [area.id, area]));
+const CITATION_ONLY = /^(dispon[íi]vel em|acesso em|fonte\s*:|www\.|https?:\/\/|\(?\s*adaptado|\(?\s*fragmento|\[\.\.\.\]|…|\.\.\.)/i;
+// Retomadas que só fazem sentido se houver um texto de apoio antes.
+const DANGLING = /(?:de acordo com (?:o|a|os|as)|com base (?:no|na|nos|nas)|segundo o texto|conforme (?:o|a)|nesse|nessa|nesses|nessas|desse|dessa|desses|dessas|esse|essa|esses|essas|cada morador|seu objetivo)\b/i;
+
+function onlyCitation(context) {
+  const paragraphs = context.split(/\n{2,}/).map(part => part.trim()).filter(Boolean);
+  return paragraphs.length === 1 && context.length <= 220 && CITATION_ONLY.test(paragraphs[0]);
+}
 const allIds = new Set();
 const fullTexts = new Map();
 let enem = 0;
@@ -53,11 +63,32 @@ for (const simulado of simulados) {
     assert.match(question.source.label, new RegExp(`${question.source.exam} ${question.source.year}`), `${id}: rótulo sem exame/ano`);
     assert.match(question.source.display, new RegExp(`Q${question.source.number}`), `${id}: display sem número`);
     assert.match(question.source.url, /^https:\/\//, `${id}: URL de fonte inválida`);
-    assert.ok((question.context || question.statement || '').trim().length >= 20, `${id}: enunciado muito curto`);
+    const context = (question.context || '').trim();
+    const statement = (question.statement || '').trim();
+    assert.ok(statement.length > 0, `${id}: comando vazio (só sobrou o texto de apoio)`);
+    assert.ok(context.length + statement.length >= 80, `${id}: enunciado muito curto`);
+    assert.ok(!/\.\.\.$|…$/.test(statement), `${id}: comando termina em reticências`);
+    assert.ok(!onlyCitation(context), `${id}: contexto só com a fonte, sem o texto de apoio`);
+    const rawText = [context, statement, ...question.alternatives.map(item => item.text)].join(' ');
+    assert.ok(!/[_^]\{/.test(rawText), `${id}: sobra de LaTeX no texto`);
+    assert.equal((rawText.match(/\{/g) || []).length, (rawText.match(/\}/g) || []).length, `${id}: chaves desbalanceadas`);
+    if (question.source.exam === 'ENEM' && !context) {
+      // Sem contexto, o comando precisa trazer os dados: não pode começar com
+      // uma retomada ("esse morador", "com base nas informações") nem ser curto
+      // demais para se sustentar sozinho.
+      assert.ok(!(statement.length < 220 && DANGLING.test(statement.slice(0, 120))), `${id}: comando retoma um texto que não veio`);
+      assert.ok(!(statement.length < 150 && !/\d/.test(statement)), `${id}: comando curto e sem dados`);
+    }
     assert.ok(Array.isArray(question.alternatives) && question.alternatives.length === 5, `${id}: deve ter 5 alternativas`);
     assert.deepEqual(question.alternatives.map(item => item.letter), ['A', 'B', 'C', 'D', 'E'], `${id}: letras fora de ordem`);
     assert.ok(question.alternatives.some(item => item.letter === question.answer), `${id}: gabarito não está entre as alternativas`);
     assert.ok(question.alternatives.every(item => item.text.trim().length > 0), `${id}: alternativa vazia`);
+    for (const alternative of question.alternatives) {
+      const text = alternative.text.trim();
+      assert.ok(!/\.[ ]+[A-E]$/.test(text), `${id}: alternativa ${alternative.letter} termina com letra solta`);
+      assert.ok(!/,$/.test(text), `${id}: alternativa ${alternative.letter} cortada por vírgula`);
+      assert.ok(!/\b(\p{L}{3,})\s+\1\b/iu.test(text), `${id}: alternativa ${alternative.letter} repete palavra`);
+    }
     assert.equal(new Set(question.alternatives.map(item => item.text.trim().toLocaleLowerCase('pt-BR'))).size, 5, `${id}: alternativas repetidas`);
     assert.ok(!/\[TODO\]|\{\{|\}\}/i.test(`${question.context} ${question.statement} ${question.alternatives.map(item => item.text).join(' ')}`), `${id}: marcador de rascunho`);
     assert.ok(!/!\[[^\]]*\]\(/.test(question.context + question.statement), `${id}: imagem markdown no enunciado`);
@@ -74,4 +105,6 @@ assert.equal(enem + uea, 1000, 'Todas as questões devem ter fonte');
 assert.equal(enem, simulados.reduce((total, simulado) => total + simulado.sources.ENEM, 0), 'Total ENEM divergente');
 assert.equal(uea, simulados.reduce((total, simulado) => total + simulado.sources.UEA, 0), 'Total UEA divergente');
 assert.ok(enem >= 800 && uea >= 150, 'Distribuição inesperada de fontes');
+const withContext = Object.values(simuladoQuestions).filter(question => (question.context || '').trim().length > 0);
+assert.ok(withContext.length >= 850, `Poucas questões com texto de apoio: ${withContext.length}`);
 console.log(`OK: ${simulados.length} simulados, ${allIds.size} questões únicas, ${enem} ENEM, ${uea} UEA`);

@@ -44,8 +44,8 @@ O banco (`simulados-data.js`) reúne **1.000 questões de provas oficiais**, man
 
 | Prova | Questões | Período |
 | --- | --- | --- |
-| ENEM | 830 | 2009–2026 |
-| UEA (Universidade do Estado do Amazonas) | 170 | 2013–2026 |
+| ENEM | 814 | 2009–2023 |
+| UEA (Universidade do Estado do Amazonas) | 186 | 2013–2026 |
 
 Cada questão guarda prova, ano, número, área e link para a página oficial de provas e gabaritos. As questões **não** foram
 escritas por este projeto — os enunciados, alternativas, gabaritos e textos de apoio pertencem aos respectivos exames.
@@ -57,7 +57,11 @@ Pontos de atenção registrados de forma transparente:
 - as provas do ENEM são documentos oficiais de uma autarquia federal, e o uso educacional com citação é a prática corrente;
 - a prova da UEA é de uma universidade estadual e **não** tem licença de reuso declarada — é o item de maior atenção do
   acervo;
-- nenhuma imagem de prova é redistribuída: o banco guarda apenas o texto.
+- nenhuma imagem de prova é redistribuída: o banco guarda apenas o texto;
+- por causa disso, itens cuja resolução dependia de uma imagem ou de um texto de apoio que não existe nas
+  bases transcritas foram **substituídos** por outra questão oficial completa da mesma área — nunca
+  reescritos nem completados com texto autoral. A lista com o motivo de cada troca está em
+  `scripts/build-simulados.py` (`INCOMPLETE_IDS`).
 
 O uso pretendido é educacional e não comercial. Pedidos de titular de direitos são atendidos com prioridade, incluindo a
 remoção do item (ver "Correções, créditos e remoção").
