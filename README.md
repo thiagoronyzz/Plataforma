@@ -17,14 +17,16 @@ Marcas e nomes eventualmente citados pertencem aos seus titulares e aparecem ape
 
 ## Dados dos simulados
 
-O arquivo `simulados-data.js` é gerado por `scripts/build-simulados.py` e não deve ser editado à mão. O banco não é autoral: reúne 1.000 questões de provas oficiais do ENEM (830, de 2009 a 2026) e da UEA (170, de 2013 a 2026), mantidas na íntegra e com a fonte em cada item — ver [NOTICE.md](NOTICE.md). O gerador é determinístico (`SEED=20261209`) e recusa bases incompletas: ele verifica 40 simulados, 25 questões por simulado e 1.000 IDs únicos.
+O arquivo `simulados-data.js` é gerado por `scripts/build-simulados.py` e não deve ser editado à mão. O banco não é autoral: reúne 1.000 questões de provas oficiais do ENEM (814, de 2009 a 2023) e da UEA (186, de 2013 a 2026), mantidas na íntegra e com a fonte em cada item — ver [NOTICE.md](NOTICE.md). O gerador é determinístico (`SEED=20261209`) e recusa bases incompletas: ele verifica 40 simulados, 25 questões por simulado e 1.000 IDs únicos.
+
+Antes de montar as provas, o gerador confere se cada item tem tudo o que o aluno precisa na tela. Questões em que a base perdeu o texto de apoio (sobrou só o comando, do tipo “esse morador”, ou só a fonte do cartum) são trocadas por outra questão oficial completa da mesma área e matéria — a lista de itens afastados fica em `INCOMPLETE_IDS`, com o motivo de cada um. `tests/validate-simulados.mjs` repetiu a checagem de integridade, então uma questão sem apoio não volta ao banco.
 
 As questões vêm de provas oficiais já transcritas, sem criação de itens pela plataforma:
 
 - **ENEM 2009–2023**: base [desafio_enem](https://github.com/Alexsantossp71/desafio_enem), que transcreve as provas e os gabaritos do INEP, complementada pela base normalizada do projeto [plataforma-enem-uerj](https://github.com/leandroab07/plataforma-enem-uerj), usada também para os rótulos de matéria.
 - **UEA 2013–2026 (Prova Geral)**: banco [vestibulares-banco-de-questoes](https://github.com/codespearhead/vestibulares-banco-de-questoes), com os gabaritos dos cadernos oficiais.
 - Os links de fonte de cada questão apontam para a página oficial do INEP ou para a página indicada no caderno da UEA.
-- Dois erros de transcrição das bases foram conferidos nas provas oficiais e corrigidos no gerador: a alternativa C da questão 73 do ENEM 2018 e a alternativa E da questão 69 da UEA 2014.
+- Erros de transcrição das bases foram conferidos nas provas oficiais e corrigidos no gerador (alternativas C/73 do ENEM 2018, E/69 da UEA 2014, C/37 e E/39 do ENEM 2023, A/25 do ENEM 2010 e A/B/E da questão 137 do ENEM 2019, que trazia o expoente em LaTeX duplicado).
 
 Para regenerar, clone as bases e rode:
 

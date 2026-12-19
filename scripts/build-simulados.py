@@ -61,7 +61,65 @@ UEA_URL = 'https://www.uea.edu.br/'
 ALTERNATIVE_FIXES = {
     'enem-2018-073': {'C': 'Emprego de armamentos sofisticados.'},
     'uea-2014-069': {'E': 'F/3'},
+    # A base colou o início da alternativa seguinte ("D") no fim desta.
+    'enem-2011-037': {'C': 'Ampliação da oferta de empregos nesse tipo de ambiente produtivo.'},
+    # Alternativas da mesma questão terminam com ponto; esta veio sem.
+    'enem-2023-039': {'E': 'Divulgação de plataformas para a criação de petição.'},
+    # A base colou o LaTeX e a versão convertida do mesmo expoente.
+    'enem-2019-137': {
+        'A': 'Qualquer valor acima de 10⁻⁸.',
+        'B': 'Qualquer valor positivo inferior a 10⁻⁷.',
+        'E': 'Valores maiores que 10⁻⁸ e menores que 10⁻⁷.',
+    },
+    # A base trocou o ponto final da alternativa por vírgula.
+    'enem-2010-025': {'A': 'A decadência do império britânico, em razão do contrabando de produtos ingleses através dos portos brasileiros.'},
 }
+
+# Itens que as bases guardam sem o texto de apoio (só o comando sobrou), o que
+# deixa a questão insolúvel na tela. Foram conferidos um a um: em todos o
+# enunciado começa com uma retomada ("esse morador", "desses corpos") ou pede um
+# valor sem apresentar dado nenhum. Eles saem do banco e são substituídos por
+# outra questão oficial completa da mesma área.
+INCOMPLETE_IDS = {
+    'enem-2011-030',  # comando repetiu o início do texto e a pergunta se perdeu
+    'enem-2012-138',  # "um deles levou 50 laranjas..." — sem o texto inicial
+    'enem-2013-139',  # comando órfão: água desperdiçada
+    'enem-2014-152',  # "essa campanha" sem campanha
+    'enem-2014-171',  # "no caso de carga máxima" sem a carga
+    'enem-2014-175',  # intervalo de P sem definir P
+    'enem-2014-180',  # "o executivo" sem o enunciado
+    'enem-2015-137',  # tampo/raio sem a figura e as medidas
+    'enem-2015-141',  # volume da mistura sem a embalagem
+    'enem-2015-146',  # cisterna sem os dados
+    'enem-2015-149',  # troféu sem a planificação
+    'enem-2015-152',  # P(t) sem a tabela de produção
+    'enem-2015-156',  # prestação sem o contrato
+    'enem-2015-168',  # entrevistador sem o contexto
+    'enem-2015-173',  # lentes sem a tabela da loja
+    'enem-2015-178',  # reservatório sem o consumo da família
+    'enem-2016-084',  # bandejas de alumínio/plástico sem o experimento
+    'enem-2016-137',  # desenho impresso sem as medidas
+    'enem-2016-146',  # picolés sem o texto de apoio
+    'enem-2016-156',  # policiais sem o evento
+    'enem-2016-159',  # vacinas sem as condições
+    'enem-2016-160',  # liga metálica sem a tabela
+    'enem-2016-163',  # densidades sem os corpos
+    'enem-2016-175',  # polígonos sem a figura do artista
+    'enem-2017-179',  # probabilidade de atraso sem a tabela
+    'enem-2017-180',  # piscina sem o escoamento
+    'enem-2023-142',  # reservatório sem o consumo de cada morador
+    'enem-2023-005',  # cartum sem a imagem (só a fonte sobrou)
+}
+
+ROMAN_ONLY = re.compile(r'^[IVX]{1,4}\.?$')
+
+# Retomadas que só fazem sentido com um texto de apoio antes.
+DANGLING_RE = re.compile(
+    r'(de acordo com (o|a|os|as)\b|com base (no|na|nos|nas)\b|segundo o texto|conforme (o|a)\b|'
+    r'nesse\b|nessa\b|nesses\b|nessas\b|desse\b|dessa\b|desses\b|dessas\b|esse\b|essa\b|'
+    r'esses\b|essas\b|dessa forma|essas condições|cada morador|seu objetivo)',
+    re.I,
+)
 
 AREAS = {
     'linguagens': {
@@ -198,6 +256,88 @@ def split_enem_text(text: str):
                 if len(before) >= 40:
                     return before, after
     return text, ''
+
+
+CITATION_START_RE = re.compile(
+    r'^(dispon[íi]vel em|acesso em|fonte\s*:|www\.|https?://|\(?\s*adaptado|\(?\s*fragmento|'
+    r'\[\.\.\.\]|…|\.\.\.)',
+    re.I,
+)
+
+
+def is_citation_only(context: str) -> bool:
+    """Contexto que sobrou só com a fonte (a imagem/texto de apoio não veio)."""
+    paragraphs = [p.strip() for p in re.split(r'\n{2,}', context or '') if p.strip()]
+    if not paragraphs:
+        return False
+    if len(paragraphs) > 1:
+        return False
+    only = paragraphs[0]
+    if len(only) > 220:
+        return False
+    return bool(CITATION_START_RE.match(only))
+
+
+def is_complete(item) -> bool:
+    """Questão com tudo o que o aluno precisa para responder na tela."""
+    if item['id'] in INCOMPLETE_IDS:
+        return False
+    context = (item.get('context') or '').strip()
+    statement = (item.get('statement') or '').strip()
+    if not statement:
+        return False
+    if '![' in context + statement or 'broken-image' in context + statement:
+        return False
+    if context and is_citation_only(context):
+        return False
+    if all(ROMAN_ONLY.match(option['text'].strip()) for option in item['alternatives']):
+        # Alternativas do tipo I a V só funcionam se o texto de apoio listar as
+        # opções; sem a lista, a questão fica sem como ser resolvida.
+        if 'II' not in context + statement:
+            return False
+    raw = ' '.join([context, statement] + [option['text'] for option in item['alternatives']])
+    # Sobra de LaTeX/transcrição quebrada (ex.: "b_{ij} = {1, se i ≠ j; 3, se i = j]").
+    if re.search(r'[_^]\{', raw) or raw.count('{') != raw.count('}'):
+        return False
+    if item.get('exam') == 'ENEM' and not context:
+        # ENEM sem texto de apoio só funciona quando o comando se sustenta
+        # sozinho (traz os dados). Caso contrário falta o enunciado.
+        if len(statement) < 220 and DANGLING_RE.search(statement[:120]):
+            return False
+        if len(statement) < 150 and not re.search(r'\d', statement):
+            return False
+    return True
+
+
+def repair_incomplete(selections, pools, log):
+    """Troca questões sem texto de apoio por outra oficial completa da área."""
+    used = {item['id'] for items in selections.values() for item in items}
+    used_contexts = {item['contextKey'] for items in selections.values() for item in items}
+    for key in sorted(selections):
+        items = selections[key]
+        for index, item in enumerate(items):
+            if is_complete(item):
+                continue
+            candidates = [
+                candidate for candidate in pools.get(item['area'], [])
+                if candidate['id'] not in used
+                and candidate['contextKey'] not in used_contexts
+                and is_complete(candidate)
+            ]
+            candidates.sort(key=lambda c: (
+                c['exam'] != item['exam'],
+                c.get('subject') != item.get('subject'),
+                abs(c['year'] - item['year']),
+                c['id'],
+            ))
+            if not candidates:
+                raise RuntimeError(f'Sem substituta completa para {item["id"]} em {key}')
+            replacement = candidates[0]
+            items[index] = replacement
+            used.add(replacement['id'])
+            used_contexts.add(replacement['contextKey'])
+            log.append((key, item['id'], replacement['id']))
+    return log
 
 
 def apply_alternative_fixes(items):
@@ -581,6 +721,17 @@ def main():
         selections[key] += e_picker('matematica').take(19, contexts)
         selections[key] += u_picker('matematica').take(6, contexts)
 
+    # Questões cujo texto de apoio não veio nas bases não entram na prova:
+    # são trocadas por outra questão oficial completa da mesma área.
+    all_pools = defaultdict(list)
+    for item in enem + uea:
+        all_pools[item['area']].append(item)
+    replacements = repair_incomplete(selections, all_pools, [])
+    if replacements:
+        print('Questões substituídas por falta de texto de apoio:', len(replacements))
+        for key, old, new in replacements:
+            print(f'  {key}: {old} -> {new}')
+
     bank = {}
     simulados = []
     for area in ('linguagens', 'humanas', 'natureza', 'matematica'):
@@ -589,6 +740,9 @@ def main():
             questions = selections[key]
             if len(questions) != 25:
                 raise RuntimeError(f'{key}: {len(questions)} questões')
+            broken = [item['id'] for item in questions if not is_complete(item)]
+            if broken:
+                raise RuntimeError(f'{key}: questões sem texto de apoio: {broken}')
             rng.shuffle(questions)
             sources = Counter(item['exam'] for item in questions)
             mix = Counter(item['subject'] for item in questions if item['subject'])
