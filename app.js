@@ -84,7 +84,7 @@ function renderHome() {
   main.innerHTML = `<div class="page home-page"><section class="home-intro"><div><h1>Estudo para ENEM<br>e vestibulares<span>.</span></h1><p>Encontre matérias, aulas e exercícios em um só lugar.</p><a href="#materias" class="button button-light">Explorar matérias <span aria-hidden="true">→</span></a></div><div class="intro-number" aria-hidden="true"><span>SEU PROGRESSO</span><strong>${currentCount()}<small> / ${allTopics.length}</small></strong><p>subtópicos marcados</p></div></section>
   ${recent ? `<section class="resume-strip"><div><span class="eyebrow">CONTINUAR ESTUDANDO</span><h2>${esc(recent.topic)}</h2><p>${esc(recent.subject.name)} / ${esc(recent.theme.title)}</p></div><a class="text-link" href="${lessonLink(recent.subject,recent.theme,recent.topic)}">Retomar aula →</a></section>` : ''}
   <form id="homeSearch" class="home-search" role="search"><label for="homeSearchInput">Buscar no programa</label><div class="search-input"><span aria-hidden="true">⌕</span><input id="homeSearchInput" type="search" placeholder="Busque uma matéria, tema ou subtópico" autocomplete="off"><button type="submit">Buscar →</button></div></form>
-  <section class="simulado-cta"><div><span class="eyebrow">SIMULADOS</span><h2>40 simulados com questões oficiais</h2><p>1.000 questões de ENEM e UEA, com gabarito, fonte e correção ao final.</p></div><a class="button" href="#simulados">Ver simulados <span aria-hidden="true">→</span></a></section>
+  <section class="simulado-cta"><div><span class="eyebrow">SIMULADOS</span><h2>${simuladoMeta.totalSimulados} simulados com questões oficiais</h2><p>${simuladoMeta.totalQuestions.toLocaleString('pt-BR')} questões de ${simuladoExamsSentence()}, com gabarito, fonte e correção ao final.</p></div><a class="button" href="#simulados">Ver simulados <span aria-hidden="true">→</span></a></section>
   <section class="home-grid"><div><div class="section-title"><div><span class="eyebrow">PROGRAMA DE ESTUDOS</span><h2>Matérias</h2></div><a class="text-link" href="#materias">Ver todas →</a></div><div class="subject-list">${subjects.map(subjectRow).join('')}</div></div>
   <aside class="home-aside"><span class="eyebrow">DISPONÍVEL AGORA</span><h2>Aulas publicadas</h2><p>As ${published.length} aulas já têm explicação, exercícios e revisão. Escolha uma matéria para começar.</p><div class="available-list">${subjects.map(item => {const count = published.filter(entry => entry.subject === item).length; return count ? `<a href="${subjectLink(item)}"><strong>${esc(item.name)}</strong><small>${count} aulas</small></a>` : '';}).join('')}</div><a class="text-link aside-link" href="#materias">Ver todas as aulas →</a></aside></section></div>`;
   main.querySelector('#homeSearch').addEventListener('submit', event => {event.preventDefault();searchText=main.querySelector('#homeSearchInput').value;location.hash='#materias';});
@@ -177,7 +177,9 @@ function finishQuiz() {
   quiz.finished=true;
   main.innerHTML=`<div class="page quiz-page">${crumb([{label:subject.name,href:subjectLink(subject)},{label:theme.title,href:themeLink(subject,theme)},{label:'Resultado'}])}<div class="result-header"><span class="eyebrow">RESULTADO · ${items.length===theme.topics.length?'SIMULADO':'SIMULADO PARCIAL'}</span><h1>${score.toFixed(1).replace('.',',')} <small>/ 10</small></h1><p>${correct} de ${questions.length} questões corretas · ${items.length} de ${theme.topics.length} subtópicos avaliados</p>${items.length<theme.topics.length?'<p>Este resultado não representa os subtópicos ainda sem questões.</p>':''}<a class="button button-outline" href="${themeLink(subject,theme)}">Voltar ao tema</a></div><h2>Correção comentada</h2>${questions.map((q,i)=>`<article class="result-item"><span class="eyebrow">${esc(items[i].topic)} · ${answers[i]===q.answer?'ACERTOU':'ERROU'}</span><h3>${esc(q.question)}</h3><p>Sua resposta: ${String.fromCharCode(65+answers[i])} · ${esc(q.options[answers[i]])}</p><p>Gabarito: ${String.fromCharCode(65+q.answer)} · ${esc(q.options[q.answer])}</p><div class="practice-feedback">${esc(q.explanation)}</div></article>`).join('')}</div>`;
 }
-const simuladoSourceOrder = ['ENEM', 'UEA'];
+const simuladoSourceOrder = ['ENEM', 'UEA', 'FUVEST'];
+const listagem = items => items.length < 3 ? items.join(' e ') : `${items.slice(0, -1).join(', ')} e ${items[items.length - 1]}`;
+const simuladoExamsSentence = () => listagem(simuladoMeta.sources.map(source => source.exam));
 const simuladoArea = simulado => simuladoAreaMap[simulado.area];
 const simuladoPath = simulado => `#simulado/${encodeURIComponent(simulado.id)}`;
 const simuladoSourceSummary = simulado => simuladoSourceOrder.filter(exam => simulado.sources[exam]).map(exam => `${simulado.sources[exam]} ${exam}`).join(' + ');
@@ -262,15 +264,15 @@ function renderSimulados() {
   const totalQuestions = simuladoMeta.totalQuestions.toLocaleString('pt-BR');
   main.innerHTML = `<div class="page simulados-page">
     ${crumb([{label:'Início',href:'#inicio'},{label:'Simulados'}])}
-    ${pageHead('BANCO DE PROVAS OFICIAIS','Simulados','40 simulados de 25 questões para treinar no ritmo da prova. Todo o conteúdo vem de provas oficiais, com a fonte em cada questão.')}
+    ${pageHead('BANCO DE PROVAS OFICIAIS','Simulados',`${simuladoMeta.totalSimulados} simulados de ${simuladoMeta.questionsPerSimulado} questões para treinar no ritmo da prova. Todo o conteúdo vem de provas oficiais, com a fonte em cada questão.`)}
     <section class="simulado-overview">
       <div class="simulado-stats">
         <div class="simulado-stat"><strong>${simuladoMeta.totalSimulados}</strong><span>simulados</span></div>
         <div class="simulado-stat"><strong>${totalQuestions}</strong><span>questões oficiais</span></div>
-        <div class="simulado-stat"><strong>${simuladoAreas.length}</strong><span>áreas do ENEM</span></div>
+        <div class="simulado-stat"><strong>${simuladoMeta.sources.length}</strong><span>bancas e vestibulares</span></div>
         <div class="simulado-stat"><strong>${simuladoMeta.questionsPerSimulado}</strong><span>questões por prova</span></div>
       </div>
-      <p class="simulado-overview-note"><strong>Sem questões inventadas.</strong> Os itens são transcritos de provas oficiais de ENEM (${esc(simuladoMeta.sources[0].years)}) e UEA (${esc(simuladoMeta.sources[1].years)}). Cada questão mostra a prova, o ano, a área e o número original.</p>
+      <p class="simulado-overview-note"><strong>Sem questões inventadas.</strong> Os itens são transcritos de provas oficiais de ${listagem(simuladoMeta.sources.map(source => `${esc(source.exam)} (${esc(source.years)})`))}. Cada questão mostra a prova, o ano, a área e o número original.</p>
     </section>
     <div class="simulado-filter" role="group" aria-label="Filtrar simulados por área">
       <button type="button" data-area="todas" aria-pressed="${simuladoFilter==='todas'}">Todas <span>${simulados.length}</span></button>
@@ -285,7 +287,7 @@ function renderSimulados() {
         return `<li><div><strong>${esc(itemSimulado.title)}</strong><small>${esc(simuladoDate(item.date))} · ${item.correct} acertos · ${item.wrong} erros${item.blank ? ` · ${item.blank} em branco` : ''}${item.seconds ? ` · ${formatDuration(item.seconds)}` : ''}</small></div><span class="history-score">${item.correct}/${item.total}</span><a class="text-link" href="${simuladoPath(itemSimulado)}" aria-label="Refazer ${esc(itemSimulado.title)}">Refazer →</a></li>`;
       }).join('')}</ul>` : '<p class="empty-inline">Nenhum simulado concluído ainda. Escolha um acima para começar.</p>'}
     </section>
-    <p class="simulado-footnote">As quatro áreas reúnem as 9 matérias objetivas do programa: Linguagens (Português, Literatura, Inglês e Artes), Humanas (História, Geografia, Filosofia e Sociologia), Natureza (Biologia, Química e Física) e Matemática. Redação não entra nos simulados objetivos porque não há gabarito de acertos e erros para uma proposta de redação.</p>
+    <p class="simulado-footnote">As quatro áreas do ENEM reúnem as 9 matérias objetivas do programa: Linguagens (Português, Literatura, Inglês e Artes), Humanas (História, Geografia, Filosofia e Sociologia), Natureza (Biologia, Química e Física) e Matemática. Os simulados da FUVEST seguem a 1ª fase da prova, com questões de todas as matérias — inclusive as provas e os simulados oficiais publicados pela própria FUVEST. Os simulados gerais misturam as três bancas numa prova de 25 questões, como um dia de prova completo. Redação não entra nos simulados objetivos porque não há gabarito de acertos e erros para uma proposta de redação.</p>
   </div>`;
   main.querySelectorAll('[data-area]').forEach(button => button.addEventListener('click', () => {
     simuladoFilter = button.dataset.area;

@@ -29,6 +29,10 @@ Depois:
     python3 scripts/build-simulados.py
 
 O resultado é determinístico para a mesma semente e as mesmas bases.
+
+Esta é a primeira etapa: o arquivo gerado aqui traz ENEM e UEA. A FUVEST entra
+depois, por `scripts/build-fuvest-simulados.py`, que lê este mesmo arquivo e
+acrescenta a fatia dela (rodar esta etapa de novo apaga a FUVEST).
 """
 
 from __future__ import annotations
@@ -109,6 +113,7 @@ INCOMPLETE_IDS = {
     'enem-2017-180',  # piscina sem o escoamento
     'enem-2023-142',  # reservatório sem o consumo de cada morador
     'enem-2023-005',  # cartum sem a imagem (só a fonte sobrou)
+    'enem-2021-008',  # alternativa A com "vida vida" (transcrição repetiu a palavra)
 }
 
 ROMAN_ONLY = re.compile(r'^[IVX]{1,4}\.?$')
@@ -142,7 +147,23 @@ AREAS = {
         'subjects': ['Matemática'], 'tone': 'navy', 'icon': '∑',
         'description': 'Raciocínio quantitativo, álgebra, geometria, estatística e resolução de problemas.',
     },
+    'geral': {
+        'id': 'geral', 'label': 'Geral', 'full': 'Simulado geral · todas as matérias',
+        'subjects': [
+            'Português', 'Literatura', 'Inglês', 'Artes', 'História', 'Geografia',
+            'Filosofia', 'Sociologia', 'Biologia', 'Química', 'Física', 'Matemática',
+        ],
+        'tone': 'sand', 'icon': '◇',
+        'description': 'Questões de todas as matérias e das três bancas misturadas, no formato de uma prova completa.',
+    },
 }
+
+# Como o simulado geral se distribui: uma prova inteira, de todas as matérias.
+GERAL_MIX = {
+    'Linguagens': 6, 'História': 4, 'Geografia': 3, 'Filosofia': 1, 'Sociologia': 2,
+    'Biologia': 3, 'Química': 2, 'Física': 2, 'Matemática': 2,
+}
+GERAL_COUNT = 10
 
 AREA_FOR_ENEM = {
     'linguagens': 'linguagens',
@@ -534,15 +555,28 @@ def uea_has_image(question):
     return False
 
 
-def load_uea(index):
+def load_uea(index, variant='Geral'):
+    """Carrega a Prova Geral ou as Provas Específicas (ex.: Biológicas) da UEA."""
     out = []
     seen = set()
-    for path in sorted(glob.glob(os.path.join(UEA_DIR, '*Geral*.json'))):
+    pattern = '*Geral*.json' if variant == 'Geral' else '*Específicas*.json'
+    for path in sorted(glob.glob(os.path.join(UEA_DIR, pattern))):
         name = os.path.basename(path)[:-5]
         match = re.search(r'UEA-Macro-(\d{4})-Geral', name)
+        if variant != 'Geral':
+            match = re.search(r'UEA-Macro-(\d{4})-(Específicas-[A-Za-zÀ-ÿ]+)', name)
         if not match:
             continue
         year = int(match.group(1))
+        if variant == 'Geral':
+            source_label = f'UEA {year} · Prova Geral'
+            source_display = f'UEA {year} · Geral · Q{{number}}'
+            id_prefix = f'uea-{year}'
+        else:
+            specific = match.group(2).split('-')[-1]
+            source_label = f'UEA {year} · Prova Específica ({specific})'
+            source_display = f'UEA {year} · Específica · Q{{number}}'
+            id_prefix = f'uea-{year}-esp'
         with open(path, encoding='utf-8') as handle:
             exam = json.load(handle)
         source_url = exam.get('fonte') or UEA_URL
@@ -581,11 +615,11 @@ def load_uea(index):
             seen.add(key)
             number = int(number_raw)
             out.append({
-                'id': f'uea-{year}-{number:03d}', 'exam': 'UEA', 'area': area['id'],
+                'id': f'{id_prefix}-{number:03d}', 'exam': 'UEA', 'area': area['id'],
                 'subject': subject, 'year': year, 'number': number,
                 'areaLabel': area['full'],
-                'sourceLabel': f'UEA {year} · Prova Geral',
-                'sourceDisplay': f'UEA {year} · Geral · Q{number}',
+                'sourceLabel': source_label,
+                'sourceDisplay': source_display.format(number=number),
                 'url': source_url,
                 'context': context, 'statement': statement,
                 'alternatives': options, 'answer': answer,
@@ -643,9 +677,11 @@ def main():
     with open(UEA_INDEX, encoding='utf-8') as handle:
         index = json.load(handle)['questoes']
     uea = apply_alternative_fixes(load_uea(index))
+    uea_esp = apply_alternative_fixes(load_uea(index, 'Específicas'))
 
     print('ENEM utilizáveis:', len(enem), Counter(item['area'] for item in enem))
     print('UEA utilizáveis:', len(uea), Counter(item['area'] for item in uea))
+    print('UEA específicas utilizáveis:', len(uea_esp), Counter(item['area'] for item in uea_esp))
     print('ENEM por matéria:', Counter(item['subject'] for item in enem if item['subject']))
     print('UEA por matéria:', Counter(item['subject'] for item in uea))
 
@@ -773,11 +809,62 @@ def main():
                 'mix': dict(mix),
             })
 
+    # Simulados gerais: 25 questões de todas as matérias, misturando as bancas.
+    # A seleção usa a sobra do banco (ENEM + UEA Geral + UEA Específicas) e nunca
+    # repete uma questão já usada acima.
+    used_ids = {item['id'] for items in selections.values() for item in items}
+    geral_pool = defaultdict(list)
+    for item in enem + uea + uea_esp:
+        if item['subject'] and item['id'] not in used_ids and is_complete(item):
+            geral_pool[item['subject']].append(item)
+    geral_rng = random.Random(SEED + 1)
+    geral_pickers = {}
+
+    def g_picker(subject):
+        if subject not in geral_pickers:
+            geral_pickers[subject] = Picker(geral_pool[subject], geral_rng)
+        return geral_pickers[subject]
+
+    for number in range(1, GERAL_COUNT + 1):
+        key = f'geral-{number:02d}'
+        questions = []
+        for subject, count in GERAL_MIX.items():
+            questions += g_picker(subject).take(count, global_contexts)
+        if len(questions) != 25:
+            raise RuntimeError(f'{key}: {len(questions)} questões')
+        rng.shuffle(questions)
+        for item in questions:
+            bank[item['id']] = {
+                'id': item['id'],
+                'area': 'geral',
+                'source': {
+                    'exam': item['exam'],
+                    'year': item['year'],
+                    'number': item['number'],
+                    'label': item['sourceLabel'],
+                    'display': item['sourceDisplay'],
+                    'url': item['url'],
+                },
+                'context': item['context'],
+                'statement': item['statement'],
+                'alternatives': item['alternatives'],
+                'answer': item['answer'],
+            }
+        simulados.append({
+            'id': key,
+            'number': number,
+            'area': 'geral',
+            'title': f"Geral · Simulado {number:02d}",
+            'questionIds': [item['id'] for item in questions],
+            'sources': dict(Counter(item['exam'] for item in questions)),
+            'mix': dict(Counter(item['subject'] for item in questions)),
+        })
+
     all_questions = [bank[qid] for simulado in simulados for qid in simulado['questionIds']]
-    if len(all_questions) != 1000 or len({q['id'] for q in all_questions}) != 1000:
-        raise RuntimeError('Esperava 1.000 questões únicas.')
-    if len(simulados) != 40:
-        raise RuntimeError('Esperava 40 simulados.')
+    if len(all_questions) != 1250 or len({q['id'] for q in all_questions}) != 1250:
+        raise RuntimeError(f'Esperava 1.250 questões únicas, achei {len(all_questions)}.')
+    if len(simulados) != 50:
+        raise RuntimeError(f'Esperava 50 simulados, achei {len(simulados)}.')
 
     enem_years = sorted({q['source']['year'] for q in all_questions if q['source']['exam'] == 'ENEM'})
     uea_years = sorted({q['source']['year'] for q in all_questions if q['source']['exam'] == 'UEA'})
@@ -800,7 +887,7 @@ def main():
                 'url': UEA_URL,
             },
         ],
-        'areas': [AREAS[a] for a in ('linguagens', 'humanas', 'natureza', 'matematica')],
+        'areas': [AREAS[a] for a in ('linguagens', 'humanas', 'natureza', 'matematica', 'geral')],
     }
 
     payload = {
@@ -824,7 +911,8 @@ def main():
     print('Anos ENEM:', enem_years)
     print('Anos UEA:', uea_years)
     print('Tamanho:', os.path.getsize(OUT), 'bytes')
-    for area in ('linguagens', 'humanas', 'natureza', 'matematica'):
+    print('Agora rode scripts/build-fuvest-simulados.py para acrescentar a FUVEST.')
+    for area in ('linguagens', 'humanas', 'natureza', 'matematica', 'geral'):
         area_sims = [s for s in simulados if s['area'] == area]
         print(area, len(area_sims), Counter(tuple(sorted(s['sources'].items())) for s in area_sims))
 

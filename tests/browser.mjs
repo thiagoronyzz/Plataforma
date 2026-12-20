@@ -815,6 +815,28 @@ try {
     await page.click('#startQuiz');await waitView('.quiz-question');
     assert.match(await text('.quiz-header'),new RegExp(`${aulas} de ${topicos} subtópicos incluídos`),`cobertura de ${temaTitulo}`);
   }
+  // Regressão do bug de celular: a grade da home precisa virar uma coluna só
+  // (um "}home-grid" sem ponto no CSS deixava a coluna de conteúdo com 0 px) e
+  // nenhuma página pode criar rolagem horizontal.
+  await page.setViewport({width:390,height:844,isMobile:true,hasTouch:true});
+  for (const hash of ['#inicio','#materias','#simulados','#tema/matematica/N%C3%BAmeros%20e%20Opera%C3%A7%C3%B5es']) {
+    await page.goto(url+hash,{waitUntil:'networkidle0'});
+    const layout = await page.evaluate(() => ({
+      scroll: document.documentElement.scrollWidth,
+      width: innerWidth,
+      homeGrid: document.querySelector('.home-grid') ? getComputedStyle(document.querySelector('.home-grid')).gridTemplateColumns.split(' ').length : null,
+      mainWidth: document.querySelector('.home-grid > div') ? document.querySelector('.home-grid > div').getBoundingClientRect().width : null,
+    }));
+    assert.ok(layout.scroll <= layout.width, `${hash} em 390px transborda: ${JSON.stringify(layout)}`);
+    if (layout.homeGrid !== null) {
+      assert.equal(layout.homeGrid, 1, `home deveria ter uma coluna no celular: ${JSON.stringify(layout)}`);
+      assert.ok(layout.mainWidth > 240, `coluna principal da home muito estreita: ${layout.mainWidth}px`);
+    }
+  }
+  await page.goto(url+'#inicio',{waitUntil:'networkidle0'});
+  const inputFont = await page.$eval('#homeSearchInput', input => parseFloat(getComputedStyle(input).fontSize));
+  assert.ok(inputFont >= 16, `campo de busca com fonte ${inputFont}px faz o iOS dar zoom`);
+
   assert.deepEqual(errors,[]);
-  console.log('Navegação, progresso legado, exercícios, simulado, busca, responsividade e offline: OK.');
+  console.log('Navegação, progresso legado, exercícios, simulado, busca, responsividade, celular e offline: OK.');
 } finally { await browser.close(); }

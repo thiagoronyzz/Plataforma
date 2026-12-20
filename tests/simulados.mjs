@@ -28,10 +28,10 @@ try {
   await page.setViewport({width:1440,height:1000});
   await page.goto(url + '#simulados', {waitUntil:'networkidle0'});
   await page.waitForSelector('.simulado-card', {visible:true});
-  assert.equal(await page.$$eval('.simulado-card', cards => cards.length), 40);
-  assert.equal(await page.$$eval('.simulado-group', groups => groups.length), 4);
-  assert.equal(await page.$$eval('.simulado-filter button', buttons => buttons.length), 5);
-  assert.match(await text('.simulado-overview'), /1\.000/);
+  assert.equal(await page.$$eval('.simulado-card', cards => cards.length), 60);
+  assert.equal(await page.$$eval('.simulado-group', groups => groups.length), 6);
+  assert.equal(await page.$$eval('.simulado-filter button', buttons => buttons.length), 7);
+  assert.match(await text('.simulado-overview'), /1\.500/);
   await noOverflow('lista');
 
   await page.click('[data-area="natureza"]');
@@ -40,7 +40,7 @@ try {
   assert.equal(await page.$$eval('.simulado-group', groups => groups.length), 1);
   await page.click('[data-area="todas"]');
   await wait(50);
-  assert.equal(await page.$$eval('.simulado-card', cards => cards.length), 40);
+  assert.equal(await page.$$eval('.simulado-card', cards => cards.length), 60);
 
   await page.click('.simulado-card a.button');
   await page.waitForSelector('.simulado-question', {visible:true});
