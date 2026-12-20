@@ -360,8 +360,14 @@ def main():
         })
 
     meta = data['simuladoMeta']
-    meta['areas'].append(AREA)
-    data['simuladoAreas'].append(AREA)
+    # A FUVEST entra antes do grupo "geral" para a tela ficar com as áreas do
+    # ENEM, o vestibular e, por último, os simulados mistos.
+    def inserir(lista):
+        indice = next((i for i, area in enumerate(lista) if area['id'] == 'geral'), len(lista))
+        lista.insert(indice, AREA)
+
+    inserir(meta['areas'])
+    inserir(data['simuladoAreas'])
     all_questions = [bank[qid] for simulado in simulados for qid in simulado['questionIds']]
     years = sorted({item['year'] for item in items})
     meta['sources'].append({

@@ -1,4 +1,4 @@
-// Validação estrutural e de integridade dos 50 simulados oficiais (ENEM, UEA e FUVEST).
+// Validação estrutural e de integridade dos 60 simulados oficiais (ENEM, UEA e FUVEST).
 // Além da estrutura, garante que nenhuma questão chegue à tela sem o texto
 // de apoio de que depende (comando órfão, contexto só com a fonte, etc.).
 // Uso: node tests/validate-simulados.mjs
@@ -20,11 +20,11 @@ let enem = 0;
 let uea = 0;
 let fuvest = 0;
 
-assert.equal(simulados.length, 50, 'Devem existir 50 simulados');
-assert.equal(simuladoMeta.totalSimulados, 50);
+assert.equal(simulados.length, 60, 'Devem existir 60 simulados');
+assert.equal(simuladoMeta.totalSimulados, 60);
 assert.equal(simuladoMeta.questionsPerSimulado, 25);
-assert.equal(simuladoMeta.totalQuestions, 1250);
-assert.equal(Object.keys(simuladoQuestions).length, 1250, 'Devem existir 1.250 questões únicas');
+assert.equal(simuladoMeta.totalQuestions, 1500);
+assert.equal(Object.keys(simuladoQuestions).length, 1500, 'Devem existir 1.500 questões únicas');
 assert.deepEqual(simuladoMeta.sources.map(source => source.exam), ['ENEM', 'UEA', 'FUVEST']);
 
 for (const area of simuladoAreas) {
@@ -53,6 +53,7 @@ for (const simulado of simulados) {
     natureza: {Biologia:8, 'Física':9, 'Química':8},
     matematica: {'Matemática':25},
     fuvest: {'Português':7, 'História':6, 'Matemática':3, 'Inglês':2, 'Química':2, 'Biologia':2, 'Geografia':2, 'Física':1},
+    geral: {'Linguagens':6, 'História':4, 'Geografia':3, 'Filosofia':1, 'Sociologia':2, 'Biologia':3, 'Química':2, 'Física':2, 'Matemática':2},
   }[simulado.area];
   assert.deepEqual(Object.fromEntries(Object.entries(simulado.mix).sort((a, b) => a[0].localeCompare(b[0], 'pt-BR'))), expectedMix, `${simulado.id}: mix de matérias inesperado`);
 
@@ -111,12 +112,12 @@ for (const simulado of simulados) {
   }
 }
 
-assert.equal(allIds.size, 1250, 'Devem existir 1.250 IDs únicos');
-assert.equal(enem + uea + fuvest, 1250, 'Todas as questões devem ter fonte');
+assert.equal(allIds.size, 1500, 'Devem existir 1.500 IDs únicos');
+assert.equal(enem + uea + fuvest, 1500, 'Todas as questões devem ter fonte');
 assert.equal(enem, simulados.reduce((total, simulado) => total + (simulado.sources.ENEM || 0), 0), 'Total ENEM divergente');
 assert.equal(uea, simulados.reduce((total, simulado) => total + (simulado.sources.UEA || 0), 0), 'Total UEA divergente');
 assert.equal(fuvest, simulados.reduce((total, simulado) => total + (simulado.sources.FUVEST || 0), 0), 'Total FUVEST divergente');
 assert.ok(enem >= 800 && uea >= 150 && fuvest >= 250, 'Distribuição inesperada de fontes');
 const withContext = Object.values(simuladoQuestions).filter(question => (question.context || '').trim().length > 0);
-assert.ok(withContext.length >= 900, `Poucas questões com texto de apoio: ${withContext.length}`);
+assert.ok(withContext.length >= 1100, `Poucas questões com texto de apoio: ${withContext.length}`);
 console.log(`OK: ${simulados.length} simulados, ${allIds.size} questões únicas, ${enem} ENEM, ${uea} UEA, ${fuvest} FUVEST`);

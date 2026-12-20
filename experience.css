@@ -195,6 +195,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .area-chip.is-peach { background: #fdefe8; color: #9d4d34; }
 .area-chip.is-sky { background: #e8f1fa; color: #2f5f8f; }
 .area-chip.is-navy { background: #e9edf7; color: #2e4a7d; }
+.area-chip.is-sand { background: #f4efe6; color: #6d5a34; }
 .simulado-card-number { color: #5f6475; font-size: 9px; font-weight: 850; letter-spacing: .08em; }
 .simulado-card h3 { margin: 12px 0 5px; font-size: 20px; letter-spacing: -.02em; }
 .simulado-card-meta { margin: 0; color: var(--muted); font-size: 12px; }
@@ -241,6 +242,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .area-pill.is-peach { background: #fdefe8; color: #9d4d34; }
 .area-pill.is-sky { background: #e8f1fa; color: #2f5f8f; }
 .area-pill.is-navy { background: #e9edf7; color: #2e4a7d; }
+.area-pill.is-sand { background: #f4efe6; color: #6d5a34; }
 .question-context { color: #3d4457; font-size: 14.5px; line-height: 1.72; overflow-wrap: anywhere; }
 .question-context p { margin: 0 0 12px; }
 .question-context p:last-child { margin-bottom: 0; }
