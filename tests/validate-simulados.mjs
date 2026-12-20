@@ -1,4 +1,4 @@
-// Validação estrutural e de integridade dos 40 simulados oficiais.
+// Validação estrutural e de integridade dos 50 simulados oficiais (ENEM, UEA e FUVEST).
 // Além da estrutura, garante que nenhuma questão chegue à tela sem o texto
 // de apoio de que depende (comando órfão, contexto só com a fonte, etc.).
 // Uso: node tests/validate-simulados.mjs
@@ -18,12 +18,14 @@ const allIds = new Set();
 const fullTexts = new Map();
 let enem = 0;
 let uea = 0;
+let fuvest = 0;
 
-assert.equal(simulados.length, 40, 'Devem existir 40 simulados');
-assert.equal(simuladoMeta.totalSimulados, 40);
+assert.equal(simulados.length, 50, 'Devem existir 50 simulados');
+assert.equal(simuladoMeta.totalSimulados, 50);
 assert.equal(simuladoMeta.questionsPerSimulado, 25);
-assert.equal(simuladoMeta.totalQuestions, 1000);
-assert.equal(Object.keys(simuladoQuestions).length, 1000, 'Devem existir 1.000 questões únicas');
+assert.equal(simuladoMeta.totalQuestions, 1250);
+assert.equal(Object.keys(simuladoQuestions).length, 1250, 'Devem existir 1.250 questões únicas');
+assert.deepEqual(simuladoMeta.sources.map(source => source.exam), ['ENEM', 'UEA', 'FUVEST']);
 
 for (const area of simuladoAreas) {
   assert.ok(areas.has(area.id), `Área inválida: ${area.id}`);
@@ -39,13 +41,18 @@ for (const simulado of simulados) {
   assert.equal(simulado.questionIds.length, 25, `${simulado.id} deve ter 25 questões`);
   assert.equal(new Set(simulado.questionIds).size, 25, `${simulado.id} tem questões repetidas`);
   assert.equal(Object.values(simulado.sources).reduce((total, count) => total + count, 0), 25, `${simulado.id}: fontes não somam 25`);
-  assert.ok(simulado.sources.ENEM > 0 && simulado.sources.UEA > 0, `${simulado.id} deve misturar ENEM e UEA`);
+  if (simulado.area === 'fuvest') {
+    assert.deepEqual(simulado.sources, {FUVEST: 25}, `${simulado.id}: só entram questões da FUVEST`);
+  } else {
+    assert.ok(simulado.sources.ENEM > 0 && simulado.sources.UEA > 0, `${simulado.id} deve misturar ENEM e UEA`);
+  }
   assert.equal(Object.values(simulado.mix).reduce((total, count) => total + count, 0), 25, `${simulado.id}: mix não soma 25`);
   const expectedMix = {
     linguagens: {Linguagens:25},
     humanas: {Filosofia:5, Geografia:8, 'História':8, Sociologia:4},
     natureza: {Biologia:8, 'Física':9, 'Química':8},
     matematica: {'Matemática':25},
+    fuvest: {'Português':7, 'História':6, 'Matemática':3, 'Inglês':2, 'Química':2, 'Biologia':2, 'Geografia':2, 'Física':1},
   }[simulado.area];
   assert.deepEqual(Object.fromEntries(Object.entries(simulado.mix).sort((a, b) => a[0].localeCompare(b[0], 'pt-BR'))), expectedMix, `${simulado.id}: mix de matérias inesperado`);
 
@@ -56,7 +63,7 @@ for (const simulado of simulados) {
     allIds.add(id);
     assert.equal(question.id, id);
     assert.equal(question.area, simulado.area, `${id}: área divergente`);
-    assert.ok(['ENEM', 'UEA'].includes(question.source.exam), `${id}: exame inválido`);
+    assert.ok(['ENEM', 'UEA', 'FUVEST'].includes(question.source.exam), `${id}: exame inválido`);
     assert.ok(Number.isInteger(question.source.year) && question.source.year >= 2009, `${id}: ano inválido`);
     assert.ok(Number.isInteger(question.source.number) && question.source.number > 0, `${id}: número inválido`);
     assert.equal(typeof question.source.label, 'string');
@@ -87,7 +94,9 @@ for (const simulado of simulados) {
       const text = alternative.text.trim();
       assert.ok(!/\.[ ]+[A-E]$/.test(text), `${id}: alternativa ${alternative.letter} termina com letra solta`);
       assert.ok(!/,$/.test(text), `${id}: alternativa ${alternative.letter} cortada por vírgula`);
-      assert.ok(!/\b(\p{L}{3,})\s+\1\b/iu.test(text), `${id}: alternativa ${alternative.letter} repete palavra`);
+      // \b é ASCII no JavaScript: sem as fronteiras Unicode, "ruídos dos" casaria
+      // como "dos dos" e reprovaria alternativa correta.
+      assert.ok(!/(?<![\p{L}\p{N}])(\p{L}{3,})\s+\1(?![\p{L}\p{N}])/iu.test(text), `${id}: alternativa ${alternative.letter} repete palavra`);
     }
     assert.equal(new Set(question.alternatives.map(item => item.text.trim().toLocaleLowerCase('pt-BR'))).size, 5, `${id}: alternativas repetidas`);
     assert.ok(!/\[TODO\]|\{\{|\}\}/i.test(`${question.context} ${question.statement} ${question.alternatives.map(item => item.text).join(' ')}`), `${id}: marcador de rascunho`);
@@ -96,15 +105,18 @@ for (const simulado of simulados) {
     const textKey = `${question.context} ${question.statement}`.replace(/\s+/g, ' ').trim();
     assert.ok(!fullTexts.has(textKey), `${id}: texto repetido com ${fullTexts.get(textKey)}`);
     fullTexts.set(textKey, id);
-    if (question.source.exam === 'ENEM') enem += 1; else uea += 1;
+    if (question.source.exam === 'ENEM') enem += 1;
+    else if (question.source.exam === 'UEA') uea += 1;
+    else fuvest += 1;
   }
 }
 
-assert.equal(allIds.size, 1000, 'Devem existir 1.000 IDs únicos');
-assert.equal(enem + uea, 1000, 'Todas as questões devem ter fonte');
-assert.equal(enem, simulados.reduce((total, simulado) => total + simulado.sources.ENEM, 0), 'Total ENEM divergente');
-assert.equal(uea, simulados.reduce((total, simulado) => total + simulado.sources.UEA, 0), 'Total UEA divergente');
-assert.ok(enem >= 800 && uea >= 150, 'Distribuição inesperada de fontes');
+assert.equal(allIds.size, 1250, 'Devem existir 1.250 IDs únicos');
+assert.equal(enem + uea + fuvest, 1250, 'Todas as questões devem ter fonte');
+assert.equal(enem, simulados.reduce((total, simulado) => total + (simulado.sources.ENEM || 0), 0), 'Total ENEM divergente');
+assert.equal(uea, simulados.reduce((total, simulado) => total + (simulado.sources.UEA || 0), 0), 'Total UEA divergente');
+assert.equal(fuvest, simulados.reduce((total, simulado) => total + (simulado.sources.FUVEST || 0), 0), 'Total FUVEST divergente');
+assert.ok(enem >= 800 && uea >= 150 && fuvest >= 250, 'Distribuição inesperada de fontes');
 const withContext = Object.values(simuladoQuestions).filter(question => (question.context || '').trim().length > 0);
-assert.ok(withContext.length >= 850, `Poucas questões com texto de apoio: ${withContext.length}`);
-console.log(`OK: ${simulados.length} simulados, ${allIds.size} questões únicas, ${enem} ENEM, ${uea} UEA`);
+assert.ok(withContext.length >= 900, `Poucas questões com texto de apoio: ${withContext.length}`);
+console.log(`OK: ${simulados.length} simulados, ${allIds.size} questões únicas, ${enem} ENEM, ${uea} UEA, ${fuvest} FUVEST`);

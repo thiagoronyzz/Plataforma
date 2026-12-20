@@ -29,6 +29,10 @@ Depois:
     python3 scripts/build-simulados.py
 
 O resultado é determinístico para a mesma semente e as mesmas bases.
+
+Esta é a primeira etapa: o arquivo gerado aqui traz ENEM e UEA. A FUVEST entra
+depois, por `scripts/build-fuvest-simulados.py`, que lê este mesmo arquivo e
+acrescenta a fatia dela (rodar esta etapa de novo apaga a FUVEST).
 """
 
 from __future__ import annotations
@@ -824,6 +828,7 @@ def main():
     print('Anos ENEM:', enem_years)
     print('Anos UEA:', uea_years)
     print('Tamanho:', os.path.getsize(OUT), 'bytes')
+    print('Agora rode scripts/build-fuvest-simulados.py para acrescentar a FUVEST.')
     for area in ('linguagens', 'humanas', 'natureza', 'matematica'):
         area_sims = [s for s in simulados if s['area'] == area]
         print(area, len(area_sims), Counter(tuple(sorted(s['sources'].items())) for s in area_sims))

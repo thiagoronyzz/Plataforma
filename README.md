@@ -18,7 +18,7 @@ Marcas e nomes eventualmente citados pertencem aos seus titulares e aparecem ape
 
 ## Dados dos simulados
 
-O arquivo `simulados-data.js` é gerado por `scripts/build-simulados.py` e não deve ser editado à mão. O banco não é autoral: reúne 1.000 questões de provas oficiais do ENEM (814, de 2009 a 2023) e da UEA (186, de 2013 a 2026), mantidas na íntegra e com a fonte em cada item — ver [NOTICE.md](NOTICE.md). O gerador é determinístico (`SEED=20261209`) e recusa bases incompletas: ele verifica 40 simulados, 25 questões por simulado e 1.000 IDs únicos.
+O arquivo `simulados-data.js` é gerado pela dupla de scripts da etapa de simulados — `scripts/build-simulados.py` (ENEM e UEA) e `scripts/build-fuvest-simulados.py` (FUVEST) — e não deve ser editado à mão. O banco não é autoral: reúne 1.250 questões de provas oficiais do ENEM (814, de 2009 a 2023), da UEA (186, de 2013 a 2026) e da FUVEST (250, de 2020 a 2027), mantidas na íntegra e com a fonte em cada item — ver [NOTICE.md](NOTICE.md). Os geradores são determinísticos (`SEED=20261209`) e recusam bases incompletas: o primeiro verifica 40 simulados, 25 questões por simulado e 1.000 IDs únicos; o segundo acrescenta 10 simulados da FUVEST (25 questões cada) e confere o total de 50 simulados e 1.250 IDs únicos.
 
 Antes de montar as provas, o gerador confere se cada item tem tudo o que o aluno precisa na tela. Questões em que a base perdeu o texto de apoio (sobrou só o comando, do tipo “esse morador”, ou só a fonte do cartum) são trocadas por outra questão oficial completa da mesma área e matéria — a lista de itens afastados fica em `INCOMPLETE_IDS`, com o motivo de cada um. `tests/validate-simulados.mjs` repetiu a checagem de integridade, então uma questão sem apoio não volta ao banco.
 
@@ -26,7 +26,8 @@ As questões vêm de provas oficiais já transcritas, sem criação de itens pel
 
 - **ENEM 2009–2023**: base [desafio_enem](https://github.com/Alexsantossp71/desafio_enem), que transcreve as provas e os gabaritos do INEP, complementada pela base normalizada do projeto [plataforma-enem-uerj](https://github.com/leandroab07/plataforma-enem-uerj), usada também para os rótulos de matéria.
 - **UEA 2013–2026 (Prova Geral)**: banco [vestibulares-banco-de-questoes](https://github.com/codespearhead/vestibulares-banco-de-questoes), com os gabaritos dos cadernos oficiais.
-- Os links de fonte de cada questão apontam para a página oficial do INEP ou para a página indicada no caderno da UEA.
+- **FUVEST 2020–2027 (1ª fase)**: transcrição do repositório [simulado-fuvest](https://github.com/RafaelPeixoto01/simulado-fuvest), com os gabaritos publicados pela FUVEST. Entram as seis provas da 1ª fase aplicadas entre 2020 e 2026 e os três simulados oficiais divulgados pela própria FUVEST (2026 e as duas edições de 2027), sempre identificados no rótulo da questão. Como a FUVEST não separa texto de apoio e comando, o enunciado é mantido inteiro, na ordem da prova.
+- Os links de fonte de cada questão apontam para a página oficial do INEP, para a página indicada no caderno da UEA ou para a página de provas e gabaritos da FUVEST.
 - Erros de transcrição das bases foram conferidos nas provas oficiais e corrigidos no gerador (alternativas C/73 do ENEM 2018, E/69 da UEA 2014, C/37 e E/39 do ENEM 2023, A/25 do ENEM 2010 e A/B/E da questão 137 do ENEM 2019, que trazia o expoente em LaTeX duplicado).
 
 Para regenerar, clone as bases e rode:
@@ -41,7 +42,13 @@ ENEM_DETAILS_DIR=/tmp/desafio_enem/public \
 UEA_DIR=/tmp/codespear/banco-de-questoes/UEA \
 UEA_INDEX=/tmp/codespear/banco-de-questoes/indice_tematico_questoes.json \
 python3 scripts/build-simulados.py
+
+git clone --depth 1 https://github.com/RafaelPeixoto01/simulado-fuvest.git /tmp/simfuvest
+pip install pyyaml
+python3 scripts/build-fuvest-simulados.py   # acrescenta a FUVEST ao arquivo gerado
 ```
+
+Os dois scripts são etapas: o segundo lê o `simulados-data.js` produzido pelo primeiro e apenas acrescenta a fatia da FUVEST, que é descartada e refeita a cada execução (rodar de novo é seguro). `--dry-run` mostra quantas questões sobraram por matéria sem gravar o arquivo.
 
 ## Executar localmente
 
@@ -73,4 +80,4 @@ CHROME_PATH=/caminho/para/chromium node tests/accessibility.mjs
 CHROME_PATH=/caminho/para/chromium node tests/upgrade.mjs
 ```
 
-`TEST_URL` pode apontar os testes de navegador para outra URL. Os testes abrangem navegação, progresso legado, exercícios, resultado, busca, larguras de tela, offline e atualização de cache; `tests/simulados.mjs` percorre a lista, os filtros, uma prova completa, o resultado e o histórico dos simulados; o teste de acessibilidade executa verificações automáticas, que não substituem avaliação manual. `tests/validate-curriculo.mjs` confere a base curricular: 120 habilidades e 5 competências de redação, cobertura de 100% das habilidades pelas quatro áreas, nenhum tema sem ancoragem e cada subtópico derivado ligado a uma habilidade do próprio tema. `tests/validate-simulados.mjs` confere os 40 simulados, as 25 questões por prova, os 1.000 IDs únicos, as cinco alternativas, o gabarito e a fonte de cada item. A validação estrutural não substitui revisão pedagógica ou de gabaritos.
+`TEST_URL` pode apontar os testes de navegador para outra URL. Os testes abrangem navegação, progresso legado, exercícios, resultado, busca, larguras de tela, offline e atualização de cache; `tests/simulados.mjs` percorre a lista, os filtros, uma prova completa, o resultado e o histórico dos simulados; o teste de acessibilidade executa verificações automáticas, que não substituem avaliação manual. `tests/validate-curriculo.mjs` confere a base curricular: 120 habilidades e 5 competências de redação, cobertura de 100% das habilidades pelas quatro áreas, nenhum tema sem ancoragem e cada subtópico derivado ligado a uma habilidade do próprio tema. `tests/validate-simulados.mjs` confere os 50 simulados, as 25 questões por prova, os 1.250 IDs únicos, o mix de matérias de cada área, as cinco alternativas, o gabarito e a fonte de cada item. A validação estrutural não substitui revisão pedagógica ou de gabaritos.

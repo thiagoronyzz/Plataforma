@@ -177,6 +177,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .simulado-overview-note strong { color: var(--ink); }
 .simulado-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 8px; }
 .simulado-filter button { border: 1px solid #c9cbd4; border-radius: 999px; background: transparent; padding: 8px 14px; font-size: 12px; font-weight: 750; color: var(--muted); }
+@media (pointer: coarse) { .simulado-filter button { padding: 11px 16px; } }
 .simulado-filter button span { color: var(--muted); font-weight: 600; margin-left: 4px; }
 .simulado-filter button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
 .simulado-filter button[aria-pressed="true"] span { color: #cdd2df; }
@@ -221,6 +222,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .timer-clock { font-variant-numeric: tabular-nums; font-size: 12px; font-weight: 800; letter-spacing: .04em; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
 .timer-clock.is-paused { color: var(--muted); border-style: dashed; }
 .timer-toggle { font: inherit; font-size: 10px; font-weight: 850; letter-spacing: .06em; text-transform: uppercase; color: #8a3f2b; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; cursor: pointer; transition: background .15s, border-color .15s; }
+@media (pointer: coarse) { .timer-toggle, .timer-off { min-height: 40px; padding: 8px 13px; } }
 .timer-toggle:hover { background: var(--accent-soft); border-color: #a8452f; }
 .timer-toggle[aria-pressed="true"] { background: var(--accent-soft); border-color: #e0c4b8; color: #7a3323; }
 .timer-off { font: inherit; font-size: 14px; line-height: 1; color: var(--muted); background: none; border: 0; padding: 4px 2px; cursor: pointer; }

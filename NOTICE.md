@@ -40,12 +40,13 @@ subtópicos.
 
 ## Banco de simulados
 
-O banco (`simulados-data.js`) reúne **1.000 questões de provas oficiais**, mantidas na íntegra e com a fonte em cada item:
+O banco (`simulados-data.js`) reúne **1.250 questões de provas oficiais**, mantidas na íntegra e com a fonte em cada item:
 
 | Prova | Questões | Período |
 | --- | --- | --- |
 | ENEM | 814 | 2009–2023 |
 | UEA (Universidade do Estado do Amazonas) | 186 | 2013–2026 |
+| FUVEST (1ª fase e simulados oficiais) | 250 | 2020–2027 |
 
 Cada questão guarda prova, ano, número, área e link para a página oficial de provas e gabaritos. As questões **não** foram
 escritas por este projeto — os enunciados, alternativas, gabaritos e textos de apoio pertencem aos respectivos exames.
@@ -57,11 +58,15 @@ Pontos de atenção registrados de forma transparente:
 - as provas do ENEM são documentos oficiais de uma autarquia federal, e o uso educacional com citação é a prática corrente;
 - a prova da UEA é de uma universidade estadual e **não** tem licença de reuso declarada — é o item de maior atenção do
   acervo;
+- as provas e os simulados da FUVEST são publicados pela própria fundação em fuvest.br, com gabarito oficial; a plataforma
+  mantém o rótulo de origem de cada item (prova de 1ª fase ou simulado oficial de 2026/2027);
 - nenhuma imagem de prova é redistribuída: o banco guarda apenas o texto;
 - por causa disso, itens cuja resolução dependia de uma imagem ou de um texto de apoio que não existe nas
   bases transcritas foram **substituídos** por outra questão oficial completa da mesma área — nunca
   reescritos nem completados com texto autoral. A lista com o motivo de cada troca está em
-  `scripts/build-simulados.py` (`INCOMPLETE_IDS`).
+  `scripts/build-simulados.py` (`INCOMPLETE_IDS`). O mesmo critério vale para a FUVEST: como o banco não
+  exibe figuras, os itens da 1ª fase que dependem de figura no enunciado, no texto de apoio ou em alguma
+  alternativa ficam de fora — 323 itens do enunciado, 34 de texto de apoio e 14 de alternativa em 790.
 
 O uso pretendido é educacional e não comercial. Pedidos de titular de direitos são atendidos com prioridade, incluindo a
 remoção do item (ver "Correções, créditos e remoção").
